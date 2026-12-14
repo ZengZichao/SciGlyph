@@ -168,8 +168,8 @@ HTML_TOP = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F2EC">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0C0F13">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F6F8">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0A0D11">
 <meta name="description" content="SciGlyph — 科研绘图 SVG 素材库：12 个学科、2,830 个主素材，可检索、可预览、可下载。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2314171C'/%3E%3Ccircle cx='13' cy='16' r='6' fill='none' stroke='%23fff' stroke-width='2'/%3E%3Ccircle cx='19' cy='16' r='6' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
 <title>SciGlyph · 绘图素材库 · Scientific Illustration Assets</title>

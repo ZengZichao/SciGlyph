@@ -1,72 +1,112 @@
 # Deploying to GitHub Pages
 
-The SciGlyph gallery is a **build-free** static site: `index.html` inlines the whole
-asset index, and thumbnails reference the SVGs directly through relative
-`assets/…` paths. There is no bundler, no CDN and no backend, so Pages only has to
-serve the files as they are.
+**The SciGlyph gallery is a build-free static site: `index.html` inlines the whole asset index and thumbnails reference `assets/…` by relative path. There is no bundler and no backend**, so Pages only has to serve the repository files as they are.
 
-## 1. Verify locally (run this set before publishing)
+> Language: English · [中文](DEPLOY.md)
+
+## Contents
+
+- [1. Verify before publishing](#1-verify-before-publishing)
+- [2. Turn Pages on (branch deployment)](#2-turn-pages-on-branch-deployment)
+- [3. Optional: run the gates via Actions](#3-optional-run-the-gates-via-actions)
+- [4. After changing anything](#4-after-changing-anything)
+- [5. Access and capacity](#5-access-and-capacity)
+- [Related documents](#related-documents)
+
+## 1. Verify before publishing
 
 ```bash
-python3 tools/check_repo.py        # asset + metadata gate (incl. renderability)
+python3 tools/check_repo.py        # asset and metadata gate
 python3 tools/check_site.py        # gallery index matches assets/, page is self-contained
 python3 tools/build_site.py        # assemble the publishable artifact into site/
 python3 -m http.server -d site 8000  # local preview
 ```
 
-Open <http://localhost:8000/> for the exact experience served online.
-`site/` is a rebuildable artifact and is git-ignored — never commit it.
+Open <http://localhost:8000/> for the exact experience served online. `site/` is a rebuildable artifact, already git-ignored — never commit it.
 
-> Double-clicking `index.html` also works (the gallery uses no `fetch`), but Pages
-> serves over HTTP, so confirm with the http preview before publishing.
+> Double-clicking `index.html` also browses and searches; but `check_site.py` requires no `fetch()`, no external scripts and no external resources. If that check fails, `index.html` was edited by hand — regenerate it with `tools/reorg/build_gallery.py` before publishing.
 
-## 2. Turn Pages on
+## 2. Turn Pages on (branch deployment)
 
 Live site: <https://zengzichao.github.io/SciGlyph/>
 
-The site currently uses **branch deployment** (build-free, and all this project needs):
+The site currently uses **branch deployment** (build-free and sufficient):
 
-1. In **Settings → Pages → Build and deployment**, choose Source =
-   *Deploy from a branch*, branch `main`, folder `/` (root).
+1. In **Settings → Pages → Build and deployment**, set Source to *Deploy from a branch*, branch `main`, folder `/`.
 2. GitHub then builds the `main` root, i.e. `index.html` + `assets/` + `preview/`.
 3. Every later push to `main` republishes automatically.
 
-### Optional: deploy via Actions so the quality gates run first
+## 3. Optional: run the gates via Actions
 
-This repository ships `.github/workflows/pages.yml`: it runs `check_repo.py` and
-`check_site.py` first, stages `site/` with `build_site.py`, then publishes — any gate
-failure aborts the deployment, so broken assets cannot go live.
+The repository does **not** ship a workflow file today. To run the quality gates before each deployment, add `.github/workflows/pages.yml`, switch the Pages Source to **GitHub Actions**, and any failing gate will abort the deployment:
 
-To switch to it:
+```yaml
+name: Deploy gallery to Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Quality gates
+        run: |
+          python3 tools/check_repo.py
+          python3 tools/check_site.py
+      - name: Assemble site
+        run: python3 tools/build_site.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+```
 
-1. Change Source from *Deploy from a branch* to **GitHub Actions**.
-2. Push the workflow file. Note that GitHub requires the `workflow` OAuth scope to
-   create workflow files through the API/token; if it is missing, run
-   `gh auth refresh -s workflow`, or add the file in the web UI
-   (*Add file → Create new file*) and paste `.github/workflows/pages.yml`.
-3. Pushes to `main` then show up in **Actions** as "Deploy gallery to Pages", whose log
-   ends with the `Page URL`. You can also trigger "Run workflow" manually.
+Note: creating workflow files through the API/token requires the `workflow` scope — run `gh auth refresh -s workflow`, or paste the file in the web UI (*Add file → Create new file*). Make sure `check_site.py` passes first: a self-contained page is a hard requirement.
 
-Both routes serve identical content. With branch deployment only, run the gates
-locally before pushing.
-
-## 3. After changing assets
+## 4. After changing anything
 
 | What changed | Re-run |
 |---|---|
 | SVGs under `assets/**` | `python3 tools/check_repo.py` |
-| names / descriptions / tags in `manifest.json` | `python3 tools/reorg/build_gallery.py` to regenerate `index.html` |
+| names / descriptions / tags / series in manifests | `python3 tools/reorg/build_gallery.py` to regenerate `index.html` |
 | assets added or removed | `build_gallery.py` + `check_site.py` |
-| README / SPEC / NOTICE | `python3 tools/reorg/docs_gen.py` |
+| categories, counts or series changed | `python3 tools/reorg/docs_gen.py` (documentation and `CITATION.cff`) |
+| ready to publish | `python3 tools/build_site.py`, or push `main` (branch deployment) |
 
-`index.html` is generated by `tools/reorg/build_gallery.py`; edit the generator or the
-manifests instead, otherwise the next run overwrites your edits.
+`index.html` is generated by `tools/reorg/build_gallery.py`; edit the generator or the manifests instead, otherwise the next run overwrites your edits.
 
-## 4. Limits and access
+## 5. Access and capacity
 
-- Project Pages sites are public to anyone with the URL; the free plan cannot
-  password-protect them.
-- The soft limits are 1 GB per site and 100 GB of monthly bandwidth. This build is
-  about 11 MB across 3,090 SVGs averaging 2.4 KB — far below both.
-- The `.nojekyll` file at the repo root makes Pages skip Jekyll, so no
-  underscore-prefixed path is ever dropped; `build_site.py` writes one into `site/` too.
+- Project Pages sites are public to anyone with the URL; the free plan cannot password-protect them.
+- Soft limits are 1 GB per site and 100 GB of monthly bandwidth. This publishable content is about 11.3 MB (2830 base assets plus 260 English variants, 3090 SVGs, averaging about 2.4 KB) — far below both.
+- The root `.nojekyll` makes Pages skip Jekyll so underscore-prefixed paths are never dropped; `build_site.py` writes one into `site/` too.
+
+## Related documents
+
+- [README.en.md](README.en.md) / [README.md](README.md) — overview, quick start and the 12-category table
+- [README-SERIES.en.md](README-SERIES.en.md) / [README-SERIES.md](README-SERIES.md) — the five visual series and three formats
+- Per-category SPEC: `assets/01..12-*/SPEC.md` and `SPEC.en.md`
+- [CONTRIBUTING.en.md](CONTRIBUTING.en.md) / [CONTRIBUTING.md](CONTRIBUTING.md) — naming, hard SVG rules and quality gates
+- [DEPLOY.en.md](DEPLOY.en.md) / [DEPLOY.md](DEPLOY.md) — GitHub Pages deployment and post-publish checks
+- [CITATION.cff](CITATION.cff) — citation metadata; [NOTICE.en.md](NOTICE.en.md) / [NOTICE](NOTICE) — licensing and AI notice

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="拓扑不一致标记" data-name-en="Incongruence marker" data-cat="04-phylo" data-tags="不一致,冲突,基因树,物种树,conflict" aria-labelledby="t-14-incongruence d-14-incongruence" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-14-incongruence">Incongruence marker</title>
-  <desc id="d-14-incongruence">上为基因树 ((t1,t2),(t3,t4))、下为物种树 ((t1,t4),(t2,t3))；两树之间以连线连接同一类群，灰色为位置一致者，红色为在两树中发生交叉的不一致类群，用于可视化水平基因转移或 ILS。关键词: 不一致, 冲突, 基因树, 物种树, conflict</desc>
+  <desc id="d-14-incongruence">Top: gene tree ((t1,t2),(t3,t4)); bottom: species tree ((t1,t4),(t2,t3)). Lines connect the same taxa between trees; grey lines indicate concordant placement and red lines indicate taxa that cross between the two trees, visualizing horizontal gene transfer or ILS.</desc>
   <g stroke-linecap="round" stroke-linejoin="round">
     <rect x="4" y="6" width="112" height="108" rx="4" fill="#F7FAF8" stroke="#DCEEE4" stroke-width="1.2"/>
     <!-- 上：基因树 ((t1,t2),(t3,t4)) -->
-    <text font-family="Inter,Helvetica,Arial,sans-serif" x="10" y="16" font-size="9" fill="#5B6B73" stroke="none">Gene tree</text>
+    <text font-family="Inter,Helvetica,Arial,sans-serif" x="10" y="16" font-size="9" fill="#5A6B7B" stroke="none">gene tree</text>
     <g fill="none" stroke="#5B4B8A" stroke-width="1.8">
       <path d="M 8 38 H 22"/>
       <path d="M 22 28 V 48"/>
@@ -28,7 +28,7 @@
       <path d="M 40 104 H 50"/>
     </g>
     <!-- 下：物种树 ((t1,t4),(t2,t3)) -->
-    <text font-family="Inter,Helvetica,Arial,sans-serif" x="10" y="112" font-size="9" fill="#5B6B73" stroke="none">Species tree</text>
+    <text font-family="Inter,Helvetica,Arial,sans-serif" x="10" y="112" font-size="9" fill="#5A6B7B" stroke="none">Species tree</text>
     <!-- 同源类群连线：灰色为未冲突者，红色为发生交叉的不一致者 -->
     <g fill="none" stroke="#B9C6CC" stroke-width="1.2" stroke-dasharray="3 2">
       <path d="M 50 24 C 80 24, 80 76, 50 76"/>

@@ -10,14 +10,14 @@
  "series_legend": {
   "classic": "经典科研插画：简洁线稿+低饱和平涂",
   "atlas": "微生物图谱：标注引线、比例尺、语义色",
-  "icon24": "24×24 线性图标：统一网格与线宽",
+  "icon24": "24×24 图标：统一网格、线宽 0.75/1/1.5，主墨色为 currentColor",
   "primitives": "科研通用图元：跨学科基础构件",
   "labflow": "实验室流程与设备：框图/节点/安全标识"
  },
  "format_legend": {
   "illustration": "插画",
   "diagram": "示意图表",
-  "icon": "24×24 线性图标（currentColor）"
+  "icon": "24×24 图标（线性或实心；主墨色 currentColor，可随文字颜色变化）"
  },
  "categories": [
   {

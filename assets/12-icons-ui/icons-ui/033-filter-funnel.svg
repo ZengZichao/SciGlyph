@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" data-name-zh="筛选漏斗" data-name-en="filter_funnel" data-cat="basic-icons-ui" aria-labelledby="t-33 d-33" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-33">筛选漏斗 / Filter_Funnel</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="筛选漏斗" data-name-en="filter funnel" data-cat="basic-icons-ui" aria-labelledby="t-33 d-33" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+  <title id="t-33">筛选漏斗 / Filter Funnel</title>
   <desc id="d-33">筛选过滤图标</desc>
+  <g transform="scale(0.5)">
   <g id="g-33-筛选漏斗">
-    <polygon points="6,8 42,8 28,24 28,40 20,40 20,24" fill="none" stroke="#1f2937" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="6,8 42,8 28,24 28,40 20,40 20,24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-</svg>
+</g></svg>

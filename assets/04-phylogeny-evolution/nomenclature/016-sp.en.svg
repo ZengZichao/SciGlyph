@@ -13,6 +13,6 @@
   <path d="M28,45 Q22,50 28,55" fill="none" stroke="#93A0AC" stroke-width="1" data-pp="muted" stroke-linecap="round"/><path d="M34,45 Q40,40 46,45" fill="none" stroke="#6C3FA0" stroke-width="1.1" data-pp="gene" stroke-linecap="round"/></g>
   
   <g id="layer-annotation" data-name="annotation">
-    <text x="50" y="92" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">sp. (species indet.)</text>
+    <text x="50" y="92" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">sp. (species incertae)</text>
   </g>
 </svg>

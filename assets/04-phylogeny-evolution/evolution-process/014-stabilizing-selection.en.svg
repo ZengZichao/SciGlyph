@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-stabilizing_selection d-stabilizing_selection" data-license="CC-BY-4.0" data-copyright="ZengZichao">
 <title id="t-stabilizing_selection">Stabilizing Selection</title>
-<desc id="d-stabilizing_selection">中间表型适合度最高,两端被压制,分布变窄 关键词: stabilizing, selection, intermediate, fitness peak</desc>
+<desc id="d-stabilizing_selection">Intermediate phenotypes have the highest fitness; both extremes are suppressed and the distribution narrows. Keywords: stabilizing selection, intermediate, fitness peak</desc>
 <defs>
 <marker id="pp14__ar_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#C42D2D" data-pp="alert"/>

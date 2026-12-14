@@ -1156,7 +1156,7 @@
    "format": "diagram",
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
-   "canvas": "0 0 160 120",
+   "canvas": "0 0 160 48",
    "desc": "仅刻度线组件",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1513,7 +1513,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 128 128",
-   "desc": "环形图。",
+   "desc": "环形图，以圆环段长度表示各部分占比",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

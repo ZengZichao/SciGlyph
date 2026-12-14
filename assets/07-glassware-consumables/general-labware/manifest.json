@@ -11,7 +11,7 @@
   {
    "file": "001-beaker-low-2.svg",
    "name_zh": "低型烧杯",
-   "name_en": "Beaker_Low",
+   "name_en": "Beaker Low",
    "tags": [
     "烧杯",
     "beaker",
@@ -34,7 +34,7 @@
   {
    "file": "002-beaker-tall-2.svg",
    "name_zh": "高型烧杯带刻度",
-   "name_en": "Beaker_Tall",
+   "name_en": "Beaker Tall",
    "tags": [
     "烧杯",
     "beaker",
@@ -57,7 +57,7 @@
   {
    "file": "003-erlenmeyer-flask.svg",
    "name_zh": "锥形瓶",
-   "name_en": "Erlenmeyer_Flask",
+   "name_en": "Erlenmeyer Flask",
    "tags": [
     "锥形瓶",
     "flask",
@@ -79,7 +79,7 @@
   {
    "file": "004-volumetric-flask.svg",
    "name_zh": "容量瓶",
-   "name_en": "Volumetric_Flask",
+   "name_en": "Volumetric Flask",
    "tags": [
     "容量瓶",
     "flask",
@@ -101,7 +101,7 @@
   {
    "file": "005-round-bottom-flask.svg",
    "name_zh": "圆底烧瓶",
-   "name_en": "Round_Bottom_Flask",
+   "name_en": "Round Bottom Flask",
    "tags": [
     "圆底烧瓶",
     "flask",
@@ -124,7 +124,7 @@
   {
    "file": "006-boiling-tube.svg",
    "name_zh": "煮沸试管",
-   "name_en": "Boiling_Tube",
+   "name_en": "Boiling Tube",
    "tags": [
     "试管",
     "boiling",
@@ -147,7 +147,7 @@
   {
    "file": "007-graduated-cylinder.svg",
    "name_zh": "量筒",
-   "name_en": "Graduated_Cylinder",
+   "name_en": "Graduated Cylinder",
    "tags": [
     "量筒",
     "cylinder",
@@ -169,7 +169,7 @@
   {
    "file": "008-measuring-pipette.svg",
    "name_zh": "刻度移液管",
-   "name_en": "Measuring_Pipette",
+   "name_en": "Measuring Pipette",
    "tags": [
     "移液管",
     "pipette",
@@ -192,7 +192,7 @@
   {
    "file": "009-volumetric-pipette.svg",
    "name_zh": "单标线吸量管",
-   "name_en": "Volumetric_Pipette",
+   "name_en": "Volumetric Pipette",
    "tags": [
     "吸量管",
     "pipette",
@@ -215,7 +215,7 @@
   {
    "file": "010-dropping-pipette.svg",
    "name_zh": "滴管",
-   "name_en": "Dropping_Pipette",
+   "name_en": "Dropping Pipette",
    "tags": [
     "滴管",
     "pipette",
@@ -258,7 +258,7 @@
   {
    "file": "012-test-tube-3.svg",
    "name_zh": "试管",
-   "name_en": "Test_Tube",
+   "name_en": "Test Tube",
    "tags": [
     "试管",
     "test_tube",
@@ -280,7 +280,7 @@
   {
    "file": "013-centrifuge-tube.svg",
    "name_zh": "离心管",
-   "name_en": "Centrifuge_Tube",
+   "name_en": "Centrifuge Tube",
    "tags": [
     "离心管",
     "centrifuge",
@@ -302,7 +302,7 @@
   {
    "file": "014-microcentrifuge-tube.svg",
    "name_zh": "EP管",
-   "name_en": "Microcentrifuge_Tube",
+   "name_en": "Microcentrifuge Tube",
    "tags": [
     "ep管",
     "microcentrifuge",
@@ -324,7 +324,7 @@
   {
    "file": "015-funnel-gravity.svg",
    "name_zh": "普通漏斗",
-   "name_en": "Funnel_Gravity",
+   "name_en": "Funnel Gravity",
    "tags": [
     "漏斗",
     "funnel",
@@ -347,7 +347,7 @@
   {
    "file": "016-separatory-funnel.svg",
    "name_zh": "分液漏斗",
-   "name_en": "Separatory_Funnel",
+   "name_en": "Separatory Funnel",
    "tags": [
     "分液漏斗",
     "funnel",
@@ -369,7 +369,7 @@
   {
    "file": "017-bulb-condenser.svg",
    "name_zh": "球型冷凝管",
-   "name_en": "Bulb_Condenser",
+   "name_en": "Bulb Condenser",
    "tags": [
     "冷凝管",
     "condenser",
@@ -392,7 +392,7 @@
   {
    "file": "018-liebig-condenser.svg",
    "name_zh": "直形冷凝管",
-   "name_en": "Liebig_Condenser",
+   "name_en": "Liebig Condenser",
    "tags": [
     "冷凝管",
     "condenser",
@@ -415,7 +415,7 @@
   {
    "file": "019-distillation-flask.svg",
    "name_zh": "蒸馏头支管瓶",
-   "name_en": "Distillation_Flask",
+   "name_en": "Distillation Flask",
    "tags": [
     "蒸馏瓶",
     "distillation",
@@ -438,7 +438,7 @@
   {
    "file": "020-woulff-bottle.svg",
    "name_zh": "安全瓶",
-   "name_en": "safety_bottle",
+   "name_en": "safety bottle",
    "tags": [
     "安全瓶",
     "woulff",
@@ -480,7 +480,7 @@
   {
    "file": "022-evaporating-dish-2.svg",
    "name_zh": "蒸发皿",
-   "name_en": "Evaporating_Dish",
+   "name_en": "Evaporating Dish",
    "tags": [
     "蒸发皿",
     "dish",
@@ -523,7 +523,7 @@
   {
    "file": "024-crucible-tongs.svg",
    "name_zh": "坩埚钳",
-   "name_en": "Crucible_Tongs",
+   "name_en": "Crucible Tongs",
    "tags": [
     "坩埚钳",
     "tongs",
@@ -545,7 +545,7 @@
   {
    "file": "025-watch-glass.svg",
    "name_zh": "表面皿",
-   "name_en": "Watch_Glass",
+   "name_en": "Watch Glass",
    "tags": [
     "表面皿",
     "watch_glass",
@@ -567,7 +567,7 @@
   {
    "file": "026-reagent-bottle.svg",
    "name_zh": "棕色试剂瓶",
-   "name_en": "Reagent_Bottle",
+   "name_en": "Reagent Bottle",
    "tags": [
     "试剂瓶",
     "bottle",
@@ -590,7 +590,7 @@
   {
    "file": "027-dropper-bottle-2.svg",
    "name_zh": "滴瓶",
-   "name_en": "Dropper_Bottle",
+   "name_en": "Dropper Bottle",
    "tags": [
     "滴瓶",
     "dropper",
@@ -612,7 +612,7 @@
   {
    "file": "028-glass-rod.svg",
    "name_zh": "玻璃棒",
-   "name_en": "Glass_Rod",
+   "name_en": "Glass Rod",
    "tags": [
     "玻璃棒",
     "rod",
@@ -634,7 +634,7 @@
   {
    "file": "029-retort-stand-2.svg",
    "name_zh": "铁架台带铁夹",
-   "name_en": "Retort_Stand",
+   "name_en": "Retort Stand",
    "tags": [
     "铁架台",
     "stand",
@@ -657,7 +657,7 @@
   {
    "file": "030-ring-clamp.svg",
    "name_zh": "铁圈",
-   "name_en": "Ring_Clamp",
+   "name_en": "Ring Clamp",
    "tags": [
     "铁圈",
     "ring",
@@ -679,7 +679,7 @@
   {
    "file": "031-three-leg-triangle.svg",
    "name_zh": "泥三角",
-   "name_en": "Three_Leg_Triangle",
+   "name_en": "Three Leg Triangle",
    "tags": [
     "泥三角",
     "triangle",
@@ -702,7 +702,7 @@
   {
    "file": "032-asbestos-wire-gauze.svg",
    "name_zh": "石棉网",
-   "name_en": "Asbestos_Wire_Gauze",
+   "name_en": "Asbestos Wire Gauze",
    "tags": [
     "石棉网",
     "gauze",
@@ -725,7 +725,7 @@
   {
    "file": "033-clamp-holder.svg",
    "name_zh": "试管夹",
-   "name_en": "Clamp_Holder",
+   "name_en": "Clamp Holder",
    "tags": [
     "试管夹",
     "clamp",
@@ -747,7 +747,7 @@
   {
    "file": "034-crucible-holder.svg",
    "name_zh": "坩埚架",
-   "name_en": "Crucible_Holder",
+   "name_en": "Crucible Holder",
    "tags": [
     "坩埚架",
     "holder",
@@ -769,7 +769,7 @@
   {
    "file": "035-weighing-boat-2.svg",
    "name_zh": "称量纸",
-   "name_en": "Weighing_Boat",
+   "name_en": "Weighing Boat",
    "tags": [
     "称量纸",
     "weighing",
@@ -851,7 +851,7 @@
   {
    "file": "039-volumetric-burette.svg",
    "name_zh": "滴定管带活塞",
-   "name_en": "Volumetric_Burette",
+   "name_en": "Volumetric Burette",
    "tags": [
     "滴定管",
     "burette",
@@ -874,7 +874,7 @@
   {
    "file": "040-burette-holder-clamp.svg",
    "name_zh": "滴定管夹",
-   "name_en": "Burette_Holder_Clamp",
+   "name_en": "Burette Holder Clamp",
    "tags": [
     "滴定管夹",
     "clamp",
@@ -897,7 +897,7 @@
   {
    "file": "041-alcohol-lamp-2.svg",
    "name_zh": "酒精灯",
-   "name_en": "Alcohol_Lamp",
+   "name_en": "Alcohol Lamp",
    "tags": [
     "酒精灯",
     "lamp",
@@ -919,7 +919,7 @@
   {
    "file": "042-bunsen-burner-2.svg",
    "name_zh": "本生灯",
-   "name_en": "Bunsen_Burner",
+   "name_en": "Bunsen Burner",
    "tags": [
     "本生灯",
     "bunsen",
@@ -941,7 +941,7 @@
   {
    "file": "043-magnetic-stir-bar-2.svg",
    "name_zh": "搅拌子",
-   "name_en": "Magnetic_Stir_Bar",
+   "name_en": "Magnetic Stir Bar",
    "tags": [
     "搅拌子",
     "stir_bar",
@@ -965,7 +965,7 @@
   {
    "file": "044-petri-dish-3.svg",
    "name_zh": "培养皿",
-   "name_en": "Petri_Dish",
+   "name_en": "Petri Dish",
    "tags": [
     "培养皿",
     "petri",
@@ -987,7 +987,7 @@
   {
    "file": "045-microplate-96.svg",
    "name_zh": "96孔板",
-   "name_en": "Microplate_96",
+   "name_en": "Microplate 96",
    "tags": [
     "96孔板",
     "microplate",
@@ -1008,7 +1008,7 @@
   {
    "file": "046-microscope-slide-2.svg",
    "name_zh": "载玻片盖玻片",
-   "name_en": "Microscope_Slide",
+   "name_en": "Microscope Slide",
    "tags": [
     "载玻片",
     "slide",
@@ -1031,7 +1031,7 @@
   {
    "file": "047-centrifuge-rack.svg",
    "name_zh": "试管架6孔",
-   "name_en": "Centrifuge_Rack",
+   "name_en": "Centrifuge Rack",
    "tags": [
     "试管架",
     "rack",

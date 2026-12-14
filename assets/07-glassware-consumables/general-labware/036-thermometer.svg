@@ -2,18 +2,18 @@
   <title id="t-37">温度计 / Thermometer</title>
   <desc id="d-37">测量液体或环境温度</desc>
   <g id="g-37-温度计">
-    <rect x="55" y="10" width="10" height="85" rx="5" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
-    <circle cx="60" cy="100" r="10" fill="#D55E00" stroke="#1f2937" stroke-width="1.5" data-drole="series-1"/>
+    <rect x="55" y="10" width="10" height="85" rx="5" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
+    <circle cx="60" cy="100" r="10" fill="#D55E00" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
     <rect x="57" y="35" width="6" height="60" rx="3" fill="#D55E00" stroke="none" data-drole="series-1"/>
-    <line x1="65" y1="20" x2="70" y2="20" stroke="#6b7280" stroke-width="0.75"/>
-    <line x1="65" y1="30" x2="68" y2="30" stroke="#6b7280" stroke-width="0.75"/>
-    <line x1="65" y1="40" x2="70" y2="40" stroke="#6b7280" stroke-width="0.75"/>
-    <line x1="65" y1="50" x2="68" y2="50" stroke="#6b7280" stroke-width="0.75"/>
-    <line x1="65" y1="60" x2="70" y2="60" stroke="#6b7280" stroke-width="0.75"/>
-    <line x1="65" y1="70" x2="68" y2="70" stroke="#6b7280" stroke-width="0.75"/>
-    <line x1="65" y1="80" x2="70" y2="80" stroke="#6b7280" stroke-width="0.75"/>
-    <text x="72" y="23" fill="#6b7280" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9">100</text>
-    <text x="72" y="43" fill="#6b7280" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9">50</text>
-    <text x="72" y="83" fill="#6b7280" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" text-anchor="start">°C</text>
+    <line x1="65" y1="20" x2="70" y2="20" stroke="#6B7280" stroke-width="0.75"/>
+    <line x1="65" y1="30" x2="68" y2="30" stroke="#6B7280" stroke-width="0.75"/>
+    <line x1="65" y1="40" x2="70" y2="40" stroke="#6B7280" stroke-width="0.75"/>
+    <line x1="65" y1="50" x2="68" y2="50" stroke="#6B7280" stroke-width="0.75"/>
+    <line x1="65" y1="60" x2="70" y2="60" stroke="#6B7280" stroke-width="0.75"/>
+    <line x1="65" y1="70" x2="68" y2="70" stroke="#6B7280" stroke-width="0.75"/>
+    <line x1="65" y1="80" x2="70" y2="80" stroke="#6B7280" stroke-width="0.75"/>
+    <text x="72" y="23" fill="#6B7280" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9">100</text>
+    <text x="72" y="43" fill="#6B7280" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9">50</text>
+    <text x="72" y="83" fill="#6B7280" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" text-anchor="start">°C</text>
   </g>
 </svg>

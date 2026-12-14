@@ -2,11 +2,11 @@
   <title id="t-46">圆括号矩阵 / Matrix-Round-Brackets</title>
   <desc id="d-46">圆括号包围的矩阵</desc>
   <g id="g-46-圆括号矩阵">
-    <path d="M 80 50 Q 60 120 80 190" fill="none" stroke="#1f2937" stroke-width="2"/>
-    <path d="M 240 50 Q 260 120 240 190" fill="none" stroke="#1f2937" stroke-width="2"/>
-    <text x="130" y="100" font-size="14" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">a</text>
-    <text x="190" y="100" font-size="14" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">b</text>
-    <text x="130" y="150" font-size="14" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">c</text>
-    <text x="190" y="150" font-size="14" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">d</text>
+    <path d="M 80 50 Q 60 120 80 190" fill="none" stroke="#1B2733" stroke-width="2"/>
+    <path d="M 240 50 Q 260 120 240 190" fill="none" stroke="#1B2733" stroke-width="2"/>
+    <text x="130" y="100" font-size="14" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">a</text>
+    <text x="190" y="100" font-size="14" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">b</text>
+    <text x="130" y="150" font-size="14" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">c</text>
+    <text x="190" y="150" font-size="14" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">d</text>
   </g>
 </svg>

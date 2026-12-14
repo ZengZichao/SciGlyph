@@ -299,8 +299,8 @@
   },
   {
    "file": "014-rhizosphere-2.svg",
-   "name_zh": "根际",
-   "name_en": "Rhizosphere",
+   "name_zh": "根际（微生物互作）",
+   "name_en": "Rhizosphere (interactions)",
    "tags": [
     "rhizosphere",
     "root",
@@ -595,8 +595,8 @@
   },
   {
    "file": "026-activated-sludge.svg",
-   "name_zh": "活性污泥",
-   "name_en": "Activated Sludge",
+   "name_zh": "活性污泥（微生物互作）",
+   "name_en": "Activated Sludge (interactions)",
    "tags": [
     "activated sludge",
     "floc",
@@ -621,8 +621,8 @@
   },
   {
    "file": "027-anaerobic-digestion.svg",
-   "name_zh": "厌氧消化",
-   "name_en": "Anaerobic Digestion",
+   "name_zh": "厌氧消化（过程）",
+   "name_en": "Anaerobic Digestion (process)",
    "tags": [
     "anaerobic digestion",
     "hydrolysis",

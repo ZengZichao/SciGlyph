@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
      class="pp-icon pp-metabolism" role="img" aria-labelledby="t-05_anaerobic_manganese d-05_anaerobic_manganese" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-05_anaerobic_manganese">Anaerobic Respiration (Mn(IV))</title>
-  <desc id="d-05_anaerobic_manganese">无氧呼吸，锰(IV)为末端电子受体。Mn⁴⁺为末端电子受体。 典型菌: Shewanella 关键词: anaerobic respiration, manganese</desc>
+  <desc id="d-05_anaerobic_manganese">Anaerobic respiration with manganese(IV) as terminal electron acceptor. Mn⁴⁺ as terminal electron acceptor. Typical organism: Shewanella. Keywords: anaerobic respiration, manganese</desc>
   <defs>
     <marker id="pp05__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>
@@ -28,7 +28,7 @@
         <line x1="22" y1="72" x2="27" y2="72" stroke="#1B2733" data-pp="ink" stroke-width="1" marker-end="url(#pp05__ar)"/>
         <line x1="37" y1="72" x2="42" y2="72" stroke="#1B2733" data-pp="ink" stroke-width="1" marker-end="url(#pp05__ar)"/>
         <circle cx="80" cy="50" r="7" fill="#8C6D3F" data-pp="host" stroke="#1B2733" stroke-width="1"/>
-    <text text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="ink" font-size="7" x="80" y="51.5">Mn(IV)</text>
+    <text text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="ink" font-size="7" x="71.29" y="51.5">Manganese(IV)</text>
         <line x1="54" y1="72" x2="73" y2="53" stroke="#1B2733" data-pp="ink" stroke-width="1" marker-end="url(#pp05__ar)"/>
     <text x="62" y="15" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">ATP</text>
     <text x="10" y="92" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted">no O₂</text>

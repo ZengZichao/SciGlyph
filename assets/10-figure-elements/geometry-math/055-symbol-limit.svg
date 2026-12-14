@@ -2,7 +2,7 @@
   <title id="t-55">极限表达式 / Symbol Limit</title>
   <desc id="d-55">lim与x→∞的极限式</desc>
   <g id="g-55-极限表达式">
-    <text x="48" y="22" font-family="Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#0072B2" text-anchor="middle" data-drole="series-1">lim</text>
-    <text x="48" y="40" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle">x→∞</text>
+    <text x="48" y="22" font-family="Cambria Math,STIX Two Math,Latin Modern Math,DejaVu Serif,Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#0072B2" text-anchor="middle" data-drole="series-1">lim</text>
+    <text x="48" y="40" font-family="Cambria Math,STIX Two Math,Latin Modern Math,DejaVu Serif,Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#1B2733" text-anchor="middle">x→∞</text>
   </g>
 </svg>

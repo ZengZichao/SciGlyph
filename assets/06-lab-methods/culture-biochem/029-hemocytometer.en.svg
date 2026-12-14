@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
      class="pp-icon pp-methods" role="img" aria-labelledby="t-hemocytometer d-hemocytometer" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-hemocytometer">Hemocytometer</title>
-  <desc id="d-hemocytometer">血细胞计数板直接计数: 已知体积方格中计数微生物。关键词: hemocytometer, counting chamber, direct count, Petroff-Hausser</desc>
+  <desc id="d-hemocytometer">Direct counting with a hemocytometer: microorganisms are counted in grids of known volume. Keywords: hemocytometer, counting chamber, direct count, Petroff-Hausser</desc>
   <g id="layer-body" data-name="body">
     <rect x="20" y="20" width="60" height="60" rx="2" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>
     <line x1="20" y1="35" x2="80" y2="35" stroke="#1B2733" stroke-width="0.5" data-pp="ink"/>

@@ -18,11 +18,11 @@
     "观察",
     "光学"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "科研观察用显微镜图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -31,7 +31,7 @@
   {
    "file": "002-magnifier-search.svg",
    "name_zh": "搜索放大镜",
-   "name_en": "Magnifier_Search",
+   "name_en": "Magnifier Search",
    "tags": [
     "搜索",
     "放大镜",
@@ -40,11 +40,11 @@
     "搜索放大镜",
     "magnifier_search"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "搜索与查找图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -52,19 +52,19 @@
   },
   {
    "file": "003-flask.svg",
-   "name_zh": "锥形瓶",
-   "name_en": "Flask",
+   "name_zh": "锥形瓶（UI 图标）",
+   "name_en": "Flask (UI icon)",
    "tags": [
     "锥形瓶",
     "flask",
     "化学",
     "实验"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "化学实验锥形瓶图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -72,8 +72,8 @@
   },
   {
    "file": "004-test-tube-2.svg",
-   "name_zh": "试管",
-   "name_en": "Test_Tube",
+   "name_zh": "试管（UI 图标）",
+   "name_en": "Test Tube (UI icon)",
    "tags": [
     "试管",
     "test tube",
@@ -83,11 +83,11 @@
     "test",
     "tube"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "化学实验试管图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -103,11 +103,11 @@
     "物理",
     "电子"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "原子结构示意图图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -124,11 +124,11 @@
     "结构",
     "分子结构"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "分子结构示意图图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -137,7 +137,7 @@
   {
    "file": "007-dna-helix-mini.svg",
    "name_zh": "DNA双螺旋",
-   "name_en": "Dna_Helix_Mini",
+   "name_en": "Dna Helix Mini",
    "tags": [
     "dna",
     "双螺旋",
@@ -148,11 +148,11 @@
     "helix",
     "mini"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "生命科学DNA图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -161,7 +161,7 @@
   {
    "file": "008-book-open.svg",
    "name_zh": "打开的书",
-   "name_en": "Book_Open",
+   "name_en": "Book Open",
    "tags": [
     "书",
     "阅读",
@@ -171,11 +171,11 @@
     "book_open",
     "open"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "阅读与文献图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -184,7 +184,7 @@
   {
    "file": "009-book-stack.svg",
    "name_zh": "书堆",
-   "name_en": "Book_Stack",
+   "name_en": "Book Stack",
    "tags": [
     "书",
     "资料",
@@ -194,11 +194,11 @@
     "book_stack",
     "book"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "书籍与资料堆叠图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -207,7 +207,7 @@
   {
    "file": "010-pencil-write.svg",
    "name_zh": "铅笔书写",
-   "name_en": "Pencil_Write",
+   "name_en": "Pencil Write",
    "tags": [
     "铅笔",
     "书写",
@@ -216,11 +216,11 @@
     "铅笔书写",
     "pencil_write"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "书写与编辑图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -229,7 +229,7 @@
   {
    "file": "011-pen-edit.svg",
    "name_zh": "笔编辑",
-   "name_en": "Pen_Edit",
+   "name_en": "Pen Edit",
    "tags": [
     "编辑",
     "笔",
@@ -238,11 +238,11 @@
     "笔编辑",
     "pen_edit"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "编辑修改图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -251,7 +251,7 @@
   {
    "file": "012-document-page.svg",
    "name_zh": "文档页",
-   "name_en": "Document_Page",
+   "name_en": "Document Page",
    "tags": [
     "文档",
     "页面",
@@ -260,11 +260,11 @@
     "文档页",
     "document_page"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "文档页面图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -273,7 +273,7 @@
   {
    "file": "013-page-copy.svg",
    "name_zh": "复制页面",
-   "name_en": "Page_Copy",
+   "name_en": "Page Copy",
    "tags": [
     "复制",
     "页面",
@@ -283,11 +283,11 @@
     "page_copy",
     "page"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "复制文档图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -303,12 +303,12 @@
     "目录",
     "文件"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
-   "desc": "文件夹图标",
+   "canvas": "0 0 24 24",
+   "desc": "文件夹图标，闭合文件夹轮廓用于 UI 文件分类",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -316,7 +316,7 @@
   {
    "file": "015-folder-open.svg",
    "name_zh": "打开的文件夹",
-   "name_en": "Folder_Open",
+   "name_en": "Folder Open",
    "tags": [
     "文件夹",
     "打开",
@@ -325,11 +325,11 @@
     "打开的文件夹",
     "folder_open"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "打开文件夹图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -338,7 +338,7 @@
   {
    "file": "016-save-disk.svg",
    "name_zh": "保存磁盘",
-   "name_en": "Save_Disk",
+   "name_en": "Save Disk",
    "tags": [
     "保存",
     "磁盘",
@@ -347,11 +347,11 @@
     "保存磁盘",
     "save_disk"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "保存操作图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -360,7 +360,7 @@
   {
    "file": "017-upload-cloud.svg",
    "name_zh": "云端上传",
-   "name_en": "Upload_Cloud",
+   "name_en": "Upload Cloud",
    "tags": [
     "上传",
     "云",
@@ -369,11 +369,11 @@
     "云端上传",
     "upload_cloud"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "上传到云端图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -382,7 +382,7 @@
   {
    "file": "018-download-cloud.svg",
    "name_zh": "云端下载",
-   "name_en": "Download_Cloud",
+   "name_en": "Download Cloud",
    "tags": [
     "下载",
     "云",
@@ -391,11 +391,11 @@
     "云端下载",
     "download_cloud"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "从云端下载图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -404,7 +404,7 @@
   {
    "file": "019-share-nodes.svg",
    "name_zh": "分享节点",
-   "name_en": "Share_Nodes",
+   "name_en": "Share Nodes",
    "tags": [
     "分享",
     "节点",
@@ -413,11 +413,11 @@
     "分享节点",
     "share_nodes"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "分享与社交图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -426,7 +426,7 @@
   {
    "file": "020-link-chain.svg",
    "name_zh": "链接",
-   "name_en": "Link_Chain",
+   "name_en": "Link Chain",
    "tags": [
     "链接",
     "关联",
@@ -434,11 +434,11 @@
     "chain",
     "link_chain"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "链接关联图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -447,7 +447,7 @@
   {
    "file": "021-unlink-broken.svg",
    "name_zh": "断开链接",
-   "name_en": "Unlink_Broken",
+   "name_en": "Unlink Broken",
    "tags": [
     "断开",
     "链接",
@@ -456,11 +456,11 @@
     "断开链接",
     "unlink_broken"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "断开链接图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -469,7 +469,7 @@
   {
    "file": "022-database-cylinder.svg",
    "name_zh": "数据库",
-   "name_en": "Database_Cylinder",
+   "name_en": "Database Cylinder",
    "tags": [
     "数据库",
     "存储",
@@ -477,11 +477,11 @@
     "cylinder",
     "database_cylinder"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "数据库存储图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -490,7 +490,7 @@
   {
    "file": "023-server-rack.svg",
    "name_zh": "服务器",
-   "name_en": "Server_Rack",
+   "name_en": "Server Rack",
    "tags": [
     "服务器",
     "机架",
@@ -498,11 +498,11 @@
     "rack",
     "server_rack"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "服务器机架图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -511,7 +511,7 @@
   {
    "file": "024-chart-bar.svg",
    "name_zh": "柱状图",
-   "name_en": "Chart_Bar",
+   "name_en": "Chart Bar",
    "tags": [
     "柱状图",
     "统计",
@@ -519,11 +519,11 @@
     "bar",
     "chart_bar"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "柱状统计图图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -532,7 +532,7 @@
   {
    "file": "025-chart-line.svg",
    "name_zh": "折线图",
-   "name_en": "Chart_Line",
+   "name_en": "Chart Line",
    "tags": [
     "折线图",
     "统计",
@@ -540,11 +540,11 @@
     "line",
     "chart_line"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "折线统计图图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -553,7 +553,7 @@
   {
    "file": "026-chart-pie.svg",
    "name_zh": "饼图",
-   "name_en": "Chart_Pie",
+   "name_en": "Chart Pie",
    "tags": [
     "饼图",
     "统计",
@@ -561,11 +561,11 @@
     "pie",
     "chart_pie"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "饼状统计图图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -574,7 +574,7 @@
   {
    "file": "027-table-grid.svg",
    "name_zh": "表格网格",
-   "name_en": "Table_Grid",
+   "name_en": "Table Grid",
    "tags": [
     "表格",
     "网格",
@@ -583,11 +583,11 @@
     "表格网格",
     "table_grid"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "表格与数据网格图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -602,11 +602,11 @@
     "计算",
     "calculator"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "计算工具图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -622,11 +622,11 @@
     "ruler",
     "measure"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "测量工具直尺图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -642,11 +642,11 @@
     "protractor",
     "angle"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "角度测量量角器图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -655,7 +655,7 @@
   {
    "file": "031-compass-drafting.svg",
    "name_zh": "圆规",
-   "name_en": "Compass_Drafting",
+   "name_en": "Compass Drafting",
    "tags": [
     "圆规",
     "绘图",
@@ -663,11 +663,11 @@
     "drafting",
     "compass_drafting"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "绘图圆规图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -676,7 +676,7 @@
   {
    "file": "032-grid-dots.svg",
    "name_zh": "点阵网格",
-   "name_en": "Grid_Dots",
+   "name_en": "Grid Dots",
    "tags": [
     "点阵",
     "网格",
@@ -685,11 +685,11 @@
     "点阵网格",
     "grid_dots"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "点阵网格背景图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -698,7 +698,7 @@
   {
    "file": "033-filter-funnel.svg",
    "name_zh": "筛选漏斗",
-   "name_en": "Filter_Funnel",
+   "name_en": "Filter Funnel",
    "tags": [
     "筛选",
     "漏斗",
@@ -707,11 +707,11 @@
     "筛选漏斗",
     "filter_funnel"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "筛选过滤图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -720,7 +720,7 @@
   {
    "file": "034-sort-ascending.svg",
    "name_zh": "升序排列",
-   "name_en": "Sort_Ascending",
+   "name_en": "Sort Ascending",
    "tags": [
     "排序",
     "升序",
@@ -729,11 +729,11 @@
     "升序排列",
     "sort_ascending"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "升序排序图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -742,7 +742,7 @@
   {
    "file": "035-refresh-cycle.svg",
    "name_zh": "刷新循环",
-   "name_en": "Refresh_Cycle",
+   "name_en": "Refresh Cycle",
    "tags": [
     "刷新",
     "循环",
@@ -751,11 +751,11 @@
     "刷新循环",
     "refresh_cycle"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "刷新与重载图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -764,7 +764,7 @@
   {
    "file": "036-settings-gear.svg",
    "name_zh": "设置齿轮",
-   "name_en": "Settings_Gear",
+   "name_en": "Settings Gear",
    "tags": [
     "设置",
     "齿轮",
@@ -773,11 +773,11 @@
     "设置齿轮",
     "settings_gear"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "设置与配置图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -786,7 +786,7 @@
   {
    "file": "037-scissors-cut.svg",
    "name_zh": "剪刀",
-   "name_en": "Scissors_Cut",
+   "name_en": "Scissors Cut",
    "tags": [
     "剪刀",
     "剪切",
@@ -794,11 +794,11 @@
     "cut",
     "scissors_cut"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "剪切与裁剪图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -813,11 +813,11 @@
     "clipboard",
     "复制"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "剪贴板图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -834,11 +834,11 @@
     "favorite",
     "五角星"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "收藏与星标图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -854,11 +854,11 @@
     "heart",
     "love"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "喜欢与爱心图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -867,7 +867,7 @@
   {
    "file": "041-flag-marker.svg",
    "name_zh": "旗帜标记",
-   "name_en": "Flag_Marker",
+   "name_en": "Flag Marker",
    "tags": [
     "旗帜",
     "标记",
@@ -876,11 +876,11 @@
     "旗帜标记",
     "flag_marker"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "标记与旗帜图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -889,7 +889,7 @@
   {
    "file": "042-tag-label.svg",
    "name_zh": "标签",
-   "name_en": "Tag_Label",
+   "name_en": "Tag Label",
    "tags": [
     "标签",
     "tag",
@@ -897,11 +897,11 @@
     "分类",
     "tag_label"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "标签与分类图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -916,11 +916,11 @@
     "bookmark",
     "收藏"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "书签与收藏图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -929,7 +929,7 @@
   {
    "file": "044-check-circle.svg",
    "name_zh": "对勾圆",
-   "name_en": "Check_Circle",
+   "name_en": "Check Circle",
    "tags": [
     "对勾",
     "确认",
@@ -939,11 +939,11 @@
     "check_circle",
     "circle"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "成功确认图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -952,7 +952,7 @@
   {
    "file": "045-cross-circle.svg",
    "name_zh": "叉号圆",
-   "name_en": "Cross_Circle",
+   "name_en": "Cross Circle",
    "tags": [
     "叉号",
     "错误",
@@ -962,11 +962,11 @@
     "cross_circle",
     "circle"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "错误与取消图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -975,7 +975,7 @@
   {
    "file": "046-info-circle.svg",
    "name_zh": "信息圆",
-   "name_en": "Info_Circle",
+   "name_en": "Info Circle",
    "tags": [
     "信息",
     "提示",
@@ -984,11 +984,11 @@
     "信息圆",
     "info_circle"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "信息提示图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -997,7 +997,7 @@
   {
    "file": "047-warning-triangle.svg",
    "name_zh": "警告三角",
-   "name_en": "Warning_Triangle",
+   "name_en": "Warning Triangle",
    "tags": [
     "警告",
     "三角",
@@ -1006,11 +1006,11 @@
     "警告三角",
     "warning_triangle"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "警告与注意图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1019,7 +1019,7 @@
   {
    "file": "048-question-circle.svg",
    "name_zh": "问号圆",
-   "name_en": "Question_Circle",
+   "name_en": "Question Circle",
    "tags": [
     "问号",
     "帮助",
@@ -1029,11 +1029,11 @@
     "question_circle",
     "circle"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "帮助与疑问图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1042,7 +1042,7 @@
   {
    "file": "049-plus-circle.svg",
    "name_zh": "加号圆",
-   "name_en": "Plus_Circle",
+   "name_en": "Plus Circle",
    "tags": [
     "加号",
     "添加",
@@ -1052,11 +1052,11 @@
     "plus_circle",
     "circle"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "添加与新增图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1065,7 +1065,7 @@
   {
    "file": "050-minus-circle.svg",
    "name_zh": "减号圆",
-   "name_en": "Minus_Circle",
+   "name_en": "Minus Circle",
    "tags": [
     "减号",
     "减少",
@@ -1075,11 +1075,11 @@
     "minus_circle",
     "circle"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "减少与删除图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1095,11 +1095,11 @@
     "lock",
     "security"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "锁定与安全图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1115,11 +1115,11 @@
     "unlock",
     "open"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "解锁与开放图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1135,11 +1135,11 @@
     "key",
     "access"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "密钥与权限图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1155,11 +1155,11 @@
     "eye",
     "visible"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "可见与查看图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1168,7 +1168,7 @@
   {
    "file": "055-eye-off-slash.svg",
    "name_zh": "隐藏眼睛",
-   "name_en": "Eye_Off_Slash",
+   "name_en": "Eye Off Slash",
    "tags": [
     "眼睛",
     "隐藏",
@@ -1179,11 +1179,11 @@
     "off",
     "slash"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "隐藏与不可见图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1192,7 +1192,7 @@
   {
    "file": "056-graduation-cap.svg",
    "name_zh": "学士帽",
-   "name_en": "Graduation_Cap",
+   "name_en": "Graduation Cap",
    "tags": [
     "毕业",
     "学位",
@@ -1201,11 +1201,11 @@
     "学士帽",
     "graduation_cap"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "毕业与学位图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1214,7 +1214,7 @@
   {
    "file": "057-award-medal.svg",
    "name_zh": "奖章",
-   "name_en": "Award_Medal",
+   "name_en": "Award Medal",
    "tags": [
     "奖章",
     "荣誉",
@@ -1222,11 +1222,11 @@
     "medal",
     "award_medal"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "获奖与荣誉图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1241,11 +1241,11 @@
     "认证",
     "certificate"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "证书与认证图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1254,7 +1254,7 @@
   {
    "file": "059-citation-quotes.svg",
    "name_zh": "引用",
-   "name_en": "Citation_Quotes",
+   "name_en": "Citation Quotes",
    "tags": [
     "引用",
     "引文",
@@ -1262,11 +1262,11 @@
     "quotes",
     "citation_quotes"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "引用与引文图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1275,7 +1275,7 @@
   {
    "file": "060-email-envelope.svg",
    "name_zh": "邮件信封",
-   "name_en": "Email_Envelope",
+   "name_en": "Email Envelope",
    "tags": [
     "邮件",
     "信封",
@@ -1284,11 +1284,11 @@
     "邮件信封",
     "email_envelope"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "邮件与通信图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1304,11 +1304,11 @@
     "bell",
     "notification"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "通知与提醒图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1324,11 +1324,11 @@
     "calendar",
     "date"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "日期与日历图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1344,11 +1344,11 @@
     "clock",
     "time"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "时间与钟表图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1357,7 +1357,7 @@
   {
    "file": "064-timer-hourglass.svg",
    "name_zh": "沙漏",
-   "name_en": "Timer_Hourglass",
+   "name_en": "Timer Hourglass",
    "tags": [
     "沙漏",
     "计时",
@@ -1365,11 +1365,11 @@
     "timer",
     "timer_hourglass"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "计时与沙漏图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1378,7 +1378,7 @@
   {
    "file": "065-location-pin.svg",
    "name_zh": "定位标记",
-   "name_en": "Location_Pin",
+   "name_en": "Location Pin",
    "tags": [
     "定位",
     "位置",
@@ -1387,11 +1387,11 @@
     "定位标记",
     "location_pin"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "位置与定位图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1407,11 +1407,11 @@
     "globe",
     "world"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "全球与网络图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1426,11 +1426,11 @@
     "print",
     "输出"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "打印输出图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1439,7 +1439,7 @@
   {
    "file": "068-export-arrow-box.svg",
    "name_zh": "导出",
-   "name_en": "Export_Arrow_Box",
+   "name_en": "Export Arrow Box",
    "tags": [
     "导出",
     "方框",
@@ -1449,11 +1449,11 @@
     "arrow",
     "box"
    ],
-   "series": "primitives",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
-   "canvas": "0 0 48 48",
+   "canvas": "0 0 24 24",
    "desc": "导出与方框箭头图标",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -1472,7 +1472,7 @@
     "右箭头图标",
     "icon arrow right"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1495,7 +1495,7 @@
     "原子图标",
     "icon atom"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1518,7 +1518,7 @@
     "天平图标",
     "icon balance scale"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1540,7 +1540,7 @@
     "烧杯图标",
     "icon beaker"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1563,7 +1563,7 @@
     "生物危害图标",
     "icon biohazard"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1586,7 +1586,7 @@
     "柱状图图标",
     "icon chart bar"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1609,7 +1609,7 @@
     "对勾徽章图标",
     "icon check badge"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1632,7 +1632,7 @@
     "dna双螺旋图标",
     "icon dna helix"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1655,7 +1655,7 @@
     "液滴图标",
     "icon drop"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1678,7 +1678,7 @@
     "过滤漏斗图标",
     "icon filter funnel"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1701,7 +1701,7 @@
     "火焰图标",
     "icon flame"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1723,7 +1723,7 @@
     "锥形瓶图标",
     "icon flask"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1746,7 +1746,7 @@
     "齿轮图标",
     "icon gear"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1769,7 +1769,7 @@
     "手套图标",
     "icon glove"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1792,7 +1792,7 @@
     "护目镜图标",
     "icon goggles"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1816,7 +1816,7 @@
     "叶子环保图标",
     "icon leaf environment"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1839,7 +1839,7 @@
     "闪电图标",
     "icon lightning"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1862,7 +1862,7 @@
     "磁铁图标",
     "icon magnet"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1884,7 +1884,7 @@
     "显微镜图标",
     "icon microscope"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1907,7 +1907,7 @@
     "苯分子图标",
     "icon molecule benzene"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1931,7 +1931,7 @@
     "icon no entry slash",
     "entry"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1954,7 +1954,7 @@
     "节点圆图标",
     "icon node circle"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -1977,7 +1977,7 @@
     "移液枪图标",
     "icon pipette"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -2001,7 +2001,7 @@
     "电源按钮图标",
     "icon power button"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -2024,7 +2024,7 @@
     "辐射三叶图标",
     "icon radiation trefoil"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -2047,7 +2047,7 @@
     "雪花冷图标",
     "icon snowflake cold"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -2071,7 +2071,7 @@
     "test",
     "tube"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -2093,7 +2093,7 @@
     "温度计图标",
     "icon thermometer"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -2116,7 +2116,7 @@
     "计时器图标",
     "icon timer clock"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",
@@ -2139,7 +2139,7 @@
     "警告三角图标",
     "icon warning triangle"
    ],
-   "series": "labflow",
+   "series": "icon24",
    "format": "icon",
    "category": "12-icons-ui",
    "subdir": "icons-ui",

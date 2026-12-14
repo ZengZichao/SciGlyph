@@ -6,13 +6,13 @@
   <title id="t">微量离心机 / Microcentrifuge</title>
   <desc id="d">微量离心机：1.5/2.0 mL EP管转子、快速开盖。</desc>
   <g id="body">
-<rect x="26" y="36" width="76" height="62" rx="10" fill="#E8EDF2" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
+<rect x="26" y="36" width="76" height="62" rx="10" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
     <rect x="26" y="36" width="76" height="3" rx="1.5" fill="#2B7DE9" stroke="none" data-ls="accent"/>
   </g>
   <g id="detail">
-<path d="M32 42 Q64 26 96 42 L96 46 Q64 32 32 46 Z" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
+<path d="M32 42 Q64 26 96 42 L96 46 Q64 32 32 46 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
 <rect x="58" y="40" width="12" height="3" rx="1.5" fill="#33414F" stroke="none" data-ls="dark"/>
-<circle cx="64" cy="62" r="14" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
+<circle cx="64" cy="62" r="14" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
 <circle cx="64" cy="62" r="4" fill="#33414F" stroke="none" data-ls="dark"/>
 <circle cx="56" cy="54" r="2.5" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/>
 <circle cx="64" cy="52" r="2.5" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/>

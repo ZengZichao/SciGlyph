@@ -2,8 +2,8 @@
   <title id="t-32">十字端头 / Head Cross</title>
   <desc id="d-32">十字形线端头</desc>
   <g id="g-32-十字端头">
-    <line x1="10" y1="24" x2="74" y2="24" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <rect x="78" y="14" width="4" height="20" fill="#1f2937"/>
-    <rect x="72" y="22" width="16" height="4" fill="#1f2937"/>
+    <line x1="10" y1="24" x2="74" y2="24" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <rect x="78" y="14" width="4" height="20" fill="#1B2733"/>
+    <rect x="72" y="22" width="16" height="4" fill="#1B2733"/>
   </g>
 </svg>

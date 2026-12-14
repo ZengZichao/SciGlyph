@@ -2,7 +2,7 @@
   <title id="t-48">圆周率π / Symbol Pi</title>
   <desc id="d-48">圆内的π符号</desc>
   <g id="g-48-圆周率π">
-    <circle cx="60" cy="60" r="45" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+    <circle cx="60" cy="60" r="45" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
     <text x="60" y="68" font-family="Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#0072B2" text-anchor="middle" data-drole="series-1">π</text>
   </g>
 </svg>

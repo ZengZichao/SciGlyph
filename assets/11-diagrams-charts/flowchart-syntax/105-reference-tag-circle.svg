@@ -6,7 +6,7 @@
   <title id="t">编号圆 / Reference Tag Circle</title>
   <desc id="d">流程图编号引用圆，内标数字。</desc>
   <g id="body">
-    <circle cx="80" cy="48" r="26" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
-    <text x="80" y="56" fill="#1F2933" font-family="Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="middle" data-ls="stroke">1</text>
+    <circle cx="80" cy="48" r="26" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
+    <text x="80" y="56" fill="#1B2733" font-family="Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="middle" data-ls="stroke">1</text>
   </g>
 </svg>

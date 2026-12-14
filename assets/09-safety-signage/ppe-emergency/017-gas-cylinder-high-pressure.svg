@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title>高压气瓶 / Gas Cylinder High Pressure</title>
+<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+  <title id="t">高压气瓶 / Gas Cylinder High Pressure</title>
+  <desc id="d">瓶肩+阀帽+手轮+防倒链条</desc>
   <rect x="8" y="8" rx="2" ry="2" width="8" height="13"/>
   <path d="M10 8 L10 6 Q10 5 11 5 L13 5 Q14 5 14 6 L14 8"/>
   <rect x="10" y="3" rx="0.5" ry="0.5" width="4" height="2"/>

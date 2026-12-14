@@ -2,12 +2,12 @@
   <title id="t-14">一般多边形 / General Polygon</title>
   <desc id="d-14">不规则六边形</desc>
   <g id="g-14-一般多边形">
-    <polygon points="20,90 45,20 85,15 105,55 90,100 50,105" fill="#ffffff" stroke="#1f2937" stroke-width="1.5" stroke-linejoin="round"/>
-    <text x="14" y="96" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1f2937" text-anchor="middle">A</text>
-    <text x="44" y="15" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1f2937" text-anchor="middle">B</text>
-    <text x="88" y="11" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1f2937" text-anchor="middle">C</text>
-    <text x="111" y="59" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1f2937" text-anchor="middle">D</text>
-    <text x="95" y="112" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1f2937" text-anchor="middle">E</text>
-    <text x="46" y="115" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1f2937" text-anchor="middle">F</text>
+    <polygon points="20,90 45,20 85,15 105,55 90,100 50,105" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="14" y="96" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1B2733" text-anchor="middle">A</text>
+    <text x="44" y="15" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1B2733" text-anchor="middle">B</text>
+    <text x="88" y="11" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1B2733" text-anchor="middle">C</text>
+    <text x="111" y="59" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1B2733" text-anchor="middle">D</text>
+    <text x="95" y="112" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1B2733" text-anchor="middle">E</text>
+    <text x="46" y="115" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1B2733" text-anchor="middle">F</text>
   </g>
 </svg>

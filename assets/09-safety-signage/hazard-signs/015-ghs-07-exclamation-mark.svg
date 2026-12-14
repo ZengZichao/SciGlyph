@@ -6,7 +6,7 @@
   <title id="t">GHS07 感叹号 / GHS07 Exclamation Mark</title>
   <desc id="d">GHS象形图：感叹号，表示刺激性、致敏性等较轻健康危害。</desc>
   <g id="body"><rect x="24" y="24" width="80" height="80" rx="4" transform="rotate(45 64 64)" fill="#FFFFFF" stroke="#D93025" stroke-linejoin="round" stroke-width="6" data-ls="fill" data-ls-stroke="ghs-border"/>
-    <g fill="#1F2933" stroke="none" data-ls="stroke"><rect x="59" y="40" width="10" height="36" rx="3"/>
+    <g fill="#1B2733" stroke="none" data-ls="stroke"><rect x="59" y="40" width="10" height="36" rx="3"/>
     <circle cx="64" cy="86" r="6"/></g>
     </g>
   <g id="detail"></g>

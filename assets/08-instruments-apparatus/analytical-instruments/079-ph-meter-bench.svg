@@ -3,7 +3,7 @@
   <title id="t">台式pH计 / Benchtop pH Meter</title>
   <desc id="d">台式pH计：玻璃电极、参比电极、温度探头、数字显示。</desc>
   <g id="body">
-    <rect x="22" y="18" width="84" height="92" rx="5" fill="#E8EDF2" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />
+    <rect x="22" y="18" width="84" height="92" rx="5" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />
     <rect x="22" y="18" width="84" height="3" rx="1.5" fill="#2B7DE9" stroke="none" data-ls="accent" />
   </g>
   <g id="detail">
@@ -19,11 +19,11 @@
     <line x1="56.0" y1="59.9" x2="59.47" y2="66.46" stroke="#5A6B7B" stroke-width="0.5" stroke-dasharray="1.5,1.2"/><text x="60.88" y="69.55" fill="#5A6B7B" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" font-weight="600" text-anchor="middle" data-ls="thin">Mode</text>
     <text x="70.0" y="60.6" fill="#5A6B7B" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" font-weight="600" text-anchor="middle" data-ls="thin">Read</text>
 <rect x="80" y="14" width="6" height="28" rx="2" fill="#33414F" stroke="none" data-ls="dark" />
-<rect x="78" y="42" width="10" height="20" rx="3" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
+<rect x="78" y="42" width="10" height="20" rx="3" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
 <rect x="80" y="44" width="6" height="6" rx="2" fill="#33414F" stroke="none" data-ls="dark" />
-<ellipse cx="83" cy="64" rx="4" ry="3" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
+<ellipse cx="83" cy="64" rx="4" ry="3" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
 <path d="M83 62 Q83 68 78 68 Q72 68 72 56" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin" />
-<path d="M36 70 L36 100 Q36 106 42 106 L72 106 Q78 106 78 100 L78 70 Z" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
+<path d="M36 70 L36 100 Q36 106 42 106 L72 106 Q78 106 78 100 L78 70 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
 <path d="M38 78 L76 78 L76 100 Q76 104 72 104 L42 104 Q38 104 38 100 Z" fill="#BFE0FF" opacity="0.4" stroke="none" data-ls="liquid" />
     <rect x="28" y="108" width="10" height="4" rx="2" fill="#33414F" stroke="none" data-ls="dark" />
     <rect x="90" y="108" width="10" height="4" rx="2" fill="#33414F" stroke="none" data-ls="dark" />

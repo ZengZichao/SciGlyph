@@ -2,7 +2,7 @@
   <title id="t-43">阶梯下降连接 / Conn Step Down</title>
   <desc id="d-43">阶梯式下降路径连接</desc>
   <g id="g-43-阶梯下降连接">
-    <polyline points="14,14 40,14 40,24 60,24 60,34 78,34" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <polygon points="76,28 84,34 76,40" fill="#1f2937"/>
+    <polyline points="14,14 40,14 40,24 60,24 60,34 78,34" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <polygon points="76,28 84,34 76,40" fill="#1B2733"/>
   </g>
 </svg>

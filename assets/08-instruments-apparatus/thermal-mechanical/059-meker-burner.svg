@@ -5,10 +5,10 @@
      data-tags="meker,burner,gas,grid,flame,heating" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t">梅克尔灯（Meker） / Meker Burner</title>
   <desc id="d">Meker-Fisher燃气灯：底座+宽管+空气调节环+顶部金属网格，网格上多束短火焰，温度高于本生灯。</desc>
-  <g id="body"><path d="M40 104 L88 104 L88 116 L40 116 Z" fill="#E8EDF2" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
-    <path d="M54 104 L54 46 L74 46 L74 104" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
-    <rect x="48" y="78" width="32" height="8" rx="2" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
-    <rect x="46" y="38" width="36" height="8" rx="1.5" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>
+  <g id="body"><path d="M40 104 L88 104 L88 116 L40 116 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
+    <path d="M54 104 L54 46 L74 46 L74 104" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
+    <rect x="48" y="78" width="32" height="8" rx="2" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
+    <rect x="46" y="38" width="36" height="8" rx="1.5" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>
   <g id="detail">
     <path d="M52 38.8 L52 45.2 M58 38.8 L58 45.2 M64 38.8 L64 45.2 M70 38.8 L70 45.2 M76 38.8 L76 45.2" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/>
     <path d="M52 37 C49.2 32.5 49.2 28 52 23 C54.8 28 54.8 32.5 52 37 Z" fill="#2B7DE9" opacity="0.55" stroke="none" data-ls="accent"/>

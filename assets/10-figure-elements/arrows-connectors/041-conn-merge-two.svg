@@ -2,9 +2,9 @@
   <title id="t-41">双线合并连接 / Conn Merge Two</title>
   <desc id="d-41">双线合并输入连接</desc>
   <g id="g-41-双线合并连接">
-    <line x1="14" y1="14" x2="50" y2="24" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <line x1="14" y1="34" x2="50" y2="24" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <line x1="50" y1="24" x2="78" y2="24" stroke="#1f2937" stroke-width="2" fill="none"/>
-    <polygon points="76,18 86,24 76,30" fill="#1f2937"/>
+    <line x1="14" y1="14" x2="50" y2="24" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <line x1="14" y1="34" x2="50" y2="24" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <line x1="50" y1="24" x2="78" y2="24" stroke="#1B2733" stroke-width="2" fill="none"/>
+    <polygon points="76,18 86,24 76,30" fill="#1B2733"/>
   </g>
 </svg>

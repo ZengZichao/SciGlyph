@@ -2,7 +2,7 @@
   <title id="t-09">细线箭头 / Arrow Thin</title>
   <desc id="d-09">细线杆右向箭头</desc>
   <g id="g-09-细线箭头">
-    <line x1="10" y1="24" x2="81" y2="24" stroke="#1f2937" stroke-width="0.75" fill="none"/>
-    <polygon points="80,22 90,24 80,26" fill="#1f2937"/>
+    <line x1="10" y1="24" x2="81" y2="24" stroke="#1B2733" stroke-width="0.75" fill="none"/>
+    <polygon points="80,22 90,24 80,26" fill="#1B2733"/>
   </g>
 </svg>

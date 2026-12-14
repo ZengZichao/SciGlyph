@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="预定义过程" data-name-en="process-predefined" data-cat="flowchart-logic" aria-labelledby="t-04 d-04" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+  <title id="t-04">预定义过程 / Process-Predefined</title>
+  <desc id="d-04">预定义处理过程</desc>
+  <g id="g-04-预定义过程">
+    <rect x="10" y="15" width="100" height="50" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
+    <line x1="25" y1="15" x2="25" y2="65" fill="none" stroke="#1B2733" stroke-width="1.5"/>
+    <line x1="95" y1="15" x2="95" y2="65" fill="none" stroke="#1B2733" stroke-width="1.5"/>
+    <text x="60" y="45" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">Predefined</text>
+  </g>
+</svg>

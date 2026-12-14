@@ -2,9 +2,9 @@
   <title id="t-47">直角坐标轴 / Axis X Y Basic</title>
   <desc id="d-47">干净直角L形坐标轴</desc>
   <g id="g-47-直角坐标轴">
-    <line x1="30" y1="15" x2="30" y2="115" stroke="#1f2937" stroke-width="1.5"/>
-    <line x1="30" y1="115" x2="215" y2="115" stroke="#1f2937" stroke-width="1.5"/>
-    <text x="122" y="140" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1f2937" text-anchor="middle">x</text>
-    <text x="12" y="65" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1f2937" text-anchor="middle">y</text>
+    <line x1="30" y1="15" x2="30" y2="115" stroke="#1B2733" stroke-width="1.5"/>
+    <line x1="30" y1="115" x2="215" y2="115" stroke="#1B2733" stroke-width="1.5"/>
+    <text x="122" y="140" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">x</text>
+    <text x="12" y="65" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">y</text>
   </g>
 </svg>

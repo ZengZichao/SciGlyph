@@ -6,12 +6,13 @@
   
   <g id="layer-body" data-name="body">
     <text x="35" y="40" text-anchor="middle" font-size="7" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" fill="#93A0AC" data-pp="muted">old</text>
-    <line x1="25" y1="42" x2="45" y2="42" stroke="#C42D2D" stroke-width="1.5" stroke-linecap="round" data-pp="alert"/>
+    <line x1="25" y1="37.5" x2="45" y2="37.5" stroke="#C42D2D" stroke-width="1.5" stroke-linecap="round" data-pp="alert"/>
     <line x1="50" y1="45" x2="60" y2="45" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" data-pp="ink"/>
     <path d="M58,43 L62,45 L58,47" fill="#1B2733" stroke="#1B2733" stroke-width="1" stroke-linecap="round" data-pp="ink"/>
     <rect x="65" y="38" width="25" height="12" rx="2" fill="#E8871E" stroke="#1B2733" stroke-width="1.5" data-pp="mge"/>
     <text x="77" y="46" text-anchor="middle" font-size="7" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" fill="#FFFFFF" data-pp="white">nom.</text>
-  </g>
+      <rect x="20" y="36" width="26" height="12" rx="2" fill="none" stroke="#93A0AC" stroke-width="1" data-pp="muted"/>
+</g>
   
   <g id="layer-annotation" data-name="annotation">
     <text x="50" y="92" text-anchor="middle" font-size="7" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" fill="#1B2733" data-pp="ink">替换名</text>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="16S rRNA 扩增子区域" data-name-en="16S rRNA Amplicon Regions" data-cat="05-eco-seq" data-tags="16S,高变区,V1-V9,引物,扩增子,分类学" role="img" aria-labelledby="t-20-16s-amplicon d-20-16s-amplicon" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-20-16s-amplicon">16S rRNA Amplicon Regions</title>
-  <desc id="d-20-16s-amplicon">1492R 可扩增全长或 V3–V4 等常用片段用于分类学鉴定。关键词: 16S, 高变区, V1-V9, 引物, 扩增子, 分类学</desc>
+  <desc id="d-20-16s-amplicon">The 16S rRNA gene contains nine hypervariable regions (V1–V9); universal primers 27F/1492R amplify the full length or common fragments such as V3–V4 for taxonomic identification.</desc>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
   <!-- 供体细胞与基因来源 -->
   <rect x="6" y="12" width="22" height="10" rx="5" fill="#DCEEE4" stroke="#2E7D5B" stroke-width="1.6"/>

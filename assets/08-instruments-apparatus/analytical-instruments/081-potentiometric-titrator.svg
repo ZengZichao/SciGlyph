@@ -6,14 +6,14 @@
   <title id="t">电位滴定仪 / Potentiometric Titrator</title>
   <desc id="d">电位滴定仪：滴定管、指示电极、参比电极、搅拌器。</desc>
   <g id="body">
-    <rect x="18" y="18" width="92" height="92" rx="5" fill="#E8EDF2" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
+    <rect x="18" y="18" width="92" height="92" rx="5" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
     <rect x="18" y="18" width="92" height="3" rx="1.5" fill="#2B7DE9" stroke="none" data-ls="accent"/>
   </g>
   <g id="detail">
-<rect x="56" y="14" width="8" height="30" rx="2" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
+<rect x="56" y="14" width="8" height="30" rx="2" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
 <rect x="58" y="24" width="4" height="18" rx="1" fill="#BFE0FF" opacity="0.5" stroke="none" data-ls="liquid"/>
 <line x1="60" y1="44" x2="60" y2="52" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/>
-<path d="M40 56 L40 88 Q40 94 46 94 L78 94 Q84 94 84 88 L84 56 Z" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
+<path d="M40 56 L40 88 Q40 94 46 94 L78 94 Q84 94 84 88 L84 56 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
 <path d="M42 68 L82 68 L82 88 Q82 92 78 92 L46 92 Q42 92 42 88 Z" fill="#BFE0FF" opacity="0.4" stroke="none" data-ls="liquid"/>
 <rect x="48" y="46" width="4" height="24" rx="1" fill="#33414F" stroke="none" data-ls="dark"/>
     <text x="50" y="44" fill="#5A6B7B" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" font-weight="600" text-anchor="middle" data-ls="thin">Ind</text>

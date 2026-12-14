@@ -3,7 +3,7 @@
   <title id="t">自动细胞计数仪 / Automated Cell Counter</title>
   <desc id="d">自动细胞计数仪：一次性计数板、光学成像、台盼蓝染色。</desc>
   <g id="body">
-    <rect x="22" y="18" width="84" height="92" rx="5" fill="#E8EDF2" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />
+    <rect x="22" y="18" width="84" height="92" rx="5" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />
     <rect x="22" y="18" width="84" height="3" rx="1.5" fill="#2B7DE9" stroke="none" data-ls="accent" />
   </g>
   <g id="detail">

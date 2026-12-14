@@ -2,9 +2,9 @@
   <title id="t-57">不等号组 / Symbol Inequality</title>
   <desc id="d-57">小于大于及带等号组</desc>
   <g id="g-57-不等号组">
-    <text x="13" y="30" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" fill="#0072B2" text-anchor="middle" data-drole="series-1">&lt;</text>
-    <text x="37" y="30" font-family="Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#D55E00" text-anchor="middle" stroke-dasharray="6 3" data-drole="series-2">&gt;</text>
-    <text x="61" y="30" font-family="Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#0072B2" text-anchor="middle" data-drole="series-1">≤</text>
-    <text x="85" y="30" font-family="Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#D55E00" text-anchor="middle" stroke-dasharray="6 3" data-drole="series-2">≥</text>
+    <text x="13" y="30" font-family="Cambria Math,STIX Two Math,Latin Modern Math,DejaVu Serif,Inter,Helvetica,Arial,sans-serif" font-size="7" fill="#0072B2" text-anchor="middle" data-drole="series-1">&lt;</text>
+    <text x="37" y="30" font-family="Cambria Math,STIX Two Math,Latin Modern Math,DejaVu Serif,Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#D55E00" text-anchor="middle" stroke-dasharray="6 3" data-drole="series-2">&gt;</text>
+    <text x="61" y="30" font-family="Cambria Math,STIX Two Math,Latin Modern Math,DejaVu Serif,Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#0072B2" text-anchor="middle" data-drole="series-1">≤</text>
+    <text x="85" y="30" font-family="Cambria Math,STIX Two Math,Latin Modern Math,DejaVu Serif,Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#D55E00" text-anchor="middle" stroke-dasharray="6 3" data-drole="series-2">≥</text>
   </g>
 </svg>

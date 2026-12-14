@@ -6,6 +6,6 @@
   <title id="t">液滴图标 / Icon Drop</title>
   <desc id="d">液滴微型图标。</desc>
   <g id="body">
-    <path d="M12,4 Q8,10 8,14 Q8,20 12,20 Q16,20 16,14 Q16,10 12,4 Z" fill="#2B7DE9" opacity="0.6" stroke="none" data-ls="accent"/>
+    <path d="M12,4 Q8,10 8,14 Q8,20 12,20 Q16,20 16,14 Q16,10 12,4 Z" fill="#2B7DE9" fill-opacity="0.6" stroke="currentColor" stroke-width="1.5" data-ls="accent"/>
   </g>
 </svg>

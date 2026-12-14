@@ -229,7 +229,7 @@
    "category": "10-figure-elements",
    "subdir": "geometry-math",
    "canvas": "0 0 120 120",
-   "desc": "正五边形",
+   "desc": "正五边形图元，五条等边与五个等角",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -249,7 +249,7 @@
    "category": "10-figure-elements",
    "subdir": "geometry-math",
    "canvas": "0 0 120 120",
-   "desc": "正六边形",
+   "desc": "正六边形图元，六条等边与六个等角",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -269,7 +269,7 @@
    "category": "10-figure-elements",
    "subdir": "geometry-math",
    "canvas": "0 0 120 120",
-   "desc": "正八边形",
+   "desc": "正八边形图元，八条等边与八个等角",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

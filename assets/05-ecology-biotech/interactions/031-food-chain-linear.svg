@@ -2,15 +2,15 @@
   <title id="t-60">食物链 / Food Chain Linear</title>
   <desc id="d-60">展示线性食物链（生产者到顶级）</desc>
   <g id="g-60-食物链">
-    <rect x="20" y="140" width="70" height="80" rx="8" fill="#009E73" stroke="#1f2937" stroke-width="1.5" data-drole="series-1"/>
-    <path d="M90,180 L130,180" fill="none" stroke="#1f2937" stroke-width="1.5"/>
-    <polygon points="125,175 135,180 125,185" fill="#1f2937"/>
-    <rect x="135" y="140" width="70" height="80" rx="8" fill="#009E73" stroke="#1f2937" stroke-width="1.5" data-drole="series-1"/>
-    <path d="M205,180 L245,180" fill="none" stroke="#1f2937" stroke-width="1.5"/>
-    <polygon points="240,175 250,180 240,185" fill="#1f2937"/>
-    <rect x="250" y="140" width="70" height="80" rx="8" fill="#E69F00" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="6 3" data-drole="series-2"/>
-    <path d="M320,180 L360,180" fill="none" stroke="#1f2937" stroke-width="1.5"/>
-    <polygon points="355,175 365,180 355,185" fill="#1f2937"/>
-    <rect x="365" y="140" width="70" height="80" rx="8" fill="#D55E00" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="2 2" data-drole="series-3"/>
+    <rect x="20" y="140" width="70" height="80" rx="8" fill="#009E73" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
+    <path d="M90,180 L130,180" fill="none" stroke="#1B2733" stroke-width="1.5"/>
+    <polygon points="125,175 135,180 125,185" fill="#1B2733"/>
+    <rect x="135" y="140" width="70" height="80" rx="8" fill="#009E73" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
+    <path d="M205,180 L245,180" fill="none" stroke="#1B2733" stroke-width="1.5"/>
+    <polygon points="240,175 250,180 240,185" fill="#1B2733"/>
+    <rect x="250" y="140" width="70" height="80" rx="8" fill="#E69F00" stroke="#1B2733" stroke-width="1.5" stroke-dasharray="6 3" data-drole="series-2"/>
+    <path d="M320,180 L360,180" fill="none" stroke="#1B2733" stroke-width="1.5"/>
+    <polygon points="355,175 365,180 355,185" fill="#1B2733"/>
+    <rect x="365" y="140" width="70" height="80" rx="8" fill="#D55E00" stroke="#1B2733" stroke-width="1.5" stroke-dasharray="2 2" data-drole="series-3"/>
   </g>
 </svg>

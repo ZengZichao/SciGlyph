@@ -7,10 +7,10 @@
     <path d="M20,55 C50,50 110,50 140,55" fill="none" stroke="#E69F00" stroke-width="2" data-drole="series-1"/>
     <path d="M25,70 C50,65 110,65 135,70" fill="none" stroke="#E69F00" stroke-width="2" data-drole="series-1"/>
     <path d="M30,85 C50,80 110,80 130,85" fill="none" stroke="#E69F00" stroke-width="2" data-drole="series-1"/>
-    <circle cx="140" cy="30" r="6" fill="#E69F00" stroke="#1f2937" stroke-width="1.5" data-drole="series-1"/>
-    <circle cx="145" cy="50" r="5" fill="#E69F00" stroke="#1f2937" stroke-width="1.5" data-drole="series-1"/>
-    <circle cx="142" cy="68" r="4" fill="#E69F00" stroke="#1f2937" stroke-width="1.5" data-drole="series-1"/>
-    <circle cx="18" cy="40" r="5" fill="#E69F00" stroke="#1f2937" stroke-width="1.5" data-drole="series-1"/>
-    <circle cx="15" cy="60" r="6" fill="#E69F00" stroke="#1f2937" stroke-width="1.5" data-drole="series-1"/>
+    <circle cx="140" cy="30" r="6" fill="#E69F00" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
+    <circle cx="145" cy="50" r="5" fill="#E69F00" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
+    <circle cx="142" cy="68" r="4" fill="#E69F00" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
+    <circle cx="18" cy="40" r="5" fill="#E69F00" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
+    <circle cx="15" cy="60" r="6" fill="#E69F00" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
   </g>
 </svg>

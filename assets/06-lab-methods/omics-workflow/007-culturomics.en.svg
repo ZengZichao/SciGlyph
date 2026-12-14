@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="培养组学分离芯片" data-name-en="Culturomics" data-cat="05-eco-seq" data-tags="培养组学,分离芯片,微孔阵列,单菌落,菌种保藏" role="img" aria-labelledby="t-23-culturomics d-23-culturomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-23-culturomics">Culturomics</title>
-  <desc id="d-23-culturomics">微孔阵列以不同培养基将环境样本中的细胞物理分隔，使低丰度菌被单独富集为可培养单菌落并扩增鉴定。关键词: 培养组学, 分离芯片, 微孔阵列, 单菌落, 菌种保藏</desc>
+  <desc id="d-23-culturomics">A microwell array physically separates cells from an environmental sample using different media, so low-abundance bacteria are individually enriched into culturable single colonies for amplification and identification.</desc>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
   <!-- 流程轴 -->
   <path d="M10 18 H110" stroke="#5B4B8A" stroke-width="2"/>
@@ -10,9 +10,9 @@
   <circle cx="58" cy="18" r="9" fill="#5B4B8A" stroke="none"/>
   <circle cx="96" cy="18" r="9" fill="#5B4B8A" stroke="none"/>
   <g font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#FFFFFF" stroke="none" text-anchor="middle">
-    <text font-family="Inter,Helvetica,Arial,sans-serif" x="20" y="22">①</text>
-    <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="22">②</text>
-    <text font-family="Inter,Helvetica,Arial,sans-serif" x="96" y="22">③</text>
+    <text font-family="Inter,Helvetica,Arial,sans-serif" x="20" y="22" font-size="11">①</text>
+    <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="22" font-size="11">②</text>
+    <text font-family="Inter,Helvetica,Arial,sans-serif" x="96" y="22" font-size="11">③</text>
   </g>
   <path d="M20 27 V32 M58 27 V36 M96 27 V32" stroke="#7A8B93" stroke-width="1.2" stroke-dasharray="2 2"/>
   <!-- ① 稀释接种 -->
@@ -42,7 +42,7 @@
   <circle cx="50" cy="68" r="2.4" fill="#B7D7E8" stroke="#1F6F8B" stroke-width="1.2"/>
   <circle cx="62" cy="68" r="2.8" fill="#DCEEE4" stroke="#2E7D5B" stroke-width="1.2"/>
   <circle cx="50" cy="79" r="2.2" fill="#E8B04B" stroke="#B57A17" stroke-width="1.2"/>
-  <text x="58" y="100" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" fill="#2B3A42" stroke="none" text-anchor="middle">Microwells</text>
+  <text x="58" y="100" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#2B3A42" stroke="none" text-anchor="middle">Microwell array</text>
   <!-- ③ 单菌落挑取与富集扩增 -->
   <path d="M58 88 l20 -8" stroke="#7A8B93" stroke-width="1.2" stroke-dasharray="2 2"/>
   <circle cx="96" cy="60" r="18" fill="#DCEEE4" fill-opacity="0.45" stroke="#1F6F8B" stroke-width="1.4"/>

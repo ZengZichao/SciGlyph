@@ -2,7 +2,7 @@
   <title id="t-25">带a标签空面板 / Panel-Label-A</title>
   <desc id="d-25">带(a)标签的空面板</desc>
   <g id="g-25-带a标签空面板">
-    <rect x="30" y="30" width="260" height="180" fill="none" stroke="#1f2937" stroke-width="1.5"/>
-    <text x="50" y="55" font-size="14" fill="#1f2937" text-anchor="start" font-family="Inter,Helvetica,Arial,sans-serif" font-weight="bold">(a)</text>
+    <rect x="30" y="30" width="260" height="180" fill="none" stroke="#1B2733" stroke-width="1.5"/>
+    <text x="50" y="55" font-size="14" fill="#1B2733" text-anchor="start" font-family="Inter,Helvetica,Arial,sans-serif" font-weight="bold">(a)</text>
   </g>
 </svg>

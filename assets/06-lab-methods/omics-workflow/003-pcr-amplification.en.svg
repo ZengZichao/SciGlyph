@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="PCR 指数扩增轮次" data-name-en="PCR Exponential Amplification" data-cat="05-eco-seq" data-tags="PCR,指数扩增,变性,退火,延伸,循环" role="img" aria-labelledby="t-19-pcr-amplification d-19-pcr-amplification" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-19-pcr-amplification">PCR Exponential Amplification</title>
-  <desc id="d-19-pcr-amplification">左侧热循环曲线标示变性—退火—延伸三阶段温度，右侧扩增树显示模板量由 1 份指数增长到大量拷贝。关键词: PCR, 指数扩增, 变性, 退火, 延伸, 循环</desc>
+  <desc id="d-19-pcr-amplification">The thermal-cycling curve at left marks the denaturation–annealing–extension temperatures, while the amplification plot at right shows template copies growing exponentially from 1 to a large number.</desc>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
   <!-- 左：热循环温度曲线 -->
   <path d="M12 26 V104 H44" stroke="#2B3A42" stroke-width="1.4"/>
@@ -11,9 +11,9 @@
   <circle cx="12" cy="92" r="6" fill="#5B4B8A" stroke="none"/>
   <circle cx="34" cy="62" r="6" fill="#5B4B8A" stroke="none"/>
   <g font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#FFFFFF" stroke="none" text-anchor="middle">
-    <text font-family="Inter,Helvetica,Arial,sans-serif" x="12" y="23">①</text>
-    <text font-family="Inter,Helvetica,Arial,sans-serif" x="12" y="95">②</text>
-    <text font-family="Inter,Helvetica,Arial,sans-serif" x="34" y="65">③</text>
+    <text font-family="Inter,Helvetica,Arial,sans-serif" x="12" y="23" font-size="9">①</text>
+    <text font-family="Inter,Helvetica,Arial,sans-serif" x="12" y="95" font-size="9">②</text>
+    <text font-family="Inter,Helvetica,Arial,sans-serif" x="34" y="65" font-size="9">③</text>
   </g>
   <path d="M31 60 H26" stroke="#7A8B93" stroke-width="1.2" stroke-dasharray="2 2"/>
   <text font-family="Inter,Helvetica,Arial,sans-serif" fill="#2B3A42" stroke="none" text-anchor="middle" font-size="7" x="33.05" y="111.0">Thermal cycling</text>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="汇合条" data-name-en="Activity Join Bar" data-cat="diagrams-sw-uml" aria-labelledby="t-32 d-32" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+  <title id="t-32">汇合条 / Activity Join Bar</title>
+  <desc id="d-32">活动图黑色汇合条</desc>
+  <g id="g-32-汇合条">
+    <rect x="55" y="10" width="10" height="60" fill="#1B2733"/>
+    <line fill="none" x1="30" y1="10" x2="55" y2="10" stroke="#1B2733" stroke-width="1.5"/>
+    <line fill="none" x1="90" y1="10" x2="65" y2="10" stroke="#1B2733" stroke-width="1.5"/>
+    <line fill="none" x1="60" y1="70" x2="60" y2="75" stroke="#1B2733" stroke-width="1.5"/>
+  </g>
+</svg>

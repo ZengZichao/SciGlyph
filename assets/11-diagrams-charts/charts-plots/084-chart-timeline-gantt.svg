@@ -6,8 +6,8 @@
   <title id="t">甘特图 / Chart Timeline Gantt</title>
   <desc id="d">甘特条4行。</desc>
   <g id="body">
-    <line x1="20" y1="108" x2="116" y2="108" fill="none" stroke="#1F2933" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
-    <line x1="20" y1="20" x2="20" y2="108" fill="none" stroke="#1F2933" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
+    <line x1="20" y1="108" x2="116" y2="108" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
+    <line x1="20" y1="20" x2="20" y2="108" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
     <rect x="30" y="28" width="40" height="12" rx="2" ry="2" fill="#2B7DE9" stroke="none" data-ls="accent"/>
     <rect x="50" y="48" width="50" height="12" rx="2" ry="2" fill="#F5A623" stroke="none" data-ls="warn"/>
     <rect x="40" y="68" width="35" height="12" rx="2" ry="2" fill="#7FC26B" stroke="none" data-ls="liquid-2"/>

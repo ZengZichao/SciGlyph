@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
      class="pp-diagram pp-tree-decor" role="img" aria-labelledby="t-40 d-40" data-license="CC-BY-4.0" data-copyright="ZengZichao">
 <title id="t-40">Long-branch Attraction</title>
-<desc id="d-40">同一组 4 个分类单元(A、B 枝长, C、D 枝短)的两种推断结果对照:左=长枝吸引造成的错误拓扑((A,B)聚在一起),右=正确拓扑((A,C)(B,D),每条长枝与一条短枝配对)。红枝=长枝,墨色枝=短枝;枝长按示意绘制,不代表真实替换数。 关键词: LBA, long branch attraction, artifact, topology error, phylogenetic artifact, maximum likelihood, parsimony</desc>
+<desc id="d-40">Comparison of two inferences for the same four taxa (A and B have long branches; C and D short): left = incorrect topology caused by long-branch attraction ((A,B) grouped together); right = correct topology ((A,C)(B,D), each long branch paired with a short branch). Red branches = long; ink branches = short; branch lengths are schematic, not true substitution counts. Keywords: LBA, long branch attraction, artifact, topology error, phylogenetic artifact, maximum likelihood, parsimony</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="400.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="110.0" y="35.0" font-size="10" font-family="Inter,Helvetica,Arial,sans-serif" fill="#C42D2D" data-pp="alert" text-anchor="middle" font-weight="bold">Wrong (LBA)</text>
@@ -53,6 +53,6 @@
 <text x="158.0" y="359.0" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="start">long branch (many changes)</text>
 <line x1="120.0" y1="374.0" x2="150.0" y2="374.0" stroke="#1B2733" stroke-width="1.5" data-pp="ink" stroke-linecap="round"/>
 <text x="158.0" y="377.0" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="start">short branch</text>
-<text x="200.0" y="392.0" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="middle">Long branches attract spuriously; true tree pairs long with short</text>
+<text x="200.0" y="392.0" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="middle">Long branches attract spuriously; true topology pairs them with short branches</text>
 </g>
 </svg>

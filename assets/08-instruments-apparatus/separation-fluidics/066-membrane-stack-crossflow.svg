@@ -5,8 +5,8 @@
      data-tags="membrane,stack,crossflow,filtration,tff" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t">错流过滤膜堆 / Crossflow Membrane Stack</title>
   <desc id="d">错流过滤膜堆，显示进料、透过、浓缩三路流向</desc>
-  <g id="body"><rect x="24" y="30" width="80" height="68" rx="4" fill="#E8EDF2" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
-    <path d="M32 38 L96 38 L96 90 L32 90 Z" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>
+  <g id="body"><rect x="24" y="30" width="80" height="68" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
+    <path d="M32 38 L96 38 L96 90 L32 90 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>
   <g id="detail"><path d="M20 50 L32 50 L32 56 L20 56 Z" fill="#2B7DE9" opacity="0.6" stroke="none" data-ls="accent"/>
     <path d="M16 50 L20 46 L20 60 L16 56 Z" fill="#2B7DE9" opacity="0.6" stroke="none" data-ls="accent"/>
     <path d="M96 50 L108 50 L108 56 L96 56 Z" fill="#2B7DE9" opacity="0.6" stroke="none" data-ls="accent"/>

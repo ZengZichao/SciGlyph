@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title>螺杆压缩机 / Compressor Screw</title>
+<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+  <title id="t">螺杆压缩机 / Compressor Screw</title>
+  <desc id="d">机壳+阴阳螺杆+进气口+排气出口</desc>
   <rect x="4" y="6" width="16" height="12" rx="1"/>
-  <path d="M6 9Q8 11 6 13Q8 11 10 9Q12 11 10 13Q12 11 14 9" stroke-width="1"/>
-  <path d="M10 9Q12 11 10 13Q12 11 14 9Q16 11 14 13Q16 11 18 9" stroke-width="1"/>
+  <path d="M6 9Q8 11 6 13Q8 11 10 9Q12 11 10 13Q12 11 14 9" stroke-width="1.0"/>
+  <path d="M10 9Q12 11 10 13Q12 11 14 9Q16 11 14 13Q16 11 18 9" stroke-width="1.0"/>
   <line x1="6" y1="15" x2="18" y2="15" stroke-width="0.75"/>
   <circle cx="8" cy="12" r="0.5"/>
   <circle cx="16" cy="12" r="0.5"/>

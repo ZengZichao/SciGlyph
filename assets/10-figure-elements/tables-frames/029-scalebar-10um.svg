@@ -2,9 +2,9 @@
   <title id="t-29">比例尺条 / Scalebar-10Um</title>
   <desc id="d-29">10微米比例尺</desc>
   <g id="g-29-比例尺条">
-    <line x1="20" y1="50" x2="100" y2="50" stroke="#1f2937" stroke-width="2" fill="none"/>
-    <line x1="20" y1="44" x2="20" y2="56" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <line x1="100" y1="44" x2="100" y2="56" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <text x="60" y="40" font-size="9" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">10 μm</text>
+    <line x1="20" y1="50" x2="100" y2="50" stroke="#1B2733" stroke-width="2" fill="none"/>
+    <line x1="20" y1="44" x2="20" y2="56" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <line x1="100" y1="44" x2="100" y2="56" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <text x="60" y="40" font-size="9" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">10 μm</text>
   </g>
 </svg>

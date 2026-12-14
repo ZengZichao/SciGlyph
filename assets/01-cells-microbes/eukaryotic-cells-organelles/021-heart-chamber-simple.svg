@@ -2,12 +2,12 @@
   <title id="t-55">心脏四腔 / Four-chambered heart</title>
   <desc id="d-55">展示心脏四腔简图</desc>
   <g id="g-55-心脏四腔">
-    <path d="M160,40 C120,20 60,30 60,90 C60,150 160,210 160,210 C160,210 260,150 260,90 C260,30 200,20 160,40" fill="#D55E00" stroke="#1f2937" stroke-width="2" data-drole="series-1"/>
-    <line x1="160" y1="60" x2="160" y2="190" stroke="#1f2937" stroke-width="1.5"/>
-    <line x1="80" y1="120" x2="240" y2="120" stroke="#1f2937" stroke-width="1.5"/>
+    <path d="M160,40 C120,20 60,30 60,90 C60,150 160,210 160,210 C160,210 260,150 260,90 C260,30 200,20 160,40" fill="#D55E00" stroke="#1B2733" stroke-width="2" data-drole="series-1"/>
+    <line x1="160" y1="60" x2="160" y2="190" stroke="#1B2733" stroke-width="1.5"/>
+    <line x1="80" y1="120" x2="240" y2="120" stroke="#1B2733" stroke-width="1.5"/>
     <circle cx="120" cy="90" r="8" fill="#0072B2" stroke="none" stroke-dasharray="6 3" data-drole="series-2"/>
-    <circle cx="200" cy="90" r="8" fill="#D55E00" stroke="#1f2937" stroke-width="0.75" data-drole="series-1"/>
+    <circle cx="200" cy="90" r="8" fill="#D55E00" stroke="#1B2733" stroke-width="0.75" data-drole="series-1"/>
     <circle cx="120" cy="155" r="8" fill="#0072B2" stroke="none" stroke-dasharray="6 3" data-drole="series-2"/>
-    <circle cx="200" cy="155" r="8" fill="#D55E00" stroke="#1f2937" stroke-width="0.75" data-drole="series-1"/>
+    <circle cx="200" cy="155" r="8" fill="#D55E00" stroke="#1B2733" stroke-width="0.75" data-drole="series-1"/>
   </g>
 </svg>

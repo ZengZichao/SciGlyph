@@ -2,6 +2,6 @@
   <title id="t-54">根号 / Symbol Square Root</title>
   <desc id="d-54">根号符号√</desc>
   <g id="g-54-根号">
-    <text x="24" y="31" font-family="Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#0072B2" text-anchor="middle" data-drole="series-1">√</text>
+    <text x="24" y="31" font-family="Cambria Math,STIX Two Math,Latin Modern Math,DejaVu Serif,Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#0072B2" text-anchor="middle" data-drole="series-1">√</text>
   </g>
 </svg>

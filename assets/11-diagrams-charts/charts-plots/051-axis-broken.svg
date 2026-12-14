@@ -2,11 +2,11 @@
   <title id="t-51">折断轴 / Axis Broken</title>
   <desc id="d-51">折断轴带斜线断口</desc>
   <g id="g-51-折断轴">
-    <line x1="30" y1="130" x2="30" y2="72" stroke="#1f2937" stroke-width="1.5"/>
-    <line x1="30" y1="56" x2="30" y2="10" stroke="#1f2937" stroke-width="1.5"/>
-    <path d="M30,72 L25,68 L35,64 L25,60 L30,56" fill="none" stroke="#1f2937" stroke-width="1.5"/>
-    <line x1="30" y1="130" x2="215" y2="130" stroke="#1f2937" stroke-width="1.5"/>
-    <text x="122" y="150" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1f2937" text-anchor="middle">x</text>
-    <text x="12" y="70" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1f2937" text-anchor="middle">y</text>
+    <line x1="30" y1="130" x2="30" y2="72" stroke="#1B2733" stroke-width="1.5"/>
+    <line x1="30" y1="56" x2="30" y2="10" stroke="#1B2733" stroke-width="1.5"/>
+    <path d="M30,72 L25,68 L35,64 L25,60 L30,56" fill="none" stroke="#1B2733" stroke-width="1.5"/>
+    <line x1="30" y1="130" x2="215" y2="130" stroke="#1B2733" stroke-width="1.5"/>
+    <text x="122" y="150" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">x</text>
+    <text x="12" y="70" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">y</text>
   </g>
 </svg>

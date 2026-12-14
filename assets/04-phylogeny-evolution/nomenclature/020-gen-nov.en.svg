@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
      class="pp-icon pp-nomenclature" role="img" aria-labelledby="t-gen_nov d-gen_nov" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-gen_nov">gen. nov.</title>
-  <desc id="d-gen_nov">命名行为: gen. nov.(genus novum)——描述发表一个新属名；与 comb. nov.(旧组合转移)和 nom. nov.(替换名)不同，gen. nov. 不涉及旧名的改名转移。关键词: gen. nov., genus novum, nomenclatural act</desc>
+  <desc id="d-gen_nov">Nomenclatural act: gen. nov. (genus novum) — describes publication of a new genus name; unlike comb. nov. (new combination) and nom. nov. (replacement name), gen. nov. does not transfer an existing name. Keywords: gen. nov., genus novum, nomenclatural act</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="35" y="38" width="30" height="14" rx="2" fill="#E8871E" stroke="#1B2733" stroke-width="1.5" data-pp="mge"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-allopatric_speciation d-allopatric_speciation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
 <title id="t-allopatric_speciation">Allopatric Speciation</title>
-<desc id="d-allopatric_speciation">地理屏障分隔种群,两侧独立分化形成生殖隔离 关键词: allopatric, speciation, barrier, geographic, isolation</desc>
+<desc id="d-allopatric_speciation">A geographic barrier separates populations, which diverge independently into reproductive isolation. Keywords: allopatric, speciation, barrier, geographic, isolation</desc>
 <defs>
 <marker id="pp24__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink"/>
@@ -30,7 +30,7 @@
 <circle cx="270" cy="97" r="8" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="0.5"/>
 <circle cx="295" cy="97" r="8" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="0.5"/>
 <rect x="325" y="55" width="20" height="62" fill="#8C6D3F" data-pp="host" stroke="#1B2733" stroke-width="1.5"/>
-<text x="338.5" y="90" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="white" text-anchor="middle" font-weight="bold" transform="rotate(-90 338.5 90)">Mountain</text>
+<text x="335" y="90" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="white" text-anchor="middle" font-weight="bold">Mountain</text>
 <rect x="350" y="58" width="65" height="55" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" rx="0.2"/>
 <circle cx="365" cy="72" r="8" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="0.5"/>
 <circle cx="390" cy="72" r="8" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="0.5"/>

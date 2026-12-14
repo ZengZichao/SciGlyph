@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.6 -7.4 253.2 174.3" width="240" height="165.2" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="贝叶斯后验概率标注" data-name-en="Posterior probability" data-cat="04-phylo" data-tags="后验概率,贝叶斯,MrBayes,PP,可信度" aria-labelledby="t-08-posterior-probability d-08-posterior-probability" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-08-posterior-probability">Posterior probability</title>
-  <desc id="d-08-posterior-probability">0.88 各 1 个、≈1.0 共 2 个），PP&lt;0.95 的分支需谨慎解读。关键词: 后验概率, 贝叶斯, MrBayes, PP, 可信度</desc>
+  <desc id="d-08-posterior-probability">Right-facing rooted tree with node posterior probabilities PP (0–1); the histogram at right shows the PP distribution of four internal nodes (one each at 0.62 and 0.88, two at ≈1.0); branches with PP&lt;0.95 should be interpreted with caution.</desc>
   <g stroke-linecap="round" stroke-linejoin="round">
     <rect x="6.9" y="1.3" width="236.3" height="156.9" rx="6" fill="#F7FAF8" stroke="#DCEEE4" stroke-width="1.2"/>
     <g fill="none" stroke="#5B4B8A" stroke-width="2">
@@ -19,9 +19,9 @@
       <path d="M 112 114 H 26"/>
     </g>
     <g font-size="9.5" fill="#2B3A42" text-anchor="end">
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="98" y="32">1.00</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="86" y="83">0.99</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="106" y="101">0.88</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="98" y="32" font-size="9.5">1.00</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="86" y="83" font-size="9.5">0.99</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="106" y="101" font-size="9.5">0.88</text>
     </g>
     <text font-family="Inter,Helvetica,Arial,sans-serif" x="122" y="78" text-anchor="middle" font-size="9.5" fill="#2B3A42">0.62</text>
     <g fill="#B7D7E8" stroke="#5B4B8A" stroke-width="1.2">
@@ -43,12 +43,12 @@
       <rect x="204" y="56" width="13" height="72"/>
     </g>
     <g font-size="9" fill="#2B3A42">
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="154" y="60" text-anchor="end">2</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="154" y="96" text-anchor="end">1</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="154" y="132" text-anchor="end">0</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="168" y="140" text-anchor="middle">0.5</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="210" y="140" text-anchor="middle">1.0</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" text-anchor="middle" font-size="7" x="194" y="150.0">Posterior probability</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="154" y="60" text-anchor="end" font-size="9">2</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="154" y="96" text-anchor="end" font-size="9">1</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="154" y="132" text-anchor="end" font-size="9">0</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="168" y="140" text-anchor="middle" font-size="9">0.5</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="210" y="140" text-anchor="middle" font-size="9">1.0</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" text-anchor="middle" font-size="7" x="178.92" y="150.0">Posterior probability (node count)</text>
     </g>
   </g>
 </svg>

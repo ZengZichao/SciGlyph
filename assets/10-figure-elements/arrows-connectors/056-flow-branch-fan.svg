@@ -2,12 +2,12 @@
   <title id="t-56">扇形分支流程 / Flow Branch Fan</title>
   <desc id="d-56">扇形多分支流程箭头</desc>
   <g id="g-56-扇形分支流程">
-    <line x1="10" y1="24" x2="40" y2="24" stroke="#1f2937" stroke-width="2" fill="none"/>
-    <line x1="40" y1="24" x2="74.41" y2="14.53" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <line x1="40" y1="24" x2="76" y2="24" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <line x1="40" y1="24" x2="74.41" y2="33.47" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <polygon points="82,12 75.68,18.32 73.15,10.74" fill="#1f2937"/>
-    <polygon points="74,20 82,24 74,28" fill="#1f2937"/>
-    <polygon points="82,36 73.15,37.26 75.68,29.68" fill="#1f2937"/>
+    <line x1="10" y1="24" x2="40" y2="24" stroke="#1B2733" stroke-width="2" fill="none"/>
+    <line x1="40" y1="24" x2="74.41" y2="14.53" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <line x1="40" y1="24" x2="76" y2="24" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <line x1="40" y1="24" x2="74.41" y2="33.47" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <polygon points="82,12 75.68,18.32 73.15,10.74" fill="#1B2733"/>
+    <polygon points="74,20 82,24 74,28" fill="#1B2733"/>
+    <polygon points="82,36 73.15,37.26 75.68,29.68" fill="#1B2733"/>
   </g>
 </svg>

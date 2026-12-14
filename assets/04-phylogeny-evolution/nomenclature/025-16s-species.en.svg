@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
      class="pp-icon pp-nomenclature" role="img" aria-labelledby="t-16s_species d-16s_species" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-16s_species">16S species</title>
-  <desc id="d-16s_species">16S rRNA gene similarity threshold for species delineation ~98.65% (Yarza et al. 2014; 常操作化为98.7%) 关键词: 16S, species, threshold, 98.65%</desc>
+  <desc id="d-16s_species">16S rRNA gene similarity threshold for species delineation, ~98.65% (Yarza et al. 2014; often operationalized as 98.7%). Keywords: 16S, species, threshold, 98.65%</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="20" y="35" width="60" height="8" rx="2" fill="#6C3FA0" stroke="#1B2733" stroke-width="1.5" data-pp="gene"/>

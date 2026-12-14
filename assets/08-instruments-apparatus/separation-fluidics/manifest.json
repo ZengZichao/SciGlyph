@@ -1063,7 +1063,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 128 128",
-   "desc": "需",
+   "desc": "扁平盒式透析装置，半透膜两侧交换小分子以去除盐与杂质",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1087,7 +1087,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 128 128",
-   "desc": "需",
+   "desc": "透析袋片段，半透膜管两端扎紧用于样品脱盐与缓冲液置换",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1133,7 +1133,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 128 128",
-   "desc": "需",
+   "desc": "旋转蒸发仪，旋转瓶在减压下蒸发溶剂并经冷凝管回收",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1155,7 +1155,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 128 128",
-   "desc": "需",
+   "desc": "索氏提取器，循环回流的溶剂连续萃取固体样品中的可溶组分",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1179,7 +1179,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 128 128",
-   "desc": "同物",
+   "desc": "瓷质布氏漏斗，配合抽滤瓶进行减压过滤与固液分离",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1594,7 +1594,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 128 128",
-   "desc": "需",
+   "desc": "薄层色谱展开缸，展开剂沿薄层板毛细上升并分离混合物",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1618,7 +1618,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 128 128",
-   "desc": "需",
+   "desc": "超滤装置，压力驱动溶剂透过膜并截留大分子",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1688,7 +1688,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 128 128",
-   "desc": "需",
+   "desc": "隔膜真空泵，无油隔膜往复运动提供稳定负压",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

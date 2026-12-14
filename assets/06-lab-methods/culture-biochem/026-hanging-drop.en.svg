@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
      class="pp-icon pp-methods" role="img" aria-labelledby="t-hanging_drop d-hanging_drop" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-hanging_drop">Hanging Drop</title>
-  <desc id="d-hanging_drop">悬滴法观察微生物运动: 液滴悬挂于盖玻片下, 凹玻片承载。关键词: hanging drop, motility, concave slide</desc>
+  <desc id="d-hanging_drop">Hanging-drop method for observing microbial motility: a droplet hangs beneath a coverslip supported by a concave slide. Keywords: hanging drop, motility, concave slide</desc>
   <g id="layer-body" data-name="body">
     <rect x="15" y="30" width="70" height="10" rx="2" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>
     <rect x="20" y="28" width="60" height="4" rx="1" fill="#FFFFFF" stroke="#93A0AC" stroke-width="0.5" data-pp="white"/>

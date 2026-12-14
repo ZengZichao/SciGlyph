@@ -2,8 +2,8 @@
   <title id="t-16">条件圆头箭头 / Arrow Conditional Circles</title>
   <desc id="d-16">带圆尾的条件箭头</desc>
   <g id="g-16-条件圆头箭头">
-    <rect x="20" y="21" width="52" height="6" fill="#1f2937"/>
-    <polygon points="70,12 86,24 70,36" fill="#1f2937"/>
-    <circle cx="14" cy="24" r="4" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+    <rect x="20" y="21" width="52" height="6" fill="#1B2733"/>
+    <polygon points="70,12 86,24 70,36" fill="#1B2733"/>
+    <circle cx="14" cy="24" r="4" fill="none" stroke="#1B2733" stroke-width="1.5"/>
   </g>
 </svg>

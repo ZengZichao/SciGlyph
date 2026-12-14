@@ -2,21 +2,21 @@
   <title id="t-19">中心体 / Centrosome with centrioles</title>
   <desc id="d-19">展示中心体及中心粒</desc>
   <g id="g-19-中心体">
-    <rect x="30" y="30" width="25" height="50" rx="4" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5"/>
-    <line x1="33" y1="38" x2="52" y2="38" stroke="#1f2937" stroke-width="0.75"/>
-    <line x1="33" y1="46" x2="52" y2="46" stroke="#1f2937" stroke-width="0.75"/>
-    <line x1="33" y1="54" x2="52" y2="54" stroke="#1f2937" stroke-width="0.75"/>
-    <line x1="33" y1="62" x2="52" y2="62" stroke="#1f2937" stroke-width="0.75"/>
-    <line x1="33" y1="70" x2="52" y2="70" stroke="#1f2937" stroke-width="0.75"/>
-    <rect x="65" y="40" width="25" height="50" rx="4" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5"/>
-    <line x1="68" y1="48" x2="87" y2="48" stroke="#1f2937" stroke-width="0.75"/>
-    <line x1="68" y1="56" x2="87" y2="56" stroke="#1f2937" stroke-width="0.75"/>
-    <line x1="68" y1="64" x2="87" y2="64" stroke="#1f2937" stroke-width="0.75"/>
-    <line x1="68" y1="72" x2="87" y2="72" stroke="#1f2937" stroke-width="0.75"/>
-    <line x1="68" y1="80" x2="87" y2="80" stroke="#1f2937" stroke-width="0.75"/>
-    <line x1="20" y1="20" x2="42" y2="42" stroke="#6b7280" stroke-width="0.75" stroke-dasharray="4 3"/>
-    <line x1="100" y1="20" x2="78" y2="42" stroke="#6b7280" stroke-width="0.75" stroke-dasharray="4 3"/>
-    <line x1="20" y1="100" x2="42" y2="78" stroke="#6b7280" stroke-width="0.75" stroke-dasharray="4 3"/>
-    <line x1="100" y1="100" x2="78" y2="78" stroke="#6b7280" stroke-width="0.75" stroke-dasharray="4 3"/>
+    <rect x="30" y="30" width="25" height="50" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
+    <line x1="33" y1="38" x2="52" y2="38" stroke="#1B2733" stroke-width="0.75"/>
+    <line x1="33" y1="46" x2="52" y2="46" stroke="#1B2733" stroke-width="0.75"/>
+    <line x1="33" y1="54" x2="52" y2="54" stroke="#1B2733" stroke-width="0.75"/>
+    <line x1="33" y1="62" x2="52" y2="62" stroke="#1B2733" stroke-width="0.75"/>
+    <line x1="33" y1="70" x2="52" y2="70" stroke="#1B2733" stroke-width="0.75"/>
+    <rect x="65" y="40" width="25" height="50" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
+    <line x1="68" y1="48" x2="87" y2="48" stroke="#1B2733" stroke-width="0.75"/>
+    <line x1="68" y1="56" x2="87" y2="56" stroke="#1B2733" stroke-width="0.75"/>
+    <line x1="68" y1="64" x2="87" y2="64" stroke="#1B2733" stroke-width="0.75"/>
+    <line x1="68" y1="72" x2="87" y2="72" stroke="#1B2733" stroke-width="0.75"/>
+    <line x1="68" y1="80" x2="87" y2="80" stroke="#1B2733" stroke-width="0.75"/>
+    <line x1="20" y1="20" x2="42" y2="42" stroke="#6B7280" stroke-width="0.75" stroke-dasharray="4 3"/>
+    <line x1="100" y1="20" x2="78" y2="42" stroke="#6B7280" stroke-width="0.75" stroke-dasharray="4 3"/>
+    <line x1="20" y1="100" x2="42" y2="78" stroke="#6B7280" stroke-width="0.75" stroke-dasharray="4 3"/>
+    <line x1="100" y1="100" x2="78" y2="78" stroke="#6B7280" stroke-width="0.75" stroke-dasharray="4 3"/>
   </g>
 </svg>

@@ -3,13 +3,13 @@
   <title id="t">流式细胞仪 / Flow Cytometer</title>
   <desc id="d">流式细胞仪：液流系统、激光激发、散射光/荧光检测。</desc>
   <g id="body">
-    <rect x="10" y="14" width="108" height="98" rx="5" fill="#E8EDF2" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />
+    <rect x="10" y="14" width="108" height="98" rx="5" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />
     <rect x="10" y="14" width="108" height="3" rx="1.5" fill="#2B7DE9" stroke="none" data-ls="accent" />
   </g>
   <g id="detail">
-<rect x="14" y="10" width="6" height="16" rx="2" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
+<rect x="14" y="10" width="6" height="16" rx="2" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
 <rect x="15" y="16" width="4" height="8" rx="1" fill="#BFE0FF" opacity="0.4" stroke="none" data-ls="liquid" />
-<rect x="30" y="26" width="14" height="14" rx="3" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
+<rect x="30" y="26" width="14" height="14" rx="3" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
 <rect x="32" y="28" width="10" height="10" rx="2" fill="#BFE0FF" opacity="0.3" stroke="none" data-ls="liquid" />
     <text x="37.0" y="24.0" fill="#5A6B7B" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" font-weight="600" text-anchor="middle" data-ls="thin">Flow Cell</text>
 <rect x="18" y="30" width="10" height="6" rx="2" fill="#E02020" opacity="0.6" stroke="none" data-ls="danger" />
@@ -23,7 +23,7 @@
 <rect x="68" y="24" width="6" height="6" rx="1" fill="#F5A623" opacity="0.5" stroke="none" data-ls="warn" />
 <rect x="68" y="32" width="6" height="6" rx="1" fill="#E02020" opacity="0.5" stroke="none" data-ls="danger" />
     <text x="67.0" y="44.0" fill="#5A6B7B" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" font-weight="600" text-anchor="middle" data-ls="thin">FL1 FL2 FL3 FL4</text>
-<rect x="14" y="86" width="14" height="18" rx="3" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
+<rect x="14" y="86" width="14" height="18" rx="3" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
 <path d="M16 94 L26 94 L26 102 Q26 103 25 103 L17 103 Q16 103 16 102 Z" fill="#BFE0FF" opacity="0.3" stroke="none" data-ls="liquid" />
     <text x="21" y="82" fill="#5A6B7B" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" font-weight="600" text-anchor="middle" data-ls="thin">Waste</text>
     <rect x="30" y="52" width="50" height="36" rx="3" fill="#33414F" stroke="none" data-ls="dark" />

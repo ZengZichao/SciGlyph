@@ -4,7 +4,7 @@
      data-id="ch-chart-donut-ring" data-cat="ch" data-spec="128"
      data-tags="chart,donut,ring,proportion,hole" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t">环形图 / Chart Donut Ring</title>
-  <desc id="d">环形图。</desc>
+  <desc id="d">环形图，以圆环段长度表示各部分占比</desc>
   <g id="body">
     <path d="M64,20 A44,44 0 0,1 108,64 L90,64 A26,26 0 0,0 64,38 Z" fill="#2B7DE9" stroke="none" data-ls="accent"/>
     <path d="M108,64 A44,44 0 0,1 64,108 L64,90 A26,26 0 0,0 90,64 Z" fill="#F5A623" stroke="none" data-ls="warn"/>

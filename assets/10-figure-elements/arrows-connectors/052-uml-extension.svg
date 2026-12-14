@@ -2,7 +2,7 @@
   <title id="t-52">UML扩展箭头 / Uml Extension</title>
   <desc id="d-52">UML用例扩展关系箭头</desc>
   <g id="g-52-UML扩展箭头">
-    <path d="M 20 50 Q 60 50 86 36" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="6 4" fill="none"/>
-    <polyline points="82.7,32.1 94.8,31.3 87.5,40.9" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+    <path d="M 20 50 Q 60 50 86 36" stroke="#1B2733" stroke-width="1.5" stroke-dasharray="6 4" fill="none"/>
+    <polyline points="82.7,32.1 94.8,31.3 87.5,40.9" stroke="#1B2733" stroke-width="1.5" fill="none"/>
   </g>
 </svg>

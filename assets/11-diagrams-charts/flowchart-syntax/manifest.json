@@ -9,7 +9,7 @@
  "attribution": "ZengZichao (https://github.com/ZengZichao)",
  "items": [
   {
-   "file": "001-01-terminator-start.svg",
+   "file": "001-terminator-start.svg",
    "name_zh": "圆角起止",
    "name_en": "Terminator-Start",
    "tags": [
@@ -30,7 +30,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "002-02-terminator-end.svg",
+   "file": "002-terminator-end.svg",
    "name_zh": "圆角结束",
    "name_en": "Terminator-End",
    "tags": [
@@ -51,7 +51,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "003-03-process-rect.svg",
+   "file": "003-process-rect.svg",
    "name_zh": "矩形处理",
    "name_en": "Process-Rect",
    "tags": [
@@ -72,7 +72,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "004-04-process-predefined.svg",
+   "file": "004-process-predefined.svg",
    "name_zh": "预定义过程",
    "name_en": "Process-Predefined",
    "tags": [
@@ -93,7 +93,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "005-05-decision-diamond.svg",
+   "file": "005-decision-diamond.svg",
    "name_zh": "判定菱形",
    "name_en": "Decision-Diamond",
    "tags": [
@@ -115,7 +115,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "006-06-data-io.svg",
+   "file": "006-data-io.svg",
    "name_zh": "平行四边形输入输出",
    "name_en": "Data-Io",
    "tags": [
@@ -136,7 +136,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "007-07-manual-input.svg",
+   "file": "007-manual-input.svg",
    "name_zh": "手工输入",
    "name_en": "Manual-Input",
    "tags": [
@@ -157,7 +157,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "008-08-preparation.svg",
+   "file": "008-preparation.svg",
    "name_zh": "准备六边形",
    "name_en": "Preparation",
    "tags": [
@@ -176,7 +176,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "009-09-connector-circle-on.svg",
+   "file": "009-connector-circle-on.svg",
    "name_zh": "连接点",
    "name_en": "Connector-Circle-On",
    "tags": [
@@ -197,7 +197,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "010-10-connector-circle-off.svg",
+   "file": "010-connector-circle-off.svg",
    "name_zh": "断开连接点",
    "name_en": "Connector-Circle-Off",
    "tags": [
@@ -219,7 +219,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "011-11-delay.svg",
+   "file": "011-delay.svg",
    "name_zh": "延迟",
    "name_en": "Delay",
    "tags": [
@@ -238,7 +238,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "012-12-store-data.svg",
+   "file": "012-store-data.svg",
    "name_zh": "数据存储",
    "name_en": "Store-Data",
    "tags": [
@@ -260,7 +260,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "013-13-retrieval.svg",
+   "file": "013-retrieval.svg",
    "name_zh": "检索",
    "name_en": "Retrieval",
    "tags": [
@@ -279,7 +279,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "014-14-document.svg",
+   "file": "014-document.svg",
    "name_zh": "文档波浪底",
    "name_en": "Document",
    "tags": [
@@ -298,7 +298,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "015-15-multi-document.svg",
+   "file": "015-multi-document.svg",
    "name_zh": "多文档",
    "name_en": "Multi-Document",
    "tags": [
@@ -319,7 +319,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "016-16-terminal-display.svg",
+   "file": "016-terminal-display.svg",
    "name_zh": "终端显示",
    "name_en": "Terminal-Display",
    "tags": [
@@ -340,7 +340,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "017-17-line-annotation.svg",
+   "file": "017-line-annotation.svg",
    "name_zh": "竖向说明线",
    "name_en": "Line-Annotation",
    "tags": [
@@ -361,7 +361,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "018-18-link-vertical-dashed.svg",
+   "file": "018-link-vertical-dashed.svg",
    "name_zh": "虚线关联",
    "name_en": "Link-Vertical-Dashed",
    "tags": [
@@ -383,7 +383,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "019-19-loop-frame.svg",
+   "file": "019-loop-frame.svg",
    "name_zh": "循环框",
    "name_en": "Loop-Frame",
    "tags": [
@@ -404,7 +404,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "020-20-subroutine-branch.svg",
+   "file": "020-subroutine-branch.svg",
    "name_zh": "子程序分支",
    "name_en": "Subroutine-Branch",
    "tags": [
@@ -425,7 +425,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "021-21-set-circle.svg",
+   "file": "021-set-circle.svg",
    "name_zh": "单圆集合",
    "name_en": "Set-Circle",
    "tags": [
@@ -446,7 +446,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "022-22-venn-two.svg",
+   "file": "022-venn-two.svg",
    "name_zh": "双集合韦恩",
    "name_en": "Venn-Two",
    "tags": [
@@ -467,7 +467,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "023-23-venn-three.svg",
+   "file": "023-venn-three.svg",
    "name_zh": "三集合韦恩",
    "name_en": "Venn-Three",
    "tags": [
@@ -488,7 +488,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "024-24-subset-diagram.svg",
+   "file": "024-subset-diagram.svg",
    "name_zh": "子集包含",
    "name_en": "Subset-Diagram",
    "tags": [
@@ -509,7 +509,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "025-25-disjoint-sets.svg",
+   "file": "025-disjoint-sets.svg",
    "name_zh": "不相交两组",
    "name_en": "Disjoint-Sets",
    "tags": [
@@ -530,7 +530,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "026-26-universe-box.svg",
+   "file": "026-universe-box.svg",
    "name_zh": "全集矩形加圆",
    "name_en": "Universe-Box",
    "tags": [
@@ -551,7 +551,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "027-27-set-union-shaded.svg",
+   "file": "027-set-union-shaded.svg",
    "name_zh": "并集阴影",
    "name_en": "Set-Union-Shaded",
    "tags": [
@@ -572,7 +572,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "028-28-set-intersection-shaded.svg",
+   "file": "028-set-intersection-shaded.svg",
    "name_zh": "交集阴影",
    "name_en": "Set-Intersection-Shaded",
    "tags": [
@@ -593,7 +593,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "029-29-euler-three-nested.svg",
+   "file": "029-euler-three-nested.svg",
    "name_zh": "三层嵌套",
    "name_en": "Euler-Three-Nested",
    "tags": [
@@ -615,7 +615,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "030-30-pyramid-3level.svg",
+   "file": "030-pyramid-3level.svg",
    "name_zh": "三级金字塔",
    "name_en": "Pyramid-3Level",
    "tags": [
@@ -636,7 +636,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "031-31-pyramid-4level.svg",
+   "file": "031-pyramid-4level.svg",
    "name_zh": "四级金字塔",
    "name_en": "Pyramid-4Level",
    "tags": [
@@ -657,7 +657,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "032-32-funnel.svg",
+   "file": "032-funnel.svg",
    "name_zh": "漏斗分层",
    "name_en": "Funnel",
    "tags": [
@@ -676,7 +676,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "033-33-concentric-rings.svg",
+   "file": "033-concentric-rings.svg",
    "name_zh": "同心环",
    "name_en": "Concentric-Rings",
    "tags": [
@@ -696,7 +696,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "034-34-target-bullseye.svg",
+   "file": "034-target-bullseye.svg",
    "name_zh": "靶环",
    "name_en": "Target-Bullseye",
    "tags": [
@@ -716,7 +716,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "035-35-hierarchy-tree-3.svg",
+   "file": "035-hierarchy-tree-3.svg",
    "name_zh": "三层组织树",
    "name_en": "Hierarchy-Tree-3",
    "tags": [
@@ -736,7 +736,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "036-36-org-chart-4box.svg",
+   "file": "036-org-chart-4box.svg",
    "name_zh": "五框组织结构",
    "name_en": "Org-Chart-5Box",
    "tags": [
@@ -758,7 +758,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "037-37-swimlane-2.svg",
+   "file": "037-swimlane-2.svg",
    "name_zh": "双泳道框架",
    "name_en": "Swimlane-2",
    "tags": [
@@ -778,7 +778,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "038-38-swimlane-3.svg",
+   "file": "038-swimlane-3.svg",
    "name_zh": "三泳道",
    "name_en": "Swimlane-3",
    "tags": [
@@ -798,7 +798,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "039-39-swimlane-vertical.svg",
+   "file": "039-swimlane-vertical.svg",
    "name_zh": "纵向泳道",
    "name_en": "Swimlane-Vertical",
    "tags": [
@@ -818,7 +818,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "040-40-quadrant-matrix.svg",
+   "file": "040-quadrant-matrix.svg",
    "name_zh": "四象限矩阵",
    "name_en": "Quadrant-Matrix",
    "tags": [
@@ -838,7 +838,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "041-41-priority-matrix.svg",
+   "file": "041-priority-matrix.svg",
    "name_zh": "带标注四象限",
    "name_en": "Priority-Matrix",
    "tags": [
@@ -858,7 +858,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "042-42-gantt-simple.svg",
+   "file": "042-gantt-simple.svg",
    "name_zh": "简易甘特",
    "name_en": "Gantt-Simple",
    "tags": [
@@ -879,7 +879,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "043-43-kanban-3col.svg",
+   "file": "043-kanban-3col.svg",
    "name_zh": "三列看板",
    "name_en": "Kanban-3Col",
    "tags": [
@@ -900,7 +900,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "044-44-raci-table.svg",
+   "file": "044-raci-table.svg",
    "name_zh": "责任分配",
    "name_en": "Raci-Table",
    "tags": [
@@ -921,7 +921,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "045-45-flow-swimlane-example.svg",
+   "file": "045-flow-swimlane-example.svg",
    "name_zh": "泳道流程示例",
    "name_en": "Flow-Swimlane-Example",
    "tags": [
@@ -942,7 +942,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "046-46-timeline-horizontal.svg",
+   "file": "046-timeline-horizontal.svg",
    "name_zh": "横向时间轴",
    "name_en": "Timeline-Horizontal",
    "tags": [
@@ -962,7 +962,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "047-47-timeline-vertical.svg",
+   "file": "047-timeline-vertical.svg",
    "name_zh": "纵向时间轴",
    "name_en": "Timeline-Vertical",
    "tags": [
@@ -982,7 +982,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "048-48-roadmap-milestone.svg",
+   "file": "048-roadmap-milestone.svg",
    "name_zh": "里程碑路线",
    "name_en": "Roadmap-Milestone",
    "tags": [
@@ -1002,7 +1002,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "049-49-gate-and.svg",
+   "file": "049-gate-and.svg",
    "name_zh": "与门",
    "name_en": "Gate-And",
    "tags": [
@@ -1023,7 +1023,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "050-50-gate-or.svg",
+   "file": "050-gate-or.svg",
    "name_zh": "或门",
    "name_en": "Gate-Or",
    "tags": [
@@ -1044,7 +1044,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "051-51-gate-not.svg",
+   "file": "051-gate-not.svg",
    "name_zh": "非门",
    "name_en": "Gate-Not",
    "tags": [
@@ -1065,7 +1065,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "052-52-gate-nand.svg",
+   "file": "052-gate-nand.svg",
    "name_zh": "与非门",
    "name_en": "Gate-Nand",
    "tags": [
@@ -1086,7 +1086,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "053-53-gate-nor.svg",
+   "file": "053-gate-nor.svg",
    "name_zh": "或非门",
    "name_en": "Gate-Nor",
    "tags": [
@@ -1107,7 +1107,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "054-54-gate-xor.svg",
+   "file": "054-gate-xor.svg",
    "name_zh": "异或门",
    "name_en": "Gate-Xor",
    "tags": [
@@ -1128,7 +1128,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "055-55-gate-xnor.svg",
+   "file": "055-gate-xnor.svg",
    "name_zh": "同或门",
    "name_en": "Gate-Xnor",
    "tags": [
@@ -1149,7 +1149,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "056-56-flipflop-box.svg",
+   "file": "056-flipflop-box.svg",
    "name_zh": "D触发器",
    "name_en": "Flipflop-Box",
    "tags": [
@@ -1171,7 +1171,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "057-57-mux-trapezoid.svg",
+   "file": "057-mux-trapezoid.svg",
    "name_zh": "多路复用器",
    "name_en": "Mux-Trapezoid",
    "tags": [
@@ -1192,7 +1192,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "058-58-demux-trapezoid.svg",
+   "file": "058-demux-trapezoid.svg",
    "name_zh": "解复用器",
    "name_en": "Demux-Trapezoid",
    "tags": [
@@ -1213,7 +1213,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "059-59-comparator-triangle.svg",
+   "file": "059-comparator-triangle.svg",
    "name_zh": "比较器",
    "name_en": "Comparator-Triangle",
    "tags": [
@@ -1233,7 +1233,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "060-60-summer-circle.svg",
+   "file": "060-summer-circle.svg",
    "name_zh": "求和节点",
    "name_en": "Summer-Circle",
    "tags": [
@@ -1254,7 +1254,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "061-61-relay-contact.svg",
+   "file": "061-relay-contact.svg",
    "name_zh": "触点",
    "name_en": "Relay-Contact",
    "tags": [
@@ -1275,7 +1275,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "062-62-state-machine.svg",
+   "file": "062-state-machine.svg",
    "name_zh": "状态机三态",
    "name_en": "State-Machine",
    "tags": [
@@ -1296,7 +1296,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "063-63-db-cylinder.svg",
+   "file": "063-db-cylinder.svg",
    "name_zh": "圆柱数据库",
    "name_en": "Db-Cylinder",
    "tags": [
@@ -1316,7 +1316,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "064-64-db-cylinder-stack.svg",
+   "file": "064-db-cylinder-stack.svg",
    "name_zh": "三层数据库",
    "name_en": "Db-Cylinder-Stack",
    "tags": [
@@ -1337,7 +1337,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "065-65-queue-box.svg",
+   "file": "065-queue-box.svg",
    "name_zh": "队列框",
    "name_en": "Queue-Box",
    "tags": [
@@ -1358,7 +1358,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "066-66-stack-box.svg",
+   "file": "066-stack-box.svg",
    "name_zh": "栈框",
    "name_en": "Stack-Box",
    "tags": [
@@ -1379,7 +1379,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "067-67-file-folder.svg",
+   "file": "067-file-folder.svg",
    "name_zh": "文件夹",
    "name_en": "File-Folder",
    "tags": [
@@ -1393,13 +1393,13 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "文件夹图标",
+   "desc": "文件夹图标，闭合文件夹轮廓用于 UI 文件分类",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "068-68-filter-funnel-label.svg",
+   "file": "068-filter-funnel-label.svg",
    "name_zh": "带FILTER标签",
    "name_en": "Filter-Funnel-Label",
    "tags": [
@@ -1420,7 +1420,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "069-69-merge-split-node.svg",
+   "file": "069-merge-split-node.svg",
    "name_zh": "一分为二节点",
    "name_en": "Merge-Split-Node",
    "tags": [
@@ -1442,7 +1442,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "070-70-fork-bar.svg",
+   "file": "070-fork-bar.svg",
    "name_zh": "同步条Fork",
    "name_en": "Fork-Bar",
    "tags": [
@@ -1463,7 +1463,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "071-71-join-bar.svg",
+   "file": "071-join-bar.svg",
    "name_zh": "同步汇合",
    "name_en": "Join-Bar",
    "tags": [
@@ -1484,7 +1484,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "072-72-iterator-loop.svg",
+   "file": "072-iterator-loop.svg",
    "name_zh": "循环迭代",
    "name_en": "Iterator-Loop",
    "tags": [

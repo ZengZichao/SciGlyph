@@ -2,9 +2,9 @@
   <title id="t-19">圆环 / Annulus</title>
   <desc id="d-19">标注内外半径R和r</desc>
   <g id="g-19-圆环">
-    <circle cx="60" cy="60" r="48" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5"/>
-    <circle cx="60" cy="60" r="25" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
-    <circle cx="60" cy="60" r="2" fill="#1f2937" stroke="none"/>
+    <circle cx="60" cy="60" r="48" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
+    <circle cx="60" cy="60" r="25" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
+    <circle cx="60" cy="60" r="2" fill="#1B2733" stroke="none"/>
     <line fill="none" x1="60" y1="60" x2="60" y2="12" stroke="#0072B2" stroke-width="0.75" stroke-dasharray="4 3" data-drole="series-1"/>
     <line fill="none" x1="60" y1="60" x2="60" y2="35" stroke="#D55E00" stroke-width="0.75" stroke-dasharray="4 3" data-drole="series-2"/>
     <text x="64" y="25" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#0072B2" text-anchor="start" data-drole="series-1">R</text>

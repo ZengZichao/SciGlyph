@@ -13,3 +13,5 @@
 | `connectors` | 18 |
 
 共 325 个素材 · 规格：命名 `NNN-slug-en.svg`、许可 CC BY 4.0（元数据内嵌）、含中文渲染文本的素材配 `.en.svg`。
+
+`geometry-math` 中的纯文本数学符号（049–058：Σ、∫、∂、∇、∞、√、∝、≤ 等）依赖数学字体渲染，已声明 `Cambria Math / STIX Two Math / DejaVu Serif` 回退链；在缺少这些字体的软件中建议改用轮廓版或先嵌入字体。

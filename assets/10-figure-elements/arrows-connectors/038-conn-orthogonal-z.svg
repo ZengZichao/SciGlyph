@@ -2,7 +2,7 @@
   <title id="t-38">Z形正交连接 / Conn Orthogonal Z</title>
   <desc id="d-38">Z形正交路径连接</desc>
   <g id="g-38-Z形正交连接">
-    <polyline points="14,14 40,14 40,34 70,34" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <polygon points="68,28 78,34 68,40" fill="#1f2937"/>
+    <polyline points="14,14 40,14 40,34 70,34" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <polygon points="68,28 78,34 68,40" fill="#1B2733"/>
   </g>
 </svg>

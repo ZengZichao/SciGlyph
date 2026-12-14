@@ -2,6 +2,6 @@
   <title id="t-53">无穷大 / Symbol Infinity</title>
   <desc id="d-53">无穷大符号∞</desc>
   <g id="g-53-无穷大">
-    <text x="24" y="30" font-family="Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#0072B2" text-anchor="middle" data-drole="series-1">∞</text>
+    <text x="24" y="30" font-family="Cambria Math,STIX Two Math,Latin Modern Math,DejaVu Serif,Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#0072B2" text-anchor="middle" data-drole="series-1">∞</text>
   </g>
 </svg>

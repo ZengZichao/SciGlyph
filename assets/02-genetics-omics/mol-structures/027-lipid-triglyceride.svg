@@ -2,8 +2,8 @@
   <title id="t-38">甘油三酯 / Lipid Triglyceride</title>
   <desc id="d-38">展示甘油三酯结构</desc>
   <g id="g-38-甘油三酯">
-    <circle cx="80" cy="30" r="10" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5"/>
-    <text x="80" y="34" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1f2937" text-anchor="middle">G</text>
+    <circle cx="80" cy="30" r="10" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
+    <text x="80" y="34" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">G</text>
     <line x1="70" y1="35" x2="40" y2="90" stroke="#E69F00" stroke-width="2" data-drole="series-1"/>
     <line x1="80" y1="40" x2="80" y2="100" stroke="#E69F00" stroke-width="2" data-drole="series-1"/>
     <line x1="90" y1="35" x2="120" y2="90" stroke="#E69F00" stroke-width="2" data-drole="series-1"/>

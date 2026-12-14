@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="GC 含量环图" data-name-en="GC content ring" data-cat="04-phylo" data-tags="GC含量,AT含量,环图,注释组成,基因组组成" aria-labelledby="t-27-gc-content d-27-gc-content" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-27-gc-content">GC content ring</title>
-  <desc id="d-27-gc-content">AT 比例（GC 52.3%、AT 47.7%，合计 100%），内环为 CDS 88.4%、rRNA/tRNA 9.4%、其他 2.2% 的注释组成（合计 100%），右侧 4 个小环给出各菌株 GC%。关键词: GC含量, AT含量, 环图, 注释组成, 基因组组成</desc>
+  <desc id="d-27-gc-content">Double-ring chart: the outer ring shows GC/AT proportions (GC 52.3%, AT 47.7%, total 100%) and the inner ring shows annotation composition (CDS 88.4%, rRNA/tRNA 9.4%, other 2.2%, total 100%); four small rings at right give GC% per strain.</desc>
   <g stroke-linecap="round" stroke-linejoin="round">
     <rect x="8" y="8" width="224" height="144" rx="6" fill="#F7FAF8" stroke="#DCEEE4" stroke-width="1.2"/>
     <path d="M 56.00 36.00 A 38 38 0 0 0 50.53 111.60" fill="none" stroke="#B7D7E8" stroke-width="10"/>

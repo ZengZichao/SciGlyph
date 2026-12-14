@@ -6,18 +6,18 @@
   <title id="t">吸收塔 / Absorption Column</title>
   <desc id="d">吸收塔，气液逆流接触。</desc>
   <g id="body">
-    <rect x="42" y="10" width="36" height="108" rx="18" ry="18" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
+    <rect x="42" y="10" width="36" height="108" rx="18" ry="18" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <line x1="42" y1="36" x2="78" y2="36" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/>
     <line x1="42" y1="56" x2="78" y2="56" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/>
     <line x1="42" y1="76" x2="78" y2="76" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/>
     <line x1="42" y1="96" x2="78" y2="96" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/>
-    <line x1="60" y1="10" x2="60" y2="18" fill="none" stroke="#1F2933" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
+    <line x1="60" y1="10" x2="60" y2="18" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
     <polygon points="60,14 56,20 64,20" fill="#2B7DE9" stroke="none" data-ls="accent"/>
-    <line x1="60" y1="118" x2="60" y2="108" fill="none" stroke="#1F2933" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
+    <line x1="60" y1="118" x2="60" y2="108" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
     <polygon points="60,112 56,106 64,106" fill="#2B7DE9" stroke="none" data-ls="accent"/>
-    <line x1="26" y1="96" x2="42" y2="96" fill="none" stroke="#1F2933" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
+    <line x1="26" y1="96" x2="42" y2="96" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
     <polygon points="40,96 34,92 34,100" fill="#2B7DE9" stroke="none" data-ls="accent"/>
-    <line x1="78" y1="36" x2="94" y2="36" fill="none" stroke="#1F2933" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
+    <line x1="78" y1="36" x2="94" y2="36" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
     <polygon points="82,36 88,32 88,40" fill="#2B7DE9" stroke="none" data-ls="accent"/>
   </g>
 </svg>

@@ -5,8 +5,8 @@
      data-tags="tube-furnace,horizontal,alumina,gas,heating" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t">管式炉（水平） / Horizontal Tube Furnace</title>
   <desc id="d">管式炉+刚玉管+进气箭头</desc>
-  <g id="body"><rect x="16" y="36" width="96" height="56" rx="4" fill="#E8EDF2" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
-    <path d="M8 56 L120 56 L120 72 L8 72 Z" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>
+  <g id="body"><rect x="16" y="36" width="96" height="56" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
+    <path d="M8 56 L120 56 L120 72 L8 72 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>
   <g id="detail"><path d="M24 40 L104 40 L104 44 L24 44 Z" fill="#E02020" opacity="0.6" stroke="none" data-ls="danger"/>
     <path d="M24 84 L104 84 L104 88 L24 88 Z" fill="#E02020" opacity="0.6" stroke="none" data-ls="danger"/>
     <path d="M8 60 L120 60 L120 68 L8 68 Z" fill="#2B7DE9" opacity="0.3" stroke="none" data-ls="accent"/>

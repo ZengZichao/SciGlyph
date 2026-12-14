@@ -2,11 +2,11 @@
   <title id="t-45">立方体展开图 / Net Of Cube</title>
   <desc id="d-45">十字形立方体展开图</desc>
   <g id="g-45-立方体展开图">
-    <rect x="50" y="10" width="30" height="30" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5"/>
-    <rect x="20" y="40" width="30" height="30" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
-    <rect x="50" y="40" width="30" height="30" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
-    <rect x="80" y="40" width="30" height="30" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
-    <rect x="110" y="40" width="30" height="30" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
-    <rect x="50" y="70" width="30" height="30" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+    <rect x="50" y="10" width="30" height="30" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
+    <rect x="20" y="40" width="30" height="30" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
+    <rect x="50" y="40" width="30" height="30" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
+    <rect x="80" y="40" width="30" height="30" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
+    <rect x="110" y="40" width="30" height="30" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
+    <rect x="50" y="70" width="30" height="30" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
   </g>
 </svg>

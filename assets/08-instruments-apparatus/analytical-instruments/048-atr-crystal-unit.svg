@@ -6,11 +6,11 @@
   <title id="t">衰减全反射附件 / ATR Crystal Unit</title>
   <desc id="d">衰减全反射（ATR）附件：ZnSe/金刚石晶体、红外光束内反射。</desc>
   <g id="body">
-    <rect x="18" y="22" width="92" height="84" rx="5" fill="#E8EDF2" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
+    <rect x="18" y="22" width="92" height="84" rx="5" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
     <rect x="18" y="22" width="92" height="3" rx="1.5" fill="#2B7DE9" stroke="none" data-ls="accent"/>
   </g>
   <g id="detail">
-<polygon points="64,32 84,52 64,72 44,52" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
+<polygon points="64,32 84,52 64,72 44,52" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
 <path d="M48 48 L56 40 L64 48 L72 40 L80 48" fill="#2B7DE9" opacity="0.6" stroke="none" stroke-width="1.5" data-ls="accent"/>
 <path d="M48 56 L56 64 L64 56 L72 64 L80 56" fill="#2B7DE9" opacity="0.6" stroke="none" stroke-width="1.5" data-ls="accent"/>
 <path d="M50 66 Q54 70 58 66 Q62 70 66 66 Q70 70 74 66 Q78 70 82 66" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/>

@@ -4,7 +4,7 @@
   <g id="g-52-双Y轴">
     <line x1="30" y1="15" x2="30" y2="115" stroke="#0072B2" stroke-width="1.5" data-drole="series-1"/>
     <line x1="215" y1="15" x2="215" y2="115" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="6 3" data-drole="series-2"/>
-    <line x1="30" y1="115" x2="215" y2="115" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="30" y1="115" x2="215" y2="115" stroke="#1B2733" stroke-width="1.5"/>
     <line x1="25" y1="115" x2="30" y2="115" stroke="#0072B2" stroke-width="0.75" data-drole="series-1"/>
     <text x="22" y="118" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#0072B2" text-anchor="end" data-drole="series-1">0</text>
     <line x1="25" y1="90" x2="30" y2="90" stroke="#0072B2" stroke-width="0.75" data-drole="series-1"/>

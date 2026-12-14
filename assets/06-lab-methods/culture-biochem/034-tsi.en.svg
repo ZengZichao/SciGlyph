@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
      class="pp-icon pp-methods" role="img" aria-labelledby="t-tsi d-tsi" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-tsi">TSI</title>
-  <desc id="d-tsi">A型): 斜面碱性K(红色)、底层产酸A、产H2S黑色沉淀。注: 真实TSI中产酸为酚红变黄，图内颜色为示意(库调色板无黄色)。关键词: TSI, slant, butt, K/A, H2S</desc>
+  <desc id="d-tsi">TSI triple sugar iron agar (K/A type): alkaline slant K (red), acid butt A, black H2S precipitate. Note: in real TSI acid production turns phenol red yellow; colours here are schematic (the library palette has no yellow). Keywords: TSI, slant, butt, K/A, H2S</desc>
   
   <g id="layer-body" data-name="body">
     <path d="M35,25 L35,65 Q35,70 40,70 L60,70 Q65,70 65,65 L65,25 Z" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" data-pp="bg"/>

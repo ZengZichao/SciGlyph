@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-exon_shuffling d-exon_shuffling" data-license="CC-BY-4.0" data-copyright="ZengZichao">
 <title id="t-exon_shuffling">Exon Shuffling</title>
-<desc id="d-exon_shuffling">内含子重组导致结构域模块重新组合产生新蛋白 关键词: exon shuffling, domain, recombination, intron, modular</desc>
+<desc id="d-exon_shuffling">Intron recombination reshuffles domain modules to produce new proteins. Keywords: exon shuffling, domain, recombination, intron, modular</desc>
 <g data-name="body">
 <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
 <text x="300" y="24" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Exon Shuffling</text>
@@ -58,6 +58,6 @@
 <rect x="460" y="288" width="70" height="18" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="0.5" rx="2"/>
 <text x="495" y="301" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="white" text-anchor="middle">Ig</text>
 <text x="300" y="340" font-size="10" font-family="Inter,Helvetica,Arial,sans-serif" fill="#00857A" data-pp="metabolism" text-anchor="middle" font-weight="bold">Modular evolution: finite domains → infinite combinations</text>
-<text x="300" y="360" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="middle">tPA · plasminogen · mosaic proteins</text>
+<text x="300" y="360" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="middle">tPA · plasminogen · chimeric protein</text>
 </g>
 </svg>

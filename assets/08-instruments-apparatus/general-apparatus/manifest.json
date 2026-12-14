@@ -11,7 +11,7 @@
   {
    "file": "001-balance-analytical-2.svg",
    "name_zh": "分析天平",
-   "name_en": "Balance_Analytical",
+   "name_en": "Balance Analytical",
    "tags": [
     "天平",
     "balance",
@@ -34,7 +34,7 @@
   {
    "file": "002-ph-meter.svg",
    "name_zh": "酸度计",
-   "name_en": "Ph_Meter",
+   "name_en": "Ph Meter",
    "tags": [
     "酸度计",
     "ph",
@@ -56,7 +56,7 @@
   {
    "file": "003-hotplate-stirrer-2.svg",
    "name_zh": "磁力搅拌器",
-   "name_en": "Hotplate_Stirrer",
+   "name_en": "Hotplate Stirrer",
    "tags": [
     "搅拌器",
     "hotplate",
@@ -79,7 +79,7 @@
   {
    "file": "004-water-bath-2.svg",
    "name_zh": "水浴锅",
-   "name_en": "Water_Bath",
+   "name_en": "Water Bath",
    "tags": [
     "水浴锅",
     "water_bath",
@@ -101,7 +101,7 @@
   {
    "file": "005-oil-bath-2.svg",
    "name_zh": "油浴",
-   "name_en": "Oil_Bath",
+   "name_en": "Oil Bath",
    "tags": [
     "油浴",
     "oil_bath",
@@ -123,7 +123,7 @@
   {
    "file": "006-sand-bath-2.svg",
    "name_zh": "砂浴",
-   "name_en": "Sand_Bath",
+   "name_en": "Sand Bath",
    "tags": [
     "砂浴",
     "sand_bath",
@@ -166,7 +166,7 @@
   {
    "file": "008-vortex-mixer-2.svg",
    "name_zh": "涡旋混合器",
-   "name_en": "Vortex_Mixer",
+   "name_en": "Vortex Mixer",
    "tags": [
     "混合器",
     "vortex",
@@ -189,7 +189,7 @@
   {
    "file": "009-ultrasonic-bath.svg",
    "name_zh": "超声清洗槽",
-   "name_en": "Ultrasonic_Bath",
+   "name_en": "Ultrasonic Bath",
    "tags": [
     "超声",
     "ultrasonic",
@@ -212,7 +212,7 @@
   {
    "file": "010-rotary-evaporator.svg",
    "name_zh": "旋转蒸发仪",
-   "name_en": "Rotary_Evaporator",
+   "name_en": "Rotary Evaporator",
    "tags": [
     "旋转蒸发",
     "evaporator",
@@ -235,7 +235,7 @@
   {
    "file": "011-fume-hood-2.svg",
    "name_zh": "通风柜",
-   "name_en": "Fume_Hood",
+   "name_en": "Fume Hood",
    "tags": [
     "通风柜",
     "fume_hood",
@@ -257,7 +257,7 @@
   {
    "file": "012-drying-oven-2.svg",
    "name_zh": "烘箱",
-   "name_en": "Drying_Oven",
+   "name_en": "Drying Oven",
    "tags": [
     "烘箱",
     "oven",
@@ -279,7 +279,7 @@
   {
    "file": "013-muffle-furnace-2.svg",
    "name_zh": "马弗炉",
-   "name_en": "Muffle_Furnace",
+   "name_en": "Muffle Furnace",
    "tags": [
     "马弗炉",
     "muffle",
@@ -322,7 +322,7 @@
   {
    "file": "015-vacuum-desiccator-line.svg",
    "name_zh": "真空管路",
-   "name_en": "Vacuum_Desiccator_Line",
+   "name_en": "Vacuum Desiccator Line",
    "tags": [
     "真空管",
     "vacuum",
@@ -346,7 +346,7 @@
   {
    "file": "016-glove-box.svg",
    "name_zh": "手套箱",
-   "name_en": "Glove_Box",
+   "name_en": "Glove Box",
    "tags": [
     "手套箱",
     "glove_box",
@@ -368,7 +368,7 @@
   {
    "file": "017-biosafety-cabinet-2.svg",
    "name_zh": "生物安全柜",
-   "name_en": "Biosafety_Cabinet",
+   "name_en": "Biosafety Cabinet",
    "tags": [
     "安全柜",
     "biosafety",

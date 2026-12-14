@@ -3,17 +3,17 @@
   <title id="t">紫外-可见检测器 / HPLC UV-Vis Detector</title>
   <desc id="d">紫外-可见光检测器，氘灯/钨灯、流通池、光电二极管。</desc>
   <g id="body">
-    <rect x="14" y="20" width="100" height="88" rx="5" fill="#E8EDF2" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />
+    <rect x="14" y="20" width="100" height="88" rx="5" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />
     <rect x="14" y="20" width="100" height="3" rx="1.5" fill="#2B7DE9" stroke="none" data-ls="accent" />
   </g>
   <g id="detail">
-<rect x="22" y="34" width="18" height="20" rx="3" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
+<rect x="22" y="34" width="18" height="20" rx="3" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
 <circle cx="31" cy="44" r="5" fill="#F5A623" opacity="0.7" stroke="none" data-ls="warn" />
     <text x="29.59" y="59.01" fill="#5A6B7B" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" font-weight="600" text-anchor="middle" data-ls="thin">D₂</text>
-<rect x="54" y="38" width="14" height="12" rx="2" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
+<rect x="54" y="38" width="14" height="12" rx="2" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
 <rect x="56" y="40" width="10" height="8" rx="1" fill="#BFE0FF" opacity="0.5" stroke="none" data-ls="liquid" />
     <text x="61" y="56" fill="#5A6B7B" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" font-weight="600" text-anchor="middle" data-ls="thin">Cell</text>
-<rect x="82" y="34" width="18" height="20" rx="3" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
+<rect x="82" y="34" width="18" height="20" rx="3" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
 <rect x="85" y="37" width="12" height="14" rx="2" fill="#33414F" stroke="none" data-ls="dark" />
     <text x="91" y="60" fill="#5A6B7B" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" font-weight="600" text-anchor="middle" data-ls="thin">PD</text>
 <line x1="40" y1="44" x2="54" y2="44" fill="none" opacity="0.7" stroke="#2B7DE9" stroke-width="1.5" data-ls="accent" stroke-linecap="round" />

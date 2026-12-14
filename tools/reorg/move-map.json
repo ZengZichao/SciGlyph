@@ -54578,7 +54578,7 @@
   "nnn": "001",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/001-01-terminator-start.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/001-terminator-start.svg",
   "series": "primitives"
  },
  {
@@ -54601,7 +54601,7 @@
   "nnn": "002",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/002-02-terminator-end.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/002-terminator-end.svg",
   "series": "primitives"
  },
  {
@@ -54623,7 +54623,7 @@
   "nnn": "003",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/003-03-process-rect.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/003-process-rect.svg",
   "series": "primitives"
  },
  {
@@ -54645,7 +54645,7 @@
   "nnn": "004",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/004-04-process-predefined.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/004-process-predefined.svg",
   "series": "primitives"
  },
  {
@@ -54668,7 +54668,7 @@
   "nnn": "005",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/005-05-decision-diamond.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/005-decision-diamond.svg",
   "series": "primitives"
  },
  {
@@ -54691,7 +54691,7 @@
   "nnn": "006",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/006-06-data-io.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/006-data-io.svg",
   "series": "primitives"
  },
  {
@@ -54714,7 +54714,7 @@
   "nnn": "007",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/007-07-manual-input.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/007-manual-input.svg",
   "series": "primitives"
  },
  {
@@ -54736,7 +54736,7 @@
   "nnn": "008",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/008-08-preparation.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/008-preparation.svg",
   "series": "primitives"
  },
  {
@@ -54758,7 +54758,7 @@
   "nnn": "009",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/009-09-connector-circle-on.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/009-connector-circle-on.svg",
   "series": "primitives"
  },
  {
@@ -54781,7 +54781,7 @@
   "nnn": "010",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/010-10-connector-circle-off.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/010-connector-circle-off.svg",
   "series": "primitives"
  },
  {
@@ -54803,7 +54803,7 @@
   "nnn": "011",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/011-11-delay.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/011-delay.svg",
   "series": "primitives"
  },
  {
@@ -54826,7 +54826,7 @@
   "nnn": "012",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/012-12-store-data.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/012-store-data.svg",
   "series": "primitives"
  },
  {
@@ -54848,7 +54848,7 @@
   "nnn": "013",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/013-13-retrieval.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/013-retrieval.svg",
   "series": "primitives"
  },
  {
@@ -54870,7 +54870,7 @@
   "nnn": "014",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/014-14-document.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/014-document.svg",
   "series": "primitives"
  },
  {
@@ -54893,7 +54893,7 @@
   "nnn": "015",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/015-15-multi-document.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/015-multi-document.svg",
   "series": "primitives"
  },
  {
@@ -54916,7 +54916,7 @@
   "nnn": "016",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/016-16-terminal-display.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/016-terminal-display.svg",
   "series": "primitives"
  },
  {
@@ -54938,7 +54938,7 @@
   "nnn": "017",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/017-17-line-annotation.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/017-line-annotation.svg",
   "series": "primitives"
  },
  {
@@ -54961,7 +54961,7 @@
   "nnn": "018",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/018-18-link-vertical-dashed.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/018-link-vertical-dashed.svg",
   "series": "primitives"
  },
  {
@@ -54984,7 +54984,7 @@
   "nnn": "019",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/019-19-loop-frame.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/019-loop-frame.svg",
   "series": "primitives"
  },
  {
@@ -55006,7 +55006,7 @@
   "nnn": "020",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/020-20-subroutine-branch.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/020-subroutine-branch.svg",
   "series": "primitives"
  },
  {
@@ -55029,7 +55029,7 @@
   "nnn": "021",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/021-21-set-circle.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/021-set-circle.svg",
   "series": "primitives"
  },
  {
@@ -55052,7 +55052,7 @@
   "nnn": "022",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/022-22-venn-two.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/022-venn-two.svg",
   "series": "primitives"
  },
  {
@@ -55075,7 +55075,7 @@
   "nnn": "023",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/023-23-venn-three.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/023-venn-three.svg",
   "series": "primitives"
  },
  {
@@ -55097,7 +55097,7 @@
   "nnn": "024",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/024-24-subset-diagram.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/024-subset-diagram.svg",
   "series": "primitives"
  },
  {
@@ -55119,7 +55119,7 @@
   "nnn": "025",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/025-25-disjoint-sets.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/025-disjoint-sets.svg",
   "series": "primitives"
  },
  {
@@ -55141,7 +55141,7 @@
   "nnn": "026",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/026-26-universe-box.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/026-universe-box.svg",
   "series": "primitives"
  },
  {
@@ -55163,7 +55163,7 @@
   "nnn": "027",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/027-27-set-union-shaded.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/027-set-union-shaded.svg",
   "series": "primitives"
  },
  {
@@ -55185,7 +55185,7 @@
   "nnn": "028",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/028-28-set-intersection-shaded.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/028-set-intersection-shaded.svg",
   "series": "primitives"
  },
  {
@@ -55208,7 +55208,7 @@
   "nnn": "029",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/029-29-euler-three-nested.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/029-euler-three-nested.svg",
   "series": "primitives"
  },
  {
@@ -55230,7 +55230,7 @@
   "nnn": "030",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/030-30-pyramid-3level.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/030-pyramid-3level.svg",
   "series": "primitives"
  },
  {
@@ -55252,7 +55252,7 @@
   "nnn": "031",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/031-31-pyramid-4level.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/031-pyramid-4level.svg",
   "series": "primitives"
  },
  {
@@ -55274,7 +55274,7 @@
   "nnn": "032",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/032-32-funnel.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/032-funnel.svg",
   "series": "primitives"
  },
  {
@@ -55296,7 +55296,7 @@
   "nnn": "033",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/033-33-concentric-rings.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/033-concentric-rings.svg",
   "series": "primitives"
  },
  {
@@ -55318,7 +55318,7 @@
   "nnn": "034",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/034-34-target-bullseye.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/034-target-bullseye.svg",
   "series": "primitives"
  },
  {
@@ -55340,7 +55340,7 @@
   "nnn": "035",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/035-35-hierarchy-tree-3.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/035-hierarchy-tree-3.svg",
   "series": "primitives"
  },
  {
@@ -55363,7 +55363,7 @@
   "nnn": "036",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/036-36-org-chart-4box.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/036-org-chart-4box.svg",
   "series": "primitives"
  },
  {
@@ -55385,7 +55385,7 @@
   "nnn": "037",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/037-37-swimlane-2.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/037-swimlane-2.svg",
   "series": "primitives"
  },
  {
@@ -55407,7 +55407,7 @@
   "nnn": "038",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/038-38-swimlane-3.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/038-swimlane-3.svg",
   "series": "primitives"
  },
  {
@@ -55429,7 +55429,7 @@
   "nnn": "039",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/039-39-swimlane-vertical.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/039-swimlane-vertical.svg",
   "series": "primitives"
  },
  {
@@ -55451,7 +55451,7 @@
   "nnn": "040",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/040-40-quadrant-matrix.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/040-quadrant-matrix.svg",
   "series": "primitives"
  },
  {
@@ -55473,7 +55473,7 @@
   "nnn": "041",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/041-41-priority-matrix.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/041-priority-matrix.svg",
   "series": "primitives"
  },
  {
@@ -55495,7 +55495,7 @@
   "nnn": "042",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/042-42-gantt-simple.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/042-gantt-simple.svg",
   "series": "primitives"
  },
  {
@@ -55517,7 +55517,7 @@
   "nnn": "043",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/043-43-kanban-3col.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/043-kanban-3col.svg",
   "series": "primitives"
  },
  {
@@ -55540,7 +55540,7 @@
   "nnn": "044",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/044-44-raci-table.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/044-raci-table.svg",
   "series": "primitives"
  },
  {
@@ -55563,7 +55563,7 @@
   "nnn": "045",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/045-45-flow-swimlane-example.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/045-flow-swimlane-example.svg",
   "series": "primitives"
  },
  {
@@ -55585,7 +55585,7 @@
   "nnn": "046",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/046-46-timeline-horizontal.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/046-timeline-horizontal.svg",
   "series": "primitives"
  },
  {
@@ -55607,7 +55607,7 @@
   "nnn": "047",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/047-47-timeline-vertical.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/047-timeline-vertical.svg",
   "series": "primitives"
  },
  {
@@ -55629,7 +55629,7 @@
   "nnn": "048",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/048-48-roadmap-milestone.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/048-roadmap-milestone.svg",
   "series": "primitives"
  },
  {
@@ -55652,7 +55652,7 @@
   "nnn": "049",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/049-49-gate-and.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/049-gate-and.svg",
   "series": "primitives"
  },
  {
@@ -55675,7 +55675,7 @@
   "nnn": "050",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/050-50-gate-or.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/050-gate-or.svg",
   "series": "primitives"
  },
  {
@@ -55698,7 +55698,7 @@
   "nnn": "051",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/051-51-gate-not.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/051-gate-not.svg",
   "series": "primitives"
  },
  {
@@ -55721,7 +55721,7 @@
   "nnn": "052",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/052-52-gate-nand.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/052-gate-nand.svg",
   "series": "primitives"
  },
  {
@@ -55744,7 +55744,7 @@
   "nnn": "053",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/053-53-gate-nor.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/053-gate-nor.svg",
   "series": "primitives"
  },
  {
@@ -55767,7 +55767,7 @@
   "nnn": "054",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/054-54-gate-xor.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/054-gate-xor.svg",
   "series": "primitives"
  },
  {
@@ -55790,7 +55790,7 @@
   "nnn": "055",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/055-55-gate-xnor.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/055-gate-xnor.svg",
   "series": "primitives"
  },
  {
@@ -55813,7 +55813,7 @@
   "nnn": "056",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/056-56-flipflop-box.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/056-flipflop-box.svg",
   "series": "primitives"
  },
  {
@@ -55835,7 +55835,7 @@
   "nnn": "057",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/057-57-mux-trapezoid.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/057-mux-trapezoid.svg",
   "series": "primitives"
  },
  {
@@ -55857,7 +55857,7 @@
   "nnn": "058",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/058-58-demux-trapezoid.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/058-demux-trapezoid.svg",
   "series": "primitives"
  },
  {
@@ -55879,7 +55879,7 @@
   "nnn": "059",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/059-59-comparator-triangle.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/059-comparator-triangle.svg",
   "series": "primitives"
  },
  {
@@ -55902,7 +55902,7 @@
   "nnn": "060",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/060-60-summer-circle.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/060-summer-circle.svg",
   "series": "primitives"
  },
  {
@@ -55925,7 +55925,7 @@
   "nnn": "061",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/061-61-relay-contact.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/061-relay-contact.svg",
   "series": "primitives"
  },
  {
@@ -55948,7 +55948,7 @@
   "nnn": "062",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/062-62-state-machine.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/062-state-machine.svg",
   "series": "primitives"
  },
  {
@@ -55970,7 +55970,7 @@
   "nnn": "063",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/063-63-db-cylinder.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/063-db-cylinder.svg",
   "series": "primitives"
  },
  {
@@ -55993,7 +55993,7 @@
   "nnn": "064",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/064-64-db-cylinder-stack.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/064-db-cylinder-stack.svg",
   "series": "primitives"
  },
  {
@@ -56015,7 +56015,7 @@
   "nnn": "065",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/065-65-queue-box.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/065-queue-box.svg",
   "series": "primitives"
  },
  {
@@ -56037,7 +56037,7 @@
   "nnn": "066",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/066-66-stack-box.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/066-stack-box.svg",
   "series": "primitives"
  },
  {
@@ -56059,7 +56059,7 @@
   "nnn": "067",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/067-67-file-folder.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/067-file-folder.svg",
   "series": "primitives"
  },
  {
@@ -56081,7 +56081,7 @@
   "nnn": "068",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/068-68-filter-funnel-label.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/068-filter-funnel-label.svg",
   "series": "primitives"
  },
  {
@@ -56104,7 +56104,7 @@
   "nnn": "069",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/069-69-merge-split-node.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/069-merge-split-node.svg",
   "series": "primitives"
  },
  {
@@ -56127,7 +56127,7 @@
   "nnn": "070",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/070-70-fork-bar.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/070-fork-bar.svg",
   "series": "primitives"
  },
  {
@@ -56150,7 +56150,7 @@
   "nnn": "071",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/071-71-join-bar.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/071-join-bar.svg",
   "series": "primitives"
  },
  {
@@ -56173,7 +56173,7 @@
   "nnn": "072",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/flowchart-syntax/072-72-iterator-loop.svg",
+  "dst": "assets/11-diagrams-charts/flowchart-syntax/072-iterator-loop.svg",
   "series": "primitives"
  },
  {
@@ -57128,7 +57128,7 @@
   "nnn": "001",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/001-01-actor-stickman.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/001-actor-stickman.svg",
   "series": "primitives"
  },
  {
@@ -57151,7 +57151,7 @@
   "nnn": "002",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/002-02-usecase-ellipse.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/002-usecase-ellipse.svg",
   "series": "primitives"
  },
  {
@@ -57174,7 +57174,7 @@
   "nnn": "003",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/003-03-usecase-system-boundary.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/003-usecase-system-boundary.svg",
   "series": "primitives"
  },
  {
@@ -57198,7 +57198,7 @@
   "nnn": "004",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/004-04-class-box-3comp.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/004-class-box-3comp.svg",
   "series": "primitives"
  },
  {
@@ -57221,7 +57221,7 @@
   "nnn": "005",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/005-05-class-box-simple.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/005-class-box-simple.svg",
   "series": "primitives"
  },
  {
@@ -57244,7 +57244,7 @@
   "nnn": "006",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/006-06-interface-lollipop.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/006-interface-lollipop.svg",
   "series": "primitives"
  },
  {
@@ -57267,7 +57267,7 @@
   "nnn": "007",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/007-07-interface-provided-required.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/007-interface-provided-required.svg",
   "series": "primitives"
  },
  {
@@ -57290,7 +57290,7 @@
   "nnn": "008",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/008-08-object-box-link.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/008-object-box-link.svg",
   "series": "primitives"
  },
  {
@@ -57313,7 +57313,7 @@
   "nnn": "009",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/009-09-component-box.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/009-component-box.svg",
   "series": "primitives"
  },
  {
@@ -57336,7 +57336,7 @@
   "nnn": "010",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/010-10-artifact-document.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/010-artifact-document.svg",
   "series": "primitives"
  },
  {
@@ -57359,7 +57359,7 @@
   "nnn": "011",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/011-11-node-cube.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/011-node-cube.svg",
   "series": "primitives"
  },
  {
@@ -57382,7 +57382,7 @@
   "nnn": "012",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/012-12-package-folder.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/012-package-folder.svg",
   "series": "primitives"
  },
  {
@@ -57405,7 +57405,7 @@
   "nnn": "013",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/013-13-subclass-generalization-pair.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/013-subclass-generalization-pair.svg",
   "series": "primitives"
  },
  {
@@ -57428,7 +57428,7 @@
   "nnn": "014",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/014-14-dependency-dashed-pair.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/014-dependency-dashed-pair.svg",
   "series": "primitives"
  },
  {
@@ -57451,7 +57451,7 @@
   "nnn": "015",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/015-15-lifeline-simple.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/015-lifeline-simple.svg",
   "series": "primitives"
  },
  {
@@ -57474,7 +57474,7 @@
   "nnn": "016",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/016-16-lifeline-activation.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/016-lifeline-activation.svg",
   "series": "primitives"
  },
  {
@@ -57497,7 +57497,7 @@
   "nnn": "017",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/017-17-seq-return-message.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/017-seq-return-message.svg",
   "series": "primitives"
  },
  {
@@ -57520,7 +57520,7 @@
   "nnn": "018",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/018-18-seq-alt-fragment.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/018-seq-alt-fragment.svg",
   "series": "primitives"
  },
  {
@@ -57543,7 +57543,7 @@
   "nnn": "019",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/019-19-seq-loop-fragment.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/019-seq-loop-fragment.svg",
   "series": "primitives"
  },
  {
@@ -57566,7 +57566,7 @@
   "nnn": "020",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/020-20-seq-opt-fragment.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/020-seq-opt-fragment.svg",
   "series": "primitives"
  },
  {
@@ -57589,7 +57589,7 @@
   "nnn": "021",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/021-21-seq-par-fragment.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/021-seq-par-fragment.svg",
   "series": "primitives"
  },
  {
@@ -57612,7 +57612,7 @@
   "nnn": "022",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/022-22-message-sync-arrow.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/022-message-sync-arrow.svg",
   "series": "primitives"
  },
  {
@@ -57635,7 +57635,7 @@
   "nnn": "023",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/023-23-message-async-arrow.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/023-message-async-arrow.svg",
   "series": "primitives"
  },
  {
@@ -57658,7 +57658,7 @@
   "nnn": "024",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/024-24-self-call-seq.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/024-self-call-seq.svg",
   "series": "primitives"
  },
  {
@@ -57682,7 +57682,7 @@
   "nnn": "025",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/025-25-destroy-lifeline.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/025-destroy-lifeline.svg",
   "series": "primitives"
  },
  {
@@ -57706,7 +57706,7 @@
   "nnn": "026",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/026-26-activity-start-node.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/026-activity-start-node.svg",
   "series": "primitives"
  },
  {
@@ -57730,7 +57730,7 @@
   "nnn": "027",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/027-27-activity-end-node.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/027-activity-end-node.svg",
   "series": "primitives"
  },
  {
@@ -57753,7 +57753,7 @@
   "nnn": "028",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/028-28-activity-action-box.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/028-activity-action-box.svg",
   "series": "primitives"
  },
  {
@@ -57776,7 +57776,7 @@
   "nnn": "029",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/029-29-activity-decision-diamond.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/029-activity-decision-diamond.svg",
   "series": "primitives"
  },
  {
@@ -57799,7 +57799,7 @@
   "nnn": "030",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/030-30-activity-merge-circle.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/030-activity-merge-circle.svg",
   "series": "primitives"
  },
  {
@@ -57823,7 +57823,7 @@
   "nnn": "031",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/031-31-activity-fork-bar.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/031-activity-fork-bar.svg",
   "series": "primitives"
  },
  {
@@ -57847,7 +57847,7 @@
   "nnn": "032",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/032-32-activity-join-bar.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/032-activity-join-bar.svg",
   "series": "primitives"
  },
  {
@@ -57870,7 +57870,7 @@
   "nnn": "033",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/033-33-activity-swimlane-3.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/033-activity-swimlane-3.svg",
   "series": "primitives"
  },
  {
@@ -57893,7 +57893,7 @@
   "nnn": "034",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/034-34-activity-with-objects.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/034-activity-with-objects.svg",
   "series": "primitives"
  },
  {
@@ -57916,7 +57916,7 @@
   "nnn": "035",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/035-35-state-rounded-box.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/035-state-rounded-box.svg",
   "series": "primitives"
  },
  {
@@ -57939,7 +57939,7 @@
   "nnn": "036",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/036-36-state-transition-pair.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/036-state-transition-pair.svg",
   "series": "primitives"
  },
  {
@@ -57962,7 +57962,7 @@
   "nnn": "037",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/037-37-state-history-dot.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/037-state-history-dot.svg",
   "series": "primitives"
  },
  {
@@ -57985,7 +57985,7 @@
   "nnn": "038",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/038-38-state-initial-arrow.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/038-state-initial-arrow.svg",
   "series": "primitives"
  },
  {
@@ -58008,7 +58008,7 @@
   "nnn": "039",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/039-39-er-entity-box.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/039-er-entity-box.svg",
   "series": "primitives"
  },
  {
@@ -58031,7 +58031,7 @@
   "nnn": "040",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/040-40-er-relation-line.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/040-er-relation-line.svg",
   "series": "primitives"
  },
  {
@@ -58055,7 +58055,7 @@
   "nnn": "041",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/041-41-er-one-many-crowfoot.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/041-er-one-many-crowfoot.svg",
   "series": "primitives"
  },
  {
@@ -58079,7 +58079,7 @@
   "nnn": "042",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/042-42-er-many-many.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/042-er-many-many.svg",
   "series": "primitives"
  },
  {
@@ -58103,7 +58103,7 @@
   "nnn": "043",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/043-43-er-zero-one.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/043-er-zero-one.svg",
   "series": "primitives"
  },
  {
@@ -58127,7 +58127,7 @@
   "nnn": "044",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/044-44-er-weak-dashed.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/044-er-weak-dashed.svg",
   "series": "primitives"
  },
  {
@@ -58151,7 +58151,7 @@
   "nnn": "045",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/045-45-table-schema-box.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/045-table-schema-box.svg",
   "series": "primitives"
  },
  {
@@ -58175,7 +58175,7 @@
   "nnn": "046",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/046-46-dim-star.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/046-dim-star.svg",
   "series": "primitives"
  },
  {
@@ -58199,7 +58199,7 @@
   "nnn": "047",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/047-47-dim-snowflake.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/047-dim-snowflake.svg",
   "series": "primitives"
  },
  {
@@ -58222,7 +58222,7 @@
   "nnn": "048",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/048-48-dataflow-external-entity.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/048-dataflow-external-entity.svg",
   "series": "primitives"
  },
  {
@@ -58245,7 +58245,7 @@
   "nnn": "049",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/049-49-dataflow-process-circle.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/049-dataflow-process-circle.svg",
   "series": "primitives"
  },
  {
@@ -58268,7 +58268,7 @@
   "nnn": "050",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/050-50-dataflow-store-open.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/050-dataflow-store-open.svg",
   "series": "primitives"
  },
  {
@@ -58291,7 +58291,7 @@
   "nnn": "051",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/051-51-dataflow-diagram-mini.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/051-dataflow-diagram-mini.svg",
   "series": "primitives"
  },
  {
@@ -58315,7 +58315,7 @@
   "nnn": "052",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/052-52-topology-star.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/052-topology-star.svg",
   "series": "primitives"
  },
  {
@@ -58338,7 +58338,7 @@
   "nnn": "053",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/053-53-topology-bus.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/053-topology-bus.svg",
   "series": "primitives"
  },
  {
@@ -58361,7 +58361,7 @@
   "nnn": "054",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/054-54-topology-ring.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/054-topology-ring.svg",
   "series": "primitives"
  },
  {
@@ -58384,7 +58384,7 @@
   "nnn": "055",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/055-55-topology-mesh.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/055-topology-mesh.svg",
   "series": "primitives"
  },
  {
@@ -58407,7 +58407,7 @@
   "nnn": "056",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/056-56-topology-tree.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/056-topology-tree.svg",
   "series": "primitives"
  },
  {
@@ -58430,7 +58430,7 @@
   "nnn": "057",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/057-57-topology-hybrid.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/057-topology-hybrid.svg",
   "series": "primitives"
  },
  {
@@ -58453,7 +58453,7 @@
   "nnn": "058",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/058-58-node-server.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/058-node-server.svg",
   "series": "primitives"
  },
  {
@@ -58476,7 +58476,7 @@
   "nnn": "059",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/059-59-node-router.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/059-node-router.svg",
   "series": "primitives"
  },
  {
@@ -58499,7 +58499,7 @@
   "nnn": "060",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/060-60-node-switch.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/060-node-switch.svg",
   "series": "primitives"
  },
  {
@@ -58522,7 +58522,7 @@
   "nnn": "061",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/061-61-node-firewall.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/061-node-firewall.svg",
   "series": "primitives"
  },
  {
@@ -58545,7 +58545,7 @@
   "nnn": "062",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/062-62-node-client-pc.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/062-node-client-pc.svg",
   "series": "primitives"
  },
  {
@@ -58568,7 +58568,7 @@
   "nnn": "063",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/063-63-node-laptop.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/063-node-laptop.svg",
   "series": "primitives"
  },
  {
@@ -58591,7 +58591,7 @@
   "nnn": "064",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/064-64-node-cloud.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/064-node-cloud.svg",
   "series": "primitives"
  },
  {
@@ -58614,7 +58614,7 @@
   "nnn": "065",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/065-65-node-database-cylinder.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/065-node-database-cylinder.svg",
   "series": "primitives"
  },
  {
@@ -58637,7 +58637,7 @@
   "nnn": "066",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/066-66-net-link-solid.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/066-net-link-solid.svg",
   "series": "primitives"
  },
  {
@@ -58661,7 +58661,7 @@
   "nnn": "067",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/067-67-net-link-wifi-arc.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/067-net-link-wifi-arc.svg",
   "series": "primitives"
  },
  {
@@ -58684,7 +58684,7 @@
   "nnn": "068",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/diagrams-uml/068-68-arch-three-tier.svg",
+  "dst": "assets/11-diagrams-charts/diagrams-uml/068-arch-three-tier.svg",
   "series": "primitives"
  },
  {
@@ -62480,7 +62480,7 @@
   "nnn": "001",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/001-01-resistor-zigzag.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/001-resistor-zigzag.svg",
   "series": "primitives"
  },
  {
@@ -62504,7 +62504,7 @@
   "nnn": "002",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/002-02-resistor-iec-box.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/002-resistor-iec-box.svg",
   "series": "primitives"
  },
  {
@@ -62527,7 +62527,7 @@
   "nnn": "003",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/003-03-potentiometer.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/003-potentiometer.svg",
   "series": "primitives"
  },
  {
@@ -62550,7 +62550,7 @@
   "nnn": "004",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/004-04-rheostat.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/004-rheostat.svg",
   "series": "primitives"
  },
  {
@@ -62574,7 +62574,7 @@
   "nnn": "005",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/005-05-capacitor-polar.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/005-capacitor-polar.svg",
   "series": "primitives"
  },
  {
@@ -62598,7 +62598,7 @@
   "nnn": "006",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/006-06-capacitor-variable.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/006-capacitor-variable.svg",
   "series": "primitives"
  },
  {
@@ -62622,7 +62622,7 @@
   "nnn": "007",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/007-07-inductor-core.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/007-inductor-core.svg",
   "series": "primitives"
  },
  {
@@ -62645,7 +62645,7 @@
   "nnn": "008",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/008-08-transformer-two-winding.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/008-transformer-two-winding.svg",
   "series": "primitives"
  },
  {
@@ -62668,7 +62668,7 @@
   "nnn": "009",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/009-09-crystal-oscillator.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/009-crystal-oscillator.svg",
   "series": "primitives"
  },
  {
@@ -62691,7 +62691,7 @@
   "nnn": "010",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/010-10-switch-spst.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/010-switch-spst.svg",
   "series": "primitives"
  },
  {
@@ -62714,7 +62714,7 @@
   "nnn": "011",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/011-11-switch-spdt.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/011-switch-spdt.svg",
   "series": "primitives"
  },
  {
@@ -62737,7 +62737,7 @@
   "nnn": "012",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/012-12-pushbutton-normally-open.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/012-pushbutton-normally-open.svg",
   "series": "primitives"
  },
  {
@@ -62760,7 +62760,7 @@
   "nnn": "013",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/013-13-relay-coil-contact.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/013-relay-coil-contact.svg",
   "series": "primitives"
  },
  {
@@ -62783,7 +62783,7 @@
   "nnn": "014",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/014-14-fuse.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/014-fuse.svg",
   "series": "primitives"
  },
  {
@@ -62806,7 +62806,7 @@
   "nnn": "015",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/015-15-breaker.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/015-breaker.svg",
   "series": "primitives"
  },
  {
@@ -62829,7 +62829,7 @@
   "nnn": "016",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/016-16-diode.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/016-diode.svg",
   "series": "primitives"
  },
  {
@@ -62852,7 +62852,7 @@
   "nnn": "017",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/017-17-led-diode.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/017-led-diode.svg",
   "series": "primitives"
  },
  {
@@ -62875,7 +62875,7 @@
   "nnn": "018",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/018-18-zener-diode.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/018-zener-diode.svg",
   "series": "primitives"
  },
  {
@@ -62898,7 +62898,7 @@
   "nnn": "019",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/019-19-schottky-diode.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/019-schottky-diode.svg",
   "series": "primitives"
  },
  {
@@ -62921,7 +62921,7 @@
   "nnn": "020",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/020-20-varistor.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/020-varistor.svg",
   "series": "primitives"
  },
  {
@@ -62944,7 +62944,7 @@
   "nnn": "021",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/021-21-npn-bjt.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/021-npn-bjt.svg",
   "series": "primitives"
  },
  {
@@ -62967,7 +62967,7 @@
   "nnn": "022",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/022-22-pnp-bjt.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/022-pnp-bjt.svg",
   "series": "primitives"
  },
  {
@@ -62990,7 +62990,7 @@
   "nnn": "023",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/023-23-jfet-n.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/023-jfet-n.svg",
   "series": "primitives"
  },
  {
@@ -63013,7 +63013,7 @@
   "nnn": "024",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/024-24-mosfet-n-enhancement.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/024-mosfet-n-enhancement.svg",
   "series": "primitives"
  },
  {
@@ -63036,7 +63036,7 @@
   "nnn": "025",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/025-25-igbt.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/025-igbt.svg",
   "series": "primitives"
  },
  {
@@ -63059,7 +63059,7 @@
   "nnn": "026",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/026-26-opamp-triangle.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/026-opamp-triangle.svg",
   "series": "primitives"
  },
  {
@@ -63082,7 +63082,7 @@
   "nnn": "027",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/027-27-voltage-regulator-3pin.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/027-voltage-regulator-3pin.svg",
   "series": "primitives"
  },
  {
@@ -63105,7 +63105,7 @@
   "nnn": "028",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/028-28-ic-dip-8.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/028-ic-dip-8.svg",
   "series": "primitives"
  },
  {
@@ -63128,7 +63128,7 @@
   "nnn": "029",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/029-29-transistor-pair-diff.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/029-transistor-pair-diff.svg",
   "series": "primitives"
  },
  {
@@ -63151,7 +63151,7 @@
   "nnn": "030",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/030-30-mcu-square-with-pins.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/030-mcu-square-with-pins.svg",
   "series": "primitives"
  },
  {
@@ -63174,7 +63174,7 @@
   "nnn": "031",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/031-31-battery-single.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/031-battery-single.svg",
   "series": "primitives"
  },
  {
@@ -63198,7 +63198,7 @@
   "nnn": "032",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/032-32-battery-multi-cell.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/032-battery-multi-cell.svg",
   "series": "primitives"
  },
  {
@@ -63221,7 +63221,7 @@
   "nnn": "033",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/033-33-ac-source-circle.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/033-ac-source-circle.svg",
   "series": "primitives"
  },
  {
@@ -63244,7 +63244,7 @@
   "nnn": "034",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/034-34-dc-source-circle.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/034-dc-source-circle.svg",
   "series": "primitives"
  },
  {
@@ -63267,7 +63267,7 @@
   "nnn": "035",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/035-35-ground-earth.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/035-ground-earth.svg",
   "series": "primitives"
  },
  {
@@ -63290,7 +63290,7 @@
   "nnn": "036",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/036-36-ground-chassis.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/036-ground-chassis.svg",
   "series": "primitives"
  },
  {
@@ -63313,7 +63313,7 @@
   "nnn": "037",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/037-37-ground-signal.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/037-ground-signal.svg",
   "series": "primitives"
  },
  {
@@ -63336,7 +63336,7 @@
   "nnn": "038",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/038-38-probe-oscilloscope.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/038-probe-oscilloscope.svg",
   "series": "primitives"
  },
  {
@@ -63359,7 +63359,7 @@
   "nnn": "039",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/039-39-ammeter-circle.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/039-ammeter-circle.svg",
   "series": "primitives"
  },
  {
@@ -63382,7 +63382,7 @@
   "nnn": "040",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/040-40-voltmeter-circle.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/040-voltmeter-circle.svg",
   "series": "primitives"
  },
  {
@@ -63405,7 +63405,7 @@
   "nnn": "041",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/041-41-ohmmeter-circle.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/041-ohmmeter-circle.svg",
   "series": "primitives"
  },
  {
@@ -63428,7 +63428,7 @@
   "nnn": "042",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/042-42-function-generator-box.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/042-function-generator-box.svg",
   "series": "primitives"
  },
  {
@@ -63451,7 +63451,7 @@
   "nnn": "043",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/043-43-circuit-series-two-resistors.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/043-circuit-series-two-resistors.svg",
   "series": "primitives"
  },
  {
@@ -63474,7 +63474,7 @@
   "nnn": "044",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/044-44-circuit-parallel-two-resistors.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/044-circuit-parallel-two-resistors.svg",
   "series": "primitives"
  },
  {
@@ -63497,7 +63497,7 @@
   "nnn": "045",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/045-45-circuit-voltage-divider.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/045-circuit-voltage-divider.svg",
   "series": "primitives"
  },
  {
@@ -63520,7 +63520,7 @@
   "nnn": "046",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/046-46-circuit-rc-lowpass.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/046-circuit-rc-lowpass.svg",
   "series": "primitives"
  },
  {
@@ -63543,7 +63543,7 @@
   "nnn": "047",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/047-47-circuit-rectifier-half-wave.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/047-circuit-rectifier-half-wave.svg",
   "series": "primitives"
  },
  {
@@ -63566,7 +63566,7 @@
   "nnn": "048",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/048-48-circuit-opamp-inverting.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/048-circuit-opamp-inverting.svg",
   "series": "primitives"
  },
  {
@@ -63589,7 +63589,7 @@
   "nnn": "049",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/049-49-circuit-transistor-switch.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/049-circuit-transistor-switch.svg",
   "series": "primitives"
  },
  {
@@ -63612,7 +63612,7 @@
   "nnn": "050",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/050-50-circuit-wheatstone-bridge.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/050-circuit-wheatstone-bridge.svg",
   "series": "primitives"
  },
  {
@@ -63635,7 +63635,7 @@
   "nnn": "051",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/051-51-circuit-lc-tank.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/051-circuit-lc-tank.svg",
   "series": "primitives"
  },
  {
@@ -63658,7 +63658,7 @@
   "nnn": "052",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/052-52-lens-convex.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/052-lens-convex.svg",
   "series": "primitives"
  },
  {
@@ -63681,7 +63681,7 @@
   "nnn": "053",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/053-53-lens-concave.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/053-lens-concave.svg",
   "series": "primitives"
  },
  {
@@ -63704,7 +63704,7 @@
   "nnn": "054",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/054-54-prism-dispersion.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/054-prism-dispersion.svg",
   "series": "primitives"
  },
  {
@@ -63727,7 +63727,7 @@
   "nnn": "055",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/055-55-ray-diagram-convex.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/055-ray-diagram-convex.svg",
   "series": "primitives"
  },
  {
@@ -63750,7 +63750,7 @@
   "nnn": "056",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/056-56-mirror-concave-ray.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/056-mirror-concave-ray.svg",
   "series": "primitives"
  },
  {
@@ -63773,7 +63773,7 @@
   "nnn": "057",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/057-57-magnet-bar.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/057-magnet-bar.svg",
   "series": "primitives"
  },
  {
@@ -63796,7 +63796,7 @@
   "nnn": "058",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/058-58-compass-needle.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/058-compass-needle.svg",
   "series": "primitives"
  },
  {
@@ -63819,7 +63819,7 @@
   "nnn": "059",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/059-59-field-lines-dipole.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/059-field-lines-dipole.svg",
   "series": "primitives"
  },
  {
@@ -63842,7 +63842,7 @@
   "nnn": "060",
   "cat_no": "11",
   "cat_dir": "11-diagrams-charts",
-  "dst": "assets/11-diagrams-charts/physics-circuits/060-60-pulley-block.svg",
+  "dst": "assets/11-diagrams-charts/physics-circuits/060-pulley-block.svg",
   "series": "primitives"
  },
  {

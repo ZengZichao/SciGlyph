@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title>有毒品标志 / Signal Toxic Skull</title>
+<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+  <title id="t">有毒品标志 / Signal Toxic Skull</title>
+  <desc id="d">骷髅+交叉长骨</desc>
   <polygon points="12,3 21,12 12,21 3,12"/>
   <circle cx="12" cy="9.3" r="2.6"/>
-  <circle cx="10.9" cy="9" r="0.55" fill="#1B2733"/>
-  <circle cx="13.1" cy="9" r="0.55" fill="#1B2733"/>
-  <path d="M10.5 11.4 L10.5 12.3 L13.5 12.3 L13.5 11.4" stroke-width="1"/>
+  <circle cx="10.9" cy="9" r="0.55" fill="currentColor"/>
+  <circle cx="13.1" cy="9" r="0.55" fill="currentColor"/>
+  <path d="M10.5 11.4 L10.5 12.3 L13.5 12.3 L13.5 11.4" stroke-width="1.0"/>
   <line x1="8.8" y1="13.7" x2="15.2" y2="16.5"/>
   <line x1="15.2" y1="13.7" x2="8.8" y2="16.5"/>
   <line x1="9" y1="14.9" x2="10" y2="15.4" stroke-width="0.75"/>

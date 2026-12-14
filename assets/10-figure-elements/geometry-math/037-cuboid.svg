@@ -2,13 +2,13 @@
   <title id="t-37">长方体 / Cuboid</title>
   <desc id="d-37">标注尺寸的长方体</desc>
   <g id="g-37-长方体">
-    <polygon points="20,90 90,90 90,35 20,35" fill="#ffffff" stroke="#1f2937" stroke-width="1.5" stroke-linejoin="round"/>
-    <polygon points="20,35 45,15 115,15 90,35" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5" stroke-linejoin="round"/>
-    <polygon points="90,35 115,15 115,70 90,90" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5" stroke-linejoin="round"/>
-    <text x="15" y="100" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1f2937" text-anchor="middle">A</text>
-    <text x="94" y="100" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1f2937" text-anchor="middle">B</text>
-    <text x="94" y="32" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1f2937" text-anchor="middle">C</text>
-    <text x="15" y="32" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1f2937" text-anchor="middle">D</text>
-    <text x="120" y="18" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#6b7280" text-anchor="start">a×b×c</text>
+    <polygon points="20,90 90,90 90,35 20,35" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="20,35 45,15 115,15 90,35" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="90,35 115,15 115,70 90,90" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="15" y="100" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">A</text>
+    <text x="94" y="100" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">B</text>
+    <text x="94" y="32" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">C</text>
+    <text x="15" y="32" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">D</text>
+    <text x="120" y="18" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#6B7280" text-anchor="start">a×b×c</text>
   </g>
 </svg>

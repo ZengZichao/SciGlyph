@@ -2,7 +2,7 @@
   <title id="t-34">锁钥模型 / Enzyme Substrate Lock</title>
   <desc id="d-34">展示酶-底物锁钥模型</desc>
   <g id="g-34-锁钥模型">
-    <path d="M26 28L98 28L98 48L74 48L74 72L98 72L98 92L26 92Z" fill="#E69F00" stroke="#1f2937" stroke-width="1.5" stroke-linejoin="round" data-drole="series-1"/>
-    <path d="M98 42L138 42L138 78L98 78L98 72L74 72L74 48L98 48Z" fill="#0072B2" stroke="#1f2937" stroke-width="1.5" stroke-linejoin="round" data-drole="series-2"/>
+    <path d="M26 28L98 28L98 48L74 48L74 72L98 72L98 92L26 92Z" fill="#E69F00" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round" data-drole="series-1"/>
+    <path d="M98 42L138 42L138 78L98 78L98 72L74 72L74 48L98 48Z" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round" data-drole="series-2"/>
   </g>
 </svg>

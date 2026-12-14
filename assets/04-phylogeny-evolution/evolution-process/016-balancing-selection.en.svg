@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-balancing_selection d-balancing_selection" data-license="CC-BY-4.0" data-copyright="ZengZichao">
 <title id="t-balancing_selection">Balancing Selection</title>
-<desc id="d-balancing_selection">杂合子优势或负频率依赖选择维持多态 关键词: balancing, heterozygote, advantage, polymorphism</desc>
+<desc id="d-balancing_selection">Heterozygote advantage or negative frequency-dependent selection maintains polymorphism. Keywords: balancing, heterozygote, advantage, polymorphism</desc>
 <g data-name="body">
 <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
 <text x="300" y="24" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Balancing Selection</text>

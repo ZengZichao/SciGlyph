@@ -9,7 +9,7 @@
  "attribution": "ZengZichao (https://github.com/ZengZichao)",
  "items": [
   {
-   "file": "001-01-resistor-zigzag.svg",
+   "file": "001-resistor-zigzag.svg",
    "name_zh": "锯齿电阻",
    "name_en": "Resistor-Zigzag",
    "tags": [
@@ -32,7 +32,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "002-02-resistor-iec-box.svg",
+   "file": "002-resistor-iec-box.svg",
    "name_zh": "IEC矩形电阻",
    "name_en": "Resistor-Iec-Box",
    "tags": [
@@ -56,7 +56,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "003-03-potentiometer.svg",
+   "file": "003-potentiometer.svg",
    "name_zh": "电位器",
    "name_en": "Potentiometer",
    "tags": [
@@ -76,7 +76,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "004-04-rheostat.svg",
+   "file": "004-rheostat.svg",
    "name_zh": "变阻器",
    "name_en": "Rheostat",
    "tags": [
@@ -96,7 +96,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "005-05-capacitor-polar.svg",
+   "file": "005-capacitor-polar.svg",
    "name_zh": "极性电容",
    "name_en": "Capacitor-Polar",
    "tags": [
@@ -120,7 +120,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "006-06-capacitor-variable.svg",
+   "file": "006-capacitor-variable.svg",
    "name_zh": "可变电容",
    "name_en": "Capacitor-Variable",
    "tags": [
@@ -144,7 +144,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "007-07-inductor-core.svg",
+   "file": "007-inductor-core.svg",
    "name_zh": "带芯电感",
    "name_en": "Inductor-Core",
    "tags": [
@@ -168,7 +168,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "008-08-transformer-two-winding.svg",
+   "file": "008-transformer-two-winding.svg",
    "name_zh": "变压器",
    "name_en": "Transformer-Two-Winding",
    "tags": [
@@ -191,7 +191,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "009-09-crystal-oscillator.svg",
+   "file": "009-crystal-oscillator.svg",
    "name_zh": "晶振",
    "name_en": "Crystal-Oscillator",
    "tags": [
@@ -213,7 +213,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "010-10-switch-spst.svg",
+   "file": "010-switch-spst.svg",
    "name_zh": "单刀单掷开关",
    "name_en": "Switch-Spst",
    "tags": [
@@ -235,7 +235,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "011-11-switch-spdt.svg",
+   "file": "011-switch-spdt.svg",
    "name_zh": "单刀双掷开关",
    "name_en": "Switch-Spdt",
    "tags": [
@@ -257,7 +257,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "012-12-pushbutton-normally-open.svg",
+   "file": "012-pushbutton-normally-open.svg",
    "name_zh": "常开按钮",
    "name_en": "Pushbutton-Normally-Open",
    "tags": [
@@ -281,7 +281,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "013-13-relay-coil-contact.svg",
+   "file": "013-relay-coil-contact.svg",
    "name_zh": "继电器",
    "name_en": "Relay-Coil-Contact",
    "tags": [
@@ -304,7 +304,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "014-14-fuse.svg",
+   "file": "014-fuse.svg",
    "name_zh": "保险丝",
    "name_en": "Fuse",
    "tags": [
@@ -324,7 +324,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "015-15-breaker.svg",
+   "file": "015-breaker.svg",
    "name_zh": "断路器",
    "name_en": "Breaker",
    "tags": [
@@ -344,7 +344,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "016-16-diode.svg",
+   "file": "016-diode.svg",
    "name_zh": "二极管",
    "name_en": "Diode",
    "tags": [
@@ -364,7 +364,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "017-17-led-diode.svg",
+   "file": "017-led-diode.svg",
    "name_zh": "发光二极管",
    "name_en": "Led-Diode",
    "tags": [
@@ -385,7 +385,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "018-18-zener-diode.svg",
+   "file": "018-zener-diode.svg",
    "name_zh": "稳压二极管",
    "name_en": "Zener-Diode",
    "tags": [
@@ -408,7 +408,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "019-19-schottky-diode.svg",
+   "file": "019-schottky-diode.svg",
    "name_zh": "肖特基二极管",
    "name_en": "Schottky-Diode",
    "tags": [
@@ -431,7 +431,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "020-20-varistor.svg",
+   "file": "020-varistor.svg",
    "name_zh": "压敏电阻",
    "name_en": "Varistor",
    "tags": [
@@ -451,7 +451,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "021-21-npn-bjt.svg",
+   "file": "021-npn-bjt.svg",
    "name_zh": "NPN三极管",
    "name_en": "Npn-Bjt",
    "tags": [
@@ -472,7 +472,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "022-22-pnp-bjt.svg",
+   "file": "022-pnp-bjt.svg",
    "name_zh": "PNP三极管",
    "name_en": "Pnp-Bjt",
    "tags": [
@@ -493,7 +493,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "023-23-jfet-n.svg",
+   "file": "023-jfet-n.svg",
    "name_zh": "N沟道JFET",
    "name_en": "Jfet-N",
    "tags": [
@@ -514,7 +514,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "024-24-mosfet-n-enhancement.svg",
+   "file": "024-mosfet-n-enhancement.svg",
    "name_zh": "N沟道MOSFET",
    "name_en": "Mosfet-N-Enhancement",
    "tags": [
@@ -536,7 +536,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "025-25-igbt.svg",
+   "file": "025-igbt.svg",
    "name_zh": "IGBT",
    "name_en": "Igbt",
    "tags": [
@@ -555,7 +555,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "026-26-opamp-triangle.svg",
+   "file": "026-opamp-triangle.svg",
    "name_zh": "运放",
    "name_en": "Opamp-Triangle",
    "tags": [
@@ -577,7 +577,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "027-27-voltage-regulator-3pin.svg",
+   "file": "027-voltage-regulator-3pin.svg",
    "name_zh": "三端稳压器",
    "name_en": "Voltage-Regulator-3Pin",
    "tags": [
@@ -601,7 +601,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "028-28-ic-dip-8.svg",
+   "file": "028-ic-dip-8.svg",
    "name_zh": "双列直插8脚",
    "name_en": "Ic-Dip-8",
    "tags": [
@@ -622,7 +622,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "029-29-transistor-pair-diff.svg",
+   "file": "029-transistor-pair-diff.svg",
    "name_zh": "差分对",
    "name_en": "Transistor-Pair-Diff",
    "tags": [
@@ -645,7 +645,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "030-30-mcu-square-with-pins.svg",
+   "file": "030-mcu-square-with-pins.svg",
    "name_zh": "微控制器",
    "name_en": "Mcu-Square-With-Pins",
    "tags": [
@@ -668,7 +668,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "031-31-battery-single.svg",
+   "file": "031-battery-single.svg",
    "name_zh": "单电池",
    "name_en": "Battery-Single",
    "tags": [
@@ -691,7 +691,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "032-32-battery-multi-cell.svg",
+   "file": "032-battery-multi-cell.svg",
    "name_zh": "多节电池",
    "name_en": "Battery-Multi-Cell",
    "tags": [
@@ -716,7 +716,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "033-33-ac-source-circle.svg",
+   "file": "033-ac-source-circle.svg",
    "name_zh": "交流源",
    "name_en": "Ac-Source-Circle",
    "tags": [
@@ -738,7 +738,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "034-34-dc-source-circle.svg",
+   "file": "034-dc-source-circle.svg",
    "name_zh": "直流源",
    "name_en": "Dc-Source-Circle",
    "tags": [
@@ -760,7 +760,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "035-35-ground-earth.svg",
+   "file": "035-ground-earth.svg",
    "name_zh": "大地",
    "name_en": "Ground-Earth",
    "tags": [
@@ -782,7 +782,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "036-36-ground-chassis.svg",
+   "file": "036-ground-chassis.svg",
    "name_zh": "机壳地",
    "name_en": "Ground-Chassis",
    "tags": [
@@ -804,7 +804,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "037-37-ground-signal.svg",
+   "file": "037-ground-signal.svg",
    "name_zh": "信号地",
    "name_en": "Ground-Signal",
    "tags": [
@@ -826,7 +826,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "038-38-probe-oscilloscope.svg",
+   "file": "038-probe-oscilloscope.svg",
    "name_zh": "探头",
    "name_en": "Probe-Oscilloscope",
    "tags": [
@@ -848,7 +848,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "039-39-ammeter-circle.svg",
+   "file": "039-ammeter-circle.svg",
    "name_zh": "电流表",
    "name_en": "Ammeter-Circle",
    "tags": [
@@ -870,7 +870,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "040-40-voltmeter-circle.svg",
+   "file": "040-voltmeter-circle.svg",
    "name_zh": "电压表",
    "name_en": "Voltmeter-Circle",
    "tags": [
@@ -892,7 +892,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "041-41-ohmmeter-circle.svg",
+   "file": "041-ohmmeter-circle.svg",
    "name_zh": "欧姆表",
    "name_en": "Ohmmeter-Circle",
    "tags": [
@@ -914,7 +914,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "042-42-function-generator-box.svg",
+   "file": "042-function-generator-box.svg",
    "name_zh": "信号源箱",
    "name_en": "Function-Generator-Box",
    "tags": [
@@ -938,7 +938,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "043-43-circuit-series-two-resistors.svg",
+   "file": "043-circuit-series-two-resistors.svg",
    "name_zh": "串联分压",
    "name_en": "Circuit-Series-Two-Resistors",
    "tags": [
@@ -963,7 +963,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "044-44-circuit-parallel-two-resistors.svg",
+   "file": "044-circuit-parallel-two-resistors.svg",
    "name_zh": "并联",
    "name_en": "Circuit-Parallel-Two-Resistors",
    "tags": [
@@ -987,7 +987,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "045-45-circuit-voltage-divider.svg",
+   "file": "045-circuit-voltage-divider.svg",
    "name_zh": "分压器",
    "name_en": "Circuit-Voltage-Divider",
    "tags": [
@@ -1010,7 +1010,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "046-46-circuit-rc-lowpass.svg",
+   "file": "046-circuit-rc-lowpass.svg",
    "name_zh": "RC低通",
    "name_en": "Circuit-Rc-Lowpass",
    "tags": [
@@ -1033,7 +1033,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "047-47-circuit-rectifier-half-wave.svg",
+   "file": "047-circuit-rectifier-half-wave.svg",
    "name_zh": "半波整流",
    "name_en": "Circuit-Rectifier-Half-Wave",
    "tags": [
@@ -1058,7 +1058,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "048-48-circuit-opamp-inverting.svg",
+   "file": "048-circuit-opamp-inverting.svg",
    "name_zh": "反相放大",
    "name_en": "Circuit-Opamp-Inverting",
    "tags": [
@@ -1081,7 +1081,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "049-49-circuit-transistor-switch.svg",
+   "file": "049-circuit-transistor-switch.svg",
    "name_zh": "晶体管开关",
    "name_en": "Circuit-Transistor-Switch",
    "tags": [
@@ -1105,7 +1105,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "050-50-circuit-wheatstone-bridge.svg",
+   "file": "050-circuit-wheatstone-bridge.svg",
    "name_zh": "惠斯通电桥",
    "name_en": "Circuit-Wheatstone-Bridge",
    "tags": [
@@ -1129,7 +1129,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "051-51-circuit-lc-tank.svg",
+   "file": "051-circuit-lc-tank.svg",
    "name_zh": "LC谐振",
    "name_en": "Circuit-Lc-Tank",
    "tags": [
@@ -1152,7 +1152,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "052-52-lens-convex.svg",
+   "file": "052-lens-convex.svg",
    "name_zh": "凸透镜",
    "name_en": "Lens-Convex",
    "tags": [
@@ -1174,7 +1174,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "053-53-lens-concave.svg",
+   "file": "053-lens-concave.svg",
    "name_zh": "凹透镜",
    "name_en": "Lens-Concave",
    "tags": [
@@ -1196,7 +1196,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "054-54-prism-dispersion.svg",
+   "file": "054-prism-dispersion.svg",
    "name_zh": "三棱镜色散",
    "name_en": "Prism-Dispersion",
    "tags": [
@@ -1219,7 +1219,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "055-55-ray-diagram-convex.svg",
+   "file": "055-ray-diagram-convex.svg",
    "name_zh": "凸透镜光路",
    "name_en": "Ray-Diagram-Convex",
    "tags": [
@@ -1243,7 +1243,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "056-56-mirror-concave-ray.svg",
+   "file": "056-mirror-concave-ray.svg",
    "name_zh": "凹面镜光路",
    "name_en": "Mirror-Concave-Ray",
    "tags": [
@@ -1267,7 +1267,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "057-57-magnet-bar.svg",
+   "file": "057-magnet-bar.svg",
    "name_zh": "条形磁铁",
    "name_en": "Magnet-Bar",
    "tags": [
@@ -1290,7 +1290,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "058-58-compass-needle.svg",
+   "file": "058-compass-needle.svg",
    "name_zh": "小磁针",
    "name_en": "Compass-Needle",
    "tags": [
@@ -1313,7 +1313,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "059-59-field-lines-dipole.svg",
+   "file": "059-field-lines-dipole.svg",
    "name_zh": "电偶极子电场线",
    "name_en": "Field-Lines-Dipole",
    "tags": [
@@ -1337,7 +1337,7 @@
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
-   "file": "060-60-pulley-block.svg",
+   "file": "060-pulley-block.svg",
    "name_zh": "滑轮组",
    "name_en": "Fixed Pulley",
    "tags": [

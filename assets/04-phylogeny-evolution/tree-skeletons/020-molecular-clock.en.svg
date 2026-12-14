@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="分子钟时间轴" data-name-en="Molecular clock timeline" data-cat="04-phylo" data-tags="分子钟,分化时间,置信区间,HPD,Ma" aria-labelledby="t-20-molecular-clock d-20-molecular-clock" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-20-molecular-clock">Molecular clock timeline</title>
-  <desc id="d-20-molecular-clock">叶端对齐于现生的时标树，横轴为百万年前（Ma），左侧阴影带标注上新世（约 5.3–2.6 Ma）时段；各节点上方红色括号标示分化时间的 95% 最高后验密度（HPD）区间。关键词: 分子钟, 分化时间, 置信区间, HPD, Ma</desc>
+  <desc id="d-20-molecular-clock">A timetree with tips aligned to the present; the x-axis is in millions of years (Ma), the shaded band at left marks the Pliocene (~5.3–2.6 Ma), and red brackets above nodes show the 95% highest posterior density (HPD) interval of divergence times.</desc>
   <g stroke-linecap="round" stroke-linejoin="round">
     <rect x="8" y="8" width="224" height="144" rx="6" fill="#F7FAF8" stroke="#DCEEE4" stroke-width="1.2"/>
     <rect x="33.5" y="14" width="96.2" height="114" fill="#DCEEE4" fill-opacity="0.4"/>
@@ -47,11 +47,11 @@
       <path d="M 97.5 126 V 130"/>
     </g>
     <g font-size="9.5" fill="#2B3A42" text-anchor="middle">
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="220" y="144">0.0</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="185" y="144">1.0</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="150" y="144">2.0</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="115" y="144">3.0</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="80" y="144">4.0</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="220" y="144" font-size="9.5">0.0</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="185" y="144" font-size="9.5">1.0</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="150" y="144" font-size="9.5">2.0</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="115" y="144" font-size="9.5">3.0</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="80" y="144" font-size="9.5">4.0</text>
     </g>
     <text font-family="Inter,Helvetica,Arial,sans-serif" x="26" y="144" text-anchor="end" font-size="9.5" fill="#2B3A42">Ma</text>
     <g stroke="#C0504D" stroke-width="1.4" fill="none">

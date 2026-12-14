@@ -36,6 +36,6 @@
       <circle cx="100" cy="78" r="3"/>
     </g>
     <text font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" x="13" y="43" text-anchor="middle" font-size="9" fill="#2B3A42">根</text>
-    <text font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" x="62" y="102" text-anchor="middle" font-size="9" fill="#5B6B73">外群</text>
+    <text font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" x="62" y="102" text-anchor="middle" font-size="9" fill="#5A6B7B">外群</text>
   </g>
 </svg>

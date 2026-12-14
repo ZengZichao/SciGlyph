@@ -2,12 +2,12 @@
   <title id="t-36">立方体 / Cube</title>
   <desc id="d-36">等轴测投影的立方体</desc>
   <g id="g-36-立方体">
-    <polygon points="25,85 75,85 75,35 25,35" fill="#ffffff" stroke="#1f2937" stroke-width="1.5" stroke-linejoin="round"/>
-    <polygon points="25,35 45,18 95,18 75,35" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5" stroke-linejoin="round"/>
-    <polygon points="75,35 95,18 95,68 75,85" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5" stroke-linejoin="round"/>
-    <text x="20" y="96" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1f2937" text-anchor="middle">A</text>
-    <text x="78" y="96" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1f2937" text-anchor="middle">B</text>
-    <text x="78" y="32" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1f2937" text-anchor="middle">C</text>
-    <text x="20" y="32" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1f2937" text-anchor="middle">D</text>
+    <polygon points="25,85 75,85 75,35 25,35" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="25,35 45,18 95,18 75,35" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="75,35 95,18 95,68 75,85" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="20" y="96" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">A</text>
+    <text x="78" y="96" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">B</text>
+    <text x="78" y="32" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">C</text>
+    <text x="20" y="32" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">D</text>
   </g>
 </svg>

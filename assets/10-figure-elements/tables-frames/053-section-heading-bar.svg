@@ -2,7 +2,7 @@
   <title id="t-53">章节色条 / Section-Heading-Bar</title>
   <desc id="d-53">章节标题色条</desc>
   <g id="g-53-章节色条">
-    <rect x="20" y="50" width="440" height="40" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5"/>
-    <text x="40" y="76" font-size="14" fill="#1f2937" text-anchor="start" font-family="Inter,Helvetica,Arial,sans-serif" font-weight="bold">Section 1</text>
+    <rect x="20" y="50" width="440" height="40" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
+    <text x="40" y="76" font-size="14" fill="#1B2733" text-anchor="start" font-family="Inter,Helvetica,Arial,sans-serif" font-weight="bold">Section 1</text>
   </g>
 </svg>

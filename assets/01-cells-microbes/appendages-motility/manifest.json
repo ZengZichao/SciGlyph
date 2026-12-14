@@ -140,7 +140,7 @@
    "format": "illustration",
    "category": "01-cells-microbes",
    "subdir": "appendages-motility",
-   "canvas": "0 0 100 100",
+   "canvas": "0 -20 100 100",
    "desc": "FliC filament (11 protofilaments) + hook + basal body with L/P/MS/C rings (4 rings). Gram-negative. 关键词: FliC, hook, basal body, L ring, P ring, MS ring, C ring",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -166,7 +166,7 @@
    "format": "illustration",
    "category": "01-cells-microbes",
    "subdir": "appendages-motility",
-   "canvas": "0 0 100 100",
+   "canvas": "0 -22 100 100",
    "desc": "FliC filament + hook + MS/C rings only (no L/P). Gram-positive thick PG. 关键词: FliC, hook, MS ring, C ring, thick peptidoglycan",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
@@ -606,8 +606,8 @@
   },
   {
    "file": "026-carboxysome-2.svg",
-   "name_zh": "羧酶体",
-   "name_en": "Carboxysome Polyhedral Shell",
+   "name_zh": "羧酶体（细胞结构）",
+   "name_en": "Carboxysome (cell structure)",
    "tags": [
     "carboxysome",
     "rubisco",

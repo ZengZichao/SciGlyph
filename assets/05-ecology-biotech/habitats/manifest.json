@@ -709,8 +709,8 @@
   },
   {
    "file": "030-rhizosphere-3.svg",
-   "name_zh": "根际",
-   "name_en": "Rhizosphere",
+   "name_zh": "根际（生境）",
+   "name_en": "Rhizosphere (habitat)",
    "tags": [
     "rhizosphere",
     "root",
@@ -1370,8 +1370,8 @@
   },
   {
    "file": "059-activated-sludge-2.svg",
-   "name_zh": "活性污泥",
-   "name_en": "Activated sludge",
+   "name_zh": "活性污泥（生境）",
+   "name_en": "Activated Sludge (habitat)",
    "tags": [
     "activated",
     "sludge",
@@ -1393,8 +1393,8 @@
   },
   {
    "file": "060-anaerobic-digester.svg",
-   "name_zh": "厌氧消化",
-   "name_en": "Anaerobic digester",
+   "name_zh": "厌氧消化（反应器）",
+   "name_en": "Anaerobic Digestion (digester)",
    "tags": [
     "anaerobic",
     "digester",

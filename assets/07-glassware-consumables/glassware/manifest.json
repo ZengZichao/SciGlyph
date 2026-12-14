@@ -452,8 +452,8 @@
   },
   {
    "file": "023-flask-erlenmeyer.svg",
-   "name_zh": "锥形瓶",
-   "name_en": "Flask Erlenmeyer",
+   "name_zh": "锥形瓶（器皿图标）",
+   "name_en": "Erlenmeyer Flask (labware icon)",
    "tags": [
     "锥形瓶",
     "flask erlenmeyer",
@@ -777,8 +777,8 @@
   },
   {
    "file": "039-test-tube.svg",
-   "name_zh": "试管",
-   "name_en": "Test Tube",
+   "name_zh": "试管（器皿图标）",
+   "name_en": "Test Tube (labware icon)",
    "tags": [
     "试管",
     "test tube",

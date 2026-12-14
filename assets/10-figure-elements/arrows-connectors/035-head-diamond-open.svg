@@ -2,7 +2,7 @@
   <title id="t-35">菱形空心端头 / Head Diamond Open</title>
   <desc id="d-35">空心菱形线端头</desc>
   <g id="g-35-菱形空心端头">
-    <line x1="10" y1="24" x2="70" y2="24" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <polygon points="80,14 90,24 80,34 70,24" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="10" y1="24" x2="70" y2="24" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <polygon points="80,14 90,24 80,34 70,24" fill="none" stroke="#1B2733" stroke-width="1.5"/>
   </g>
 </svg>

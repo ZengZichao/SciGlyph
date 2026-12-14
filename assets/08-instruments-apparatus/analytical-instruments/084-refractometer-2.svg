@@ -3,11 +3,11 @@
   <title id="t">台式折光仪 / Benchtop Refractometer</title>
   <desc id="d">台式折光仪：棱镜、样品板、光源、刻度读数。</desc>
   <g id="body">
-    <rect x="22" y="24" width="84" height="80" rx="5" fill="#E8EDF2" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />
+    <rect x="22" y="24" width="84" height="80" rx="5" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />
     <rect x="22" y="24" width="84" height="3" rx="1.5" fill="#2B7DE9" stroke="none" data-ls="accent" />
   </g>
   <g id="detail">
-<polygon points="50,34 78,34 84,50 44,50" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
+<polygon points="50,34 78,34 84,50 44,50" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
 <polygon points="52,36 76,36 80,48 48,48" fill="#BFE0FF" opacity="0.3" stroke="none" data-ls="liquid" />
 <rect x="44" y="30" width="40" height="4" rx="1" fill="#33414F" stroke="none" data-ls="dark" />
     <text x="64" y="28" fill="#5A6B7B" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" font-weight="600" text-anchor="middle" data-ls="thin">Prism</text>

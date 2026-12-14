@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" data-name-zh="标签" data-name-en="tag_label" data-cat="basic-icons-ui" aria-labelledby="t-42 d-42" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-42">标签 / Tag_Label</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="标签" data-name-en="tag label" data-cat="basic-icons-ui" aria-labelledby="t-42 d-42" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+  <title id="t-42">标签 / Tag Label</title>
   <desc id="d-42">标签与分类图标</desc>
+  <g transform="scale(0.5)">
   <g id="g-42-标签">
-    <path d="M8 24 L20 10 L40 10 L40 38 L20 38 Z" fill="none" stroke="#1f2937" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="17" cy="24" r="3" fill="#1f2937" stroke="none"/>
+    <path d="M8 24 L20 10 L40 10 L40 38 L20 38 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="17" cy="24" r="3" fill="currentColor" stroke="none"/>
   </g>
-</svg>
+</g></svg>

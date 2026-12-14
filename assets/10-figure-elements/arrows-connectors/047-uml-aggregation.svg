@@ -2,7 +2,7 @@
   <title id="t-47">UML聚合箭头 / Uml Aggregation</title>
   <desc id="d-47">UML聚合关系菱形箭头</desc>
   <g id="g-47-UML聚合箭头">
-    <polygon points="20,40 30,32 40,40 30,48" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
-    <line x1="40" y1="40" x2="110" y2="40" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+    <polygon points="20,40 30,32 40,40 30,48" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
+    <line x1="40" y1="40" x2="110" y2="40" stroke="#1B2733" stroke-width="1.5" fill="none"/>
   </g>
 </svg>

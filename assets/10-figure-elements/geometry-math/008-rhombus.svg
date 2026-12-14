@@ -2,10 +2,10 @@
   <title id="t-08">菱形 / Rhombus</title>
   <desc id="d-08">四边等长的平行四边形</desc>
   <g id="g-08-菱形">
-    <polygon points="60,16 105,60 60,104 15,60" fill="#ffffff" stroke="#1f2937" stroke-width="1.5" stroke-linejoin="round"/>
-    <text x="60" y="11" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1f2937" text-anchor="middle">A</text>
-    <text x="112" y="64" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1f2937" text-anchor="middle">B</text>
-    <text x="60" y="116" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1f2937" text-anchor="middle">C</text>
-    <text x="9" y="64" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1f2937" text-anchor="middle">D</text>
+    <polygon points="60,16 105,60 60,104 15,60" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="60" y="11" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1B2733" text-anchor="middle">A</text>
+    <text x="112" y="64" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1B2733" text-anchor="middle">B</text>
+    <text x="60" y="116" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1B2733" text-anchor="middle">C</text>
+    <text x="9" y="64" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1B2733" text-anchor="middle">D</text>
   </g>
 </svg>

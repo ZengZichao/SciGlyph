@@ -2,7 +2,7 @@
   <title id="t-28">空心三角箭头 / Head Triangle Hollow</title>
   <desc id="d-28">空心三角形线端头</desc>
   <g id="g-28-空心三角箭头">
-    <line x1="10" y1="24" x2="68" y2="24" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <polygon points="66,12 86,24 66,36" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="10" y1="24" x2="68" y2="24" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <polygon points="66,12 86,24 66,36" fill="none" stroke="#1B2733" stroke-width="1.5"/>
   </g>
 </svg>

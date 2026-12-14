@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
      class="pp-icon pp-appendages" role="img" aria-labelledby="t-carboxysome d-carboxysome" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-carboxysome">羧酶体 / Carboxysome Polyhedral Shell</title>
+  <title id="t-carboxysome">羧酶体（细胞结构） / Carboxysome (cell structure)</title>
   <desc id="d-carboxysome">Polyhedral protein shell enclosing RuBisCO for carbon fixation. 关键词: carboxysome, RuBisCO, polyhedral, carbon fixation</desc>
   
   <g id="layer-body-carboxysome" data-name="body">

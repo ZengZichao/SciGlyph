@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-convergent_parallel d-convergent_parallel" data-license="CC-BY-4.0" data-copyright="ZengZichao">
 <title id="t-convergent_parallel">Convergent vs Parallel Evolution</title>
-<desc id="d-convergent_parallel">同一表型:不同位点(趋同)vs同一位点(平行)独立演化 关键词: convergent, parallel, mutation, phenotype, independent</desc>
+<desc id="d-convergent_parallel">Same phenotype evolving independently at different loci (convergent) versus at the same locus (parallel). Keywords: convergent, parallel, mutation, phenotype, independent</desc>
 <g data-name="body">
 <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
 <text x="300" y="24" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Convergent vs Parallel</text>
@@ -50,12 +50,12 @@
 <rect x="60" y="260" width="480" height="110" fill="#FFFFFF" data-pp="white" stroke="#93A0AC" stroke-width="1" rx="4"/>
 <text x="300" y="280" font-size="10" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">example</text>
 <text x="120" y="300" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#00857A" data-pp="metabolism" text-anchor="start" font-weight="bold">parallelism:</text>
-<text x="175.48" y="309.02" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="start">Lactic acid bacteria gain acid resistance independently (same gene)</text>
+<text x="175.48" y="309.02" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="start">Lactic acid bacteria gain acid resistance independently (same gene)</text><line x1="171.0" y1="297.66" x2="175.48" y2="303.54" stroke="#5A6B7B" stroke-width="0.5" stroke-dasharray="1.5,1.2"/>
 <text x="120" y="320" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#C42D2D" data-pp="alert" text-anchor="start" font-weight="bold">convergence:</text>
-<text x="175.48" y="329.02" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="start">Pterosaur/bird/bat flight (different structures)</text>
+<text x="175.48" y="329.02" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="start">Pterosaur/bird/bat flight (different structures)</text><line x1="171.0" y1="317.66" x2="175.48" y2="323.54" stroke="#5A6B7B" stroke-width="0.5" stroke-dasharray="1.5,1.2"/>
 <text x="120" y="340" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#C42D2D" data-pp="alert" text-anchor="start" font-weight="bold">convergence:</text>
-<text x="175.48" y="349.02" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="start">Whale/fish streamlined bodies (different lineages)</text>
+<text x="175.48" y="349.02" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="start">Whale/fish streamlined bodies (different lineages)</text><line x1="171.0" y1="337.66" x2="175.48" y2="343.54" stroke="#5A6B7B" stroke-width="0.5" stroke-dasharray="1.5,1.2"/>
 <text x="120" y="358" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#00857A" data-pp="metabolism" text-anchor="start" font-weight="bold">parallelism:</text>
-<text x="175.48" y="367.02" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="start">Independent resistance mutations (rpoB S531L)</text>
+<text x="175.48" y="367.02" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="start">Independent resistance mutations (rpoB S531L)</text><line x1="171.0" y1="355.66" x2="175.48" y2="361.54" stroke="#5A6B7B" stroke-width="0.5" stroke-dasharray="1.5,1.2"/>
 </g>
 </svg>

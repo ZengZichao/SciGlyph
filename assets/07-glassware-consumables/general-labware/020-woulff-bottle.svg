@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="安全瓶" data-name-en="safety_bottle" data-cat="lab-equipment" aria-labelledby="t-20 d-20" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-20">安全瓶 / safety_bottle</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="安全瓶" data-name-en="safety bottle" data-cat="lab-equipment" aria-labelledby="t-20 d-20" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+  <title id="t-20">安全瓶 / safety bottle</title>
   <desc id="d-20">减压蒸馏中缓冲安全。关键词: 安全瓶,safety,缓冲,减压</desc>
   <g id="g-20-安全瓶">
-    <path d="M 52 26 L 52 42 Q 34 50 34 66 L 34 100 Q 34 106 40 106 L 80 106 Q 86 106 86 100 L 86 66 Q 86 50 68 42 L 68 26 Z" fill="#ffffff" stroke="#1f2937" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M 52 26 L 52 42 Q 34 50 34 66 L 34 100 Q 34 106 40 106 L 80 106 Q 86 106 86 100 L 86 66 Q 86 50 68 42 L 68 26 Z" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
     <path d="M 34 88 L 34 100 Q 34 106 40 106 L 80 106 Q 86 106 86 100 L 86 88 Z" fill="#0072B2" stroke="none" data-drole="series-1"/>
     <line x1="34" y1="88" x2="86" y2="88" stroke="#0072B2" stroke-width="1.5" data-drole="series-1"/>
-    <rect x="48" y="18" width="24" height="11" rx="2" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5"/>
-    <path d="M 58 40 L 58 10 L 24 10 L 24 14 L 54 14 L 54 40 Z" fill="#ffffff" stroke="#1f2937" stroke-width="1.5" stroke-linejoin="round"/>
-    <path d="M 62 104 L 62 10 L 96 10 L 96 14 L 66 14 L 66 104 Z" fill="#ffffff" stroke="#1f2937" stroke-width="1.5" stroke-linejoin="round"/>
+    <rect x="48" y="18" width="24" height="11" rx="2" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
+    <path d="M 58 40 L 58 10 L 24 10 L 24 14 L 54 14 L 54 40 Z" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M 62 104 L 62 10 L 96 10 L 96 14 L 66 14 L 66 104 Z" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
   </g>
 </svg>

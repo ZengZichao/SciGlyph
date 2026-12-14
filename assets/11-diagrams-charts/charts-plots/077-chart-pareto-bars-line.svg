@@ -6,8 +6,8 @@
   <title id="t">帕累托图 / Chart Pareto Bars Line</title>
   <desc id="d">帕累托柱状图加累积线。</desc>
   <g id="body">
-    <line x1="20" y1="108" x2="116" y2="108" fill="none" stroke="#1F2933" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
-    <line x1="20" y1="20" x2="20" y2="108" fill="none" stroke="#1F2933" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
+    <line x1="20" y1="108" x2="116" y2="108" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
+    <line x1="20" y1="20" x2="20" y2="108" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
     <rect x="28" y="40" width="16" height="68" fill="#2B7DE9" stroke="none" data-ls="accent"/>
     <rect x="50" y="60" width="16" height="48" fill="#2B7DE9" stroke="none" data-ls="accent"/>
     <rect x="72" y="75" width="16" height="33" fill="#2B7DE9" stroke="none" data-ls="accent"/>

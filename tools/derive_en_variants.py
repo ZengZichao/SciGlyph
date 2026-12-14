@@ -3,7 +3,7 @@
 
 规则：
   * 可见 `<text>` 内容按 tools/en_variant_dict_full.json 精确匹配替换（人工级译名）；
-  * `<title>`/`<desc>` 保留 "zh / En" 双语的英文半边；
+  * `<title>` 保留 "zh / En" 双语的英文半边，`<desc>` 按 tools/en_desc_dict.json 逐文件英文化；
   * 生成的 .en.svg 统一英文字体链（Inter,Helvetica,Arial,sans-serif）；
   * 生成后自动跑字号放大 + 标签重叠消解（与 P3 相同的几何口径），保证不溢出不重叠；
   * `--strict`：存在残留中文渲染文本或未翻译串 → 退出码 1。
@@ -16,6 +16,7 @@
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import re
 import sys
@@ -29,6 +30,7 @@ import legibility as leg  # noqa: E402
 import fix_labels_manual as flm  # noqa: E402
 
 DICT = ROOT / "tools/en_variant_dict_full.json"
+DESC_DICT = ROOT / "tools/en_desc_dict.json"
 CJK = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff]")
 TEXT_BLOCK = re.compile(r"(<text\b[^>]*>)(.*?)(</text>)", re.S)
 TITLE_RE = re.compile(r"(<title\b[^>]*>)(.*?)(</title>)", re.S)
@@ -39,6 +41,10 @@ FF_RE = re.compile(r'font-family="[^"]*"')
 
 def load_dict() -> dict:
     return json.loads(DICT.read_text(encoding="utf-8"))
+
+
+def load_desc_dict() -> dict:
+    return json.loads(DESC_DICT.read_text(encoding="utf-8"))
 
 
 def zh_text_blocks(raw: str):
@@ -71,15 +77,36 @@ def translate(raw: str, d: dict):
     return "".join(parts), untranslated
 
 
-def en_meta(raw: str) -> str:
-    """title/desc 保留英文半边。"""
+def en_meta(raw: str, rel: str, desc_dict: dict) -> str:
+    """title 保留英文半边；desc 按文件查表英文化（未收录则保持，由 --strict 报出）。"""
     def half(m):
-        content = m.group(2)
-        if "/" in content:
-            content = content.split("/", 1)[1].strip()
-        return m.group(1) + content + m.group(3)
+        content = m.group(2).strip()
+        if not CJK.search(content):
+            return m.group(1) + content + m.group(3)
+        # 选择“左半含中文、右半纯英文”的分隔点；避免中文标题里的 “OTU / ASV 聚类 / ...” 被截错
+        for sep in (" / ", "/"):
+            parts = content.split(sep)
+            if len(parts) < 2:
+                continue
+            left = parts[0]
+            for i in range(1, len(parts)):
+                right = sep.join(parts[i:])
+                if CJK.search(left) and not CJK.search(right):
+                    return m.group(1) + right.strip() + m.group(3)
+                left += sep + parts[i]
+            if not CJK.search(parts[-1]):
+                return m.group(1) + parts[-1].strip() + m.group(3)
+        return m.group(0)
+
+    def desc_en(m):
+        content = m.group(2).strip()
+        if not CJK.search(content):
+            return m.group(0)
+        en = desc_dict.get(rel)
+        return m.group(1) + html.escape(en, quote=False) + m.group(3) if en else m.group(0)
+
     raw = TITLE_RE.sub(half, raw)
-    raw = DESC_RE.sub(half, raw)
+    raw = DESC_RE.sub(desc_en, raw)
     raw = FF_RE.sub(f'font-family="{EN_CHAIN}"', raw)
     return raw
 
@@ -92,6 +119,26 @@ def _vb(raw: str):
     return vals[0], vals[1], vals[2], vals[3]
 
 
+def inherit_font_size(raw: str) -> str:
+    """把从 <g font-size> 继承的字号固化到 <text> 上，便于重排时精确度量。"""
+    token_re = re.compile(r"<g\b[^>]*>|</g>|<text\b[^>]*>")
+    stack = [None]
+    repls = []
+    for m in token_re.finditer(raw):
+        tok = m.group(0)
+        if tok.startswith("<g"):
+            mm = re.search(r'font-size="([^"]+)"', tok)
+            stack.append(mm.group(1) if mm else stack[-1])
+        elif tok.startswith("</g"):
+            if len(stack) > 1:
+                stack.pop()
+        elif "font-size=" not in tok and stack[-1]:
+            repls.append((m.start(), m.end(), tok[:-1] + f' font-size="{stack[-1]}">'))
+    for s, e, new in reversed(repls):
+        raw = raw[:s] + new + raw[e:]
+    return raw
+
+
 def reflow_en(raw: str) -> str:
     """英文标签出画修复：先降到字号下限，仍溢出则按词换行（拆成多枚 <text>）。"""
     vb = _vb(raw)
@@ -99,7 +146,7 @@ def reflow_en(raw: str) -> str:
         return raw
     _vx, _vy, vw, vh = vb
     floor = leg.floor_for(max(vw, vh))
-    out = raw
+    out = inherit_font_size(raw)
 
     def fix_block(m):
         tag = m.group(0)
@@ -142,12 +189,29 @@ def reflow_en(raw: str) -> str:
         open_tag = re.sub(r'\s+(x|y|font-size)="[^"]*"', "", open_tag)
         open_tag += f' font-size="{leg.a_num(use)}"'
         pieces = []
-        dy0 = 0.0 if y - use * 0.8 >= 0.5 else (0.5 + use * 0.8 - y)
+        # 垂直方向夹回画布：顶部保持基线可见，底部避免最后一行出画
+        y0 = y if y - use * 0.8 >= 0.5 else (0.5 + use * 0.8)
+        span = (len(lines) - 1) * use * 1.18
+        if y0 + span > vh - 0.35 * use:
+            y0 = vh - 0.35 * use - span
+        y0 = max(y0, 0.5 + use * 0.8)
         for i, ln in enumerate(lines):
             lw = leg.measure(ln, use)
-            lx = x - lw / 2 if anchor == "middle" else (x - lw if anchor in ("end", "right") else x)
-            ly = y + i * use * 1.18 + dy0
-            pieces.append(f'{open_tag} x="{round(lx, 2)}" y="{round(ly, 2)}">{ln}</text>')
+            # x 属性语义随 text-anchor 变化：middle 时 x 为中心，end 时为右端，start 时为左端
+            if anchor == "middle":
+                ax = x
+                if lw <= allowed:
+                    ax = max(0.5 + lw / 2, min(ax, vw - 0.5 - lw / 2))
+            elif anchor in ("end", "right"):
+                ax = x
+                if lw <= allowed:
+                    ax = max(0.5 + lw, min(ax, vw - 0.5))
+            else:
+                ax = x
+                if lw <= allowed:
+                    ax = max(0.5, min(ax, vw - 0.5 - lw))
+            ly = y0 + i * use * 1.18
+            pieces.append(f'{open_tag} x="{round(ax, 2)}" y="{round(ly, 2)}">{ln}</text>')
         return "".join(pieces)
 
     prev = None
@@ -177,18 +241,24 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     d = load_dict()
+    desc_dict = load_desc_dict()
     zh_files = find_zh_files()
     untranslated = {}
+    untranslated_desc = []
     generated = 0
     for p in zh_files:
         raw = p.read_text(encoding="utf-8")
+        rel = str(p.relative_to(ROOT))
         new_raw, un = translate(raw, d)
         if un:
-            untranslated[str(p.relative_to(ROOT))] = un
+            untranslated[rel] = un
+        mdesc = DESC_RE.search(raw)
+        if mdesc and CJK.search(mdesc.group(2)) and rel not in desc_dict:
+            untranslated_desc.append(rel)
         if args.check or args.strict:
             continue  # 校验模式不落盘
         en_path = p.with_name(p.stem + ".en.svg")
-        en_raw = reflow_en(en_meta(new_raw))
+        en_raw = reflow_en(en_meta(new_raw, rel, desc_dict))
         en_path.write_text(en_raw, encoding="utf-8")
         # 自动保证英文版同样满足字号/重叠口径
         flm.process_file(en_path, fix=True)
@@ -198,10 +268,12 @@ def main(argv=None):
             print(f"    …已生成 {generated}/{len(zh_files)}", flush=True)
 
     print(f"含中文渲染文本素材 {len(zh_files)} 个；生成 .en.svg {generated} 个；"
-          f"未翻译串文件 {len(untranslated)} 个")
+          f"未翻译串文件 {len(untranslated)} 个；desc 未英文化 {len(untranslated_desc)} 个")
     if untranslated:
         for f, u in list(untranslated.items())[:20]:
             print("  UNTRANSLATED", f, u[:3])
+    if untranslated_desc:
+        print("  DESC_UNTRANSLATED", untranslated_desc[:10])
     if args.check or args.strict:
         # 中文原版保留中文是预期行为；门禁口径是：
         #  (a) 每个含中文渲染文本的素材都有同名 .en.svg；
@@ -225,7 +297,7 @@ def main(argv=None):
             print("  MISSING", missing_pairs[:10])
         if leftover_cjk[:10]:
             print("  LEFTOVER", leftover_cjk[:10])
-        if args.strict and (untranslated or missing_pairs or leftover_cjk):
+        if args.strict and (untranslated or untranslated_desc or missing_pairs or leftover_cjk):
             return 1
     return 0
 

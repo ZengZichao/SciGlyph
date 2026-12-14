@@ -2,8 +2,8 @@
   <title id="t-20">磷脂分子 / Phospholipid Head Tails</title>
   <desc id="d-20">展示单个磷脂分子（头部尾部）</desc>
   <g id="g-20-磷脂分子">
-    <circle cx="60" cy="25" r="14" fill="#0072B2" stroke="#1f2937" stroke-width="1.5" data-drole="series-1"/>
-    <text x="60" y="29" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">P</text>
+    <circle cx="60" cy="25" r="14" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
+    <text x="60" y="29" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle">P</text>
     <line x1="52" y1="39" x2="45" y2="105" stroke="#E69F00" stroke-width="1.5" stroke-dasharray="6 3" data-drole="series-2"/>
     <line x1="68" y1="39" x2="75" y2="105" stroke="#E69F00" stroke-width="1.5" stroke-dasharray="6 3" data-drole="series-2"/>
   </g>

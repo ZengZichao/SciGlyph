@@ -6,7 +6,7 @@
   
   <g id="layer-body" data-name="body">
     <rect x="15" y="25" width="70" height="12" rx="2" fill="#00857A" stroke="#1B2733" stroke-width="1" data-pp="metabolism"/>
-    <text x="50" y="33" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="white">Photosynthesis</text>
+    <text x="50" y="33" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="white">photosynthesis</text>
     <rect x="15" y="37" width="70" height="12" rx="2" fill="#2E86AB" stroke="#1B2733" stroke-width="1" data-pp="bacteria"/>
     <text x="50" y="45" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="white">Sulfate reduction</text>
     <rect x="15" y="49" width="70" height="12" rx="2" fill="#A2305B" stroke="#1B2733" stroke-width="1" data-pp="archaea"/>

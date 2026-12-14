@@ -5,9 +5,9 @@
      data-tags="vacuum,oven,drying,temperature" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t">真空烘箱 / Vacuum Oven</title>
   <desc id="d">真空烘箱+真空表</desc>
-  <g id="body"><rect x="20" y="16" width="88" height="100" rx="4" fill="#E8EDF2" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
-    <rect x="28" y="24" width="72" height="84" rx="2" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>
-  <g id="detail"><circle cx="64" cy="56" r="16" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
+  <g id="body"><rect x="20" y="16" width="88" height="100" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
+    <rect x="28" y="24" width="72" height="84" rx="2" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>
+  <g id="detail"><circle cx="64" cy="56" r="16" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <path d="M64 44 L64 56 M64 56 L72 60" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/>
     <path d="M52 56 L76 56 M64 44 L64 68" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/>
     <rect x="48" y="16" width="32" height="10" rx="2" fill="#33414F" stroke="none" data-ls="dark"/>

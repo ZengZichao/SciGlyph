@@ -2,7 +2,7 @@
   <title id="t-39">U形正交连接 / Conn Orthogonal U</title>
   <desc id="d-39">U形正交路径连接</desc>
   <g id="g-39-U形正交连接">
-    <polyline points="14,14 14,38 70,38 70,24" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <polygon points="64,26 70,16 76,26" fill="#1f2937"/>
+    <polyline points="14,14 14,38 70,38 70,24" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <polygon points="64,26 70,16 76,26" fill="#1B2733"/>
   </g>
 </svg>

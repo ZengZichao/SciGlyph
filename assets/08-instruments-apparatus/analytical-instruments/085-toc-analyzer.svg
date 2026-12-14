@@ -3,16 +3,16 @@
   <title id="t">总有机碳分析仪 / TOC Analyzer</title>
   <desc id="d">总有机碳（TOC）分析仪：氧化反应器、NDIR检测器。</desc>
   <g id="body">
-    <rect x="14" y="18" width="100" height="92" rx="5" fill="#E8EDF2" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />
+    <rect x="14" y="18" width="100" height="92" rx="5" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />
     <rect x="14" y="18" width="100" height="3" rx="1.5" fill="#2B7DE9" stroke="none" data-ls="accent" />
   </g>
   <g id="detail">
 <circle cx="34" cy="44" r="14" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin" />
-<rect x="26" y="32" width="4" height="8" rx="1" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
-<rect x="32" y="30" width="4" height="8" rx="1" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
-<rect x="38" y="32" width="4" height="8" rx="1" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
+<rect x="26" y="32" width="4" height="8" rx="1" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
+<rect x="32" y="30" width="4" height="8" rx="1" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
+<rect x="38" y="32" width="4" height="8" rx="1" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
     <text x="32.59" y="61.01" fill="#5A6B7B" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" font-weight="600" text-anchor="middle" data-ls="thin">Sampler</text>
-<rect x="54" y="30" width="20" height="28" rx="4" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
+<rect x="54" y="30" width="20" height="28" rx="4" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke" />
 <rect x="56" y="32" width="16" height="24" rx="3" fill="#E02020" opacity="0.1" stroke="none" data-ls="danger" />
 <line x1="64" y1="34" x2="64" y2="54" fill="none" opacity="0.5" stroke="#2B7DE9" stroke-width="2" data-ls="accent" stroke-linecap="round" />
     <text x="64" y="64" fill="#5A6B7B" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" font-weight="600" text-anchor="middle" data-ls="thin">Reactor</text>

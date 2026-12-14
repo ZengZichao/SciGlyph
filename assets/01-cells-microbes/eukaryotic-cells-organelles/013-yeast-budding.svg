@@ -2,8 +2,8 @@
   <title id="t-46">出芽酵母 / Budding yeast</title>
   <desc id="d-46">展示酵母出芽生殖</desc>
   <g id="g-46-出芽酵母">
-    <circle cx="50" cy="60" r="25" fill="#009E73" stroke="#1f2937" stroke-width="1.5" data-drole="series-1"/>
-    <circle cx="80" cy="50" r="15" fill="#009E73" stroke="#1f2937" stroke-width="1.5" data-drole="series-1"/>
+    <circle cx="50" cy="60" r="25" fill="#009E73" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
+    <circle cx="80" cy="50" r="15" fill="#009E73" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
     <circle cx="50" cy="60" r="6" fill="#0072B2" stroke="none" stroke-dasharray="6 3" data-drole="series-2"/>
     <circle cx="80" cy="50" r="4" fill="#0072B2" stroke="none" stroke-dasharray="6 3" data-drole="series-2"/>
   </g>

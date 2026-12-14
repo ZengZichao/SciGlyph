@@ -6,6 +6,6 @@
   <title id="t">闪电图标 / Icon Lightning</title>
   <desc id="d">闪电微型图标。</desc>
   <g id="body">
-    <path d="M14,4 L8,14 L12,14 L10,20 L16,10 L12,10 Z" fill="#F5A623" stroke="none" data-ls="warn"/>
+    <path d="M14,4 L8,14 L12,14 L10,20 L16,10 L12,10 Z" fill="#F5A623" stroke="currentColor" stroke-width="1.5" data-ls="warn"/>
   </g>
 </svg>

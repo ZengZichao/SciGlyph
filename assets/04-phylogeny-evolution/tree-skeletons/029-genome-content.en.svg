@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.5 -6.4 252.2 212.9" width="240" height="202.6" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="基因组圈图" data-name-en="Circular genome map" data-cat="04-phylo" data-tags="基因组圈图,circular genome,基因注释,GC,径向刻度" aria-labelledby="t-29-genome-content d-29-genome-content" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-29-genome-content">Circular genome map</title>
-  <desc id="d-29-genome-content">同心圆基因组圈图：内环为基因注释（按功能着色、箭头示方向）、外环为 GC 径向柱与径向刻度（3.4 Mb 均分为 60 格，每格 ≈57 kb），右侧为功能配色图例。关键词: 基因组圈图, circular genome, 基因注释, GC, 径向刻度</desc>
+  <desc id="d-29-genome-content">Concentric circular genome map: the inner ring shows gene annotations (coloured by function, arrows for direction) and the outer ring shows GC radial bars with a radial scale (3.4 Mb divided into 60 bins, ≈57 kb each); the colour legend for functions is at right.</desc>
   <g stroke-linecap="round" stroke-linejoin="round">
     <rect x="6.9" y="2.1" width="235.4" height="195.9" rx="6" fill="#F7FAF8" stroke="#DCEEE4" stroke-width="1.2"/>
     <circle cx="100.0" cy="100.0" r="52" fill="#FFFFFF" stroke="#7A8B93" stroke-width="1.2"/>
@@ -208,7 +208,7 @@
     <rect x="186" y="34" width="10" height="10" rx="2" fill="#5B4B8A"/>
     <text font-family="Inter,Helvetica,Arial,sans-serif" x="200" y="43" font-size="9.5" fill="#2B3A42">Core</text>
     <rect x="186" y="56" width="10" height="10" rx="2" fill="#B7D7E8"/>
-    <text font-family="Inter,Helvetica,Arial,sans-serif" x="200" y="65" font-size="7" fill="#2B3A42">Metabolism</text>
+    <text font-family="Inter,Helvetica,Arial,sans-serif" x="200" y="65" font-size="7" fill="#2B3A42">metabolism</text>
     <rect x="186" y="78" width="10" height="10" rx="2" fill="#2E7D5B"/>
     <text font-family="Inter,Helvetica,Arial,sans-serif" x="200" y="87" font-size="7" fill="#2B3A42">Transport</text>
     <rect x="186" y="100" width="10" height="10" rx="2" fill="#E8B04B"/>
@@ -217,6 +217,6 @@
     <text font-family="Inter,Helvetica,Arial,sans-serif" x="200" y="131" font-size="7" fill="#2B3A42">Virulence</text>
     <rect x="186" y="144" width="10" height="10" rx="2" fill="#7A8B93"/>
     <text font-family="Inter,Helvetica,Arial,sans-serif" x="200" y="153" font-size="9.5" fill="#2B3A42">Other</text>
-    <text font-family="Inter,Helvetica,Arial,sans-serif" fill="#2B3A42" font-size="7" x="176.42" y="176.0">Each cell ≈ 57 kb</text>
+    <text font-family="Inter,Helvetica,Arial,sans-serif" fill="#2B3A42" font-size="7" x="177.92" y="176.0">Each cell ≈ 57 kb</text>
   </g>
 </svg>

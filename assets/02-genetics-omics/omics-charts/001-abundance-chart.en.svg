@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="物种丰度堆叠图" data-name-en="Species Abundance Stack Plot" data-cat="05-eco-seq" data-tags="丰度,堆叠柱状图,物种组成,群落结构,相对丰度" role="img" aria-labelledby="t-27-abundance-chart d-27-abundance-chart" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-27-abundance-chart">Species Abundance Stack Plot</title>
-  <desc id="d-27-abundance-chart">以堆叠柱状图比较不同样本中各物种的相对丰度，直观呈现群落结构差异与优势类群更替。关键词: 丰度, 堆叠柱状图, 物种组成, 群落结构, 相对丰度</desc>
+  <desc id="d-27-abundance-chart">Stacked bar chart comparing the relative abundance of species across samples, visualizing differences in community structure and turnover of dominant taxa.</desc>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
   <!-- 群落图例 -->
   <rect x="6" y="8" width="18" height="8" rx="4" fill="#DCEEE4" stroke="#2E7D5B" stroke-width="1.4"/>
@@ -49,6 +49,6 @@
   <!-- 堆叠分隔强调线 -->
   <path d="M18 78 H35 M18 58 H35 M18 42 H35 M18 31 H35" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.7"/>
   <path d="M64 73 H81 M64 57 H81 M64 43 H81 M64 30 H81" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.7"/>
-  <text fill="#5B6B73" stroke="none" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" x="12" y="108.5">Each bar = 100% relative</text><text fill="#5B6B73" stroke="none" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" x="12" y="116.8">abundance</text>
+  <text fill="#5A6B7B" stroke="none" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" x="12.0" y="109.29">Each bar = 100% relative</text><text fill="#5A6B7B" stroke="none" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" x="12.0" y="117.55">abundance</text>
 </g>
 </svg>

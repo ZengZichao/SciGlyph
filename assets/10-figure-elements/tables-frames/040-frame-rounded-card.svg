@@ -2,7 +2,7 @@
   <title id="t-40">圆角卡片框 / Frame-Rounded-Card</title>
   <desc id="d-40">圆角矩形卡片框</desc>
   <g id="g-40-圆角卡片框">
-    <rect x="30" y="30" width="260" height="180" fill="#ffffff" stroke="#1f2937" stroke-width="2" rx="12"/>
-    <text x="160" y="130" font-size="14" fill="#6b7280" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">Card</text>
+    <rect x="30" y="30" width="260" height="180" fill="#FFFFFF" stroke="#1B2733" stroke-width="2" rx="12"/>
+    <text x="160" y="130" font-size="14" fill="#6B7280" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">Card</text>
   </g>
 </svg>

@@ -2,12 +2,12 @@
   <title id="t-24">角平分线 / Triangle Angle Bisector</title>
   <desc id="d-24">顶角的角平分线</desc>
   <g id="g-24-角平分线">
-    <polygon points="15,100 105,100 55,15" fill="#ffffff" stroke="#1f2937" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="15,100 105,100 55,15" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
     <line fill="none" x1="55" y1="15" x2="59" y2="100" stroke="#009E73" stroke-width="1.5" stroke-dasharray="4 3" data-drole="series-1"/>
     <path d="M42,28 A15,15 0 0,1 55,30" fill="none" stroke="#009E73" stroke-width="0.75" data-drole="series-1"/>
     <path d="M55,30 A15,15 0 0,0 68,28" fill="none" stroke="#009E73" stroke-width="0.75" data-drole="series-1"/>
-    <text x="10" y="112" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1f2937" text-anchor="middle">A</text>
-    <text x="110" y="112" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1f2937" text-anchor="middle">B</text>
-    <text x="55" y="11" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1f2937" text-anchor="middle">C</text>
+    <text x="10" y="112" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1B2733" text-anchor="middle">A</text>
+    <text x="110" y="112" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1B2733" text-anchor="middle">B</text>
+    <text x="55" y="11" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1B2733" text-anchor="middle">C</text>
   </g>
 </svg>

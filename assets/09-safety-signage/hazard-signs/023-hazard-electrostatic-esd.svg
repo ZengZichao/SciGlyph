@@ -5,7 +5,7 @@
      data-tags="esd,electrostatic,discharge,静电" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t">静电ESD警告标志 / ESD Electrostatic Hazard</title>
   <desc id="d">静电放电敏感器件警告（ANSI/ESD S8.1 风格）：黄色三角形内手掌触及放电点。</desc>
-  <g id="body"><path d="M64 12 L116 104 L12 104Z" fill="#F5A623" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="warn" data-ls-stroke="stroke"/>
+  <g id="body"><path d="M64 12 L116 104 L12 104Z" fill="#F5A623" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="warn" data-ls-stroke="stroke"/>
     <g id="hand" transform="translate(13.2 17.2) scale(0.72)">
       <path d="M54 86 L54 58 C54 54 56 52 58 52 C60 52 62 54 62 58 L62 50 C62 46 64 44 66 44 C68 44 70 46 70 50 L70 48 C70 44 72 42 74 42 C76 42 78 44 78 48 L78 56 C78 52 80 50 82 50 C84 50 86 52 86 56 L86 74 C86 84 78 92 68 92 L58 92 C56 92 54 90 54 86Z" fill="#33414F" data-ls="dark"/>
     </g>

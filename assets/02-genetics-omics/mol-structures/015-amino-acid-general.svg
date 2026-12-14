@@ -2,14 +2,14 @@
   <title id="t-26">氨基酸通式 / Amino Acid General</title>
   <desc id="d-26">展示氨基酸通用结构式</desc>
   <g id="g-26-氨基酸通式">
-    <text x="20" y="50" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="start">H2N</text>
-    <line x1="50" y1="45" x2="70" y2="45" stroke="#1f2937" stroke-width="1.5"/>
+    <text x="20" y="50" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#1B2733" text-anchor="start">H2N</text>
+    <line x1="50" y1="45" x2="70" y2="45" stroke="#1B2733" stroke-width="1.5"/>
     <text x="75" y="50" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#0072B2" text-anchor="start" data-drole="series-1">C</text>
-    <line x1="85" y1="45" x2="105" y2="45" stroke="#1f2937" stroke-width="1.5"/>
-    <text x="110" y="50" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="start">COOH</text>
-    <line x1="78" y1="35" x2="78" y2="20" stroke="#1f2937" stroke-width="1.5"/>
-    <text x="78" y="15" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle">H</text>
-    <line x1="78" y1="55" x2="78" y2="75" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="85" y1="45" x2="105" y2="45" stroke="#1B2733" stroke-width="1.5"/>
+    <text x="110" y="50" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#1B2733" text-anchor="start">COOH</text>
+    <line x1="78" y1="35" x2="78" y2="20" stroke="#1B2733" stroke-width="1.5"/>
+    <text x="78" y="15" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#1B2733" text-anchor="middle">H</text>
+    <line x1="78" y1="55" x2="78" y2="75" stroke="#1B2733" stroke-width="1.5"/>
     <text x="78" y="90" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#009E73" text-anchor="middle" stroke-dasharray="6 3" data-drole="series-2">R</text>
   </g>
 </svg>

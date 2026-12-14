@@ -2,8 +2,8 @@
   <title id="t-36">缺口尾部 / Tail Notch</title>
   <desc id="d-36">带缺口尾部的箭头</desc>
   <g id="g-36-缺口尾部">
-    <polygon points="10,14 20,24 10,34 16,34 26,24 16,14" fill="#1f2937"/>
-    <rect x="20" y="21" width="60" height="6" fill="#1f2937"/>
-    <polygon points="78,14 90,24 78,34" fill="#1f2937"/>
+    <polygon points="10,14 20,24 10,34 16,34 26,24 16,14" fill="#1B2733"/>
+    <rect x="20" y="21" width="60" height="6" fill="#1B2733"/>
+    <polygon points="78,14 90,24 78,34" fill="#1B2733"/>
   </g>
 </svg>

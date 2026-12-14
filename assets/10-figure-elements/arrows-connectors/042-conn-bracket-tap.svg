@@ -2,8 +2,8 @@
   <title id="t-42">支路抽头连接 / Conn Bracket Tap</title>
   <desc id="d-42">主线支路抽头连接</desc>
   <g id="g-42-支路抽头连接">
-    <line x1="10" y1="15" x2="82" y2="15" stroke="#1f2937" stroke-width="2" fill="none"/>
-    <line x1="50" y1="15" x2="50" y2="29" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <polygon points="44,27 50,33 56,27" fill="#1f2937"/>
+    <line x1="10" y1="15" x2="82" y2="15" stroke="#1B2733" stroke-width="2" fill="none"/>
+    <line x1="50" y1="15" x2="50" y2="29" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <polygon points="44,27 50,33 56,27" fill="#1B2733"/>
   </g>
 </svg>

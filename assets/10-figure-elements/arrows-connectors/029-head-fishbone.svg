@@ -2,8 +2,8 @@
   <title id="t-29">鱼骨箭头 / Head Fishbone</title>
   <desc id="d-29">鱼骨形线端头</desc>
   <g id="g-29-鱼骨箭头">
-    <line x1="10" y1="24" x2="82" y2="24" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <polyline points="66,12 82,24 66,36" stroke="#1f2937" stroke-width="2" fill="none" stroke-linejoin="round"/>
-    <polyline points="52,12 68,24 52,36" stroke="#1f2937" stroke-width="2" fill="none" stroke-linejoin="round"/>
+    <line x1="10" y1="24" x2="82" y2="24" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <polyline points="66,12 82,24 66,36" stroke="#1B2733" stroke-width="2" fill="none" stroke-linejoin="round"/>
+    <polyline points="52,12 68,24 52,36" stroke="#1B2733" stroke-width="2" fill="none" stroke-linejoin="round"/>
   </g>
 </svg>

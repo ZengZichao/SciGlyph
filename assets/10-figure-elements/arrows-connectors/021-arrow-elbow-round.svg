@@ -2,7 +2,7 @@
   <title id="t-21">圆角折箭头 / Arrow Elbow Round</title>
   <desc id="d-21">圆角转折箭头</desc>
   <g id="g-21-圆角折箭头">
-    <path d="M 27 36 Q 63 36 63 24 L 63 14" stroke="#1f2937" stroke-width="2" fill="none"/>
-    <polygon points="57,16 63,10 69,16" fill="#1f2937"/>
+    <path d="M 27 36 Q 63 36 63 24 L 63 14" stroke="#1B2733" stroke-width="2" fill="none"/>
+    <polygon points="57,16 63,10 69,16" fill="#1B2733"/>
   </g>
 </svg>

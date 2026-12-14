@@ -2,7 +2,7 @@
   <title id="t-30">圆点端头 / Head Round Dot</title>
   <desc id="d-30">圆形点状线端头</desc>
   <g id="g-30-圆点端头">
-    <line x1="10" y1="24" x2="74" y2="24" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <circle cx="82" cy="24" r="6" fill="#1f2937"/>
+    <line x1="10" y1="24" x2="74" y2="24" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <circle cx="82" cy="24" r="6" fill="#1B2733"/>
   </g>
 </svg>

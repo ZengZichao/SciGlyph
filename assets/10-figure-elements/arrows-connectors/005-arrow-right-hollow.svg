@@ -2,7 +2,7 @@
   <title id="t-05">右向空心箭头 / Arrow Right Hollow</title>
   <desc id="d-05">空心轮廓右向箭头</desc>
   <g id="g-05-右向空心箭头">
-    <rect x="10" y="21" width="58" height="6" fill="none" stroke="#1f2937" stroke-width="1.5"/>
-    <polygon points="66,10 90,24 66,38" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+    <rect x="10" y="21" width="58" height="6" fill="none" stroke="#1B2733" stroke-width="1.5"/>
+    <polygon points="66,10 90,24 66,38" fill="none" stroke="#1B2733" stroke-width="1.5"/>
   </g>
 </svg>

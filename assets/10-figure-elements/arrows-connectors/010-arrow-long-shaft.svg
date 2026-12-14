@@ -2,7 +2,7 @@
   <title id="t-10">长杆箭头 / Arrow Long Shaft</title>
   <desc id="d-10">长杆身右向箭头</desc>
   <g id="g-10-长杆箭头">
-    <rect x="10" y="22" width="72" height="4" fill="#1f2937"/>
-    <polygon points="80,14 90,24 80,34" fill="#1f2937"/>
+    <rect x="10" y="22" width="72" height="4" fill="#1B2733"/>
+    <polygon points="80,14 90,24 80,34" fill="#1B2733"/>
   </g>
 </svg>

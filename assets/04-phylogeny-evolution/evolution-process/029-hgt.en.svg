@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-hgt d-hgt" data-license="CC-BY-4.0" data-copyright="ZengZichao">
 <title id="t-hgt">Horizontal Gene Transfer</title>
-<desc id="d-hgt">转导/接合三种机制及基因在物种树上的跨枝转移 关键词: HGT, transformation, transduction, conjugation, plasmid</desc>
+<desc id="d-hgt">Three mechanisms — transformation, transduction and conjugation — and cross-branch gene transfer on the species tree. Keywords: HGT, transformation, transduction, conjugation, plasmid</desc>
 <defs>
 <marker id="pp29__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink"/>

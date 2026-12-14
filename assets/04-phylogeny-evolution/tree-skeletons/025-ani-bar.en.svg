@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="ANI 条形图" data-name-en="ANI bar chart" data-cat="04-phylo" data-tags="ANI,平均核苷酸一致性,物种界限,条形图,阈值" aria-labelledby="t-25-ani-bar d-25-ani-bar" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-25-ani-bar">ANI bar chart</title>
-  <desc id="d-25-ani-bar">近缘。关键词: ANI, 平均核苷酸一致性, 物种界限, 条形图, 阈值</desc>
+  <desc id="d-25-ani-bar">Pairwise ANI bar chart of 8 strains against the reference; the 95% species boundary (the accepted lower bound of the 95–96% range, corresponding to dDDH 70%) is marked with a red dashed line, and pairs below it are shown in light blue to indicate congeners/close relatives.</desc>
   <g stroke-linecap="round" stroke-linejoin="round">
     <rect x="8" y="8" width="224" height="144" rx="6" fill="#F7FAF8" stroke="#DCEEE4" stroke-width="1.2"/>
     <g stroke="#7A8B93" stroke-width="1.2" stroke-dasharray="2 3" fill="none">
@@ -21,23 +21,23 @@
       <rect x="64" y="122" width="24" height="9" fill="#B7D7E8" stroke="#1F6F8B" stroke-width="1.2"/>
     </g>
     <g font-size="9.5" fill="#2B3A42" text-anchor="end">
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="32">Sp. A</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="46">Sp. B</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="60">Sp. C</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="74">Sp. D</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="88">Sp. E</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="102">Sp. F</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="116">Sp. G</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="130">Sp. H</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="32" font-size="9.5">Sp. A</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="46" font-size="9.5">Sp. B</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="60" font-size="9.5">Sp. C</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="74" font-size="9.5">Sp. D</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="88" font-size="9.5">Sp. E</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="102" font-size="9.5">Sp. F</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="116" font-size="9.5">Sp. G</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="58" y="130" font-size="9.5">Sp. H</text>
     </g>
     <path d="M 157.33 16 V 138" stroke="#C0504D" stroke-width="1.6" stroke-dasharray="4 2" fill="none"/>
     <g font-size="9.5" fill="#2B3A42" text-anchor="middle">
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="64" y="150">88</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="117.33" y="150">92</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="170.67" y="150">96</text>
-      <text font-family="Inter,Helvetica,Arial,sans-serif" x="222.4" y="150.0">100</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="64" y="150" font-size="9.5">88</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="117.33" y="150" font-size="9.5">92</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="170.67" y="150" font-size="9.5">96</text>
+      <text font-family="Inter,Helvetica,Arial,sans-serif" x="222.4" y="150.0" font-size="7">100</text>
     </g>
     <text font-family="Inter,Helvetica,Arial,sans-serif" x="62" y="18" font-size="9.5" fill="#2B3A42">ANI (%)</text>
-    <text font-family="Inter,Helvetica,Arial,sans-serif" x="157.33" y="18" text-anchor="middle" font-size="9.5" fill="#C0504D">95% threshold</text>
+    <text font-family="Inter,Helvetica,Arial,sans-serif" x="157.33" y="18" text-anchor="middle" font-size="9.5" fill="#C0504D">95% CI</text>
   </g>
 </svg>

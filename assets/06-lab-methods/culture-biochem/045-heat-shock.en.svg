@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
      class="pp-icon pp-methods" role="img" aria-labelledby="t-heat_shock d-heat_shock" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-heat_shock">Heat Shock</title>
-  <desc id="d-heat_shock">冰浴时长为 E. coli 化学转化常用参数示例(示意), 因菌株与方案而异。关键词: heat shock, CaCl2, competent</desc>
+  <desc id="d-heat_shock">Heat-shock transformation with 42°C and ice steps. The 42°C/ice durations are typical example parameters for E. coli chemical transformation (schematic) and vary by strain and protocol. Keywords: heat shock, CaCl2, competent</desc>
   
   <g id="layer-body" data-name="body">
     <path d="M40,25 L40,60 Q40,65 45,65 L55,65 Q60,65 60,60 L60,25 Z" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" data-pp="bg"/>
@@ -19,6 +19,6 @@
   </g>
   
   <g id="layer-annotation" data-name="annotation">
-    <text text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-size="7" x="50" y="84.55">Heat-shock</text><text text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-size="7" x="50" y="92">transformation</text>
+    <text text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-size="7" x="50.0" y="89.29">Heat-shock</text><text text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-size="7" x="50.0" y="97.55">transformation</text>
   </g>
 </svg>

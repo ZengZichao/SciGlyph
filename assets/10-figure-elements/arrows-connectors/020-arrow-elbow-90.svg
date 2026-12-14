@@ -2,7 +2,7 @@
   <title id="t-20">直角折箭头 / Arrow Elbow 90</title>
   <desc id="d-20">90度直角转折箭头</desc>
   <g id="g-20-直角折箭头">
-    <polyline points="27,36 63,36 63,14" stroke="#1f2937" stroke-width="2" fill="none"/>
-    <polygon points="57,16 63,10 69,16" fill="#1f2937"/>
+    <polyline points="27,36 63,36 63,14" stroke="#1B2733" stroke-width="2" fill="none"/>
+    <polygon points="57,16 63,10 69,16" fill="#1B2733"/>
   </g>
 </svg>

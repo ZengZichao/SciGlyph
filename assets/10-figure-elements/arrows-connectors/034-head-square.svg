@@ -2,7 +2,7 @@
   <title id="t-34">方头端头 / Head Square</title>
   <desc id="d-34">方形线端头</desc>
   <g id="g-34-方头端头">
-    <line x1="10" y1="24" x2="74" y2="24" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <rect x="74" y="18" width="12" height="12" fill="#1f2937"/>
+    <line x1="10" y1="24" x2="74" y2="24" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <rect x="74" y="18" width="12" height="12" fill="#1B2733"/>
   </g>
 </svg>

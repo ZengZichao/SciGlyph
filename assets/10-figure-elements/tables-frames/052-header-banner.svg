@@ -2,7 +2,7 @@
   <title id="t-52">标题横幅色块 / Header-Banner</title>
   <desc id="d-52">标题横幅色块</desc>
   <g id="g-52-标题横幅色块">
-    <rect x="20" y="40" width="440" height="60" fill="#0072B2" stroke="#1f2937" stroke-width="2" data-drole="series-1"/>
-    <text x="240" y="78" font-size="14" fill="#ffffff" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-weight="bold">Title</text>
+    <rect x="20" y="40" width="440" height="60" fill="#0072B2" stroke="#1B2733" stroke-width="2" data-drole="series-1"/>
+    <text x="240" y="78" font-size="14" fill="#FFFFFF" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-weight="bold">Title</text>
   </g>
 </svg>

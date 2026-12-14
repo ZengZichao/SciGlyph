@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """新结构唯一总闸门：结构 / 命名 / manifest 严格字段 / SVG 安全 / 许可元数据 /
-CJK 字体链 / 字号下限 / 标签零重叠 / 安全标志对称。
+CJK 字体链 / 字号下限 / 标签零重叠 / 安全标志对称 / 画布一致性 / 可访问性元数据 /
+调色板白名单 / 图标规范（24×24、currentColor、线宽）/ 双语 desc / 未引用 defs。
 
 用法：
   python3 tools/check_repo.py            # 全部闸门
@@ -33,6 +34,21 @@ CAT_DIR_RE = re.compile(r"^\d{2}-[a-z0-9-]+$")
 CJK_FALLBACKS = ("PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC",
                  "Heiti SC", "SimHei", "WenQuanYi", "Source Han Sans")
 COLOR_VAL_RE = re.compile(r"^(#[0-9a-fA-F]{3,8}|none|currentColor)$")
+PALETTE_OK = {
+    "#0072B2", "#00857A", "#009E73", "#1B2733", "#1F6F8B", "#2B3A42", "#2B7DE9",
+    "#2E7D5B", "#2E86AB", "#33414F", "#3F8FBF", "#5A6B7B", "#5B4B8A", "#5B8C3E",
+    "#5FA8C7", "#6B7280", "#6C3FA0", "#7A8B93", "#7B6BA5", "#7FB6CE", "#7FC26B",
+    "#8B5A2B", "#8C6D3F", "#93A0AC", "#A2305B", "#A79CC8", "#A9743B", "#B57A17",
+    "#B7D7E8", "#B9C6CC", "#B9CFA8", "#BFE0FF", "#C0504D", "#C42D2D", "#C6D3E3",
+    "#CFE6D4", "#D55E00", "#D6335C", "#D93025", "#DCEEE4", "#E02020", "#E69F00",
+    "#E8871E", "#E8B04B", "#E8EDF2", "#F0D8C8", "#F2F9F4", "#F2F9F5", "#F4F1EA",
+    "#F5A623", "#F6DADA", "#F7FAF8", "#F7FBF9", "#F97316", "#FFD100", "#FFFFFF",
+}
+DESC_PLACEHOLDER = {"需", "同物", "文件夹图标", "待补", "TODO"}
+DEF_TAGS = ("marker", "pattern", "linearGradient", "radialGradient", "clipPath",
+            "filter", "symbol", "mask")
+ICON_W_OK = {"0.75", "1", "1.0", "1.5"}
+ICON_W_SCALED_OK = {"1.5", "2", "2.0", "3", "3.0"}
 REQUIRED_ITEM_FIELDS = ("file", "name_zh", "name_en", "tags", "series", "format",
                         "category", "canvas", "license", "license_uri", "attribution")
 SERIES_OK = {"classic", "atlas", "icon24", "primitives", "labflow"}
@@ -79,6 +95,8 @@ def check_naming(fails):
                 if not (NAME_RE.match(f.name) or EN_RE.match(f.name)):
                     fails.append(f"命名: 文件名不合规 {f.relative_to(ASSETS)}")
                     continue
+                if re.match(r"^\d{3}-\d{2}-", f.name):
+                    fails.append(f"命名: 文件名含双编号前缀 {f.relative_to(ASSETS)}")
                 names[f.name] += 1
                 m = re.match(r"^(\d{3})-", f.name)
                 if m:
@@ -134,6 +152,12 @@ def check_svg_safety(fails):
                         fails.append(f"SVG 安全 {rel}: url 引用悬空 #{mu.group(1)}")
                 elif not COLOR_VAL_RE.match(v):
                     fails.append(f"SVG 安全 {rel}: 非字面颜色 {attr}={v!r}")
+                elif v.startswith("#") and v not in PALETTE_OK:
+                    fails.append(f"调色板 {rel}: 白名单外颜色 {attr}={v}")
+        # 定义类元素必须被引用（未引用的 marker/pattern/gradient 视为死代码）
+        for m in re.finditer(rf'<({"|".join(DEF_TAGS)})\b[^>]*\bid="([^"]+)"', raw):
+            if len(re.findall(rf'\b{re.escape(m.group(2))}\b', raw)) <= 1:
+                fails.append(f"死代码 {rel}: 未引用的 <{m.group(1)}> id={m.group(2)}")
         if 'data-license="CC-BY-4.0"' not in raw:
             fails.append(f"许可 {rel}: 缺 data-license=CC-BY-4.0")
         if 'data-copyright="ZengZichao"' not in raw:
@@ -231,6 +255,94 @@ def check_manifests(fails):
     return n_items
 
 
+def _root_tag(raw: str) -> str:
+    m = re.search(r"<svg\b[^>]*>", raw)
+    return m.group(0) if m else ""
+
+
+def check_specs(fails):
+    """manifest <-> SVG 规格一致性：画布、图标 series/线宽/currentColor、描述质量。"""
+    top = load_json(ASSETS / "manifest.json")
+    n = 0
+    for catman in top["categories"]:
+        cdir = ASSETS / catman["id"]
+        cm = load_json(cdir / "manifest.json")
+        for sub in cm["subdirs"]:
+            sm = load_json(cdir / sub["id"] / "manifest.json")
+            for it in sm["items"]:
+                n += 1
+                fp = cdir / sub["id"] / it["file"]
+                if not fp.exists():
+                    continue
+                raw = fp.read_text(encoding="utf-8")
+                who = f"{sm['category']}/{sm['subdir']}/{it['file']}"
+                mv = re.search(r'viewBox="([^"]+)"', _root_tag(raw))
+                if not mv:
+                    fails.append(f"画布 {who}: 缺 viewBox")
+                else:
+                    a = [float(x) for x in mv.group(1).replace(",", " ").split()]
+                    b = [float(x) for x in str(it.get("canvas", "")).replace(",", " ").split()]
+                    if len(a) != 4 or len(b) != 4 or any(abs(x - y) > 1e-6 for x, y in zip(a, b)):
+                        fails.append(f"画布 {who}: viewBox {mv.group(1)} != manifest {it.get('canvas')}")
+                if it.get("format") == "icon" and (it.get("series") != "icon24"
+                                                   or it.get("canvas") != "0 0 24 24"):
+                    fails.append(f"图标规范 {who}: format=icon 应为 series=icon24 / canvas 0 0 24 24")
+                if it.get("series") == "icon24" and it.get("canvas") != "0 0 24 24":
+                    fails.append(f"图标规范 {who}: icon24 画布应为 0 0 24 24")
+                d = (it.get("desc") or "").strip()
+                if len(d) < 5 or d in DESC_PLACEHOLDER:
+                    fails.append(f"描述 {who}: 过短或为占位 {d!r}")
+                if it.get("format") == "icon":
+                    if "currentColor" not in raw:
+                        fails.append(f"图标规范 {who}: 主墨色未使用 currentColor")
+                    widths = set(re.findall(r'stroke-width="([^"]+)"', raw))
+                    allowed = ICON_W_SCALED_OK if 'transform="scale(0.5)"' in raw else ICON_W_OK
+                    bad = widths - allowed
+                    if bad:
+                        fails.append(f"图标规范 {who}: 非法线宽 {sorted(bad)}")
+    return n
+
+
+def check_accessibility(fails):
+    """全量可访问性元数据 + en 变体 desc/渲染文本不得含中文 + zh/en 非文本结构一致。"""
+    for p in sorted(ASSETS.rglob("*.svg")):
+        rel = p.relative_to(ASSETS).as_posix()
+        raw = p.read_text(encoding="utf-8")
+        tag = _root_tag(raw)
+        if "<desc" not in raw:
+            fails.append(f"可访问性 {rel}: 缺 <desc>")
+        if 'role="img"' not in tag:
+            fails.append(f"可访问性 {rel}: 缺 role=img")
+        if "aria-labelledby" not in tag:
+            fails.append(f"可访问性 {rel}: 缺 aria-labelledby")
+        if not re.search(r'(?<![\w-])width="', tag) or not re.search(r'(?<![\w-])height="', tag):
+            fails.append(f"可访问性 {rel}: 缺 width/height")
+        ids = set(re.findall(r'\bid="([^"]+)"', raw))
+        al = re.search(r'aria-labelledby="([^"]+)"', tag)
+        if al:
+            for tok in al.group(1).split():
+                if tok not in ids:
+                    fails.append(f"可访问性 {rel}: aria-labelledby 悬空引用 {tok}")
+        if p.name.endswith(".en.svg"):
+            m = re.search(r"<desc[^>]*>(.*?)</desc>", raw, re.S)
+            if m and CJK_IN_EN.search(m.group(1)):
+                fails.append(f"双语 {rel}: <desc> 仍含中文")
+            body = raw.split("</desc>", 1)[-1]
+            if CJK_IN_EN.search(re.sub(r"<[^>]+>", "", body)):
+                fails.append(f"双语 {rel}: 渲染文本仍含中文")
+            zh = p.with_name(p.name.replace(".en.svg", ".svg"))
+            if zh.exists():
+                def shape(path):
+                    c = Counter()
+                    for e in safe_fromstring(path.read_text(encoding="utf-8")).iter():
+                        t = e.tag.split("}")[-1]
+                        if t not in ("text", "tspan", "line"):
+                            c[t] += 1
+                    return c
+                if shape(zh) != shape(p):
+                    fails.append(f"双语 {rel}: 与中文母本非文本结构不一致（允许换行与引线）")
+
+
 def check_symmetry(fails):
     targets = symmetry.DEFAULT_TARGETS
     if not targets:
@@ -282,13 +394,15 @@ def main(argv=None):
     cats = check_structure(fails)
     n_named = check_naming(fails)
     n_manifest = check_manifests(fails)
+    n_specs = check_specs(fails)
+    check_accessibility(fails)
     n_svg, n_en = check_svg_safety(fails)
     check_symmetry(fails)
 
     n_struct = check_renderable(fails)
 
     print("=" * 62)
-    print(f"大类 {len(cats)} · 命名扫描 {n_named} · SVG {n_svg}（.en.svg {n_en}）· manifest 条目 {n_manifest}")
+    print(f"大类 {len(cats)} · 命名扫描 {n_named} · 规格校验 {n_specs} · SVG {n_svg}（.en.svg {n_en}）· manifest 条目 {n_manifest}")
     if args.list:
         for cat in cats:
             subs = sorted(d.name for d in (ASSETS / cat).iterdir() if d.is_dir())

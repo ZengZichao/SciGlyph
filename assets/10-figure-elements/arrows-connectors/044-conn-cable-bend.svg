@@ -2,7 +2,7 @@
   <title id="t-44">电缆弯折连接 / Conn Cable Bend</title>
   <desc id="d-44">电缆弯折路径连接</desc>
   <g id="g-44-电缆弯折连接">
-    <path d="M 14 14 C 30 14 30 34 50 34 L 78 34" stroke="#1f2937" stroke-width="2" fill="none"/>
-    <polygon points="76,28 86,34 76,40" fill="#1f2937"/>
+    <path d="M 14 14 C 30 14 30 34 50 34 L 78 34" stroke="#1B2733" stroke-width="2" fill="none"/>
+    <polygon points="76,28 86,34 76,40" fill="#1B2733"/>
   </g>
 </svg>

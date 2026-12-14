@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="核心与特有基因 UpSet 矩阵" data-name-en="Core and specific genes" data-cat="04-phylo" data-tags="核心基因,特有基因,UpSet,泛基因组,基因家族" aria-labelledby="t-31-core-genome d-31-core-genome" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-31-core-genome">Core and specific genes</title>
-  <desc id="d-31-core-genome">6 共有）、浅蓝=部分共有、橙=单株特有，上方与左侧条形分别为基因家族与基因组计数。关键词: 核心基因, 特有基因, UpSet, 泛基因组, 基因家族</desc>
+  <desc id="d-31-core-genome">UpSet matrix of 6 strains × 12 gene families: dark purple = core genes (present in 6/6), light blue = partially shared, orange = strain-specific; bars above and at left give gene-family and genome counts.</desc>
   <g stroke-linecap="round" stroke-linejoin="round">
     <rect x="8" y="8" width="224" height="144" rx="6" fill="#F7FAF8" stroke="#DCEEE4" stroke-width="1.2"/>
     <rect x="78" y="18" width="7" height="18" fill="#5B4B8A"/>

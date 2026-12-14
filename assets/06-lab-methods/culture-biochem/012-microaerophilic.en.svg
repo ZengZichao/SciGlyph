@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
      class="pp-icon pp-methods" role="img" aria-labelledby="t-microaerophilic d-microaerophilic" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-microaerophilic">Microaerophilic</title>
-  <desc id="d-microaerophilic">10% CO2)用气体发生袋。关键词: microaerophilic, candle jar, gas pack, O2, CO2</desc>
+  <desc id="d-microaerophilic">Candle jar: a burning candle consumes O2 and raises CO2 to about 3–10% (the candle extinguishes at ~16–17% O2, so 5% O2 is not reached); for precisely defined microaerobic conditions (e.g. 5% O2/10% CO2) use a gas-generating pack. Keywords: microaerophilic, candle jar, gas pack, O2, CO2</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="25" y="25" width="50" height="50" rx="3" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>

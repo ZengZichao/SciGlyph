@@ -2,7 +2,7 @@
   <title id="t-27">V形开口箭头 / Head Open V</title>
   <desc id="d-27">V形开口线端头</desc>
   <g id="g-27-V形开口箭头">
-    <line x1="10" y1="24" x2="70" y2="24" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <polyline points="70,14 86,24 70,34" stroke="#1f2937" stroke-width="2" fill="none"/>
+    <line x1="10" y1="24" x2="70" y2="24" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <polyline points="70,14 86,24 70,34" stroke="#1B2733" stroke-width="2" fill="none"/>
   </g>
 </svg>

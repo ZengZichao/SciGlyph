@@ -2,11 +2,11 @@
   <title id="t-11">微量移液器 / Micropipette</title>
   <desc id="d-11">微量精确移取μL级液体</desc>
   <g id="g-11-微量移液器">
-    <rect x="50" y="10" width="20" height="15" rx="3" fill="#0072B2" stroke="#1f2937" stroke-width="1.5" data-drole="series-1"/>
-    <rect x="52" y="25" width="16" height="55" rx="2" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5"/>
-    <rect x="55" y="80" width="10" height="20" rx="1" fill="#ffffff" stroke="#1f2937" stroke-width="0.75"/>
-    <path d="M 58 100 L 59 112 L 61 112 L 62 100 Z" fill="#e5e7eb" stroke="#1f2937" stroke-width="0.75"/>
-    <rect x="46" y="40" width="8" height="12" rx="2" fill="#e5e7eb" stroke="#1f2937" stroke-width="0.75"/>
-    <text x="60" y="55" fill="#6b7280" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" text-anchor="middle">μL</text>
+    <rect x="50" y="10" width="20" height="15" rx="3" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
+    <rect x="52" y="25" width="16" height="55" rx="2" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
+    <rect x="55" y="80" width="10" height="20" rx="1" fill="#FFFFFF" stroke="#1B2733" stroke-width="0.75"/>
+    <path d="M 58 100 L 59 112 L 61 112 L 62 100 Z" fill="#E8EDF2" stroke="#1B2733" stroke-width="0.75"/>
+    <rect x="46" y="40" width="8" height="12" rx="2" fill="#E8EDF2" stroke="#1B2733" stroke-width="0.75"/>
+    <text x="60" y="55" fill="#6B7280" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" text-anchor="middle">μL</text>
   </g>
 </svg>

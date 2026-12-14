@@ -1,15 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" data-name-zh="点阵网格" data-name-en="grid_dots" data-cat="basic-icons-ui" aria-labelledby="t-32 d-32" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-32">点阵网格 / Grid_Dots</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="点阵网格" data-name-en="grid dots" data-cat="basic-icons-ui" aria-labelledby="t-32 d-32" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+  <title id="t-32">点阵网格 / Grid Dots</title>
   <desc id="d-32">点阵网格背景图标</desc>
+  <g transform="scale(0.5)">
   <g id="g-32-点阵网格">
-    <circle cx="12" cy="12" r="2" fill="#1f2937" stroke="none"/>
-    <circle cx="24" cy="12" r="2" fill="#1f2937" stroke="none"/>
-    <circle cx="36" cy="12" r="2" fill="#1f2937" stroke="none"/>
-    <circle cx="12" cy="24" r="2" fill="#1f2937" stroke="none"/>
-    <circle cx="24" cy="24" r="2" fill="#1f2937" stroke="none"/>
-    <circle cx="36" cy="24" r="2" fill="#1f2937" stroke="none"/>
-    <circle cx="12" cy="36" r="2" fill="#1f2937" stroke="none"/>
-    <circle cx="24" cy="36" r="2" fill="#1f2937" stroke="none"/>
-    <circle cx="36" cy="36" r="2" fill="#1f2937" stroke="none"/>
+    <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"/>
+    <circle cx="24" cy="12" r="2" fill="currentColor" stroke="none"/>
+    <circle cx="36" cy="12" r="2" fill="currentColor" stroke="none"/>
+    <circle cx="12" cy="24" r="2" fill="currentColor" stroke="none"/>
+    <circle cx="24" cy="24" r="2" fill="currentColor" stroke="none"/>
+    <circle cx="36" cy="24" r="2" fill="currentColor" stroke="none"/>
+    <circle cx="12" cy="36" r="2" fill="currentColor" stroke="none"/>
+    <circle cx="24" cy="36" r="2" fill="currentColor" stroke="none"/>
+    <circle cx="36" cy="36" r="2" fill="currentColor" stroke="none"/>
   </g>
-</svg>
+</g></svg>

@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
      class="pp-icon pp-methods" role="img" aria-labelledby="t-acid_fast_stain d-acid_fast_stain" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-acid_fast_stain">Acid-Fast Stain</title>
-  <desc id="d-acid_fast_stain">Ziehl-Neelsen抗酸染色三步: 石炭酸复红CF(初染)→酸醇AA(脱色)→亚甲蓝MB(复染)；抗酸杆菌保留红色。关键词: acid-fast, ZN stain, carbol fuchsin, acid-alcohol, methylene blue</desc>
+  <desc id="d-acid_fast_stain">Ziehl–Neelsen acid-fast staining in three steps: carbol fuchsin CF (primary stain) → acid-alcohol AA (decolorization) → methylene blue MB (counterstain); acid-fast bacilli retain the red colour. Keywords: acid-fast, ZN stain, carbol fuchsin, acid-alcohol, methylene blue</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="20" y="35" width="60" height="25" rx="2" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>

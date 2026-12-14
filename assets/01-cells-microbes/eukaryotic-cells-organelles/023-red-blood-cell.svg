@@ -2,7 +2,7 @@
   <title id="t-57">双凹红细胞 / Red Blood Cell</title>
   <desc id="d-57">展示双凹圆盘状红细胞</desc>
   <g id="g-57-双凹红细胞">
-    <ellipse cx="60" cy="60" rx="40" ry="25" fill="#D55E00" stroke="#1f2937" stroke-width="1.5" data-drole="series-1"/>
-    <ellipse cx="60" cy="60" rx="15" ry="10" fill="#e5e7eb" stroke="none"/>
+    <ellipse cx="60" cy="60" rx="40" ry="25" fill="#D55E00" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
+    <ellipse cx="60" cy="60" rx="15" ry="10" fill="#E8EDF2" stroke="none"/>
   </g>
 </svg>

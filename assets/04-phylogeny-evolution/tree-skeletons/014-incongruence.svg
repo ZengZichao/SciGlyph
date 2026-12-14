@@ -4,7 +4,7 @@
   <g stroke-linecap="round" stroke-linejoin="round">
     <rect x="4" y="6" width="112" height="108" rx="4" fill="#F7FAF8" stroke="#DCEEE4" stroke-width="1.2"/>
     <!-- 上：基因树 ((t1,t2),(t3,t4)) -->
-    <text font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" x="10" y="16" font-size="9" fill="#5B6B73" stroke="none">基因树</text>
+    <text font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" x="10" y="16" font-size="9" fill="#5A6B7B" stroke="none">基因树</text>
     <g fill="none" stroke="#5B4B8A" stroke-width="1.8">
       <path d="M 8 38 H 22"/>
       <path d="M 22 28 V 48"/>
@@ -28,7 +28,7 @@
       <path d="M 40 104 H 50"/>
     </g>
     <!-- 下：物种树 ((t1,t4),(t2,t3)) -->
-    <text font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" x="10" y="112" font-size="9" fill="#5B6B73" stroke="none">物种树</text>
+    <text font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" x="10" y="112" font-size="9" fill="#5A6B7B" stroke="none">物种树</text>
     <!-- 同源类群连线：灰色为未冲突者，红色为发生交叉的不一致者 -->
     <g fill="none" stroke="#B9C6CC" stroke-width="1.2" stroke-dasharray="3 2">
       <path d="M 50 24 C 80 24, 80 76, 50 76"/>

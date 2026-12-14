@@ -6,7 +6,7 @@
   <title id="t">毛细管色谱柱 / GC Column Coil</title>
   <desc id="d">毛细管柱盘绕示意，熔融石英柱管。</desc>
   <g id="body">
-    <circle cx="64" cy="64" r="46" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
+    <circle cx="64" cy="64" r="46" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
   </g>
   <g id="detail">
 <path d="M64 24 Q96 24 96 56 Q96 88 64 88 Q32 88 32 56 Q32 32 56 28 Q84 24 88 56 Q88 80 64 82 Q40 82 38 56 Q38 38 56 36 Q76 34 80 56 Q80 72 64 74 Q48 74 46 56 Q46 44 56 42 Q68 40 72 56 Q72 64 64 66" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/>

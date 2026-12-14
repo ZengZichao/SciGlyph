@@ -6,11 +6,11 @@
   <title id="t">血球计数板 / Hemocytometer</title>
   <desc id="d">血球计数板：计数室、盖玻片、网格刻线、手动计数。</desc>
   <g id="body">
-    <rect x="22" y="24" width="84" height="80" rx="5" fill="#E8EDF2" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
+    <rect x="22" y="24" width="84" height="80" rx="5" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
     <rect x="22" y="24" width="84" height="3" rx="1.5" fill="#2B7DE9" stroke="none" data-ls="accent"/>
   </g>
   <g id="detail">
-<rect x="30" y="34" width="68" height="40" rx="3" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
+<rect x="30" y="34" width="68" height="40" rx="3" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
 <line x1="36" y1="40" x2="92" y2="40" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/>
 <line x1="36" y1="48" x2="92" y2="48" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/>
 <line x1="36" y1="56" x2="92" y2="56" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/>
@@ -27,7 +27,7 @@
 <circle cx="72" cy="60" r="2" fill="#7FC26B" opacity="0.5" stroke="none" data-ls="liquid-2"/>
 <circle cx="80" cy="48" r="2" fill="#7FC26B" opacity="0.5" stroke="none" data-ls="liquid-2"/>
 <circle cx="40" cy="60" r="2" fill="#7FC26B" opacity="0.5" stroke="none" data-ls="liquid-2"/>
-<rect x="28" y="30" width="72" height="4" rx="1" fill="#FFFFFF" stroke="#1F2933" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
+<rect x="28" y="30" width="72" height="4" rx="1" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <text x="64" y="28" fill="#5A6B7B" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" font-weight="600" text-anchor="middle" data-ls="thin">Coverslip</text>
     <text x="64" y="82" fill="#2B7DE9" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" font-weight="600" text-anchor="middle" data-ls="accent">Hemocytometer</text>
     <text x="64" y="92" fill="#5A6B7B" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7" font-weight="600" text-anchor="middle" data-ls="thin">0.1mm depth</text>

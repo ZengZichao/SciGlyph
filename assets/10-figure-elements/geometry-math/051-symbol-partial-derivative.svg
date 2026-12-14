@@ -2,6 +2,6 @@
   <title id="t-51">偏导数 / Symbol Partial Derivative</title>
   <desc id="d-51">偏导符号∂</desc>
   <g id="g-51-偏导数">
-    <text x="24" y="31" font-family="Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#0072B2" text-anchor="middle" data-drole="series-1">∂</text>
+    <text x="24" y="31" font-family="Cambria Math,STIX Two Math,Latin Modern Math,DejaVu Serif,Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#0072B2" text-anchor="middle" data-drole="series-1">∂</text>
   </g>
 </svg>

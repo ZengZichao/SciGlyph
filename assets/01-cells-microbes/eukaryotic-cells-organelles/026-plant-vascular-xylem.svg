@@ -2,16 +2,16 @@
   <title id="t-70">木质部导管 / Xylem vessel elements</title>
   <desc id="d-70">展示木质部导管结构</desc>
   <g id="g-70-木质部导管">
-    <rect x="30" y="10" width="20" height="100" fill="#0072B2" stroke="#1f2937" stroke-width="1.5" data-drole="series-1"/>
-    <rect x="70" y="10" width="20" height="100" fill="#0072B2" stroke="#1f2937" stroke-width="1.5" data-drole="series-1"/>
-    <rect x="110" y="10" width="20" height="100" fill="#0072B2" stroke="#1f2937" stroke-width="1.5" data-drole="series-1"/>
-    <line x1="30" y1="30" x2="50" y2="30" stroke="#1f2937" stroke-width="1.5"/>
-    <line x1="30" y1="60" x2="50" y2="60" stroke="#1f2937" stroke-width="1.5"/>
-    <line x1="30" y1="90" x2="50" y2="90" stroke="#1f2937" stroke-width="1.5"/>
-    <line x1="70" y1="40" x2="90" y2="40" stroke="#1f2937" stroke-width="1.5"/>
-    <line x1="70" y1="70" x2="90" y2="70" stroke="#1f2937" stroke-width="1.5"/>
-    <line x1="110" y1="25" x2="130" y2="25" stroke="#1f2937" stroke-width="1.5"/>
-    <line x1="110" y1="55" x2="130" y2="55" stroke="#1f2937" stroke-width="1.5"/>
-    <line x1="110" y1="85" x2="130" y2="85" stroke="#1f2937" stroke-width="1.5"/>
+    <rect x="30" y="10" width="20" height="100" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
+    <rect x="70" y="10" width="20" height="100" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
+    <rect x="110" y="10" width="20" height="100" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
+    <line x1="30" y1="30" x2="50" y2="30" stroke="#1B2733" stroke-width="1.5"/>
+    <line x1="30" y1="60" x2="50" y2="60" stroke="#1B2733" stroke-width="1.5"/>
+    <line x1="30" y1="90" x2="50" y2="90" stroke="#1B2733" stroke-width="1.5"/>
+    <line x1="70" y1="40" x2="90" y2="40" stroke="#1B2733" stroke-width="1.5"/>
+    <line x1="70" y1="70" x2="90" y2="70" stroke="#1B2733" stroke-width="1.5"/>
+    <line x1="110" y1="25" x2="130" y2="25" stroke="#1B2733" stroke-width="1.5"/>
+    <line x1="110" y1="55" x2="130" y2="55" stroke="#1B2733" stroke-width="1.5"/>
+    <line x1="110" y1="85" x2="130" y2="85" stroke="#1B2733" stroke-width="1.5"/>
   </g>
 </svg>

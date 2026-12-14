@@ -2,8 +2,8 @@
   <title id="t-34">平行线与截线 / Parallel Lines Transversal</title>
   <desc id="d-34">同位角相等标注</desc>
   <g id="g-34-平行线与截线">
-    <line fill="none" x1="10" y1="40" x2="110" y2="40" stroke="#1f2937" stroke-width="1.5"/>
-    <line fill="none" x1="10" y1="80" x2="110" y2="80" stroke="#1f2937" stroke-width="1.5"/>
+    <line fill="none" x1="10" y1="40" x2="110" y2="40" stroke="#1B2733" stroke-width="1.5"/>
+    <line fill="none" x1="10" y1="80" x2="110" y2="80" stroke="#1B2733" stroke-width="1.5"/>
     <line fill="none" x1="30" y1="15" x2="90" y2="105" stroke="#0072B2" stroke-width="1.5" data-drole="series-1"/>
     <path d="M42,40 A12,12 0 0,0 38,32" fill="none" stroke="#D55E00" stroke-width="0.75" stroke-dasharray="6 3" data-drole="series-2"/>
     <path d="M50,80 A12,12 0 0,0 46,72" fill="none" stroke="#D55E00" stroke-width="0.75" stroke-dasharray="6 3" data-drole="series-2"/>

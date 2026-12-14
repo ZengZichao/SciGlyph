@@ -1,6 +1,6 @@
 ## 12 Icons & UI
 
-Covers general icons and UI: two icon sets (line icons and color-accent icons). All sit on a 24×24 or 48×48 grid for UI and small in-figure use.
+Covers general icons and UI: line icons and solid icons. All sit on a 24×24 grid with stroke widths 0.75/1/1.5; the primary ink uses `currentColor` so icons follow the surrounding text color, for UI and small in-figure use.
 
 | Subfolder | Count |
 |---|---|

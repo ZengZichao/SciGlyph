@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title>熔点毛细管 / Melting Capillary Tube</title>
+<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+  <title id="t">熔点毛细管 / Melting Capillary Tube</title>
+  <desc id="d">极细管+封闭圆底+样品段线</desc>
   <path d="M16.5 19.5L6 9"/>
   <path d="M18.5 17.5L8 7"/>
   <path d="M16.5 19.5c1.4 1.4 3.4-0.6 2-2"/>
@@ -8,5 +9,5 @@
   <path d="M11.5 12.5l2 2" stroke-width="0.75"/>
   <path d="M13 11l2 2" stroke-width="0.75"/>
   <rect x="11.4" y="13.2" width="2.6" height="2.6" rx="0.6" stroke-width="0.75"/>
-  <path d="M14.5 16.5L17 19" stroke-width="0.5"/>
+  <path d="M14.5 16.5L17 19" stroke-width="0.75"/>
 </svg>

@@ -2,13 +2,13 @@
   <title id="t-39">圆柱 / Cylinder</title>
   <desc id="d-39">标注半径r和高h</desc>
   <g id="g-39-圆柱">
-    <ellipse cx="60" cy="25" rx="35" ry="12" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5"/>
-    <line fill="none" x1="25" y1="25" x2="25" y2="95" stroke="#1f2937" stroke-width="1.5"/>
-    <line fill="none" x1="95" y1="25" x2="95" y2="95" stroke="#1f2937" stroke-width="1.5"/>
-    <path d="M25,95 A35,12 0 0,0 95,95" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5"/>
-    <path d="M25,95 A35,12 0 0,1 95,95" fill="none" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <ellipse cx="60" cy="25" rx="35" ry="12" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
+    <line fill="none" x1="25" y1="25" x2="25" y2="95" stroke="#1B2733" stroke-width="1.5"/>
+    <line fill="none" x1="95" y1="25" x2="95" y2="95" stroke="#1B2733" stroke-width="1.5"/>
+    <path d="M25,95 A35,12 0 0,0 95,95" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
+    <path d="M25,95 A35,12 0 0,1 95,95" fill="none" stroke="#1B2733" stroke-width="1.5" stroke-dasharray="4 3"/>
     <line fill="none" x1="60" y1="25" x2="95" y2="25" stroke="#0072B2" stroke-width="0.75" stroke-dasharray="4 3" data-drole="series-1"/>
     <text x="78" y="20" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#0072B2" text-anchor="middle" data-drole="series-1">r</text>
-    <text x="100" y="62" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#6b7280" text-anchor="start">h</text>
+    <text x="100" y="62" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#6B7280" text-anchor="start">h</text>
   </g>
 </svg>

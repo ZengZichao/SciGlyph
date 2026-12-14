@@ -374,7 +374,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "monitoring-sensors",
    "canvas": "0 0 128 128",
-   "desc": "风向标。",
+   "desc": "风向标，箭头指示来风方向并配合方位刻度",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

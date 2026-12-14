@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
      class="pp-icon pp-methods" role="img" aria-labelledby="t-electroporation d-electroporation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
   <title id="t-electroporation">Electroporation</title>
-  <desc id="d-electroporation">电穿孔转化: 高压脉冲在细胞膜形成瞬态孔洞, 使DNA进入细胞。关键词: electroporation, cuvette, transformation, pulse, competent cell</desc>
+  <desc id="d-electroporation">Electroporation: a high-voltage pulse creates transient pores in the cell membrane, allowing DNA to enter. Keywords: electroporation, cuvette, transformation, pulse, competent cell</desc>
   <g id="layer-body" data-name="body">
     <rect x="30" y="15" width="40" height="60" rx="3" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>
     <rect x="33" y="18" width="5" height="54" rx="1" fill="#93A0AC" stroke="#1B2733" stroke-width="0.5" data-pp="muted"/>

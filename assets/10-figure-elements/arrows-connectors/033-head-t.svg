@@ -2,9 +2,9 @@
   <title id="t-33">T形端头 / Head T</title>
   <desc id="d-33">T形线端头</desc>
   <g id="g-33-T形端头">
-    <line x1="10" y1="24" x2="78" y2="24" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <rect x="78" y="12" width="4" height="24" fill="#1f2937"/>
-    <rect x="72" y="12" width="16" height="4" fill="#1f2937"/>
-    <rect x="72" y="32" width="16" height="4" fill="#1f2937"/>
+    <line x1="10" y1="24" x2="78" y2="24" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <rect x="78" y="12" width="4" height="24" fill="#1B2733"/>
+    <rect x="72" y="12" width="16" height="4" fill="#1B2733"/>
+    <rect x="72" y="32" width="16" height="4" fill="#1B2733"/>
   </g>
 </svg>

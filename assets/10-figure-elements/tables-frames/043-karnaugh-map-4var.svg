@@ -2,29 +2,29 @@
   <title id="t-43">卡诺图 / Karnaugh-Map-4Var</title>
   <desc id="d-43">4变量卡诺图</desc>
   <g id="g-43-卡诺图" transform="translate(32,0)">
-    <text x="150" y="22" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1f2937" text-anchor="middle">CD</text>
-    <text x="22" y="143" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1f2937" text-anchor="middle">AB</text>
-    <line x1="60" y1="50" x2="240" y2="50" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <line x1="60" y1="50" x2="60" y2="230" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <line x1="60" y1="95" x2="240" y2="95" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <line x1="105" y1="50" x2="105" y2="230" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <line x1="60" y1="140" x2="240" y2="140" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <line x1="150" y1="50" x2="150" y2="230" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <line x1="60" y1="185" x2="240" y2="185" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <line x1="195" y1="50" x2="195" y2="230" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <line x1="60" y1="230" x2="240" y2="230" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <line x1="240" y1="50" x2="240" y2="230" stroke="#1f2937" stroke-width="1.5" fill="none"/>
-    <text x="45" y="76" font-size="9" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">00</text>
-    <text x="82" y="40" font-size="9" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">00</text>
-    <text x="45" y="121" font-size="9" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">01</text>
-    <text x="127" y="40" font-size="9" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">01</text>
-    <text x="45" y="166" font-size="9" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">11</text>
-    <text x="172" y="40" font-size="9" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">11</text>
-    <text x="45" y="211" font-size="9" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">10</text>
-    <text x="217" y="40" font-size="9" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">10</text>
-    <text x="82" y="76" font-size="11" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">1</text>
-    <text x="127" y="121" font-size="11" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">1</text>
-    <text x="172" y="166" font-size="11" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">1</text>
-    <text x="217" y="211" font-size="11" fill="#1f2937" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">1</text>
+    <text x="150" y="22" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">CD</text>
+    <text x="22" y="143" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">AB</text>
+    <line x1="60" y1="50" x2="240" y2="50" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <line x1="60" y1="50" x2="60" y2="230" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <line x1="60" y1="95" x2="240" y2="95" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <line x1="105" y1="50" x2="105" y2="230" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <line x1="60" y1="140" x2="240" y2="140" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <line x1="150" y1="50" x2="150" y2="230" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <line x1="60" y1="185" x2="240" y2="185" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <line x1="195" y1="50" x2="195" y2="230" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <line x1="60" y1="230" x2="240" y2="230" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <line x1="240" y1="50" x2="240" y2="230" stroke="#1B2733" stroke-width="1.5" fill="none"/>
+    <text x="45" y="76" font-size="9" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">00</text>
+    <text x="82" y="40" font-size="9" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">00</text>
+    <text x="45" y="121" font-size="9" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">01</text>
+    <text x="127" y="40" font-size="9" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">01</text>
+    <text x="45" y="166" font-size="9" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">11</text>
+    <text x="172" y="40" font-size="9" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">11</text>
+    <text x="45" y="211" font-size="9" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">10</text>
+    <text x="217" y="40" font-size="9" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">10</text>
+    <text x="82" y="76" font-size="11" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">1</text>
+    <text x="127" y="121" font-size="11" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">1</text>
+    <text x="172" y="166" font-size="11" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">1</text>
+    <text x="217" y="211" font-size="11" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">1</text>
   </g>
 </svg>

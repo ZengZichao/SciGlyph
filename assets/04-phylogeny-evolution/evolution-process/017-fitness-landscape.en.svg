@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-fitness_landscape d-fitness_landscape" data-license="CC-BY-4.0" data-copyright="ZengZichao">
 <title id="t-fitness_landscape">Fitness Landscape</title>
-<desc id="d-fitness_landscape">双峰适应性景观:局部峰与全局峰,种群跨越适应度谷 关键词: fitness landscape, peak, valley, adaptation, Wright</desc>
+<desc id="d-fitness_landscape">Bimodal fitness landscape: local and global peaks, with the population crossing a fitness valley. Keywords: fitness landscape, peak, valley, adaptation, Wright</desc>
 <g data-name="body">
 <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
 <text x="300" y="24" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Fitness Landscape</text>
@@ -35,6 +35,6 @@
 <text x="425" y="334" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="start">Population trajectory</text>
 <circle cx="415" cy="350" r="4" fill="#C42D2D" data-pp="alert" stroke="#1B2733" stroke-width="0.5"/>
 <text x="425" y="354" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="start">Adaptive peak</text>
-<text font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="start" font-size="9" x="410" y="366">Drift can cross valleys</text>
+<text font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="start" font-size="7" x="502.9" y="341.79">Drift can cross valleys</text><line x1="500.68" y1="332.18" x2="502.9" y2="337.75" stroke="#5A6B7B" stroke-width="0.5" stroke-dasharray="1.5,1.2"/>
 </g>
 </svg>

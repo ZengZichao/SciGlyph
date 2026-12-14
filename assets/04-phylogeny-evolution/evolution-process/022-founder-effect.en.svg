@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-founder_effect d-founder_effect" data-license="CC-BY-4.0" data-copyright="ZengZichao">
 <title id="t-founder_effect">Founder Effect</title>
-<desc id="d-founder_effect">少数个体迁移建立新种群,等位基因频率偏移 关键词: founder, effect, migration, allele, bottleneck</desc>
+<desc id="d-founder_effect">A few migrants establish a new population, shifting allele frequencies. Keywords: founder effect, migration, allele, bottleneck</desc>
 <defs>
 <marker id="pp22__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink"/>
@@ -96,7 +96,7 @@
 <text x="402" y="280" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="middle">B</text>
 <rect x="60" y="300" width="480" height="70" fill="#FFFFFF" data-pp="white" stroke="#93A0AC" stroke-width="1" rx="4"/>
 <text x="300" y="320" font-size="10" font-family="Inter,Helvetica,Arial,sans-serif" fill="#C42D2D" data-pp="alert" text-anchor="middle" font-weight="bold">Lost alleles</text>
-<text x="300" y="340" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="middle">C–F present in source but absent in founders</text>
+<text x="300" y="340" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="middle">C–F present in the source population but absent from founders</text>
 <text x="300" y="358" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted" text-anchor="middle">Amish · Finland · Pacific islands</text>
 </g>
 </svg>

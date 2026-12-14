@@ -1,24 +1,42 @@
-# SciGlyph · 绘图素材库（科研绘图 SVG 素材，v1.0.0）
+# SciGlyph · 科研绘图 SVG 素材库（v1.0.0）
 
-**SciGlyph** —— 面向科研绘图的开源 SVG 素材库：**2830 个主素材**（另有 260 个 `.en.svg` 英文文本变体），按 12 个学科大类组织，含五个画风系列与三种形态（插画/示意图/图标）。
+**一套可直接用于论文配图的科研 SVG 素材库。** 收录 **2830 个主素材**，按 12 个学科大类组织，覆盖插画、示意图表与图标三种形态；另有 260 个 `.en.svg` 英文文本变体。全部为纯静态 SVG，零依赖即可离线浏览。
 
 > ⚠️ **AI 生成声明**：本库全部素材由 AI（大模型）辅助生成，并经人工审查与程序化质检；虽经逐文件校核，仍可能存在科学性或事实性误差。**正式使用（尤其是论文发表）前，请对照权威文献与官方标准自行核实图中信息的准确性。**
+
+## 目录
+
+- [快速开始](#快速开始)
+- [预览](#预览)
+- [12 个学科大类](#12-个学科大类)
+- [素材约定](#素材约定)
+- [质检与构建](#质检与构建)
+- [目录结构](#目录结构)
+- [文档与许可](#文档与许可)
+
+## 快速开始
+
+1. **浏览画廊**：双击根目录 `index.html`，即可离线搜索，按学科、画风系列与形态过滤，并切换中英文与亮暗主题。
+2. **取用素材**：在 `assets/` 下找到目标 SVG，直接拖入 Illustrator、Inkscape、Figma 或 Office；图标类使用 `currentColor`，可随文字颜色换肤。
+3. **提交校验**：新增或修改素材后运行 `python3 tools/check_repo.py`，结构、命名、许可与渲染问题会被一次性拦下。
 
 ## 预览
 
 ![全库总览](preview/sciglyph-overview.png)
 
+*全库总览：12 个学科大类的素材分布。*
+
 ![五个画风系列](preview/sciglyph-series.png)
+
+*五个画风系列：classic / atlas / icon24 / primitives / labflow。*
 
 ![器皿·仪器·安全](preview/sciglyph-lab.png)
 
+*器皿、仪器与安全标识。*
+
 ![图版构件·图表·图标](preview/sciglyph-figures.png)
 
-- 许可：素材 **CC BY 4.0**（权利人 ZengZichao）；工具与页面代码 **MIT**。
-- 英文文档：[README.en.md](README.en.md)；画风系列说明：[README-SERIES.md](README-SERIES.md) / [README-SERIES.en.md](README-SERIES.en.md)。
-- 浏览：直接双击打开根目录 `index.html`（离线可用，支持中英切换与亮暗主题）。
-- 在线画廊：推送到 GitHub 后由 Pages 自动发布（见 [DEPLOY.md](DEPLOY.md)）。
-- 引用：见 [CITATION.cff](CITATION.cff) 与 [NOTICE](NOTICE)。
+*图版构件、图表与图标。*
 
 ## 12 个学科大类
 
@@ -40,21 +58,45 @@
 
 形态分布：插画 1102 · 示意图表 1224 · 图标 504。
 
-## 使用约定
+## 素材约定
 
-- 文件名 `NNN-slug-en.svg`（三位序号 + 全局唯一 kebab 英文 slug）；含中文渲染文本的素材配有同名 `.en.svg` 英文版。
-- 全部素材：零脚本、零外链、零内嵌位图；颜色为字面 hex；中文版字体链含 CJK 回退族。
-- 每个素材携带 `data-license="CC-BY-4.0" data-copyright="ZengZichao"`；manifest 每条含 license/license_uri/attribution。
-- 质检总闸门：`python3 tools/check_repo.py`（结构/命名/manifest/SVG 安全/许可/字体链/字号下限/标签零重叠/文字出画/可渲染性/安全标志对称/zh-en 配对）；画廊与素材的一致性由 `python3 tools/check_site.py` 校验。
+- **命名**：中文原图 `NNN-slug.svg`，英文变体为同名加 `.en.svg`；三位序号连续，slug 全库唯一、纯 ASCII 小写 kebab-case。
+- **双语**：含中文渲染文本的素材均提供 `.en.svg` 英文版。
+- **构成**：零脚本、零外链、零内嵌位图；颜色一律字面 hex；中文版字体链含 CJK 回退族。
+- **许可元数据**：每个文件内嵌 `data-license="CC-BY-4.0" data-copyright="ZengZichao"`；manifest 每条含 license / license_uri / attribution。
+- **索引**：`assets/manifest.json` 为全库索引，列出分类、子目录、计数、series/format 与许可信息。
+
+## 质检与构建
+
+| 命令 | 作用 |
+|---|---|
+| `python3 tools/check_repo.py` | 素材总闸门：结构、命名、manifest、SVG 安全、许可、字体链、字号下限、标签零重叠、文字出画、可渲染性、安全标志对称、zh-en 配对 |
+| `python3 tools/check_site.py` | 画廊一致性：`index.html` 内联数据与 `assets/`、manifest 一一对应，且页面自包含 |
+| `python3 tools/reorg/docs_gen.py` | 重新生成全部文档（README、SPEC、CONTRIBUTING、NOTICE）；产物请勿手工修改 |
+
+> 渲染预览图还需安装 `requirements-dev.txt` 中的依赖（cairosvg、Pillow、numpy、scipy）；画廊交互测试需 Node ≥ 18 与 jsdom。
 
 ## 目录结构
 
 ```
-绘图素材库/
+SciGlyph/
+├── index.html               # 单文件画廊（搜索/过滤/中英切换/亮暗主题）
+├── assets/                  # 12 个学科大类
+│   ├── manifest.json        # 全库索引（分类、计数、series/format、许可）
+│   └── 01..12-*/            # 每类：manifest.json + SPEC.md/.en.md + 子目录素材
+├── preview/                 # 整合预览图（sciglyph-*.png）
+├── tools/                   # 质检、构建与文档生成
+│   ├── check_repo.py        # 素材总闸门
+│   ├── check_site.py        # 画廊与素材一致性
+│   └── reorg/               # 画廊、预览、文档与迁移工具
 ├── README.md / README.en.md / README-SERIES.md / README-SERIES.en.md
-├── LICENSE (MIT) / LICENSE-ASSETS (CC BY 4.0) / NOTICE / CITATION.cff
-├── index.html            # 唯一画廊（搜索/过滤/中英切换/亮暗主题）
-├── preview/              # 整合预览图（sciglyph-*.png）
-├── assets/01..12-*/      # 12 大类，每类含子目录与 SPEC
-└── tools/                # 质检与构建工具
+├── CONTRIBUTING.md / DEPLOY.md / CITATION.cff
+└── LICENSE (MIT) / LICENSE-ASSETS (CC BY 4.0) / NOTICE
 ```
+
+## 文档与许可
+
+- 英文文档：[README.en.md](README.en.md)；画风系列说明：[README-SERIES.md](README-SERIES.md) / [README-SERIES.en.md](README-SERIES.en.md)。
+- 贡献流程：[CONTRIBUTING.md](CONTRIBUTING.md)；GitHub Pages 部署：[DEPLOY.md](DEPLOY.md)。
+- 许可：素材 **CC BY 4.0**（权利人 ZengZichao，详见 [LICENSE-ASSETS](LICENSE-ASSETS)）；工具与页面代码 **MIT**（详见 [LICENSE](LICENSE)）。
+- 引用与署名：见 [CITATION.cff](CITATION.cff) 与 [NOTICE](NOTICE)。

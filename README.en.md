@@ -1,24 +1,42 @@
-# SciGlyph — Scientific Illustration Asset Library (SVG, v1.0.0)
+# SciGlyph — Scientific Illustration SVG Library (v1.0.0)
 
-**SciGlyph** is an open SVG library for scientific figure-making: **2830 assets** (plus 260 `.en.svg` English-text variants), organized into 12 discipline categories, five visual series and three formats (illustration / diagram / icon).
+**A scientific SVG asset library ready for publication figures.** 2830 base assets organized into 12 discipline categories, covering three formats (illustration / diagram / icon), plus 260 `.en.svg` English-text variants. Pure static SVG — browse offline with zero dependencies.
 
 > ⚠️ **AI-generated notice**: every asset in this library was generated with the assistance of AI models, followed by human review and automated QA checks. Errors may still remain — **before formal use (especially publication), verify the scientific accuracy of each figure against authoritative sources.**
+
+## Contents
+
+- [Quick start](#quick-start)
+- [Preview](#preview)
+- [12 categories](#12-categories)
+- [Conventions](#conventions)
+- [Quality & build](#quality--build)
+- [Layout](#layout)
+- [Docs & license](#docs--license)
+
+## Quick start
+
+1. **Browse**: open `index.html` from the repo root — search, filter by category/series/format, and switch zh/en and light/dark, all offline.
+2. **Use an asset**: drop any SVG from `assets/` into Illustrator, Inkscape, Figma or Office. Icons use `currentColor`, so they re-tint with the surrounding text.
+3. **Validate**: after adding or editing assets, run `python3 tools/check_repo.py` — structure, naming, licensing and rendering issues are caught in one pass.
 
 ## Preview
 
 ![Overview](preview/sciglyph-overview.png)
 
+*Overview: asset distribution across the 12 categories.*
+
 ![Five visual series](preview/sciglyph-series.png)
+
+*Five visual series: classic / atlas / icon24 / primitives / labflow.*
 
 ![Glassware, instruments and safety](preview/sciglyph-lab.png)
 
+*Glassware, instruments and safety signage.*
+
 ![Figure elements, charts and icons](preview/sciglyph-figures.png)
 
-- License: assets **CC BY 4.0** (© ZengZichao); tooling and pages **MIT**.
-- Chinese documentation: [README.md](README.md); series guide: [README-SERIES.en.md](README-SERIES.en.md) / [README-SERIES.md](README-SERIES.md).
-- Browse: open `index.html` from the repo root (works offline, with zh/en toggle and light/dark themes).
-- Online gallery: pushed to GitHub and published automatically via Pages (see [DEPLOY.en.md](DEPLOY.en.md)).
-- Citation: see [CITATION.cff](CITATION.cff) and [NOTICE](NOTICE).
+*Figure elements, charts and icons.*
 
 ## 12 categories
 
@@ -42,19 +60,43 @@ Format mix: illustration 1102 · diagram 1224 · icon 504.
 
 ## Conventions
 
-- File names follow `NNN-slug-en.svg` (3-digit number + globally unique kebab-case English slug); assets with rendered Chinese text ship with a matching `.en.svg` English variant.
-- Every asset: no scripts, no external references, no embedded bitmaps; literal hex colors; Chinese text uses a CJK-fallback font stack.
-- Each file carries `data-license="CC-BY-4.0" data-copyright="ZengZichao"`; every manifest entry includes license/license_uri/attribution.
-- Quality gate: `python3 tools/check_repo.py` (structure, naming, manifest, SVG safety, licensing, font stacks, minimum type size, zero label overlap, no text overflow, renderability, safety-symbol symmetry, zh/en pairing); `python3 tools/check_site.py` keeps the gallery and the assets in sync.
+- **Naming**: Chinese originals use `NNN-slug.svg`; English variants add `.en.svg` to the same stem. Numbers are sequential; slugs are globally unique lowercase ASCII kebab-case.
+- **Bilingual**: every asset with rendered Chinese text ships with an `.en.svg` variant.
+- **Markup**: no scripts, no external references, no embedded bitmaps; literal hex colors; Chinese text uses a CJK-fallback font stack.
+- **License metadata**: each file embeds `data-license="CC-BY-4.0" data-copyright="ZengZichao"`; every manifest entry includes license / license_uri / attribution.
+- **Index**: `assets/manifest.json` is the library index, listing categories, subfolders, counts, series/format and licensing.
+
+## Quality & build
+
+| Command | Purpose |
+|---|---|
+| `python3 tools/check_repo.py` | Asset gate: structure, naming, manifest, SVG safety, licensing, font stacks, minimum type size, zero label overlap, no text overflow, renderability, safety-symbol symmetry, zh/en pairing |
+| `python3 tools/check_site.py` | Gallery consistency: inline data in `index.html` matches `assets/` and manifests one-to-one, and the page is self-contained |
+| `python3 tools/reorg/docs_gen.py` | Regenerate all documentation (README, SPEC, CONTRIBUTING, NOTICE); do not edit the generated output by hand |
+
+> Rendering previews additionally needs the packages in `requirements-dev.txt` (cairosvg, Pillow, numpy, scipy); gallery interaction tests need Node ≥ 18 and jsdom.
 
 ## Layout
 
 ```
-绘图素材库/
+SciGlyph/
+├── index.html               # single-file gallery (search/filter/zh-en/light-dark)
+├── assets/                  # 12 discipline categories
+│   ├── manifest.json        # library index (categories, counts, series/format, licensing)
+│   └── 01..12-*/            # per category: manifest.json + SPEC.md/.en.md + subfolder assets
+├── preview/                 # consolidated preview images (sciglyph-*.png)
+├── tools/                   # QA, build and docs generation
+│   ├── check_repo.py        # asset gate
+│   ├── check_site.py        # gallery/asset consistency
+│   └── reorg/               # gallery, preview, docs and migration tools
 ├── README.md / README.en.md / README-SERIES.md / README-SERIES.en.md
-├── LICENSE (MIT) / LICENSE-ASSETS (CC BY 4.0) / NOTICE / CITATION.cff
-├── index.html            # single gallery (search/filter/zh-en/light-dark)
-├── preview/              # consolidated preview images (sciglyph-*.png)
-├── assets/01..12-*/      # 12 categories, each with subfolders and a SPEC
-└── tools/                # QA and build tooling
+├── CONTRIBUTING.md / DEPLOY.md / CITATION.cff
+└── LICENSE (MIT) / LICENSE-ASSETS (CC BY 4.0) / NOTICE
 ```
+
+## Docs & license
+
+- Chinese documentation: [README.md](README.md); series guide: [README-SERIES.en.md](README-SERIES.en.md) / [README-SERIES.md](README-SERIES.md).
+- Contributing: [CONTRIBUTING.en.md](CONTRIBUTING.en.md); GitHub Pages deployment: [DEPLOY.en.md](DEPLOY.en.md).
+- License: assets **CC BY 4.0** (© ZengZichao; see [LICENSE-ASSETS](LICENSE-ASSETS)); tooling and page code **MIT** (see [LICENSE](LICENSE)).
+- Citation and attribution: see [CITATION.cff](CITATION.cff) and [NOTICE](NOTICE).

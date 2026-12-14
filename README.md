@@ -72,7 +72,7 @@
 |---|---|
 | `python3 tools/check_repo.py` | 素材总闸门：结构、命名、manifest、SVG 安全、许可、字体链、字号下限、标签零重叠、文字出画、可渲染性、安全标志对称、zh-en 配对 |
 | `python3 tools/check_site.py` | 画廊一致性：`index.html` 内联数据与 `assets/`、manifest 一一对应，且页面自包含 |
-| `python3 tools/reorg/docs_gen.py` | 重新生成全部文档（README、SPEC、CONTRIBUTING、NOTICE）；产物请勿手工修改 |
+| `python3 tools/reorg/docs_gen.py` | 统一生成全部文档（README / README-SERIES / 12×SPEC / CONTRIBUTING / DEPLOY / NOTICE / CITATION）；产物请勿手工修改 |
 
 > 渲染预览图还需安装 `requirements-dev.txt` 中的依赖（cairosvg、Pillow、numpy、scipy）；画廊交互测试需 Node ≥ 18 与 jsdom。
 
@@ -90,13 +90,22 @@ SciGlyph/
 │   ├── check_site.py        # 画廊与素材一致性
 │   └── reorg/               # 画廊、预览、文档与迁移工具
 ├── README.md / README.en.md / README-SERIES.md / README-SERIES.en.md
-├── CONTRIBUTING.md / DEPLOY.md / CITATION.cff
-└── LICENSE (MIT) / LICENSE-ASSETS (CC BY 4.0) / NOTICE
+├── CONTRIBUTING.md / CONTRIBUTING.en.md / DEPLOY.md / DEPLOY.en.md
+├── CITATION.cff / NOTICE / NOTICE.en.md
+└── LICENSE (MIT) / LICENSE-ASSETS (CC BY 4.0) / LICENSE.md (许可总纲)
 ```
 
 ## 文档与许可
 
-- 英文文档：[README.en.md](README.en.md)；画风系列说明：[README-SERIES.md](README-SERIES.md) / [README-SERIES.en.md](README-SERIES.en.md)。
-- 贡献流程：[CONTRIBUTING.md](CONTRIBUTING.md)；GitHub Pages 部署：[DEPLOY.md](DEPLOY.md)。
-- 许可：素材 **CC BY 4.0**（权利人 ZengZichao，详见 [LICENSE-ASSETS](LICENSE-ASSETS)）；工具与页面代码 **MIT**（详见 [LICENSE](LICENSE)）。
-- 引用与署名：见 [CITATION.cff](CITATION.cff) 与 [NOTICE](NOTICE)。
+| 文档 | 内容 |
+|---|---|
+| [README.md](README.md) / [README.en.md](README.en.md) | 总览、快速开始与全库统计（本页） |
+| [README-SERIES.md](README-SERIES.md) / [README-SERIES.en.md](README-SERIES.en.md) | 五个画风系列、三种形态的定义与分布 |
+| [assets/01-cells-microbes/SPEC.md](assets/01-cells-microbes/SPEC.md) 等 12 份 / `SPEC.en.md` | 各学科大类的子目录构成、画风与形态分布、科学口径 |
+| [CONTRIBUTING.md](CONTRIBUTING.md) / [CONTRIBUTING.en.md](CONTRIBUTING.en.md) | 环境、命名规范、SVG 硬性要求与质检闸门 |
+| [DEPLOY.md](DEPLOY.md) / [DEPLOY.en.md](DEPLOY.en.md) | GitHub Pages 部署、发布前自检与容量限制 |
+| [CITATION.cff](CITATION.cff) | 机器可读引用元数据（GitHub 侧栏可直接引用） |
+| [NOTICE](NOTICE) / [NOTICE.en.md](NOTICE.en.md) | 许可归属、署名方式、AI 生成与安全标志声明 |
+| [LICENSE.md](LICENSE.md) · [LICENSE](LICENSE) · [LICENSE-ASSETS](LICENSE-ASSETS) | 许可总纲、MIT 全文、CC BY 4.0 全文 |
+
+以上文档均由 `python3 tools/reorg/docs_gen.py` 生成，中英文同源；请勿手工修改产物。

@@ -1,17 +1,57 @@
-## 10 图版构件（Figure Elements）
+# 10 · 图版构件
+
+**Figure Elements** · 325 个素材 · 7 个子目录
+
+> 语言：中文 · [English](SPEC.en.md) · [返回全库 README](../../README.md)
+
+## 本类范围
 
 本类覆盖图版构件：比例与尺度参照、图版布局、箭头与连接件、几何与数学、表格与框线、标签与标牌、流程连接符。用途：论文图版的通用件——比例尺、图例、面板骨架、误差线等。
 
-| 子目录 | 数量 |
-|---|---|
-| `scale-reference` | 13 |
-| `figure-layout` | 85 |
-| `arrows-connectors` | 56 |
-| `geometry-math` | 60 |
-| `tables-frames` | 60 |
-| `labels-tags` | 33 |
-| `connectors` | 18 |
+## 子目录构成
 
-共 325 个素材 · 规格：命名 `NNN-slug-en.svg`、许可 CC BY 4.0（元数据内嵌）、含中文渲染文本的素材配 `.en.svg`。
+| 子目录 | 中文名称 | English name | 素材数 |
+|---|---|---|---|
+| `scale-reference` | 比例与尺度参照 | Scale Reference | 13 |
+| `figure-layout` | 图版布局 | Figure Layout | 85 |
+| `arrows-connectors` | 箭头与连接件 | Arrows & Connectors | 56 |
+| `geometry-math` | 几何与数学 | Geometry & Math | 60 |
+| `tables-frames` | 表格与框线 | Tables & Frames | 60 |
+| `labels-tags` | 标签与标牌 | Labels & Tags | 33 |
+| `connectors` | 流程连接符 | Flow Connectors | 18 |
+| **合计** | | | **325** |
 
-`geometry-math` 中的纯文本数学符号（049–058：Σ、∫、∂、∇、∞、√、∝、≤ 等）依赖数学字体渲染，已声明 `Cambria Math / STIX Two Math / DejaVu Serif` 回退链；在缺少这些字体的软件中建议改用轮廓版或先嵌入字体。
+## 画风与形态分布
+
+| series | 名称 | 素材数 | 占比 |
+|---|---|---|---|
+| `classic` | 经典科研插画 | 0 | 0% |
+| `atlas` | 微生物图谱 | 98 | 30.2% |
+| `icon24` | 24×24 线性图标 | 18 | 5.5% |
+| `primitives` | 科研通用图元 | 176 | 54.2% |
+| `labflow` | 实验室流程与设备 | 33 | 10.2% |
+
+| format | 含义 | 素材数 | 占比 |
+|---|---|---|---|
+| `illustration` | 插画 | 33 | 10.2% |
+| `diagram` | 示意图表 | 274 | 84.3% |
+| `icon` | 图标（currentColor 可换肤） | 18 | 5.5% |
+
+## 规格与约定
+
+- **命名**：中文原图 `NNN-slug.svg`，英文变体 `NNN-slug.en.svg`；三位序号在本子目录内从 001 连续，slug 全库唯一、纯 ASCII 小写 kebab-case。
+- **构成**：单文件 SVG，零脚本、零外链、零内嵌位图；颜色一律字面 hex。
+- **字体**：中文版 `'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif`，英文版 `Inter,Helvetica,Arial,sans-serif`。
+- **许可**：CC BY 4.0，文件内嵌 `data-license="CC-BY-4.0"` 与 `data-copyright="ZengZichao"`；条目元数据见本目录 `manifest.json`。
+- **索引**：全库索引见 [`assets/manifest.json`](../../assets/manifest.json)；本类索引见 [`manifest.json`](manifest.json)。
+
+上一类：[09 安全·防护与标识](../09-safety-signage/SPEC.md) · 下一类：[11 图示语法·流程与图表](../11-diagrams-charts/SPEC.md)
+
+## 相关文档
+
+- [README.md](../../README.md) / [README.en.md](../../README.en.md) — 总览、快速开始与 12 大类统计
+- [README-SERIES.md](../../README-SERIES.md) / [README-SERIES.en.md](../../README-SERIES.en.md) — 五个画风系列与三种形态
+- 各学科大类 SPEC：与本文同目录的 `SPEC.md` / `SPEC.en.md`
+- [CONTRIBUTING.md](../../CONTRIBUTING.md) / [CONTRIBUTING.en.md](../../CONTRIBUTING.en.md) — 命名、SVG 硬性要求与质检闸门
+- [DEPLOY.md](../../DEPLOY.md) / [DEPLOY.en.md](../../DEPLOY.en.md) — GitHub Pages 部署与发布后自检
+- [CITATION.cff](../../CITATION.cff) — 引用元数据；[NOTICE](../../NOTICE) / [NOTICE.en.md](../../NOTICE.en.md) — 许可与 AI 生成声明

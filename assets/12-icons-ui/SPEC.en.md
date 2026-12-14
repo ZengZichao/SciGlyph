@@ -6,7 +6,7 @@
 
 ## Scope
 
-Covers general icons and UI: line icons and solid icons. All sit on a 24×24 grid with stroke widths 0.75/1/1.5; the primary ink uses `currentColor` so icons follow the surrounding text color, for UI and small in-figure use.
+Covers general icons and UI: two icon sets (line icons and color-accent icons). All sit on a 24×24 or 48×48 grid for UI and small in-figure use.
 
 ## Subfolders
 
@@ -21,9 +21,9 @@ Covers general icons and UI: line icons and solid icons. All sit on a 24×24 gri
 |---|---|---|---|
 | `classic` | Classic scientific illustration | 0 | 0% |
 | `atlas` | Microbe atlas | 0 | 0% |
-| `icon24` | 24×24 line icons | 0 | 0% |
-| `primitives` | General scientific primitives | 68 | 69.4% |
-| `labflow` | Lab workflow & equipment | 30 | 30.6% |
+| `icon24` | 24×24 line icons | 98 | 100.0% |
+| `primitives` | General scientific primitives | 0 | 0% |
+| `labflow` | Lab workflow & equipment | 0 | 0% |
 
 | format | Meaning | Assets | Share |
 |---|---|---|---|

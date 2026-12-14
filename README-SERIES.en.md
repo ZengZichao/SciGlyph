@@ -19,9 +19,9 @@
 |---|---|---|---|---|
 | `classic` | Classic scientific illustration | Clean line work with flat low-saturation fills, for textbooks and review figures. | 174 | 6.1% |
 | `atlas` | Microbe atlas | Atlas-level detail: leader-line labels, scale bars, color-blind-safe semantic colors. | 947 | 33.5% |
-| `icon24` | 24×24 line icons | Uniform grid and stroke, ideal for UI and small in-figure use. | 406 | 14.3% |
-| `primitives` | General scientific primitives | Cross-discipline building blocks: arrows, chart skeletons, circuit and flow symbols. | 644 | 22.8% |
-| `labflow` | Lab workflow & equipment | Equipment block diagrams, workflow nodes and safety signage with readable flow direction. | 659 | 23.3% |
+| `icon24` | 24×24 line icons | Uniform grid and stroke, ideal for UI and small in-figure use. | 504 | 17.8% |
+| `primitives` | General scientific primitives | Cross-discipline building blocks: arrows, chart skeletons, circuit and flow symbols. | 576 | 20.4% |
+| `labflow` | Lab workflow & equipment | Equipment block diagrams, workflow nodes and safety signage with readable flow direction. | 629 | 22.2% |
 
 ## Series by category
 
@@ -38,8 +38,8 @@
 | [09 Safety & Signage](assets/09-safety-signage/SPEC.en.md) | 0 | 0 | 57 | 0 | 134 | 191 |
 | [10 Figure Elements](assets/10-figure-elements/SPEC.en.md) | 0 | 98 | 18 | 176 | 33 | 325 |
 | [11 Diagrams, Flows & Charts](assets/11-diagrams-charts/SPEC.en.md) | 0 | 0 | 42 | 264 | 131 | 437 |
-| [12 Icons & UI](assets/12-icons-ui/SPEC.en.md) | 0 | 0 | 0 | 68 | 30 | 98 |
-| **Total** | 174 | 947 | 406 | 644 | 659 | **2830** |
+| [12 Icons & UI](assets/12-icons-ui/SPEC.en.md) | 0 | 0 | 98 | 0 | 0 | 98 |
+| **Total** | 174 | 947 | 504 | 576 | 629 | **2830** |
 
 ## Three formats
 

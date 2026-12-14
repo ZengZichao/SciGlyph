@@ -6,7 +6,7 @@
 
 ## Scope
 
-Covers figure elements: scale reference, figure layout, arrows & connectors, geometry & math, tables & frames, labels & tags, flow connectors. Use: generic building blocks for publication figures — scale bars, legends, panel skeletons, error bars.
+Covers figure elements: scale reference, figure layout, arrows & connectors, geometry & math, tables & frames, labels & tags, flow connectors. Use: generic building blocks for publication figures — scale bars, legends, panel skeletons, error bars. The pure-text math symbols in `geometry-math` (049–058: Σ, ∫, ∂, ∇, ∞, √, ∝, ≤, etc.) rely on math fonts and declare a fallback chain of `Cambria Math / STIX Two Math / DejaVu Serif`; when embedding in software lacking these fonts, prefer the outline version or embed the font first.
 
 ## Subfolders
 

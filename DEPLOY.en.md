@@ -99,7 +99,7 @@ Note: creating workflow files through the API/token requires the `workflow` scop
 ## 5. Access and capacity
 
 - Project Pages sites are public to anyone with the URL; the free plan cannot password-protect them.
-- Soft limits are 1 GB per site and 100 GB of monthly bandwidth. This publishable content is about 11.3 MB (2830 base assets plus 260 English variants, 3090 SVGs, averaging about 2.4 KB) — far below both.
+- Soft limits are 1 GB per site and 100 GB of monthly bandwidth. This publishable content is about 11.4 MB (2830 base assets plus 260 English variants, 3090 SVGs, averaging about 2.4 KB) — far below both.
 - The root `.nojekyll` makes Pages skip Jekyll so underscore-prefixed paths are never dropped; `build_site.py` writes one into `site/` too.
 
 ## Related documents

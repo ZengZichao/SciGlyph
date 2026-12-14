@@ -29,7 +29,6 @@ keywords:
   - safety-signage
   - flowchart
   - chart-primitives
-version: "1.0.0"
 date-released: 2026-10-05
 preferred-citation:
   type: dataset
@@ -39,6 +38,5 @@ preferred-citation:
       given-names: "Zichao"
       alias: "ZengZichao"
   year: 2026
-  version: "1.0.0"
   repository-code: "https://github.com/ZengZichao/SciGlyph"
   license: CC-BY-4.0

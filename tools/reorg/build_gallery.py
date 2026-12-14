@@ -128,7 +128,6 @@ I18N = {
     "download_selected": {"zh": "下载所选", "en": "Download selected"},
     "about_pages": {"zh": "在线画廊", "en": "GitHub Pages"},
     "about_repo": {"zh": "开源仓库", "en": "GitHub"},
-    "about_version": {"zh": "版本", "en": "Version"},
     "about_desc": {"zh": "面向科研绘图的开源 SVG 素材库：12 个学科大类、2,830 个主素材与 260 个英文文本变体。素材采用 CC BY 4.0，页面与工具采用 MIT。",
                    "en": "An open SVG library for scientific illustration: 12 disciplines, 2,830 assets and 260 English text variants. Assets CC BY 4.0; page and tools MIT."},
     "about_tech": {"zh": "单文件 · 零构建 · 无 CDN · 可离线", "en": "Single file · Zero build · No CDN · Offline"},
@@ -375,7 +374,7 @@ HTML_BOTTOM = """
       </button>
     </div>
     <div class="about-chips">
-      <span>v1.0.0</span><span>CC BY 4.0</span><span>MIT</span><span data-i18n="about_tech">单文件 · 零构建 · 无 CDN · 可离线</span>
+      <span>CC BY 4.0</span><span>MIT</span><span data-i18n="about_tech">单文件 · 零构建 · 无 CDN · 可离线</span>
     </div>
     <div class="about-keys">
       <span class="k"><kbd>/</kbd><span data-i18n="sc_search">聚焦搜索</span></span>

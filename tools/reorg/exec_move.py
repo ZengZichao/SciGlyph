@@ -114,7 +114,6 @@ def write_manifests(rows):
     top = OrderedDict([
         ("name", "科研绘图素材库"),
         ("name_en", "Scientific Illustration Asset Library"),
-        ("version", "1.0.0"),
         ("license", LICENSE),
         ("license_uri", LICENSE_URI),
         ("attribution", ATTRIBUTION),

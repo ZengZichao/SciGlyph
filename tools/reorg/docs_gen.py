@@ -229,9 +229,9 @@ def related_docs(up, is_zh):
 
 # --------------------------------------------------------------------------- README
 
-def build_readme(rows, total, fmt, en_n, version):
+def build_readme(rows, total, fmt, en_n):
     zh = []
-    zh.append(f"# SciGlyph · 科研绘图 SVG 素材库（v{version}）\n")
+    zh.append("# SciGlyph · 科研绘图 SVG 素材库\n")
     zh.append(f"**一套可直接用于论文配图的科研 SVG 素材库。** 收录 **{total} 个主素材**，按 12 个学科大类组织，"
               f"覆盖插画、示意图表与图标三种形态；另有 {en_n} 个 `.en.svg` 英文文本变体。"
               "全部为纯静态 SVG，零依赖即可离线浏览。\n")
@@ -313,7 +313,7 @@ def build_readme(rows, total, fmt, en_n, version):
     readme_zh = "\n".join(zh) + "\n"
 
     en = []
-    en.append(f"# SciGlyph — Scientific Illustration SVG Library (v{version})\n")
+    en.append("# SciGlyph — Scientific Illustration SVG Library\n")
     en.append(f"**A scientific SVG asset library ready for publication figures.** "
               f"{total} base assets organized into 12 discipline categories, covering three formats "
               f"(illustration / diagram / icon), plus {en_n} `.en.svg` English-text variants. "
@@ -924,7 +924,7 @@ Copyright (c) 2026 ZengZichao · https://github.com/ZengZichao
 
 # --------------------------------------------------------------------------- CITATION
 
-def build_citation(total, en_n, version):
+def build_citation(total, en_n):
     lines = [
         "# Citation File Format (CFF) 1.2.0 — https://citation-file-format.github.io/",
         "# 本文件由 tools/reorg/docs_gen.py 生成，请勿手工修改。",
@@ -959,7 +959,6 @@ def build_citation(total, en_n, version):
         "  - safety-signage",
         "  - flowchart",
         "  - chart-primitives",
-        f'version: "{version}"',
         f"date-released: {RELEASE_DATE}",
         "preferred-citation:",
         "  type: dataset",
@@ -969,7 +968,6 @@ def build_citation(total, en_n, version):
         '      given-names: "Zichao"',
         '      alias: "ZengZichao"',
         f"  year: {RELEASE_DATE[:4]}",
-        f'  version: "{version}"',
         f'  repository-code: "{REPO_URL}"',
         "  license: CC-BY-4.0",
     ]
@@ -982,11 +980,10 @@ def render_all():
     rows, total = cat_rows()
     en_n = en_total()
     ser, fmt, per_cat = dimension_counts()
-    version = load_json(ASSETS / "manifest.json")["version"]
     mb, avg_kb, n_svg = publish_stats()
 
     docs = {}
-    r_zh, r_en = build_readme(rows, total, fmt, en_n, version)
+    r_zh, r_en = build_readme(rows, total, fmt, en_n)
     docs["README.md"] = r_zh
     docs["README.en.md"] = r_en
 
@@ -1012,7 +1009,7 @@ def render_all():
     docs["NOTICE"] = n_zh
     docs["NOTICE.en.md"] = n_en
 
-    docs["CITATION.cff"] = build_citation(total, en_n, version)
+    docs["CITATION.cff"] = build_citation(total, en_n)
     return docs
 
 

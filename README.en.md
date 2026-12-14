@@ -1,4 +1,4 @@
-# SciGlyph — Scientific Illustration SVG Library (v1.0.0)
+# SciGlyph — Scientific Illustration SVG Library
 
 **A scientific SVG asset library ready for publication figures.** 2830 base assets organized into 12 discipline categories, covering three formats (illustration / diagram / icon), plus 260 `.en.svg` English-text variants. Pure static SVG — browse offline with zero dependencies.
 

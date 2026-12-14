@@ -52,6 +52,10 @@ def font(size, bold=False):
         "/System/Library/Fonts/Supplemental/Arial.ttf",
         "/System/Library/Fonts/Helvetica.ttc",
         "/System/Library/Fonts/Menlo.ttc",
+    ] + [
+        "/usr/share/fonts/opentype/noto/" + ("NotoSansCJK-Bold.ttc" if bold else "NotoSansCJK-Regular.ttc"),
+        "/usr/share/fonts/truetype/dejavu/" + ("DejaVuSans-Bold.ttf" if bold else "DejaVuSans.ttf"),
+        "/usr/share/fonts/truetype/liberation/" + ("LiberationSans-Bold.ttf" if bold else "LiberationSans-Regular.ttf"),
     ]
     for name in candidates:
         if Path(name).exists():
@@ -103,8 +107,8 @@ def main():
     for cat in OrderedDict.fromkeys(it["cat"] for it in items):
         cat_items = [it for it in items if it["cat"] == cat]
         tiles += pick(cat_items, 8)
-    zh = "SciGlyph · 科研绘图 SVG 素材库 v1.0.0"
-    en = "SciGlyph - Scientific Illustration Asset Library v1.0.0 (AI-generated, verify before use)"
+    zh = "SciGlyph · 科研绘图 SVG 素材库"
+    en = "SciGlyph - Scientific Illustration Asset Library (AI-generated, verify before use)"
     grid_sheet(tiles, 12, 150,
                zh + " / " + "2830 assets · CC BY 4.0",
                en, OUT / "sciglyph-overview.png")

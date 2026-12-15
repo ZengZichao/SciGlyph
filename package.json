@@ -16,6 +16,6 @@
     "node": ">=18"
   },
   "devDependencies": {
-    "jsdom": "^31.3.0"
+    "jsdom": "^26.0.0"
   }
 }

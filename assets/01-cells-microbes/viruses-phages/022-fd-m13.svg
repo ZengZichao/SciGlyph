@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-fd_m13 d-fd_m13" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-fd_m13 d-fd_m13" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="fd/M13丝状噬菌体" data-name-en="fd M13 filamentous phage" data-tags="m13,fd,filamentous phage,inoviridae,pviii,piii,pvi,fd/m13丝状噬菌体,fd m13 filamentous phage,filamentous">
   <title id="t-fd_m13">fd/M13丝状噬菌体 / fd M13 filamentous phage</title>
-  <desc id="d-fd_m13">fd/M13丝状噬菌体(Inoviridae科)。长丝形(~6.5nm×880nm)，~2700个pVIII主衣壳蛋白螺旋排列包裹ssDNA(+)。pIII(与pVI)位于同一端介导F-pilus识别，另一端为pVII/pIX。非裂解挤出释放。关键词: M13, fd, filamentous phage, Inoviridae, pVIII, pIII, pVI</desc>
+  <desc id="d-fd_m13">fd/M13丝状噬菌体(Inoviridae科)。长丝形(~6.5nm×880nm)，~2700个pVIII主衣壳蛋白螺旋排列包裹ssDNA(+)。pIII(与pVI)位于同一端介导F-pilus识别，另一端为pVII/pIX。非裂解挤出释放。</desc>
   <g id="layer-body-fd_m13" data-name="body">
     <!-- Long filament -->
     <rect x="15" y="38" width="70" height="24" rx="12" ry="12" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1.5"/>

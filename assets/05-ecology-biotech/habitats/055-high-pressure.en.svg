@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-high_pressure d-high_pressure" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-high_pressure d-high_pressure" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="高压" data-name-en="High pressure" data-tags="pressure,piezophile,deep,高压,high pressure,high">
   <title id="t-high_pressure">High pressure</title>
   <desc id="d-high_pressure">High-pressure environment with converging pressure arrows and piezophile cell</desc>
   

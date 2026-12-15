@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="打开的文件夹" data-name-en="folder open" data-cat="basic-icons-ui" aria-labelledby="t-15 d-15" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="打开的文件夹" data-name-en="Folder Open" data-cat="12-icons-ui" aria-labelledby="t-15 d-15" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-tags="文件夹,打开,open,folder,打开的文件夹,folder_open">
   <title id="t-15">打开的文件夹 / Folder Open</title>
-  <desc id="d-15">打开文件夹图标</desc>
+  <desc id="d-15">打开文件夹图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g transform="scale(0.5)">
   <g id="g-15-打开的文件夹">
     <path d="M6 14 L6 36 L10 36 L14 18 L20 14 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>

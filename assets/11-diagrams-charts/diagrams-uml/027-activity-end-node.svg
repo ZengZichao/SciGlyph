@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="双环终点" data-name-en="Activity End Node" data-cat="diagrams-sw-uml" aria-labelledby="t-27 d-27" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="双环终点" data-name-en="Activity End Node" data-cat="11-diagrams-charts" aria-labelledby="t-27 d-27" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="end,node,final,activity,双环终点,activity end node">
   <title id="t-27">双环终点 / Activity End Node</title>
-  <desc id="d-27">活动图牛眼终止节点</desc>
+  <desc id="d-27">活动图牛眼终止节点；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-27-双环终点">
     <circle cx="48" cy="24" r="12" fill="#1B2733"/>
     <circle cx="48" cy="24" r="16" fill="none" stroke="#1B2733" stroke-width="1.5"/>

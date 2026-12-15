@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-flagellar_tumbling d-flagellar_tumbling" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-flagellar_tumbling d-flagellar_tumbling" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="鞭毛反转翻滚" data-name-en="Flagellar Tumbling &amp; Reversal" data-tags="tumbling,cw rotation,run-and-tumble,chemotaxis,鞭毛反转翻滚,flagellar tumbling &amp; reversal,flagellar,reversal">
   <title id="t-flagellar_tumbling">鞭毛反转翻滚 / Flagellar Tumbling &amp; Reversal</title>
-  <desc id="d-flagellar_tumbling">CW rotation causes tumbling, reorienting cell. 关键词: tumbling, CW rotation, run-and-tumble, chemotaxis</desc>
+  <desc id="d-flagellar_tumbling">鞭毛反转翻滚：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现鞭毛反转翻滚，用于科研图版示意。</desc>
   
   <g id="layer-body-flagellar_tumbling" data-name="body">
     <ellipse cx="50" cy="50" rx="14" ry="8" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" transform="rotate(35,50,50)"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-52_rho_termination d-52_rho_termination" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-52_rho_termination d-52_rho_termination" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="ρ依赖终止" data-name-en="Rho-dependent Termination" data-tags="rho factor,rut site,5 to 3 translocation,transcription termination,ρ依赖终止,rho-dependent termination,rho,dependent,termination">
   <title id="t-52_rho_termination">ρ依赖终止 / Rho-dependent Termination</title>
-  <desc id="d-52_rho_termination">ρ因子(Rho)在rut位点(接近RNA 5'端)装载为六聚体环，沿mRNA 5'→3' ATP依赖转位追赶前方暂停的RNAP，解开RNA-DNA杂合体使转录复合体解离。关键词: Rho factor, rut site, 5 to 3 translocation, transcription termination</desc>
+  <desc id="d-52_rho_termination">ρ因子(Rho)在rut位点(接近RNA 5'端)装载为六聚体环，沿mRNA 5'→3' ATP依赖转位追赶前方暂停的RNAP，解开RNA-DNA杂合体使转录复合体解离。</desc>
   <defs>
     <marker id="pp52__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

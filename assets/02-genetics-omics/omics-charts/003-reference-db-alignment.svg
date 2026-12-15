@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="参考数据库序列比对" data-name-en="Reference Database Alignment" data-cat="05-eco-seq" data-tags="序列比对,数据库,参考序列,一致性,错配" role="img" aria-labelledby="t-29-reference-db-alignment d-29-reference-db-alignment" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="参考数据库序列比对" data-name-en="Reference Database Alignment" data-cat="02-genetics-omics" data-tags="序列比对,数据库,参考序列,一致性,错配,参考数据库序列比对,reference database alignment,reference,database,alignment" role="img" aria-labelledby="t-29-reference-db-alignment d-29-reference-db-alignment" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-29-reference-db-alignment">参考数据库序列比对 / Reference Database Alignment</title>
   <desc id="d-29-reference-db-alignment">查询序列与多条数据库参考序列多序列比对，保守区高度一致、变异区出现错配，右侧一致性打分排序候选</desc>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="粗体箭头" data-name-en="arrow bold" data-cat="arrows-connectors" aria-labelledby="t-08 d-08" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="粗体箭头" data-name-en="Arrow Bold" data-cat="10-figure-elements" aria-labelledby="t-08 d-08" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="arrow,bold,thick,indicator,粗体箭头,arrow bold">
   <title id="t-08">粗体箭头 / Arrow Bold</title>
-  <desc id="d-08">加粗杆右向箭头</desc>
+  <desc id="d-08">加粗杆右向箭头；图版构件 · 箭头与连接件类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-08-粗体箭头">
     <rect x="10" y="18" width="50" height="12" fill="#1B2733"/>
     <polygon points="60,10 90,24 60,38" fill="#1B2733"/>

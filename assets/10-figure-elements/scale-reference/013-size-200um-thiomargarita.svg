@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-size_200um_thiomargarita d-size_200um_thiomargarita" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-size_200um_thiomargarita d-size_200um_thiomargarita" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="10-figure-elements" data-series="atlas" data-name-zh="0.2mm Thiomargarita" data-name-en="0.2mm Thiomargarita namibiensis" data-tags="size scale,0.2 mm,scale bar,0.2mm thiomargarita,0.2mm thiomargarita namibiensis,2mm,thiomargarita,namibiensis,size,200um">
   <title id="t-size_200um_thiomargarita">0.2mm Thiomargarita / 0.2mm Thiomargarita namibiensis</title>
-  <desc id="d-size_200um_thiomargarita">尺度图标：0.2mm Thiomargarita，大小约0.2 mm。Thiomargarita namibiensis直径常约0.1-0.2mm(最大报道~0.75mm)，肉眼可见的最大细菌之一。含大液泡。 Scale bar=0.2 mm。假设放大倍率: ×20 (1cm = 500µm)。关键词: size scale, 0.2 mm, scale bar</desc>
+  <desc id="d-size_200um_thiomargarita">尺度图标：0.2mm Thiomargarita，大小约0.2 mm。Thiomargarita namibiensis直径常约0.1-0.2mm(最大报道~0.75mm)，肉眼可见的最大细菌之一。含大液泡。 Scale bar=0.2 mm。假设放大倍率: ×20 (1cm = 500µm)。</desc>
   <g id="layer-body-size_200um_thiomargarita" data-name="body">
     <!-- Thiomargarita (giant bacterium ~200µm = 0.2mm) -->
     <circle cx="42" cy="40" r="25" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5"/>

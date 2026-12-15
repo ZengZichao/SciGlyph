@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-34_replication_fork d-34_replication_fork" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-34_replication_fork d-34_replication_fork" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="复制叉与冈崎片段" data-name-en="Replication Fork and Okazaki Fragments" data-tags="replication fork,leading strand,lagging strand,okazaki fragments,dnab,复制叉与冈崎片段,replication fork and okazaki fragments,replication,fork,and">
   <title id="t-34_replication_fork">复制叉与冈崎片段 / Replication Fork and Okazaki Fragments</title>
-  <desc id="d-34_replication_fork">复制叉: 前导链连续合成，后随链冈崎片段不连续合成。DnaB解旋酶+引物酶。关键词: replication fork, leading strand, lagging strand, Okazaki fragments, DnaB</desc>
+  <desc id="d-34_replication_fork">复制叉: 前导链连续合成，后随链冈崎片段不连续合成。DnaB解旋酶+引物酶。</desc>
   <g id="layer-body" data-name="body">
     <line x1="10" y1="35" x2="50" y2="35" stroke="#6C3FA0" data-pp="gene" stroke-width="2" />
     <line x1="10" y1="40" x2="50" y2="40" stroke="#6C3FA0" data-pp="gene" stroke-width="2" />

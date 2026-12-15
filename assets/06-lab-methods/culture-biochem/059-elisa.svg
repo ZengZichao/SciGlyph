@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-elisa d-elisa" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-elisa d-elisa" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="ELISA" data-name-en="Enzyme-Linked Immunosorbent Assay" data-tags="elisa,antibody,antigen,microplate,colorimetric,immunoassay,enzyme-linked immunosorbent assay,enzyme,linked,immunosorbent">
   <title id="t-elisa">ELISA / Enzyme-Linked Immunosorbent Assay</title>
-  <desc id="d-elisa">ELISA酶联免疫吸附: 抗原-抗体-酶标二抗-底物显色定量检测。关键词: ELISA, antibody, antigen, microplate, colorimetric, immunoassay</desc>
+  <desc id="d-elisa">ELISA酶联免疫吸附: 抗原-抗体-酶标二抗-底物显色定量检测。</desc>
   <g id="layer-body" data-name="body">
     <rect x="12" y="20" width="76" height="50" rx="3" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>
     <circle cx="24" cy="35" r="5" fill="#C42D2D" fill-opacity="1" data-pp="alert"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="el-power-strip" data-cat="el" data-spec="128"
-     data-tags="power,strip,multi,outlet,surge,排插" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="el-power-strip" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="power,strip,multi,outlet,surge,排插,power strip" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="排插" data-name-en="Power Strip">
   <title id="t">排插 / Power Strip</title>
   <desc id="d">排插多孔+开关+线。</desc>
   <g id="body"><rect x="14" y="38" width="100" height="36" rx="6" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

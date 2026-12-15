@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-07_species_delimitation d-07_species_delimitation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-07_species_delimitation d-07_species_delimitation" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="物种界定流程" data-name-en="Species Delimitation Pipeline" data-tags="bioinformatics workflow,species delimitation,dddh,gtdb-tk,fastani,skeleton template,物种界定流程,species delimitation pipeline,species,delimitation">
   <title id="t-07_species_delimitation">物种界定流程 / Species Delimitation Pipeline</title>
-  <desc id="d-07_species_delimitation">骨架流程：基因组对→ANI计算→dDDH计算→阈值判定→GTDB-Tk归类→分类→是否新种判定。工具：FastANI, GTDB-Tk, dDDH。输入：基因组FASTA；输出：物种分类、ANI矩阵。 关键词: bioinformatics workflow, species delimitation, dDDH, GTDB-Tk, FastANI, skeleton template</desc>
+  <desc id="d-07_species_delimitation">骨架流程：基因组对→ANI计算→dDDH计算→阈值判定→GTDB-Tk归类→分类→是否新种判定。工具：FastANI, GTDB-Tk, dDDH。输入：基因组FASTA；输出：物种分类、ANI矩阵。</desc>
 <defs>
   <marker id="pp07__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

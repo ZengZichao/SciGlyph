@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-21_microfluidics d-21_microfluidics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-21_microfluidics d-21_microfluidics" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="微流控单细胞培养流程" data-name-en="Microfluidics Single-Cell Culture" data-tags="bioinformatics workflow,microfluidics,single-cell,culture,pcr,susp,chip,load,trap,skeleton template">
   <title id="t-21_microfluidics">微流控单细胞培养流程 / Microfluidics Single-Cell Culture</title>
-  <desc id="d-21_microfluidics">骨架流程：细胞悬液→芯片加载→单细胞捕获→灌流培养→生长监测→裂解PCR→鉴定。工具：微流控芯片、显微镜。输入：混合细胞悬液；输出：单细胞培养+鉴定。 关键词: bioinformatics workflow, microfluidics, Single-Cell, Culture, PCR, Susp, Chip, Load, Trap, skeleton template</desc>
+  <desc id="d-21_microfluidics">骨架流程：细胞悬液→芯片加载→单细胞捕获→灌流培养→生长监测→裂解PCR→鉴定。工具：微流控芯片、显微镜。输入：混合细胞悬液；输出：单细胞培养+鉴定。</desc>
 <defs>
   <marker id="pp21__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

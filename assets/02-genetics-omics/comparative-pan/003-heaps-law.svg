@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-comparative" role="img" aria-labelledby="t-heaps_law d-heaps_law" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-heaps_law d-heaps_law" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="Heaps 定律" data-name-en="Heaps law pangenome accumulation" data-tags="heaps,power law,pangenome,log-log,heaps 定律,heaps law pangenome accumulation,law,accumulation">
 <title id="t-heaps_law">Heaps 定律 / Heaps law pangenome accumulation</title>
-<desc id="d-heaps_law">log-log线性加拟合线加残差带 关键词: Heaps, power law, pangenome, log-log</desc>
+<desc id="d-heaps_law">log-log线性加拟合线加残差带</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="600.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="300.0" y="22.0" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Heaps Law</text>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-bioreactor d-bioreactor" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-bioreactor d-bioreactor" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="发酵罐" data-name-en="Bioreactor" data-tags="bioreactor,fermenter,stirred tank,scale-up,发酵罐">
   <title id="t-bioreactor">发酵罐 / Bioreactor</title>
-  <desc id="d-bioreactor">搅拌式生物反应器: 控温控pH通气, 用于大规模发酵。关键词: bioreactor, fermenter, stirred tank, scale-up</desc>
+  <desc id="d-bioreactor">搅拌式生物反应器: 控温控pH通气, 用于大规模发酵。</desc>
   <g id="layer-body" data-name="body">
     <rect x="30" y="15" width="40" height="65" rx="5" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>
     <rect x="32" y="40" width="36" height="38" rx="3" fill="#00857A" fill-opacity="0.2" data-pp="metabolism"/>

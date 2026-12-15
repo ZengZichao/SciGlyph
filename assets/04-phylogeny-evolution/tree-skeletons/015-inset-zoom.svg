@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="树内嵌放大" data-name-en="Inset zoom" data-cat="04-phylo" data-tags="内嵌,放大,插图,inset,局部细节" aria-labelledby="t-15-inset-zoom d-15-inset-zoom" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="树内嵌放大" data-name-en="Inset zoom" data-cat="04-phylogeny-evolution" data-tags="内嵌,放大,插图,inset,局部细节,树内嵌放大,inset zoom,zoom" aria-labelledby="t-15-inset-zoom d-15-inset-zoom" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-15-inset-zoom">树内嵌放大 / Inset zoom</title>
   <desc id="d-15-inset-zoom">主树上一支（3 末端多分叉）以红色虚线框完整标出，由两条虚线引导连到下方放大插图；末端圆点等距排布，未被选中的支与选框不相交</desc>
   <g stroke-linecap="round" stroke-linejoin="round">

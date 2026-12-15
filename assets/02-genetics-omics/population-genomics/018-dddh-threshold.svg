@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-dddh_threshold d-dddh_threshold" class="pp-diagram pp-population-genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-dddh_threshold d-dddh_threshold" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="dDDH 阈值" data-name-en="dDDH 70% species threshold" data-tags="dddh,species,70%,dddh 阈值,dddh 70% species threshold,threshold">
   <title id="t-dddh_threshold">dDDH 阈值 / dDDH 70% species threshold</title>
-  <desc id="d-dddh_threshold">dDDH值分布与70%物种界定阈值。schematic, not to scale. 关键词: dDDH, species, 70%</desc>
+  <desc id="d-dddh_threshold">dDDH值分布与70%物种界定阈值。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="axes">

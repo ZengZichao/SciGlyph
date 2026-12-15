@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-29_phylo_comparative d-29_phylo_comparative" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-29_phylo_comparative d-29_phylo_comparative" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="系统发育比较方法" data-name-en="Phylogenetic Comparative Methods" data-tags="bioinformatics workflow,phylo comparative,methods,pagel,lambda,pgls,blomberg k,fritz-purvis d,phytools,skeleton template">
   <title id="t-29_phylo_comparative">系统发育比较方法 / Phylogenetic Comparative Methods</title>
-  <desc id="d-29_phylo_comparative">骨架流程：系统发育树+性状数据→Pagel's Lambda系统发育信号→PGLS回归→祖先状态重建→系统发育信号(Blomberg's K / Fritz-Purvis D)→可视化。工具：phytools R, caper R。输入：树+性状表；输出：PGLS结果、祖先状态。 关键词: bioinformatics workflow, phylo comparative, Methods, Pagel, Lambda, PGLS, Blomberg K, Fritz-Purvis D, phytools, skeleton template, ancestral state reconstruction, phylogenetics</desc>
+  <desc id="d-29_phylo_comparative">骨架流程：系统发育树+性状数据→Pagel's Lambda系统发育信号→PGLS回归→祖先状态重建→系统发育信号(Blomberg's K / Fritz-Purvis D)→可视化。工具：phytools R, caper R。输入：树+性状表；输出：PGLS结果、祖先状态。</desc>
 <defs>
   <marker id="pp29__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

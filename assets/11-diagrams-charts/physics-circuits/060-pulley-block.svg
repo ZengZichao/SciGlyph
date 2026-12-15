@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="滑轮组" data-name-en="pulley-block" data-cat="physics-electronics" aria-labelledby="t-60 d-60" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="滑轮组" data-name-en="Fixed Pulley" data-cat="11-diagrams-charts" aria-labelledby="t-60 d-60" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="滑轮,力学,简单机械,滑轮组,pulley-block,pulley,block">
   <title id="t-60">滑轮组 / Fixed Pulley</title>
   <desc id="d-60">滑轮组（一定一动）受力示意图：绳自固定端绕过动滑轮与定滑轮，n=2，F=mg/2</desc>
   <g id="g-60-滑轮组">

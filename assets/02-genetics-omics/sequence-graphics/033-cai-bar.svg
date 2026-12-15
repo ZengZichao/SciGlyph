@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-cai_bar d-cai_bar" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-cai_bar d-cai_bar" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="CAI 条" data-name-en="Codon Adaptation Index (CAI) Bar" data-tags="cai,codon adaptation,expression,horizontal bar,cai 条,codon adaptation index (cai) bar,codon,adaptation,index,bar">
 <title id="t-cai_bar">CAI 条 / Codon Adaptation Index (CAI) Bar</title>
-<desc id="d-cai_bar">各基因 CAI 值条形图。关键词: CAI, codon adaptation, expression, horizontal bar</desc>
+<desc id="d-cai_bar">各基因 CAI 值条形图。</desc>
 <g data-name="body"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
 <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Codon Adaptation Index (CAI)</text><line x1="150" y1="335" x2="550" y2="335" stroke="#1B2733" data-pp="ink" stroke-width="1.5" stroke-linecap="round" />
 <line x1="150" y1="55" x2="150" y2="335" stroke="#1B2733" data-pp="ink" stroke-width="1.5" stroke-linecap="round" />

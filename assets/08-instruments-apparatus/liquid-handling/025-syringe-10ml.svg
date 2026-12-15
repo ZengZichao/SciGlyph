@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="lh-syringe-10ml" data-cat="lh" data-spec="128"
-     data-tags="syringe,10ml,liquid-handling,needle,injection" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lh-syringe-10ml" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="syringe,10ml,liquid-handling,needle,injection,10ml注射器,10ml syringe" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="10mL注射器" data-name-en="10mL Syringe">
   <title id="t">10mL注射器 / 10mL Syringe</title>
   <desc id="d">10mL大容量注射器</desc>
   <g id="body" transform="translate(0 15)"><rect x="52" y="30" width="24" height="56" rx="2" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

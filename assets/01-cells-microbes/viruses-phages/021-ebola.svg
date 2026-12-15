@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-virology" role="img" aria-labelledby="t-ebola d-ebola" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-ebola d-ebola" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="埃博拉(丝状)" data-name-en="Ebola filamentous enveloped virus" data-tags="ebola,filovirus,filamentous,enveloped,gp spike,埃博拉(丝状),ebola filamentous enveloped virus,virus">
   <title id="t-ebola">埃博拉(丝状) / Ebola filamentous enveloped virus</title>
-  <desc id="d-ebola">埃博拉病毒(Filoviridae科)。丝状/卷曲形态，有脂质包膜含GP糖蛋白刺突。内部螺旋核衣壳含ssRNA(-)约19kb。可呈6形/环形。关键词: Ebola, filovirus, filamentous, enveloped, GP spike</desc>
+  <desc id="d-ebola">埃博拉病毒(Filoviridae科)。丝状/卷曲形态，有脂质包膜含GP糖蛋白刺突。内部螺旋核衣壳含ssRNA(-)约19kb。可呈6形/环形。</desc>
   <g id="layer-body-ebola" data-name="body">
     
     <path d="M15,50 Q25,30 40,40 Q55,50 65,35 Q75,20 85,40" fill="none" stroke="#C42D2D" data-pp="alert" stroke-width="8" stroke-linecap="round" />

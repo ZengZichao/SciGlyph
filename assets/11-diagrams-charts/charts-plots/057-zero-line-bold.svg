@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" data-name-zh="零线加粗" data-name-en="Zero Line Bold" data-cat="charts-plots" aria-labelledby="t-57 d-57" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" data-name-zh="零线加粗" data-name-en="Zero Line Bold" data-cat="11-diagrams-charts" aria-labelledby="t-57 d-57" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="zero,line,bold,reference,零线加粗,zero line bold">
   <title id="t-57">零线加粗 / Zero Line Bold</title>
-  <desc id="d-57">加粗零参考线</desc>
+  <desc id="d-57">加粗零参考线；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-57-零线加粗">
     <line x1="30" y1="15" x2="30" y2="115" stroke="#1B2733" stroke-width="1.5"/>
     <line x1="30" y1="115" x2="215" y2="115" stroke="#1B2733" stroke-width="1.5"/>

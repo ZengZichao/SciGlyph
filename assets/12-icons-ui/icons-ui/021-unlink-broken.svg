@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="断开链接" data-name-en="unlink broken" data-cat="basic-icons-ui" aria-labelledby="t-21 d-21" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="断开链接" data-name-en="Unlink Broken" data-cat="12-icons-ui" aria-labelledby="t-21 d-21" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-tags="断开,链接,unlink,broken,断开链接,unlink_broken">
   <title id="t-21">断开链接 / Unlink Broken</title>
-  <desc id="d-21">断开链接图标</desc>
+  <desc id="d-21">断开链接图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g transform="scale(0.5)">
   <g id="g-21-断开链接">
     <path d="M14 28 L10 32 Q6 36 10 40 Q14 44 18 40 L22 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(-2,-8)"/>

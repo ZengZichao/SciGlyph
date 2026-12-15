@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ch-chart-timeline-gantt" data-cat="ch" data-spec="128"
-     data-tags="chart,timeline,gantt,schedule,project,bar" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">甘特图 / Chart Timeline Gantt</title>
-  <desc id="d">甘特条4行。</desc>
+     data-id="ch-chart-timeline-gantt" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="chart,timeline,gantt,schedule,project,bar,甘特图,chart timeline gantt" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="甘特图（实验室流程与设备）" data-name-en="Chart Timeline Gantt">
+  <title id="t">甘特图（实验室流程与设备） / Chart Timeline Gantt</title>
+  <desc id="d">甘特条4行；图示语法·流程与图表 · 图表与绘图类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body">
     <line x1="20" y1="108" x2="116" y2="108" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
     <line x1="20" y1="20" x2="20" y2="108" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>

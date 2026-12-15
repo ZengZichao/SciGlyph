@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-vacuum-oven" data-cat="hc" data-spec="128"
-     data-tags="vacuum,oven,drying,temperature" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">真空烘箱 / Vacuum Oven</title>
-  <desc id="d">真空烘箱+真空表</desc>
+     data-id="hc-vacuum-oven" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="vacuum,oven,drying,temperature,真空烘箱,vacuum oven" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="真空烘箱" data-name-en="Vacuum Oven (LabFlow)">
+  <title id="t">真空烘箱 / Vacuum Oven (LabFlow)</title>
+  <desc id="d">真空烘箱+真空表；仪器与装置 · 热学与机械类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body"><rect x="20" y="16" width="88" height="100" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
     <rect x="28" y="24" width="72" height="84" rx="2" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>
   <g id="detail"><circle cx="64" cy="56" r="16" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

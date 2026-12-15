@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-colony_morphology d-colony_morphology" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-colony_morphology d-colony_morphology" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="菌落形态" data-name-en="Colony morphology types" data-tags="colony morphology,smooth,rough,mucoid,rhizoid,swarming,pigmented,菌落形态,colony morphology types,colony">
   <title id="t-colony_morphology">菌落形态 / Colony morphology types</title>
-  <desc id="d-colony_morphology">菌落形态类型：光滑(S型)、粗糙(R型)、黏液型(mucoid,荚膜)、假根型(rhizoid)、扩展型(spreading/swarming)、色素型(pigmented)。关键词: colony morphology, smooth, rough, mucoid, rhizoid, swarming, pigmented</desc>
+  <desc id="d-colony_morphology">菌落形态类型：光滑(S型)、粗糙(R型)、黏液型(mucoid,荚膜)、假根型(rhizoid)、扩展型(spreading/swarming)、色素型(pigmented)。</desc>
   <g id="layer-body-colony_morphology" data-name="body">
     
     <circle cx="18" cy="25" r="8" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1" />

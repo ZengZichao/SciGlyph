@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-cell-envelope" role="img" aria-labelledby="t-cyanobacteria_sheath d-cyanobacteria_sheath" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-cyanobacteria_sheath d-cyanobacteria_sheath" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="蓝细菌胶鞘" data-name-en="Cyanobacterial sheath" data-tags="cyanobacteria,sheath,polysaccharide,蓝细菌胶鞘,cyanobacterial sheath,cyanobacterial">
   <title id="t-cyanobacteria_sheath">蓝细菌胶鞘 / Cyanobacterial sheath</title>
-  <desc id="d-cyanobacteria_sheath">Cyanobacterial cell with thick polysaccharide sheath and thylakoids 关键词: cyanobacteria, sheath, polysaccharide</desc>
+  <desc id="d-cyanobacteria_sheath">蓝细菌胶鞘：细胞与微生物形态结构 · 细胞包膜类插画素材，表现蓝细菌胶鞘，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="30" y="40" width="40" height="15" rx="7" fill="#00857A" stroke="#1B2733" stroke-width="1.5" data-pp="metabolism"/>

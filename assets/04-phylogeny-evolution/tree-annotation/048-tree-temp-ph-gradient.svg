@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     role="img" aria-labelledby="t-48 d-48" class="pp-diagram pp-tree-decor" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-48 d-48" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="树+温度pH梯度" data-name-en="Tree+Temp/pH Gradient" data-tags="tree decoration,temperature ph gradient,salinity gradient,environmental covariate,树+温度ph梯度,tree+temp/ph gradient,tree,temp,gradient">
   <title id="t-48">树+温度pH梯度 / Tree+Temp/pH Gradient</title>
   <desc id="d-48">装饰零件，贴到树上用。5 末端树 + 温度(0–100 °C)与 pH(0–14) 两条并列梯度轨，各带独立数值轴。</desc>
   <rect x="0" y="0" width="400" height="400" fill="#F4F1EA" data-pp="bg"/>

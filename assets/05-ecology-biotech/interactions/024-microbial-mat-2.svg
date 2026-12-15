@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-eco-interactions" role="img" aria-labelledby="t-microbial_mat d-microbial_mat" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-microbial_mat d-microbial_mat" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="微生物席" data-name-en="Microbial Mat" data-tags="microbial mat,stratification,layers,微生物席,microbial,mat">
   <title id="t-microbial_mat">微生物席 / Microbial Mat</title>
-  <desc id="d-microbial_mat">Stratified microbial mat with photosynthetic, SRB and methanogen layers 关键词: microbial mat, stratification, layers</desc>
+  <desc id="d-microbial_mat">微生物席：生态·生境与应用 · 互作与物质流类插画素材，表现微生物席，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="15" y="25" width="70" height="12" rx="2" fill="#00857A" stroke="#1B2733" stroke-width="1" data-pp="metabolism"/>

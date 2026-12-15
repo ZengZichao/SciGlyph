@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="压敏电阻" data-name-en="varistor" data-cat="physics-electronics" aria-labelledby="t-20 d-20" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="压敏电阻" data-name-en="Varistor" data-cat="11-diagrams-charts" aria-labelledby="t-20 d-20" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="压敏电阻,过压保护,mov,varistor">
   <title id="t-20">压敏电阻 / Varistor</title>
-  <desc id="d-20">电压敏感电阻符号</desc>
+  <desc id="d-20">电压敏感电阻符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-20-压敏电阻">
     <line x1="10" y1="40" x2="45" y2="40" stroke="#1B2733" stroke-width="2" fill="none"/>
     <rect x="45" y="25" width="25" height="30" fill="none" stroke="#1B2733" stroke-width="2"/>

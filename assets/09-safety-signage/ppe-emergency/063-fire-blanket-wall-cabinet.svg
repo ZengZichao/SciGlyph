@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-fire-blanket-wall-cabinet" data-cat="sf" data-spec="128"
-     data-tags="fire blanket,cabinet,wall mount,emergency" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-fire-blanket-wall-cabinet" data-cat="09-safety-signage" data-spec="128"
+     data-tags="fire blanket,cabinet,wall mount,emergency,灭火毯箱,fire blanket wall cabinet,fire,blanket,wall" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="灭火毯箱" data-name-en="Fire Blanket Wall Cabinet">
   <title id="t">灭火毯箱 / Fire Blanket Wall Cabinet</title>
   <desc id="d">壁挂灭火毯箱，含拉开的毯子展示。</desc>
   <g id="body"><rect x="24" y="12" width="52" height="68" rx="4" fill="#E02020" stroke="none" data-ls="danger"/>

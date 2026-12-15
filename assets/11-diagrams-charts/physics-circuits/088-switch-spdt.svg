@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="el-switch-spdt" data-cat="el" data-spec="128"
-     data-tags="switch,spdt,double,throw,开关,双掷" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">单刀双掷开关 / SPDT Switch</title>
-  <desc id="d">SPDT开关符号。</desc>
+     data-id="el-switch-spdt" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="switch,spdt,double,throw,开关,双掷,单刀双掷开关,spdt switch" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="单刀双掷开关（实验室流程与设备）" data-name-en="SPDT Switch">
+  <title id="t">单刀双掷开关（实验室流程与设备） / SPDT Switch</title>
+  <desc id="d">SPDT开关符号；图示语法·流程与图表 · 物理光路与电路类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body"><line x1="10" y1="64" x2="44" y2="64" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
     <circle cx="48" cy="64" r="4" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <line x1="52" y1="64" x2="84" y2="40" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="mt-ph-electrode-glass" data-cat="mt" data-spec="128"
-     data-tags="ph,electrode,glass,bnc,pH,电极" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="mt-ph-electrode-glass" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="ph,electrode,glass,bnc,电极,复合ph电极,combination ph electrode,combination" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="复合pH电极" data-name-en="Combination pH Electrode">
   <title id="t">复合pH电极 / Combination pH Electrode</title>
   <desc id="d">复合pH电极：球泡+参比液接界+BNC接头。</desc>
   <g id="body"><rect x="50" y="10" width="28" height="16" rx="4" fill="#33414F" stroke="#1B2733" stroke-width="2" data-ls="dark" data-ls-stroke="stroke"/>

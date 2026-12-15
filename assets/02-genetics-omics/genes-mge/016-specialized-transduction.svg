@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-16_specialized_transduction d-16_specialized_transduction" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-16_specialized_transduction">特殊性转导 / Specialized Transduction</title>
-  <desc id="d-16_specialized_transduction">Specialized transduction with imprecise prophage excision carrying host gene 关键词: specialized transduction, lambda, gal</desc>
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-16_specialized_transduction d-16_specialized_transduction" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="特殊性转导（微生物图谱）" data-name-en="Specialized Transduction" data-tags="specialized transduction,lambda,gal,特殊性转导,specialized,transduction">
+  <title id="t-16_specialized_transduction">特殊性转导（微生物图谱） / Specialized Transduction</title>
+  <desc id="d-16_specialized_transduction">特殊性转导（微生物图谱）：遗传信息与组学 · 基因与移动遗传元件类示意图表素材，表现特殊性转导，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <line x1="15" y1="45" x2="85" y2="45" stroke="#2E86AB" stroke-width="2.5" stroke-linecap="round" data-pp="bacteria"/>

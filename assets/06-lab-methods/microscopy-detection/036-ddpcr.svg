@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-ddpcr d-ddpcr" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-ddpcr d-ddpcr" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="微滴数字PCR" data-name-en="Droplet digital PCR ddPCR chip" data-tags="ddpcr,droplet digital pcr,partitioning,poisson,absolute quantification,微滴数字pcr,droplet digital pcr ddpcr chip,droplet,digital,pcr">
   <title id="t-ddpcr">微滴数字PCR / Droplet digital PCR ddPCR chip</title>
-  <desc id="d-ddpcr">微滴数字PCR(ddPCR)：样品分成~20000个纳升级微滴→PCR扩增→荧光检测阳性/阴性微滴→Poisson统计绝对定量。无需标准曲线。关键词: ddPCR, droplet digital PCR, partitioning, Poisson, absolute quantification</desc>
+  <desc id="d-ddpcr">微滴数字PCR(ddPCR)：样品分成~20000个纳升级微滴→PCR扩增→荧光检测阳性/阴性微滴→Poisson统计绝对定量。无需标准曲线。</desc>
   <g id="layer-body-ddpcr" data-name="body">
     <rect x="10" y="20" width="80" height="45" rx="3" ry="3" fill="#F4F1EA" data-pp="bg" stroke="#1B2733" stroke-width="1.5" />
     <circle cx="15" cy="25" r="2.5" fill="#FFFFFF" stroke="#1B2733" stroke-width="0.3"/>

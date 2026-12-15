@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="书堆" data-name-en="book stack" data-cat="basic-icons-ui" aria-labelledby="t-09 d-09" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="书堆" data-name-en="Book Stack" data-cat="12-icons-ui" aria-labelledby="t-09 d-09" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-tags="书,资料,堆叠,stack,书堆,book_stack,book">
   <title id="t-09">书堆 / Book Stack</title>
-  <desc id="d-09">书籍与资料堆叠图标</desc>
+  <desc id="d-09">书籍与资料堆叠图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g transform="scale(0.5)">
   <g id="g-09-书堆">
     <rect x="8" y="8" width="32" height="8" rx="1" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>

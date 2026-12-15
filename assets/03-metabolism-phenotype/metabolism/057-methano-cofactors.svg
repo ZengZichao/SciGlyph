@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-metabolism" role="img" aria-labelledby="t-57_methano_cofactors d-57_methano_cofactors" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-57_methano_cofactors d-57_methano_cofactors" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="产甲烷辅酶" data-name-en="Methanogen Cofactors" data-tags="f420,mpt,com,cob,methanopterin,signature cofactors,产甲烷辅酶,methanogen cofactors,methanogen,cofactors">
   <title id="t-57_methano_cofactors">产甲烷辅酶 / Methanogen Cofactors</title>
-  <desc id="d-57_methano_cofactors">产甲烷菌特征性辅酶: F420(电子载体；亦见于放线菌等)、MPT(甲烷蝶呤)、CoM(辅酶M)、CoB(辅酶B)。关键词: F420, MPT, CoM, CoB, methanopterin, signature cofactors</desc>
+  <desc id="d-57_methano_cofactors">产甲烷菌特征性辅酶: F420(电子载体；亦见于放线菌等)、MPT(甲烷蝶呤)、CoM(辅酶M)、CoB(辅酶B)。</desc>
   <g id="layer-body" data-name="body">
         <circle cx="25" cy="30" r="9" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1" />
     <text x="25" y="31.5" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="ink">F420</text>

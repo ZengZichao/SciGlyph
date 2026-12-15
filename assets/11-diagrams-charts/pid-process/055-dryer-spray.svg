@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="uo-dryer-spray" data-cat="uo" data-spec="128"
-     data-tags="dryer,spray,atomizer,cyclone,bag-filter" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="uo-dryer-spray" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="dryer,spray,atomizer,cyclone,bag-filter,喷雾干燥器,spray dryer" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="喷雾干燥器" data-name-en="Spray Dryer">
   <title id="t">喷雾干燥器 / Spray Dryer</title>
   <desc id="d">喷雾干燥器，带雾化器、锥底、旋风和袋滤。</desc>
   <g id="body">

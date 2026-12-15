@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="LC谐振" data-name-en="circuit-lc-tank" data-cat="physics-electronics" aria-labelledby="t-51 d-51" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="LC谐振" data-name-en="Circuit-Lc-Tank" data-cat="11-diagrams-charts" aria-labelledby="t-51 d-51" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="lc,谐振,振荡,lc谐振,circuit-lc-tank,circuit,tank">
   <title id="t-51">LC谐振 / Circuit-Lc-Tank</title>
-  <desc id="d-51">LC并联谐振回路</desc>
+  <desc id="d-51">LC并联谐振回路；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-51-LC谐振">
     <line x1="130" y1="70" x2="210" y2="70" stroke="#1B2733" stroke-width="2" fill="none"/>
     <line x1="130" y1="170" x2="210" y2="170" stroke="#1B2733" stroke-width="2" fill="none"/>

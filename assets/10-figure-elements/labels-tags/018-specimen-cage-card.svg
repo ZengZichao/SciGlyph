@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="lb-specimen-cage-card" data-cat="lb" data-spec="160"
-     data-tags="specimen,cage,card,animal,strain,id,date,owner" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lb-specimen-cage-card" data-cat="10-figure-elements" data-spec="160"
+     data-tags="specimen,cage,card,animal,strain,id,date,owner,动物笼卡,specimen cage card" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="动物笼卡" data-name-en="Specimen Cage Card">
   <title id="t">动物笼卡 / Specimen Cage Card</title>
   <desc id="d">动物笼卡，品系/编号/日期/负责人四栏。</desc>
   <g id="body">

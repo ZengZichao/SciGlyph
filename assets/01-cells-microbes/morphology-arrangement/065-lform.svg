@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-morphology" role="img" aria-labelledby="t-lform d-lform" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-lform d-lform" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="L型细菌" data-name-en="L-form" data-tags="l-form,cell wall deficient,spheroplast,irregular,l型细菌,form,lform">
   <title id="t-lform">L型细菌 / L-form</title>
-  <desc id="d-lform">Cell wall-deficient L-form bacteria with irregular swollen shapes. 关键词: L-form, cell wall deficient, spheroplast, irregular</desc>
+  <desc id="d-lform">L型细菌：细胞与微生物形态结构 · 形态与排列类插画素材，表现l型细菌，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <path d="M20,50 Q15,30 35,25 Q55,20 65,35 Q80,30 82,50 Q85,70 65,75 Q50,82 35,72 Q18,75 20,50 Z" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5"/>
     <path d="M18,50 Q12,28 35,22 Q58,17 68,32 Q83,27 85,50 Q88,73 65,78 Q48,85 32,75 Q15,78 18,50 Z" fill="none" stroke="#93A0AC" stroke-width="1" data-pp="muted" stroke-dasharray="4,2"/>

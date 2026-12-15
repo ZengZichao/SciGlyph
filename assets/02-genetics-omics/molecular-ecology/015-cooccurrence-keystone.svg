@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-cooccurrence_keystone d-cooccurrence_keystone" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-cooccurrence_keystone d-cooccurrence_keystone" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="共现网络关键种" data-name-en="Co-occurrence keystone" data-tags="microbial ecology,cooccurrence keystone,co-occurrence,network,hub,nodes,共现网络关键种,co-occurrence keystone,occurrence,keystone">
   <title id="t-cooccurrence_keystone">共现网络关键种 / Co-occurrence keystone</title>
-  <desc id="d-cooccurrence_keystone">Network with keystone hub nodes highlighted。 关键词: microbial ecology, cooccurrence keystone, Co-occurrence, Network, hub, nodes</desc>
+  <desc id="d-cooccurrence_keystone">共现网络关键种：遗传信息与组学 · 分子生态类示意图表素材，表现共现网络关键种，用于科研图版示意。</desc>
 <g id="l-cooccurrence_keystone" data-name="keystone">
   <text x="300" y="30" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Keystone Hub Nodes</text>
   <line x1="300" y1="200" x2="150" y2="120" stroke="#93A0AC" stroke-width="1" data-pp="muted"/>

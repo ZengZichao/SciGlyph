@@ -733,8 +733,8 @@
   },
   {
    "file": "033-coccus-2.svg",
-   "name_zh": "球菌",
-   "name_en": "Coccus",
+   "name_zh": "球菌（微生物图谱）",
+   "name_en": "Coccus (Atlas)",
    "tags": [
     "coccus",
     "spherical",
@@ -747,15 +747,15 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "Single spherical bacterial cell with double-layer cell wall and division plane indication. 关键词: coccus, spherical, cell wall, division plane",
+   "desc": "球菌（微生物图谱）：细胞与微生物形态结构 · 形态与排列类插画素材，表现球菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "034-diplococcus-2.svg",
-   "name_zh": "双球菌",
-   "name_en": "Diplococcus",
+   "name_zh": "双球菌（微生物图谱）",
+   "name_en": "Diplococcus (Atlas)",
    "tags": [
     "diplococcus",
     "pairs",
@@ -767,15 +767,15 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "Two cocci in pair arrangement with division plane between them. 关键词: diplococcus, pairs, division plane",
+   "desc": "双球菌（微生物图谱）：细胞与微生物形态结构 · 形态与排列类插画素材，表现双球菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "035-streptococcus-2.svg",
-   "name_zh": "链球菌",
-   "name_en": "Streptococcus",
+   "name_zh": "链球菌（微生物图谱）",
+   "name_en": "Streptococcus (Atlas)",
    "tags": [
     "streptococcus",
     "chain",
@@ -786,15 +786,15 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "球菌排列成链状。关键词: streptococcus, chain",
+   "desc": "球菌排列成链状；细胞与微生物形态结构 · 形态与排列类微生物图谱素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "036-tetrad-2.svg",
-   "name_zh": "四联球菌",
-   "name_en": "Tetrad",
+   "name_zh": "四联球菌（微生物图谱）",
+   "name_en": "Tetrad (Atlas)",
    "tags": [
     "tetrad",
     "four cells",
@@ -805,15 +805,15 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "四个球菌排列成正方形。关键词: tetrad, four cells",
+   "desc": "四个球菌排列成正方形。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "037-sarcina-2.svg",
-   "name_zh": "八叠球菌",
-   "name_en": "Sarcina",
+   "name_zh": "八叠球菌（微生物图谱）",
+   "name_en": "Sarcina (Atlas)",
    "tags": [
     "sarcina",
     "cuboidal packet",
@@ -825,15 +825,15 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "八个球菌经三个互相垂直的分裂面排列成2×2×2立方体包(八叠球包)。关键词: sarcina, cuboidal packet, 2x2x2",
+   "desc": "八个球菌经三个互相垂直的分裂面排列成2×2×2立方体包(八叠球包)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "038-staphylococcus-2.svg",
-   "name_zh": "葡萄球菌",
-   "name_en": "Staphylococcus",
+   "name_zh": "葡萄球菌（微生物图谱）",
+   "name_en": "Staphylococcus (Atlas)",
    "tags": [
     "staphylococcus",
     "grape-like cluster",
@@ -844,15 +844,15 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "球菌不规则聚集如葡萄串。关键词: staphylococcus, grape-like cluster",
+   "desc": "球菌不规则聚集如葡萄串。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "039-bacillus-2.svg",
-   "name_zh": "杆菌",
-   "name_en": "Bacillus",
+   "name_zh": "杆菌（微生物图谱）",
+   "name_en": "Bacillus (Atlas)",
    "tags": [
     "bacillus",
     "rod-shaped",
@@ -863,7 +863,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "单个杆状细菌细胞，长宽比约3:1。关键词: bacillus, rod-shaped",
+   "desc": "单个杆状细菌细胞，长宽比约3:1。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -882,7 +882,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "杆状细菌排列成链。关键词: streptobacillus, chain of rods",
+   "desc": "杆状细菌排列成链；细胞与微生物形态结构 · 形态与排列类微生物图谱素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -890,7 +890,7 @@
   {
    "file": "041-fusiform-2.svg",
    "name_zh": "梭形杆菌",
-   "name_en": "Fusiform",
+   "name_en": "Fusiform (Atlas)",
    "tags": [
     "fusiform",
     "spindle",
@@ -903,15 +903,15 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "Spindle-shaped bacterium with pointed ends and peritrichous flagella. 关键词: fusiform, spindle, pointed ends, flagella",
+   "desc": "梭形杆菌：细胞与微生物形态结构 · 形态与排列类插画素材，表现梭形杆菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "042-coccobacillus-2.svg",
-   "name_zh": "球杆菌",
-   "name_en": "Coccobacillus",
+   "name_zh": "球杆菌（微生物图谱）",
+   "name_en": "Coccobacillus (Atlas)",
    "tags": [
     "coccobacillus",
     "short rod",
@@ -924,7 +924,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "Short rod transitional form between coccus and bacillus with cell wall layers. 关键词: coccobacillus, short rod, transitional, cell wall",
+   "desc": "球杆菌（微生物图谱）：细胞与微生物形态结构 · 形态与排列类插画素材，表现球杆菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -946,7 +946,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "Curved/comma-shaped rod bacterium with polar flagellum. 关键词: curved rod, comma, polar flagellum",
+   "desc": "弯曲杆菌：细胞与微生物形态结构 · 形态与排列类插画素材，表现弯曲杆菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -967,7 +967,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "Slender spindle-shaped, non-motile obligate anaerobic rod with pointed ends; butyrate producer. 关键词: Fusobacterium, spindle-shaped, pointed ends, anaerobe",
+   "desc": "梭杆菌：细胞与微生物形态结构 · 形态与排列类插画素材，表现梭杆菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -975,7 +975,7 @@
   {
    "file": "045-spirillum-2.svg",
    "name_zh": "螺菌",
-   "name_en": "Spirillum",
+   "name_en": "Spirillum (Atlas)",
    "tags": [
     "spirillum",
     "rigid spiral",
@@ -988,15 +988,15 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "Rigid spiral bacterium with 2-4 helical turns and polar flagella tuft. 关键词: spirillum, rigid spiral, 2-4 turns, polar flagella",
+   "desc": "螺菌：细胞与微生物形态结构 · 形态与排列类插画素材，表现螺菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "046-vibrio-2.svg",
-   "name_zh": "弧菌",
-   "name_en": "Vibrio",
+   "name_zh": "弧菌（微生物图谱）",
+   "name_en": "Vibrio (Atlas)",
    "tags": [
     "vibrio",
     "comma-shaped",
@@ -1008,15 +1008,15 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "Comma-shaped bacterium with single polar flagellum. 关键词: Vibrio, comma-shaped, polar flagellum",
+   "desc": "弧菌（微生物图谱）：细胞与微生物形态结构 · 形态与排列类插画素材，表现弧菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "047-filamentous-2.svg",
-   "name_zh": "丝状菌",
-   "name_en": "Filamentous",
+   "name_zh": "丝状菌（微生物图谱）",
+   "name_en": "Filamentous (Atlas)",
    "tags": [
     "filamentous",
     "long filament",
@@ -1027,7 +1027,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "丝状生长的细菌。图中标注的长度为量级示例(示意, not to scale)。关键词: filamentous, long filament",
+   "desc": "丝状生长的细菌。图中标注的长度为量级示例(示意, not to scale)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1035,7 +1035,7 @@
   {
    "file": "048-sheathed-filament-2.svg",
    "name_zh": "鞘丝状菌",
-   "name_en": "Sheathed filament",
+   "name_en": "Sheathed filament (Atlas)",
    "tags": [
     "sheathed",
     "leptothrix",
@@ -1049,7 +1049,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "丝状体外有鞘包裹。关键词: sheathed, Leptothrix, Sphaerotilus",
+   "desc": "丝状体外有鞘包裹；细胞与微生物形态结构 · 形态与排列类微生物图谱素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1073,7 +1073,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "链霉菌型放线菌：基内菌丝+气生菌丝+孢子丝(直/波曲/螺旋)，末端生成孢子链；狭义 Actinomyces 属不形成真正的气生菌丝与孢子链。关键词: Streptomyces, Actinomycetota, substrate mycelium, aerial hyphae, spore chain",
+   "desc": "链霉菌型放线菌：基内菌丝+气生菌丝+孢子丝(直/波曲/螺旋)，末端生成孢子链；狭义 Actinomyces 属不形成真正的气生菌丝与孢子链。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1081,7 +1081,7 @@
   {
    "file": "050-budding-2.svg",
    "name_zh": "出芽菌",
-   "name_en": "Budding",
+   "name_en": "Budding (Atlas)",
    "tags": [
     "budding",
     "reproduction",
@@ -1093,7 +1093,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "出芽繁殖的细菌。关键词: budding, reproduction, bud",
+   "desc": "出芽繁殖的细菌；细胞与微生物形态结构 · 形态与排列类微生物图谱素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1113,7 +1113,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "柄细菌：细胞体+细长柄+附着盘。关键词: Caulobacter, stalk, holdfast",
+   "desc": "柄细菌：细胞体+细长柄+附着盘。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1134,7 +1134,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "Hexagonal star-shaped bacterium (Stella genus, class Alphaproteobacteria；旧称 Proteobacteria 已拆分为多门), with 6 lobes. 关键词: Stella, star-shaped, 6 lobes, Alphaproteobacteria",
+   "desc": "星形菌：细胞与微生物形态结构 · 形态与排列类插画素材，表现星形菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1158,7 +1158,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "Square flat cell with gas vesicles at corners and S-layer grid. Haloquadratum-style. 关键词: square, Haloquadratum, gas vesicle, S-layer, archaea",
+   "desc": "方形古菌：细胞与微生物形态结构 · 形态与排列类插画素材，表现方形古菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1179,7 +1179,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "丝状蓝细菌：营养细胞+异形胞(大/透明)+厚壁孢子。关键词: Nostoc, heterocyst, akinete, cyanobacteria",
+   "desc": "丝状蓝细菌：营养细胞+异形胞(大/透明)+厚壁孢子。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1200,7 +1200,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "Small spherical unicellular cyanobacterium with thylakoid layers (internal arcs) and no sheath. 关键词: Synechococcus, unicellular, cyanobacteria, thylakoid",
+   "desc": "聚球藻：细胞与微生物形态结构 · 形态与排列类插画素材，表现聚球藻，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1220,15 +1220,15 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "无分支丝状蓝细菌，可滑动摇摆。关键词: Oscillatoria, unbranched, gliding",
+   "desc": "无分支丝状蓝细菌，可滑动摇摆。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "057-leptospira-2.svg",
-   "name_zh": "钩端螺旋体",
-   "name_en": "Leptospira",
+   "name_zh": "钩端螺旋体（微生物图谱）",
+   "name_en": "Leptospira (Atlas)",
    "tags": [
     "leptospira",
     "axial filament",
@@ -1241,7 +1241,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "Fine tightly coiled spirochete with hooked ends and periplasmic axial filaments at both ends. 关键词: Leptospira, axial filament, endoflagella, hook ends",
+   "desc": "钩端螺旋体（微生物图谱）：细胞与微生物形态结构 · 形态与排列类插画素材，表现钩端螺旋体，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1262,7 +1262,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "细胞内包埋体：羧酶体等多面体包涵物。关键词: inclusion, carboxysome, intracellular",
+   "desc": "细胞内包埋体：羧酶体等多面体包涵物。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1283,7 +1283,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "Short rod with yellow flexirubin pigment (Flavobacteriaceae); 部分种可滑行运动，不出芽、无柄。关键词: Chryseobacterium, flexirubin, yellow pigment, Flavobacteriaceae",
+   "desc": "金黄杆菌：细胞与微生物形态结构 · 形态与排列类插画素材，表现金黄杆菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1306,7 +1306,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "巨型硫细菌(Thiomargarita)，可见大液泡。关键词: Thiomargarita, giant, vacuole, sulfur",
+   "desc": "巨型硫细菌(Thiomargarita)，可见大液泡。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1326,7 +1326,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "浮游丝状蓝细菌，含气囊。关键词: Planktothrix, planktonic, gas vesicles",
+   "desc": "浮游丝状蓝细菌，含气囊。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1347,7 +1347,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "黏细菌：营养细胞(滑行)与黏孢子(圆/抗逆)。关键词: Myxobacteria, vegetative, myxospore, swarming",
+   "desc": "黏细菌：营养细胞(滑行)与黏孢子(圆/抗逆)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1391,7 +1391,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "Pleomorphic bacterium lacking cell wall, only membrane boundary. 关键词: Mycoplasma, pleomorphic, no cell wall, membrane",
+   "desc": "支原体：细胞与微生物形态结构 · 形态与排列类插画素材，表现支原体，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1414,7 +1414,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "Cell wall-deficient L-form bacteria with irregular swollen shapes. 关键词: L-form, cell wall deficient, spheroplast, irregular",
+   "desc": "L型细菌：细胞与微生物形态结构 · 形态与排列类插画素材，表现l型细菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1437,7 +1437,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "central endospore within rod-shaped bacterium. Bacillus/Clostridium. 关键词: endospore, central, Bacillus, Clostridium, spore coat",
+   "desc": "内生孢子(中央)：细胞与微生物形态结构 · 形态与排列类插画素材，表现内生孢子(中央)，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1460,7 +1460,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "terminal endospore within rod-shaped bacterium. Bacillus/Clostridium. 关键词: endospore, terminal, Bacillus, Clostridium, spore coat",
+   "desc": "内生孢子(端生)：细胞与微生物形态结构 · 形态与排列类插画素材，表现内生孢子(端生)，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1483,7 +1483,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "subterminal endospore within rod-shaped bacterium. Bacillus/Clostridium. 关键词: endospore, subterminal, Bacillus, Clostridium, spore coat",
+   "desc": "内生孢子(副端生)：细胞与微生物形态结构 · 形态与排列类插画素材，表现内生孢子(副端生)，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1504,14 +1504,14 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 100 100",
-   "desc": "Planctomycetes出芽繁殖，有柄。关键词: Planctomycetes, budding, stalk",
+   "desc": "Planctomycetes出芽繁殖，有柄。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "070-bacterium-rod.svg",
-   "name_zh": "杆菌",
+   "name_zh": "杆菌（科研通用图元）",
    "name_en": "Bacterium Rod",
    "tags": [
     "bacterium",
@@ -1533,7 +1533,7 @@
   },
   {
    "file": "071-bacterium-coccus.svg",
-   "name_zh": "球菌",
+   "name_zh": "球菌（科研通用图元）",
    "name_en": "Bacterium Coccus",
    "tags": [
     "bacterium",
@@ -1547,14 +1547,14 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 120 120",
-   "desc": "展示球菌形态",
+   "desc": "展示球菌形态；细胞与微生物形态结构 · 形态与排列类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "072-bacterium-spiral.svg",
-   "name_zh": "螺菌",
+   "name_zh": "螺菌（科研通用图元）",
    "name_en": "Bacterium Spiral",
    "tags": [
     "bacterium",
@@ -1568,7 +1568,7 @@
    "category": "01-cells-microbes",
    "subdir": "morphology-arrangement",
    "canvas": "0 0 160 120",
-   "desc": "展示螺菌螺旋形态",
+   "desc": "展示螺菌螺旋形态；细胞与微生物形态结构 · 形态与排列类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-gel_electrophoresis d-gel_electrophoresis" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-gel_electrophoresis d-gel_electrophoresis" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="凝胶电泳" data-name-en="Gel Electrophoresis" data-tags="gel electrophoresis,agarose,dna ladder,band,bp,凝胶电泳,gel,electrophoresis">
   <title id="t-gel_electrophoresis">凝胶电泳 / Gel Electrophoresis</title>
-  <desc id="d-gel_electrophoresis">琼脂糖凝胶电泳: DNA片段按大小分离, 溴化乙锭或SYBR染色观察条带。关键词: gel electrophoresis, agarose, DNA ladder, band, bp</desc>
+  <desc id="d-gel_electrophoresis">琼脂糖凝胶电泳: DNA片段按大小分离, 溴化乙锭或SYBR染色观察条带。</desc>
   <g id="layer-body" data-name="body">
     <rect x="12" y="8" width="76" height="76" rx="3" fill="#93A0AC" fill-opacity="0.18" stroke="#1B2733" stroke-width="1.5" data-pp="muted"/>
     <line x1="13" y1="14" x2="87" y2="14" stroke="#1B2733" stroke-width="1.5" data-pp="ink"/>

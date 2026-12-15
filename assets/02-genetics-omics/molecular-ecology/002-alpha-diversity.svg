@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-alpha_diversity d-alpha_diversity" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-alpha_diversity d-alpha_diversity" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="Alpha多样性指数" data-name-en="Alpha diversity indices" data-tags="microbial ecology,alpha diversity,indices,shannon,chao1,richness,significance,index,simpson,alpha多样性指数">
 <title id="t-alpha_diversity">Alpha多样性指数 / Alpha diversity indices</title>
-<desc id="d-alpha_diversity">三个指数各一对箱线图(每列左箱=Group A、右箱=Group B；颜色=指数, 不表示分组)：Shannon/Simpson(指数单位)与Chao1(丰富度, ASV计数, 量纲不同)；Chao1 仅示意, 实际应单独坐标轴/分面。schematic. 关键词: microbial ecology, alpha diversity, indices, Shannon, Chao1, richness, significance, Index, Simpson</desc>
+<desc id="d-alpha_diversity">三个指数各一对箱线图(每列左箱=Group A、右箱=Group B；颜色=指数, 不表示分组)：Shannon/Simpson(指数单位)与Chao1(丰富度, ASV计数, 量纲不同)；Chao1 仅示意, 实际应单独坐标轴/分面。schematic.</desc>
 <g id="l-alpha_diversity" data-name="alpha-div">
 <rect x="0.0" y="0.0" width="600.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="300.0" y="28.0" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Alpha Diversity</text>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" data-name-zh="漏斗双饼图" data-name-en="CFD Dual Pie" data-cat="charts-plots" aria-labelledby="t-29 d-29" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" data-name-zh="漏斗双饼图" data-name-en="Cfd Dual Pie" data-cat="11-diagrams-charts" aria-labelledby="t-29 d-29" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="pie,dual,funnel,漏斗双饼图,cfd dual pie,cfd">
   <title id="t-29">漏斗双饼图 / Cfd Dual Pie</title>
-  <desc id="d-29">漏斗式双饼对比</desc>
+  <desc id="d-29">漏斗式双饼对比；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-29-漏斗双饼图">
     <path d="M130,160 L130.0,90.0 A70,70 0 0 1 130.0,230.0 Z" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
     <path d="M130,160 L130.0,230.0 A70,70 0 0 1 69.4,125.0 Z" fill="#009E73" stroke="#1B2733" stroke-width="1.5" stroke-dasharray="6 3" data-drole="series-2"/>

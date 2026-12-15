@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-size_1nm_protein d-size_1nm_protein" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-size_1nm_protein d-size_1nm_protein" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="10-figure-elements" data-series="atlas" data-name-zh="1nm蛋白质" data-name-en="1nm protein globule" data-tags="size scale,1 nm,scale bar,1nm蛋白质,1nm protein globule,1nm,protein,globule,size">
   <title id="t-size_1nm_protein">1nm蛋白质 / 1nm protein globule</title>
-  <desc id="d-size_1nm_protein">尺度图标：1nm蛋白质，大小约1 nm。典型球状蛋白直径约1-5nm。 Scale bar=1 nm。假设放大倍率: ×10^7 (1cm = 1nm)。关键词: size scale, 1 nm, scale bar</desc>
+  <desc id="d-size_1nm_protein">尺度图标：1nm蛋白质，大小约1 nm。典型球状蛋白直径约1-5nm。 Scale bar=1 nm。假设放大倍率: ×10^7 (1cm = 1nm)。</desc>
   <g id="layer-body-size_1nm_protein" data-name="body">
     
     <circle cx="40" cy="40" r="12" fill="#00857A" data-pp="metabolism" stroke="#1B2733" stroke-width="1.5" />

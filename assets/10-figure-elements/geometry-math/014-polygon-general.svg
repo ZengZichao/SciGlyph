@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="一般多边形" data-name-en="General Polygon" data-cat="geometry-math" aria-labelledby="t-14 d-14" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="一般多边形" data-name-en="General Polygon" data-cat="10-figure-elements" aria-labelledby="t-14 d-14" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="polygon,general,geometry,一般多边形,general polygon">
   <title id="t-14">一般多边形 / General Polygon</title>
-  <desc id="d-14">不规则六边形</desc>
+  <desc id="d-14">不规则六边形；图版构件 · 几何与数学类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-14-一般多边形">
     <polygon points="20,90 45,20 85,15 105,55 90,100 50,105" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
     <text x="14" y="96" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1B2733" text-anchor="middle">A</text>

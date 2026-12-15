@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="点阵网格" data-name-en="grid dots" data-cat="basic-icons-ui" aria-labelledby="t-32 d-32" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="点阵网格" data-name-en="Grid Dots" data-cat="12-icons-ui" aria-labelledby="t-32 d-32" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-tags="点阵,网格,grid,dots,点阵网格,grid_dots">
   <title id="t-32">点阵网格 / Grid Dots</title>
-  <desc id="d-32">点阵网格背景图标</desc>
+  <desc id="d-32">点阵网格背景图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g transform="scale(0.5)">
   <g id="g-32-点阵网格">
     <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"/>

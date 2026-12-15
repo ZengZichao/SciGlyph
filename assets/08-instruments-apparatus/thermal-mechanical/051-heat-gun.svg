@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-heat-gun" data-cat="hc" data-spec="128"
-     data-tags="heat,gun,hot-air,drying" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hc-heat-gun" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="heat,gun,hot-air,drying,热风枪,heat gun" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="热风枪" data-name-en="Heat Gun">
   <title id="t">热风枪 / Heat Gun</title>
   <desc id="d">热风枪，用于加热干燥收缩等操作</desc>
   <g id="body"><path d="M20 50 L72 50 L72 78 L20 78 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

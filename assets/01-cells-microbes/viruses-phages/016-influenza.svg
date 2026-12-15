@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-influenza d-influenza" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-influenza d-influenza" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="流感病毒(包膜)" data-name-en="Influenza enveloped segmented virus" data-tags="influenza,ha,na,m2,segmented genome,enveloped,流感病毒(包膜),influenza enveloped segmented virus,segmented,virus">
   <title id="t-influenza">流感病毒(包膜) / Influenza enveloped segmented virus</title>
-  <desc id="d-influenza">流感病毒(Orthomyxoviridae科)。有脂质包膜，表面HA(血凝素三聚体)+NA(神经氨酸酶四聚体)+M2离子通道。8条分段ssRNA(-)基因组。关键词: influenza, HA, NA, M2, segmented genome, enveloped</desc>
+  <desc id="d-influenza">流感病毒(Orthomyxoviridae科)。有脂质包膜，表面HA(血凝素三聚体)+NA(神经氨酸酶四聚体)+M2离子通道。8条分段ssRNA(-)基因组。</desc>
   <g id="layer-body-influenza" data-name="body">
     <!-- Lipid envelope (oval) -->
     <ellipse cx="50" cy="50" rx="35" ry="28" fill="#F4F1EA" data-pp="bg" stroke="#8C6D3F" stroke-width="2"/>

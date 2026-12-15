@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-lollipop_mutation d-lollipop_mutation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-lollipop_mutation d-lollipop_mutation" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="Lollipop 突变注释图" data-name-en="Lollipop Mutation Plot" data-tags="lollipop,mutation,protein position,missense,lollipop 突变注释图,lollipop mutation plot,plot">
 <title id="t-lollipop_mutation">Lollipop 突变注释图 / Lollipop Mutation Plot</title>
-<desc id="d-lollipop_mutation">沿蛋白/基因的突变 lollipop 注释图骨架。关键词: lollipop, mutation, protein position, missense</desc>
+<desc id="d-lollipop_mutation">沿蛋白/基因的突变 lollipop 注释图骨架。</desc>
 <g data-name="body"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
 <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Lollipop Mutation Plot</text><line x1="60" y1="250" x2="540" y2="250" stroke="#2E86AB" data-pp="bacteria" stroke-width="4" stroke-linecap="round" />
 <text x="50" y="255" text-anchor="end" font-size="10" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">Protein</text><rect x="100" y="242" width="80" height="16" rx="5" fill="#6C3FA0" data-pp="gene" stroke="#6C3FA0" stroke-width="1" />

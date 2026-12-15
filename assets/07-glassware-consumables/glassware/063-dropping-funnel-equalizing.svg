@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="gl-dropping-funnel-equalizing" data-cat="gl" data-spec="128"
-     data-tags="dropping,funnel,equalizing,pressure,stopcock,addition" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="gl-dropping-funnel-equalizing" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="dropping,funnel,equalizing,pressure,stopcock,addition,恒压滴液漏斗,dropping funnel (equalizing)" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="恒压滴液漏斗" data-name-en="Dropping Funnel (Equalizing)">
   <title id="t">恒压滴液漏斗 / Dropping Funnel (Equalizing)</title>
   <desc id="d">恒压滴液漏斗，带侧平衡管与活塞，用于恒压滴加。</desc>
   <g id="body"><path d="M50 18 L50 40 L30 90 Q28 108 42 112 L86 112 Q100 108 98 90 L78 40 L78 18 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/><path d="M98 60 L108 54 L108 30 L102 30 L102 50 L98 54 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

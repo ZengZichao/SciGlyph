@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-incubator d-incubator" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-incubator d-incubator" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="培养箱" data-name-en="Incubator" data-tags="incubator,temperature,37c,培养箱">
   <title id="t-incubator">Incubator</title>
   <desc id="d-incubator">Temperature-controlled incubator with shelves and plates</desc>
   

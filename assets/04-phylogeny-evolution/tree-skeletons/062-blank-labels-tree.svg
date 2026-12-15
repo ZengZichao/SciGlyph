@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-30 d-30" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-30 d-30" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="无标签留白树" data-name-en="Blank-label Tree" data-tags="phylogenetic tree,blank labels tree,blank-label,tip,skeleton template,无标签留白树,blank-label tree,blank,label,tree">
   <title id="t-30">无标签留白树 / Blank-label Tree</title>
-  <desc id="d-30">骨架，供同行自填标签。无tip标签留白型，方便用户自定义。 关键词: phylogenetic tree, blank labels tree, Blank-label, tip, skeleton template</desc>
+  <desc id="d-30">骨架，供同行自填标签。无tip标签留白型，方便用户自定义。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp30__clades" data-name="clade-shading">
     <rect x="196.0" y="24.0" width="248.0" height="103.4" fill="#2E86AB" data-pp="bacteria" fill-opacity="0.12" data-name="clade-A"/>

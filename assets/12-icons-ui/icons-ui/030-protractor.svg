@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="量角器" data-name-en="protractor" data-cat="basic-icons-ui" aria-labelledby="t-30 d-30" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="量角器" data-name-en="Protractor" data-cat="12-icons-ui" aria-labelledby="t-30 d-30" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-tags="量角器,角度,protractor,angle">
   <title id="t-30">量角器 / Protractor</title>
-  <desc id="d-30">角度测量量角器图标</desc>
+  <desc id="d-30">角度测量量角器图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g transform="scale(0.5)">
   <g id="g-30-量角器">
     <path d="M6 34 Q6 10 24 10 Q42 10 42 34 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>

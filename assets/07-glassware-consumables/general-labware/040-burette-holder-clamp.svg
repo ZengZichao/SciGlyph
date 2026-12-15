@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="滴定管夹" data-name-en="burette holder clamp" data-cat="lab-equipment" aria-labelledby="t-42 d-42" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="滴定管夹" data-name-en="Burette Holder Clamp" data-cat="07-glassware-consumables" aria-labelledby="t-42 d-42" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="滴定管夹,clamp,固定,滴定,burette_holder_clamp,burette,holder">
   <title id="t-42">滴定管夹 / Burette Holder Clamp</title>
-  <desc id="d-42">固定夹持滴定管</desc>
+  <desc id="d-42">固定夹持滴定管；器皿·耗材与通用器材 · 通用器材类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-42-滴定管夹" transform="translate(16.5,0)">
     <rect x="20" y="15" width="6" height="95" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="26" y="45" width="30" height="6" rx="1" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>

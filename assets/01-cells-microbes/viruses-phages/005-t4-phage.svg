@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-t4_phage d-t4_phage" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-t4_phage d-t4_phage" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="T4噬菌体" data-name-en="T4 phage (contractile tail)" data-tags="t4,myovirus,contractile tail,tail fiber,e.coli phage,t4噬菌体,t4 phage (contractile tail),phage,contractile,tail">
   <title id="t-t4_phage">T4噬菌体 / T4 phage (contractile tail)</title>
-  <desc id="d-t4_phage">T4噬菌体，收缩尾形态群(myovirus)代表。收缩尾+6根长尾纤维锚定于基板，感染大肠杆菌。旧称：Myoviridae 肌病毒科（已废止并入 Caudoviricetes）。关键词: T4, myovirus, contractile tail, tail fiber, E.coli phage</desc>
+  <desc id="d-t4_phage">T4噬菌体，收缩尾形态群(myovirus)代表。收缩尾+6根长尾纤维锚定于基板，感染大肠杆菌。旧称：Myoviridae 肌病毒科（已废止并入 Caudoviricetes）。</desc>
   <g id="layer-body-t4_phage" data-name="body">
     <!-- Elongated head -->
     <polygon points="50,5 68,14 68,34 50,43 32,34 32,14" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>

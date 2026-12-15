@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-poxvirus d-poxvirus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-poxvirus d-poxvirus" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="痘病毒(砖形)" data-name-en="Poxvirus brick-shaped complex" data-tags="poxvirus,brick-shaped,complex,vaccinia,dsdna,痘病毒(砖形),poxvirus brick-shaped complex,brick,shaped">
   <title id="t-poxvirus">痘病毒(砖形) / Poxvirus brick-shaped complex</title>
-  <desc id="d-poxvirus">痘病毒(Poxviridae科)。砖形/卵形复杂结构，~200-350nm。含表面管状元素、侧体、哑铃形核心(含dsDNA)。最大的动物DNA病毒之一，胞质复制。关键词: poxvirus, brick-shaped, complex, vaccinia, dsDNA</desc>
+  <desc id="d-poxvirus">痘病毒(Poxviridae科)。砖形/卵形复杂结构，~200-350nm。含表面管状元素、侧体、哑铃形核心(含dsDNA)。最大的动物DNA病毒之一，胞质复制。</desc>
   <g id="layer-body-poxvirus" data-name="body">
     <!-- Brick shape -->
     <rect x="20" y="30" width="60" height="40" rx="8" ry="8" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1.5"/>

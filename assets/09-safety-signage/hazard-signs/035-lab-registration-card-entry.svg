@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-lab-registration-card-entry" data-cat="hz" data-spec="128"
-     data-tags="registration,lab,entry,card,准入,登记" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-lab-registration-card-entry" data-cat="09-safety-signage" data-spec="128"
+     data-tags="registration,lab,entry,card,准入,登记,实验室准入登记牌,lab registration card" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="实验室准入登记牌" data-name-en="Lab Registration Card">
   <title id="t">实验室准入登记牌 / Lab Registration Card</title>
   <desc id="d">实验室准入登记牌：名称/负责人/危险源/日期四栏表格。</desc>
   <g id="body"><rect x="8" y="12" width="112" height="104" rx="4" fill="#FFFFFF" stroke="#1B2733" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

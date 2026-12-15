@@ -20,13 +20,3 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
----
-
-适用范围：本文件（仓库根 LICENSE）只覆盖仓库根的跨库治理脚本 `tools/**`。
-五个子库各有自己的许可证，素材与代码的许可映射见 [`LICENSE.md`](LICENSE.md)：
-
-  * 子库A  脚本 MIT（`子库A/LICENSE`）· 素材 CC BY 4.0（`子库A/LICENSE-ASSETS`）
-  * 子库B  CC BY 4.0
-  * 子库C  CC BY 4.0
-  * 子库D  CC0 1.0
-  * 子库E  素材 CC BY 4.0（`子库E/LICENSE`）· 脚本与页面代码 MIT（`子库E/LICENSE-CODE`）

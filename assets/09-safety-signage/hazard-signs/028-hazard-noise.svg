@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-hazard-noise" data-cat="hz" data-spec="128"
-     data-tags="noise,ear,sound,噪声,听力" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-hazard-noise" data-cat="09-safety-signage" data-spec="128"
+     data-tags="noise,ear,sound,噪声,听力,噪声危害标志,noise hazard,hazard" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="噪声危害标志" data-name-en="Noise Hazard">
   <title id="t">噪声危害标志 / Noise Hazard</title>
   <desc id="d">耳朵+声波噪声危害标志。</desc>
   <g id="body"><rect x="14" y="14" width="100" height="100" rx="6" fill="#F5A623" stroke="#1B2733" stroke-width="2.5" data-ls="warn" data-ls-stroke="stroke"/>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="DNA双螺旋" data-name-en="dna helix mini" data-cat="basic-icons-ui" aria-labelledby="t-07 d-07" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="DNA双螺旋" data-name-en="Dna Helix Mini" data-cat="12-icons-ui" aria-labelledby="t-07 d-07" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-tags="dna,双螺旋,基因,生物,dna双螺旋,dna_helix_mini,helix,mini">
   <title id="t-07">DNA双螺旋 / Dna Helix Mini</title>
-  <desc id="d-07">生命科学DNA图标</desc>
+  <desc id="d-07">生命科学DNA图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g transform="scale(0.5)">
   <g id="g-07-DNA双螺旋">
     <path d="M14 6 Q34 14 14 24 Q34 34 14 42" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>

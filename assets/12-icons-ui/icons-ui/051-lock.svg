@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="锁定" data-name-en="lock" data-cat="basic-icons-ui" aria-labelledby="t-51 d-51" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="锁定" data-name-en="Lock" data-cat="12-icons-ui" aria-labelledby="t-51 d-51" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-tags="锁,锁定,lock,security">
   <title id="t-51">锁定 / Lock</title>
-  <desc id="d-51">锁定与安全图标</desc>
+  <desc id="d-51">锁定与安全图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g transform="scale(0.5)">
   <g id="g-51-锁定">
     <rect x="10" y="22" width="28" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>

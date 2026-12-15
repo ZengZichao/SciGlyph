@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="cs-valve-needle-tight" data-cat="cs" data-spec="128"
-     data-tags="valve,needle,tight seal,precision,flow control" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="cs-valve-needle-tight" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="valve,needle,tight seal,precision,flow control,针阀,needle valve (tight seal),tight,seal" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="针阀" data-name-en="Needle Valve (Tight Seal)">
   <title id="t">针阀 / Needle Valve (Tight Seal)</title>
   <desc id="d">针阀，精密流量控制，密封性好。</desc>
   <g id="body"><path d="M48 38 L48 90 Q48 96 54 96 L74 96 Q80 96 80 90 L80 38 Q80 32 74 32 L54 32 Q48 32 48 38 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/><path d="M18 54 L48 54 L48 74 L18 74 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/><path d="M80 54 L110 54 L110 74 L80 74 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

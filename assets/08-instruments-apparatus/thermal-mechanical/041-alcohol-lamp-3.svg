@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-alcohol-lamp" data-cat="hc" data-spec="128"
-     data-tags="alcohol,lamp,flame,heating" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">酒精灯 / Alcohol Lamp</title>
+     data-id="hc-alcohol-lamp" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="alcohol,lamp,flame,heating,酒精灯,alcohol lamp" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="酒精灯（实验室流程与设备）" data-name-en="Alcohol Lamp (LabFlow)">
+  <title id="t">酒精灯（实验室流程与设备） / Alcohol Lamp (LabFlow)</title>
   <desc id="d">普通酒精灯，带灯芯和火焰</desc>
   <g id="body"><path d="M44 74 L84 74 L84 108 Q84 116 76 116 L52 116 Q44 116 44 108 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <path d="M54 74 L54 64 L74 64 L74 74" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

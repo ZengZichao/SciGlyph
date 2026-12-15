@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="虚线网格" data-name-en="Grid Dashed Light" data-cat="charts-plots" aria-labelledby="t-56 d-56" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="虚线网格" data-name-en="Grid Dashed Light" data-cat="11-diagrams-charts" aria-labelledby="t-56 d-56" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="grid,dashed,light,虚线网格,grid dashed light">
   <title id="t-56">虚线网格 / Grid Dashed Light</title>
-  <desc id="d-56">浅色虚线网格组件</desc>
+  <desc id="d-56">浅色虚线网格组件；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-56-虚线网格">
     <line x1="48" y1="10" x2="48" y2="100" stroke="#E8EDF2" stroke-width="0.75" stroke-dasharray="4 3"/>
     <line x1="80" y1="10" x2="80" y2="100" stroke="#E8EDF2" stroke-width="0.75" stroke-dasharray="4 3"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="el-rheostat-potentiometer" data-cat="el" data-spec="128"
-     data-tags="potentiometer,rheostat,variable,电位器" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="el-rheostat-potentiometer" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="potentiometer,rheostat,variable,电位器,电位器（滑动变阻器）,potentiometer (rheostat)" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="电位器（滑动变阻器）" data-name-en="Potentiometer (Rheostat)">
   <title id="t">电位器（滑动变阻器） / Potentiometer (Rheostat)</title>
   <desc id="d">电位器符号：电阻+滑动触头。（SVG 内</desc>
   <g id="body"><rect x="36" y="52" width="56" height="24" rx="2" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

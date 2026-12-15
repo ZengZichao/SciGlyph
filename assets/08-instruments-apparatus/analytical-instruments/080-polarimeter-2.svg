@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="t d" data-id="an-polarimeter" data-cat="an" data-spec="128" data-tags="polarimeter,optical,rotation,polarizer,sample,tube,chiral" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">旋光仪 / Polarimeter</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="t d" data-id="an-polarimeter" data-cat="08-instruments-apparatus" data-spec="128" data-tags="polarimeter,optical,rotation,polarizer,sample,tube,chiral,旋光仪" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="旋光仪（实验室流程与设备）" data-name-en="Polarimeter (LabFlow)">
+  <title id="t">旋光仪（实验室流程与设备） / Polarimeter (LabFlow)</title>
   <desc id="d">旋光仪：光源→起偏器→样品管→检偏器→检测器。</desc>
   <g id="body">
     <rect x="10" y="22" width="108" height="84" rx="5" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />

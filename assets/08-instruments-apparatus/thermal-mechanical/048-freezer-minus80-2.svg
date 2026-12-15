@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-freezer-minus80" data-cat="hc" data-spec="128"
-     data-tags="freezer,ultra-low,-80c,storage,cryogenic" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hc-freezer-minus80" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="freezer,ultra-low,-80c,storage,cryogenic,超低温冰箱（-80°c）,ultra-low freezer (-80°c),ultra,low,minus80" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="超低温冰箱（-80°C）" data-name-en="Ultra-Low Freezer (-80°C)">
   <title id="t">超低温冰箱（-80°C） / Ultra-Low Freezer (-80°C)</title>
   <desc id="d">超低温冰箱：门+分层+温度显示−80℃</desc>
   <g id="body"><rect x="24" y="12" width="80" height="104" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

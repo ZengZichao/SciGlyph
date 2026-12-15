@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-morphology" role="img" aria-labelledby="t-synechococcus d-synechococcus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-synechococcus d-synechococcus" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="聚球藻" data-name-en="Synechococcus" data-tags="synechococcus,unicellular,cyanobacteria,thylakoid,聚球藻">
   <title id="t-synechococcus">聚球藻 / Synechococcus</title>
-  <desc id="d-synechococcus">Small spherical unicellular cyanobacterium with thylakoid layers (internal arcs) and no sheath. 关键词: Synechococcus, unicellular, cyanobacteria, thylakoid</desc>
+  <desc id="d-synechococcus">聚球藻：细胞与微生物形态结构 · 形态与排列类插画素材，表现聚球藻，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <circle cx="50" cy="50" r="20" fill="#00857A" data-pp="metabolism" stroke="#1B2733" stroke-width="1.5" />
     <path d="M35,40 Q50,34 65,40" fill="none" stroke="#1B2733" stroke-width="1" data-pp="ink" stroke-linecap="round" />

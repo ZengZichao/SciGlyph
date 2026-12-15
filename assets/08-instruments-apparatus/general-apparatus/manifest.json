@@ -10,8 +10,8 @@
  "items": [
   {
    "file": "001-balance-analytical-2.svg",
-   "name_zh": "分析天平",
-   "name_en": "Balance Analytical",
+   "name_zh": "分析天平（科研通用图元）",
+   "name_en": "Balance Analytical (Primitives)",
    "tags": [
     "天平",
     "balance",
@@ -33,8 +33,8 @@
   },
   {
    "file": "002-ph-meter.svg",
-   "name_zh": "酸度计",
-   "name_en": "Ph Meter",
+   "name_zh": "酸度计（科研通用图元）",
+   "name_en": "Ph Meter (Primitives)",
    "tags": [
     "酸度计",
     "ph",
@@ -48,7 +48,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "general-apparatus",
    "canvas": "0 0 320 240",
-   "desc": "精确测量溶液pH值",
+   "desc": "精确测量溶液pH值；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -71,7 +71,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "general-apparatus",
    "canvas": "0 0 320 240",
-   "desc": "加热并搅拌溶液",
+   "desc": "加热并搅拌溶液；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -93,7 +93,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "general-apparatus",
    "canvas": "0 0 320 240",
-   "desc": "恒温水浴加热样品",
+   "desc": "恒温水浴加热样品；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -115,7 +115,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "general-apparatus",
    "canvas": "0 0 120 120",
-   "desc": "高温油浴均匀加热",
+   "desc": "高温油浴均匀加热；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -137,7 +137,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "general-apparatus",
    "canvas": "0 0 120 120",
-   "desc": "高温砂浴均匀加热",
+   "desc": "高温砂浴均匀加热；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -158,7 +158,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "general-apparatus",
    "canvas": "0 0 320 240",
-   "desc": "离心分离固液混合",
+   "desc": "离心分离固液混合；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -181,7 +181,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "general-apparatus",
    "canvas": "0 0 320 240",
-   "desc": "快速混匀试管中液体",
+   "desc": "快速混匀试管中液体；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -204,7 +204,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "general-apparatus",
    "canvas": "0 0 320 240",
-   "desc": "超声清洗和脱气处理",
+   "desc": "超声清洗和脱气处理；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -271,7 +271,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "general-apparatus",
    "canvas": "0 0 320 240",
-   "desc": "恒温干燥样品和器皿",
+   "desc": "恒温干燥样品和器皿；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -293,7 +293,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "general-apparatus",
    "canvas": "0 0 320 240",
-   "desc": "高温灼烧灰分和烧结",
+   "desc": "高温灼烧灰分和烧结；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -301,7 +301,7 @@
   {
    "file": "014-autoclave-2.svg",
    "name_zh": "高压灭菌锅",
-   "name_en": "Autoclave",
+   "name_en": "Autoclave (Primitives)",
    "tags": [
     "灭菌锅",
     "autoclave",
@@ -314,7 +314,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "general-apparatus",
    "canvas": "0 0 320 240",
-   "desc": "高温高压灭菌和消解",
+   "desc": "高温高压灭菌和消解；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -338,7 +338,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "general-apparatus",
    "canvas": "0 0 320 240",
-   "desc": "真空抽滤和减压操作",
+   "desc": "真空抽滤和减压操作；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -360,7 +360,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "general-apparatus",
    "canvas": "0 0 320 240",
-   "desc": "惰性气氛下操作样品",
+   "desc": "惰性气氛下操作样品；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

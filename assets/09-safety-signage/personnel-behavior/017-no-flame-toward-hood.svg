@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="pp-no-flame-toward-hood" data-cat="pp" data-spec="128"
-     data-tags="flame,fume hood,prohibited,fire,direction" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pp-no-flame-toward-hood" data-cat="09-safety-signage" data-spec="128"
+     data-tags="flame,fume hood,prohibited,fire,direction,明火朝向通风橱禁止,no flame toward hood,toward,hood" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="明火朝向通风橱禁止" data-name-en="No Flame Toward Hood">
   <title id="t">明火朝向通风橱禁止 / No Flame Toward Hood</title>
   <desc id="d">禁止将明火朝向通风橱方向。</desc>
   

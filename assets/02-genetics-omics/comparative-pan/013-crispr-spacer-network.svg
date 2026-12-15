@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-crispr_spacer_network d-crispr_spacer_network" class="pp-diagram pp-comparative" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-crispr_spacer_network d-crispr_spacer_network" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="CRISPR spacer 共享网络" data-name-en="CRISPR spacer sharing network" data-tags="crispr,spacer,network,crispr spacer 共享网络,crispr spacer sharing network,sharing">
   <title id="t-crispr_spacer_network">CRISPR spacer 共享网络 / CRISPR spacer sharing network</title>
-  <desc id="d-crispr_spacer_network">宿主间CRISPR spacer共享网络。schematic, not to scale. 关键词: CRISPR, spacer, network</desc>
+  <desc id="d-crispr_spacer_network">CRISPR spacer 共享网络：遗传信息与组学 · 比较基因组与泛基因组类示意图表素材，表现crispr spacer 共享网络，用于科研图版示意。</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="shared-spacers">

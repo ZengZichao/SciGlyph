@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" data-name-zh="六格面板" data-name-en="panel-grid-3x2" data-cat="tables-frames" aria-labelledby="t-27 d-27" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" data-name-zh="六格面板" data-name-en="Panel-Grid-3X2" data-cat="10-figure-elements" aria-labelledby="t-27 d-27" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="3x2面板,六格图,子图网格,六格面板,panel-grid-3x2,panel,grid,3x2">
   <title id="t-27">六格面板 / Panel-Grid-3X2</title>
-  <desc id="d-27">3x2六格面板</desc>
+  <desc id="d-27">3x2六格面板；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-27-六格面板">
     <rect x="20" y="20" width="135" height="140" fill="none" stroke="#1B2733" stroke-width="1.5"/>
     <text x="30" y="38" font-size="11" fill="#1B2733" text-anchor="start" font-family="Inter,Helvetica,Arial,sans-serif" font-weight="bold">(a)</text>

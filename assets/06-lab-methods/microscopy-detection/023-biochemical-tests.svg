@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-biochemical_tests d-biochemical_tests" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-biochemical_tests d-biochemical_tests" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="生化显色结果" data-name-en="Biochemical test color results" data-tags="biochemical test,oxidase,catalase,indole,urease,mr,vp,生化显色结果,biochemical test color results,biochemical">
   <title id="t-biochemical_tests">生化显色结果 / Biochemical test color results</title>
-  <desc id="d-biochemical_tests">常用生化试验显色结果：氧化酶(紫色+)、触酶(气泡+)、吲哚(红色环+)、尿素酶(粉红+)、甲基红MR(红色+)、V-P(红色+)。关键词: biochemical test, oxidase, catalase, indole, urease, MR, VP</desc>
+  <desc id="d-biochemical_tests">常用生化试验显色结果：氧化酶(紫色+)、触酶(气泡+)、吲哚(红色环+)、尿素酶(粉红+)、甲基红MR(红色+)、V-P(红色+)。</desc>
   <g id="layer-body-biochemical_tests" data-name="body">
     <!-- Oxidase (purple) -->
     <rect x="5" y="10" width="18" height="10" rx="2" ry="2" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1"/>

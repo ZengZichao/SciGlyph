@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-crispr_spacer_match d-crispr_spacer_match" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-crispr_spacer_match d-crispr_spacer_match" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="CRISPR spacer匹配" data-name-en="CRISPR spacer match phage DNA target" data-tags="crispr,spacer,cas,protospacer,guide rna,immunity,adaptation,crispr spacer匹配,crispr spacer match phage dna target,match">
   <title id="t-crispr_spacer_match">CRISPR spacer匹配 / CRISPR spacer match phage DNA target</title>
-  <desc id="d-crispr_spacer_match">CRISPR免疫：spacer序列来自噬菌体DNA片段，转录为crRNA引导Cas核酸酶识别并切割入侵噬菌体DNA。R=repeat。关键词: CRISPR, spacer, cas, protospacer, guide RNA, immunity, adaptation</desc>
+  <desc id="d-crispr_spacer_match">CRISPR免疫：spacer序列来自噬菌体DNA片段，转录为crRNA引导Cas核酸酶识别并切割入侵噬菌体DNA。R=repeat。</desc>
   <g id="layer-body-crispr_spacer_match" data-name="body">
     <!-- CRISPR array -->
     <rect x="7" y="12" width="85" height="11" rx="2" ry="2" fill="#6C3FA0" data-pp="gene" stroke="#1B2733" stroke-width="1"/>

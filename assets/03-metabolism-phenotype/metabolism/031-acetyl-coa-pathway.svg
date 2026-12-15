@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-31_acetyl_coa_pathway d-31_acetyl_coa_pathway" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-31_acetyl_coa_pathway d-31_acetyl_coa_pathway" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="乙酰-CoA/WL途径" data-name-en="Wood-Ljungdahl Pathway" data-tags="wood-ljungdahl,acetyl-coa,codh,acs,乙酰-coa/wl途径,wood-ljungdahl pathway,wood,ljungdahl,pathway,acetyl">
   <title id="t-31_acetyl_coa_pathway">乙酰-CoA/WL途径 / Wood-Ljungdahl Pathway</title>
-  <desc id="d-31_acetyl_coa_pathway">乙酰-CoA/Wood-Ljungdahl途径。产甲烷与产乙酸共用。东部=甲基支路(CO₂→CH₃)，西部=羰基支路(CO₂→CO)，合并为乙酰-CoA。关键词: Wood-Ljungdahl, acetyl-CoA, CODH, ACS</desc>
+  <desc id="d-31_acetyl_coa_pathway">乙酰-CoA/Wood-Ljungdahl途径。产甲烷与产乙酸共用。东部=甲基支路(CO₂→CH₃)，西部=羰基支路(CO₂→CO)，合并为乙酰-CoA。</desc>
   <defs>
     <marker id="pp31__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

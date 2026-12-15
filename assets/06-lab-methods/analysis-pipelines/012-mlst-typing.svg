@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-12_mlst_typing d-12_mlst_typing" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-12_mlst_typing d-12_mlst_typing" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="MLST 分型流程" data-name-en="MLST Typing Pipeline" data-tags="bioinformatics workflow,mlst typing,cgmlst,wgmlst,chewbbaca,pubmlst,fasta,skeleton template,mlst 分型流程,mlst typing pipeline">
   <title id="t-12_mlst_typing">MLST 分型流程 / MLST Typing Pipeline</title>
-  <desc id="d-12_mlst_typing">骨架流程：基因组→MLST扫描→等位基因调用→ST型别分配→cgMLST/wgMLST→聚类分析→暴发追踪。工具：mlst, chewBBACA, PubMLST。输入：基因组FASTA；输出：ST型、聚类树。 关键词: bioinformatics workflow, mlst typing, cgMLST, wgMLST, chewBBACA, PubMLST, FASTA, skeleton template</desc>
+  <desc id="d-12_mlst_typing">骨架流程：基因组→MLST扫描→等位基因调用→ST型别分配→cgMLST/wgMLST→聚类分析→暴发追踪。工具：mlst, chewBBACA, PubMLST。输入：基因组FASTA；输出：ST型、聚类树。</desc>
 <defs>
   <marker id="pp12__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

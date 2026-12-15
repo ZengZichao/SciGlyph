@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
      role="img" aria-labelledby="t d"
-     data-id="ic-balance-scale" data-cat="ic" data-spec="24"
-     data-tags="icon,balance,scale,weigh,measurement" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ic-balance-scale" data-cat="12-icons-ui" data-spec="24"
+     data-tags="icon,balance,scale,weigh,measurement,天平图标,icon balance scale" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-name-zh="天平图标" data-name-en="Icon Balance Scale">
   <title id="t">天平图标 / Icon Balance Scale</title>
-  <desc id="d">天平微型图标。</desc>
+  <desc id="d">天平微型图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g id="body">
     <line x1="12" y1="4" x2="12" y2="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" data-ls="stroke"/>
     <line x1="6" y1="8" x2="18" y2="8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" data-ls="stroke"/>

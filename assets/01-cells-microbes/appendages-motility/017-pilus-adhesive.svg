@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-pilus_adhesive d-pilus_adhesive" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-pilus_adhesive d-pilus_adhesive" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="附着菌毛" data-name-en="Adhesive Pilus" data-tags="adhesin,attachment,host binding,base plate,附着菌毛,adhesive pilus,adhesive,pilus">
   <title id="t-pilus_adhesive">附着菌毛 / Adhesive Pilus</title>
-  <desc id="d-pilus_adhesive">Pilus with adhesin tip and base plate for host cell attachment. 关键词: adhesin, attachment, host binding, base plate</desc>
+  <desc id="d-pilus_adhesive">附着菌毛：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现附着菌毛，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
 
     <circle cx="25" cy="50" r="14" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

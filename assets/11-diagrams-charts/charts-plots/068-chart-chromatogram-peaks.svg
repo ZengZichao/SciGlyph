@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ch-chart-chromatogram-peaks" data-cat="ch" data-spec="128"
-     data-tags="chart,chromatogram,peaks,separation,resolution,hplc" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ch-chart-chromatogram-peaks" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="chart,chromatogram,peaks,separation,resolution,hplc,色谱峰序列,chart chromatogram peaks" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="色谱峰序列" data-name-en="Chart Chromatogram Peaks">
   <title id="t">色谱峰序列 / Chart Chromatogram Peaks</title>
   <desc id="d">色谱峰序列加分离度标尺。</desc>
   <g id="body">

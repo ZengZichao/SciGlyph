@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="cs-weighing-paper-folded" data-cat="cs" data-spec="128"
-     data-tags="weighing paper,folded,v-shape,powder,transfer" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="cs-weighing-paper-folded" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="weighing paper,folded,v-shape,powder,transfer,折叠称量纸,folded weighing paper,weighing,paper" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="折叠称量纸" data-name-en="Folded Weighing Paper">
   <title id="t">折叠称量纸 / Folded Weighing Paper</title>
   <desc id="d">V形折叠称量纸，便于转移粉末。</desc>
   <g id="body"><path d="M20 40 L64 90 L108 40 L100 36 L64 78 L28 36 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

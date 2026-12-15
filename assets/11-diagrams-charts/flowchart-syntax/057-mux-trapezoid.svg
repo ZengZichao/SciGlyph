@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="多路复用器" data-name-en="mux-trapezoid" data-cat="flowchart-logic" aria-labelledby="t-57 d-57" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="多路复用器" data-name-en="Mux-Trapezoid" data-cat="11-diagrams-charts" aria-labelledby="t-57 d-57" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="mux,multiplexer,多路复用器,mux-trapezoid,trapezoid">
   <title id="t-57">多路复用器 / Mux-Trapezoid</title>
-  <desc id="d-57">多路复用器梯形</desc>
+  <desc id="d-57">多路复用器梯形；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-57-多路复用器">
     <polygon points="30,10 90,20 90,60 30,70" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <line fill="none" x1="10" y1="25" x2="30" y2="25" stroke="#1B2733" stroke-width="1.5"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="st-vial-crimp-cap-2ml" data-cat="st" data-spec="128"
-     data-tags="vial,crimp cap,headspace,2mL,aluminum,GC" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="st-vial-crimp-cap-2ml" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="vial,crimp cap,headspace,2ml,aluminum,gc,2ml钳口进样瓶(铝盖),2ml crimp vial,crimp,cap" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="2mL钳口进样瓶(铝盖)" data-name-en="2mL Crimp Vial">
   <title id="t">2mL钳口进样瓶(铝盖) / 2mL Crimp Vial</title>
   <desc id="d">2mL钳口式进样瓶，带铝盖与隔垫，用于GC/HPLC自动进样。</desc>
   <g id="body"><path d="M42 30 L42 108 Q42 116 50 116 L78 116 Q86 116 86 108 L86 30 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="分子结构" data-name-en="molecule" data-cat="basic-icons-ui" aria-labelledby="t-06 d-06" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="分子结构" data-name-en="Molecule" data-cat="12-icons-ui" aria-labelledby="t-06 d-06" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-tags="分子,molecule,化学,结构,分子结构">
   <title id="t-06">分子结构 / Molecule</title>
-  <desc id="d-06">分子结构示意图图标</desc>
+  <desc id="d-06">分子结构示意图图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g transform="scale(0.5)">
   <g id="g-06-分子结构">
     <circle cx="24" cy="14" r="5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>

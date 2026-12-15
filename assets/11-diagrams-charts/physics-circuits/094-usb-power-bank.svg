@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="el-usb-power-bank" data-cat="el" data-spec="128"
-     data-tags="usb,power,bank,portable,charger,充电宝" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="el-usb-power-bank" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="usb,power,bank,portable,charger,充电宝,usb power bank" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="充电宝" data-name-en="USB Power Bank">
   <title id="t">充电宝 / USB Power Bank</title>
-  <desc id="d">充电宝+USB口。</desc>
+  <desc id="d">充电宝+USB口；图示语法·流程与图表 · 物理光路与电路类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body"><rect x="30" y="18" width="68" height="92" rx="8" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <rect x="38" y="26" width="52" height="16" rx="3" fill="#33414F" data-ls="dark"/>
     <rect x="42" y="30" width="10" height="8" rx="1" fill="#7FC26B" data-ls="liquid-2"/>

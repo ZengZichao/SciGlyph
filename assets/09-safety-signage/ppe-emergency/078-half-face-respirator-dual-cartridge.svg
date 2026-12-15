@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-half-face-respirator-dual-cartridge" data-cat="sf" data-spec="128"
-     data-tags="respirator,half face,dual cartridge,filter,ppe" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-half-face-respirator-dual-cartridge" data-cat="09-safety-signage" data-spec="128"
+     data-tags="respirator,half face,dual cartridge,filter,ppe,半面罩双滤毒盒,half face respirator dual cartridge,half,face,dual" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="半面罩双滤毒盒" data-name-en="Half Face Respirator Dual Cartridge">
   <title id="t">半面罩双滤毒盒 / Half Face Respirator Dual Cartridge</title>
   <desc id="d">半面罩呼吸器，配两个滤毒盒，带螺纹接口和头带。</desc>
   <g id="body"><path d="M40 40 Q40 30 64 26 Q88 30 88 40 L88 72 Q88 90 64 94 Q40 90 40 72 Z" fill="#33414F" stroke="none" data-ls="dark"/>

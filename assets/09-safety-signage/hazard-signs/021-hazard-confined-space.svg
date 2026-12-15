@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-hazard-confined-space" data-cat="hz" data-spec="128"
-     data-tags="confined,space,entry,受限空间" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-hazard-confined-space" data-cat="09-safety-signage" data-spec="128"
+     data-tags="confined,space,entry,受限空间,受限空间标志,confined space hazard,hazard" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="受限空间标志" data-name-en="Confined Space Hazard">
   <title id="t">受限空间标志 / Confined Space Hazard</title>
   <desc id="d">受限空间警告：人员探入密闭容器入口。</desc>
   <g id="body"><path d="M64 14 L114 104 L14 104Z" fill="#F5A623" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="warn" data-ls-stroke="stroke"/>

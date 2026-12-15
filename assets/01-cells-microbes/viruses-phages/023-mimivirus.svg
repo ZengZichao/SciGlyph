@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-mimivirus d-mimivirus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-mimivirus d-mimivirus" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="拟菌病毒(巨病毒)" data-name-en="Mimivirus giant virus stargate" data-tags="mimivirus,giant virus,stargate,ncldv,fiber,拟菌病毒(巨病毒),mimivirus giant virus stargate,giant,virus">
   <title id="t-mimivirus">拟菌病毒(巨病毒) / Mimivirus giant virus stargate</title>
-  <desc id="d-mimivirus">Mimivirus(Mimiviridae科)。已知最大病毒之一(衣壳~500nm，含纤维冠~600nm)，二十面体+stargate门户结构+纤维冠。含内部脂质膜和核心。dsDNA基因组~1.2Mb。感染阿米巴。关键词: Mimivirus, giant virus, stargate, NCLDV, fiber</desc>
+  <desc id="d-mimivirus">Mimivirus(Mimiviridae科)。已知最大病毒之一(衣壳~500nm，含纤维冠~600nm)，二十面体+stargate门户结构+纤维冠。含内部脂质膜和核心。dsDNA基因组~1.2Mb。感染阿米巴。</desc>
   <g id="layer-body-mimivirus" data-name="body">
     <!-- Large icosahedral body -->
     <polygon points="50,8 75,20 80,48 65,72 35,72 20,48 25,20" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>

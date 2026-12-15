@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-population-genomics" role="img" aria-labelledby="t-drug_resistance_trajectory d-drug_resistance_trajectory" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-drug_resistance_trajectory d-drug_resistance_trajectory" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="耐药进化轨迹" data-name-en="Drug resistance evolution trajectory" data-tags="population genomics,drug resistance trajectory,evolution,treatment,timeline,multi-drug,allele,耐药进化轨迹,drug resistance evolution trajectory,drug">
 <title id="t-drug_resistance_trajectory">耐药进化轨迹 / Drug resistance evolution trajectory</title>
-<desc id="d-drug_resistance_trajectory">Treatment timeline with multi-drug resistance allele frequency lines and mutation points. schematic. 关键词: population genomics, drug resistance trajectory, evolution, Treatment, timeline, multi-drug, allele</desc>
+<desc id="d-drug_resistance_trajectory">耐药进化轨迹：遗传信息与组学 · 群体基因组类示意图表素材，表现耐药进化轨迹，用于科研图版示意。</desc>
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="axes">
 <line x1="80.0" y1="340.0" x2="560.0" y2="340.0" stroke="#1B2733" stroke-width="1.5" data-pp="ink" stroke-linecap="round"/>

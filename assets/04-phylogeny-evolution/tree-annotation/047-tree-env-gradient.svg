@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     role="img" aria-labelledby="t-47 d-47" class="pp-diagram pp-tree-decor" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-47 d-47" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="树+环境梯度" data-name-en="Tree+Environment Gradient" data-tags="tree decoration,environment gradient,tree + environment axis,continuous covariate,树+环境梯度,tree+environment gradient,tree,environment,gradient,env">
   <title id="t-47">树+环境梯度 / Tree+Environment Gradient</title>
   <desc id="d-47">装饰零件，贴到树上用。6 末端矩形树 + 每末端环境梯度值条，共享 0–100 数值轴与 low→high 色标。</desc>
   <rect x="0" y="0" width="400" height="400" fill="#F4F1EA" data-pp="bg"/>

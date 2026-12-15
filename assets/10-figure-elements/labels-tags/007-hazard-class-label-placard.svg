@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="lb-hazard-class-label-placard" data-cat="lb" data-spec="160"
-     data-tags="hazard,class,label,placard,transport,diamond,ghs" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lb-hazard-class-label-placard" data-cat="10-figure-elements" data-spec="160"
+     data-tags="hazard,class,label,placard,transport,diamond,ghs,运输危险性标志牌,hazard class label placard" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="运输危险性标志牌" data-name-en="Hazard Class Label Placard">
   <title id="t">运输危险性标志牌 / Hazard Class Label Placard</title>
   <desc id="d">运输危险性标志牌，菱形空位。</desc>
   <g id="body">

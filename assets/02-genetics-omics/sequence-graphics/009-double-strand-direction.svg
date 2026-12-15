@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-double_strand_direction d-double_strand_direction" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-double_strand_direction d-double_strand_direction" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="双链方向标记" data-name-en="Double-Strand 5′/3′ Direction" data-tags="5 prime,3 prime,antiparallel,strand,双链方向标记,double-strand 5′/3′ direction,double,direction">
   <title id="t-double_strand_direction">双链方向标记 / Double-Strand 5′/3′ Direction</title>
-  <desc id="d-double_strand_direction">DNA 双链 5′→3′ 方向标记与反平行箭头。关键词: 5 prime, 3 prime, antiparallel, strand</desc>
+  <desc id="d-double_strand_direction">DNA 双链 5′→3′ 方向标记与反平行箭头。</desc>
   <defs>
     <marker id="pp09__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink" />

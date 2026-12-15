@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-methanogenesis_pathways d-methanogenesis_pathways" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-methanogenesis_pathways d-methanogenesis_pathways" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="产甲烷途径" data-name-en="Methanogenesis Pathways" data-tags="methanogenesis,hydrogenotrophic,methylotrophic,acetoclastic,ch4,产甲烷途径,methanogenesis pathways,pathways">
   <title id="t-methanogenesis_pathways">产甲烷途径 / Methanogenesis Pathways</title>
-  <desc id="d-methanogenesis_pathways">Three methanogenesis pathways converging to methane: hydrogenotrophic, methylotrophic, acetoclastic. 关键词: methanogenesis, hydrogenotrophic, methylotrophic, acetoclastic, CH4</desc>
+  <desc id="d-methanogenesis_pathways">产甲烷途径：细胞与微生物形态结构 · 古菌类插画素材，表现产甲烷途径，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <rect x="5" y="12" width="20" height="10" rx="2" fill="#8C6D3F" data-pp="host" stroke="#1B2733" stroke-width="0.8"/>
     <text x="7" y="20" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="white">H2+CO2</text>

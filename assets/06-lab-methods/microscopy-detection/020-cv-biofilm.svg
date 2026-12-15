@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-cv_biofilm d-cv_biofilm" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-cv_biofilm d-cv_biofilm" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="结晶紫生物被膜" data-name-en="Crystal violet biofilm microtiter assay" data-tags="crystal violet,biofilm assay,microtiter plate,quantification,od,结晶紫生物被膜,crystal violet biofilm microtiter assay,crystal,violet,biofilm">
   <title id="t-cv_biofilm">结晶紫生物被膜 / Crystal violet biofilm microtiter assay</title>
-  <desc id="d-cv_biofilm">结晶紫生物被膜定量：96孔板培养→染色→溶解→OD测量。评估生物被膜形成能力。关键词: crystal violet, biofilm assay, microtiter plate, quantification, OD</desc>
+  <desc id="d-cv_biofilm">结晶紫生物被膜定量：96孔板培养→染色→溶解→OD测量。评估生物被膜形成能力。</desc>
   <g id="layer-body-cv_biofilm" data-name="body">
     
     <circle cx="25" cy="30" r="12" fill="#F4F1EA" data-pp="bg" stroke="#1B2733" stroke-width="1" />

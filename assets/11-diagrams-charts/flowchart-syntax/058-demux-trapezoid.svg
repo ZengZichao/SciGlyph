@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="解复用器" data-name-en="demux-trapezoid" data-cat="flowchart-logic" aria-labelledby="t-58 d-58" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="解复用器" data-name-en="Demux-Trapezoid" data-cat="11-diagrams-charts" aria-labelledby="t-58 d-58" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="demux,demultiplexer,解复用器,demux-trapezoid,trapezoid">
   <title id="t-58">解复用器 / Demux-Trapezoid</title>
-  <desc id="d-58">解复用器梯形</desc>
+  <desc id="d-58">解复用器梯形；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-58-解复用器">
     <polygon points="30,20 90,10 90,70 30,60" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <line fill="none" x1="10" y1="40" x2="30" y2="40" stroke="#1B2733" stroke-width="1.5"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-morphology" role="img" aria-labelledby="t-caulobacter d-caulobacter" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-caulobacter d-caulobacter" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="柄细菌" data-name-en="Caulobacter" data-tags="caulobacter,stalk,holdfast,柄细菌">
   <title id="t-caulobacter">柄细菌 / Caulobacter</title>
-  <desc id="d-caulobacter">柄细菌：细胞体+细长柄+附着盘。关键词: Caulobacter, stalk, holdfast</desc>
+  <desc id="d-caulobacter">柄细菌：细胞体+细长柄+附着盘。</desc>
   
   <g id="layer-body-1" data-name="body">
     <rect x="47.0" y="20.0" width="16" height="30" rx="8.0" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/><line x1="55" y1="50" x2="55" y2="80" stroke="#2E86AB" stroke-width="3" stroke-linecap="round" data-pp="bacteria"/><ellipse cx="55" cy="83" rx="8" ry="4" fill="#E8871E" stroke="#1B2733" stroke-width="1" data-pp="mge"/>

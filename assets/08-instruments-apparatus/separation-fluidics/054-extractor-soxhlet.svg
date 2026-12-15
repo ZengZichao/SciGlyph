@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sp-extractor-soxhlet" data-cat="sp" data-spec="128"
-     data-tags="soxhlet,extractor,extraction,continuous" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">索氏提取器（提取筒单体） / Soxhlet Extractor</title>
+     data-id="sp-extractor-soxhlet" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="soxhlet,extractor,extraction,continuous,索氏提取器,soxhlet extractor" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="索氏提取器（提取筒单体）" data-name-en="Soxhlet Extractor (LabFlow)">
+  <title id="t">索氏提取器（提取筒单体） / Soxhlet Extractor (LabFlow)</title>
   <desc id="d">索氏提取器，循环回流的溶剂连续萃取固体样品中的可溶组分</desc>
   <g id="body"><path d="M44 80 L84 80 L84 110 Q84 116 78 116 L50 116 Q44 116 44 110 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <path d="M48 80 L48 50 L80 50 L80 80" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

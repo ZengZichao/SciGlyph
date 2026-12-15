@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-02_shotgun_metagenomics d-02_shotgun_metagenomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-02_shotgun_metagenomics d-02_shotgun_metagenomics" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="宏基因组鸟枪法流程" data-name-en="Shotgun Metagenomics Pipeline" data-tags="bioinformatics workflow,shotgun metagenomics,dna,megahit,metabat2,checkm2,prokka,skeleton template,宏基因组鸟枪法流程,shotgun metagenomics pipeline">
   <title id="t-02_shotgun_metagenomics">宏基因组鸟枪法流程 / Shotgun Metagenomics Pipeline</title>
-  <desc id="d-02_shotgun_metagenomics">骨架流程：样本→DNA提取→建库→鸟枪法测序→MEGAHIT组装→MetaBAT2分箱→CheckM2质量评估→Prokka注释→Bin比较分析。工具：MEGAHIT, MetaBAT2, CheckM2, Prokka。输入：FASTQ；输出：MAGs、注释GFF。 关键词: bioinformatics workflow, shotgun metagenomics, DNA, MEGAHIT, MetaBAT2, CheckM2, Prokka, skeleton template</desc>
+  <desc id="d-02_shotgun_metagenomics">骨架流程：样本→DNA提取→建库→鸟枪法测序→MEGAHIT组装→MetaBAT2分箱→CheckM2质量评估→Prokka注释→Bin比较分析。工具：MEGAHIT, MetaBAT2, CheckM2, Prokka。输入：FASTQ；输出：MAGs、注释GFF。</desc>
 <defs>
   <marker id="pp02__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

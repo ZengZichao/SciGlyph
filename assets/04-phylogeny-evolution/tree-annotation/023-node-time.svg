@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     class="pp-diagram pp-tree-decor" role="img" aria-labelledby="t-23 d-23" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-23 d-23" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="节点标记: 分歧时间" data-name-en="Node Marker: time" data-tags="node,time,dating,hpd,chronogram,节点标记: 分歧时间,node marker: time,marker">
 <title id="t-23">节点标记: 分歧时间 / Node Marker: time</title>
-<desc id="d-23">节点定年示意(非按比例, 年代数值仅为示例), 95% HPD误差棒, 时间轴 关键词: node, time, dating, HPD, chronogram</desc>
+<desc id="d-23">节点定年示意(非按比例, 年代数值仅为示例), 95% HPD误差棒, 时间轴</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="400.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <line x1="40.0" y1="340.0" x2="360.0" y2="340.0" stroke="#1B2733" stroke-width="1.5" data-pp="ink" stroke-linecap="round"/>

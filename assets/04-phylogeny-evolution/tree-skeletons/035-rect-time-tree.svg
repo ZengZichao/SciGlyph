@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-03 d-03" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-03 d-03" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="时间校准树" data-name-en="Time-calibrated Tree" data-tags="phylogenetic tree,rect time tree,time-calibrated,mcmctree,beast,skeleton template,时间校准树,time-calibrated tree,time,calibrated">
   <title id="t-03">时间校准树 / Time-calibrated Tree</title>
   <desc id="d-03">…枝长正比于百万年(Ma)，横轴为时间轴，节点给出95% HPD枝龄区间。…</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>

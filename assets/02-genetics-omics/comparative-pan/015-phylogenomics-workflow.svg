@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-phylogenomics_workflow d-phylogenomics_workflow" class="pp-diagram pp-comparative" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-phylogenomics_workflow d-phylogenomics_workflow" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="系统发育基因组学流程" data-name-en="Phylogenomics workflow" data-tags="workflow,phylogenomics,pipeline,系统发育基因组学流程,phylogenomics workflow">
   <title id="t-phylogenomics_workflow">系统发育基因组学流程 / Phylogenomics workflow</title>
-  <desc id="d-phylogenomics_workflow">系统发育基因组学分析流程。schematic, not to scale. 关键词: workflow, phylogenomics, pipeline</desc>
+  <desc id="d-phylogenomics_workflow">系统发育基因组学分析流程。schematic, not to scale.</desc>
   
 <defs><marker id="pp15__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/></marker></defs>
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>

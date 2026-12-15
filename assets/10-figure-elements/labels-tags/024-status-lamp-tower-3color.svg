@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="lb-status-lamp-tower-3color" data-cat="lb" data-spec="160"
-     data-tags="status,lamp,tower,3-color,red,yellow,green,andon" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lb-status-lamp-tower-3color" data-cat="10-figure-elements" data-spec="160"
+     data-tags="status,lamp,tower,3-color,red,yellow,green,andon,塔灯三色,status lamp tower 3-color" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="塔灯三色" data-name-en="Status Lamp Tower 3-Color">
   <title id="t">塔灯三色 / Status Lamp Tower 3-Color</title>
   <desc id="d">塔灯，红黄绿三层柱加底座与安装底板。 （素材实际未画"亮态高亮"，且本次补齐了底座/底板；不改图形，改描述）</desc>
   <g id="body">

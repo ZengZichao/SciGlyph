@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-synteny_dotplot d-synteny_dotplot" class="pp-diagram pp-population-genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-synteny_dotplot d-synteny_dotplot" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="共线性点阵" data-name-en="Synteny dotplot" data-tags="synteny,dotplot,alignment,共线性点阵,synteny dotplot">
   <title id="t-synteny_dotplot">共线性点阵 / Synteny dotplot</title>
-  <desc id="d-synteny_dotplot">基因组间共线性点阵图。schematic, not to scale. 关键词: synteny, dotplot, alignment</desc>
+  <desc id="d-synteny_dotplot">基因组间共线性点阵图。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="axes">

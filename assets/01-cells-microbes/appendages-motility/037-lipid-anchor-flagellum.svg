@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-lipid_anchor_flagellum d-lipid_anchor_flagellum" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-lipid_anchor_flagellum d-lipid_anchor_flagellum" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="古菌鞭毛锚定" data-name-en="Archaellum membrane anchor" data-tags="archaellin,flak,n-terminal helix,membrane anchor,archaeal flagellum,古菌鞭毛锚定,archaellum membrane anchor,archaellum,membrane,anchor">
   <title id="t-lipid_anchor_flagellum">古菌鞭毛锚定 / Archaellum membrane anchor</title>
-  <desc id="d-lipid_anchor_flagellum">Archaellin anchored by N-terminal hydrophobic helix; Sec-translocated and processed by FlaK (signal peptidase III); type IV pilus-like, no GPI anchor. 关键词: archaellin, FlaK, N-terminal helix, membrane anchor, archaeal flagellum</desc>
+  <desc id="d-lipid_anchor_flagellum">古菌鞭毛锚定：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现古菌鞭毛锚定，用于科研图版示意。</desc>
   
   <g id="layer-body-lipid_anchor_flagellum" data-name="body">
     <rect x="10" y="55" width="80" height="6" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="0.5" rx="2" fill-opacity="0.4"/>

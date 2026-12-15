@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" data-name-zh="折断轴" data-name-en="Axis Broken" data-cat="charts-plots" aria-labelledby="t-51 d-51" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" data-name-zh="折断轴" data-name-en="Axis Broken" data-cat="11-diagrams-charts" aria-labelledby="t-51 d-51" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="axis,broken,interrupt,折断轴,axis broken">
   <title id="t-51">折断轴 / Axis Broken</title>
-  <desc id="d-51">折断轴带斜线断口</desc>
+  <desc id="d-51">折断轴带斜线断口；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-51-折断轴">
     <line x1="30" y1="130" x2="30" y2="72" stroke="#1B2733" stroke-width="1.5"/>
     <line x1="30" y1="56" x2="30" y2="10" stroke="#1B2733" stroke-width="1.5"/>

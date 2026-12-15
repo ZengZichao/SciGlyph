@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-18_crispr_cas9 d-18_crispr_cas9" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-18_crispr_cas9 d-18_crispr_cas9" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="Cas9切割(II型)" data-name-en="Cas9 Cleavage (Type II)" data-tags="cas9,type ii crispr,sgrna,pam,ruvc,hnh,blunt dsb,cas9切割(ii型),cas9 cleavage (type ii),cleavage">
   <title id="t-18_crispr_cas9">Cas9切割(II型) / Cas9 Cleavage (Type II)</title>
-  <desc id="d-18_crispr_cas9">II型CRISPR-Cas: Cas9+sgRNA识别PAM(5'-NGG)，PAM紧邻protospacer 3'端；HNH切靶标链、RuvC切非靶标链，在PAM上游约3bp产生平末端DSB。关键词: Cas9, Type II CRISPR, sgRNA, PAM, RuvC, HNH, blunt DSB</desc>
+  <desc id="d-18_crispr_cas9">II型CRISPR-Cas: Cas9+sgRNA识别PAM(5'-NGG)，PAM紧邻protospacer 3'端；HNH切靶标链、RuvC切非靶标链，在PAM上游约3bp产生平末端DSB。</desc>
   <g id="layer-body" data-name="body">
     <line x1="10" y1="45" x2="90" y2="45" stroke="#6C3FA0" data-pp="gene" stroke-width="2"/>
     <line x1="10" y1="50" x2="90" y2="50" stroke="#6C3FA0" data-pp="gene" stroke-width="2"/>

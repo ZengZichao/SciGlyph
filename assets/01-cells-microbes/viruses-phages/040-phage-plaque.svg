@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-phage_plaque d-phage_plaque" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-phage_plaque d-phage_plaque" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="噬菌斑(清晰/浑浊/针尖)" data-name-en="Phage plaque clear turbid pinpoint" data-tags="plaque,clear,turbid,pinpoint,double agar layer,phage therapy,噬菌斑(清晰/浑浊/针尖),phage plaque clear turbid pinpoint,phage">
   <title id="t-phage_plaque">噬菌斑(清晰/浑浊/针尖) / Phage plaque clear turbid pinpoint</title>
-  <desc id="d-phage_plaque">噬菌斑(plaque)三种类型：清晰斑(烈性噬菌体完全裂解)、浑浊斑(温和噬菌体含溶原菌)、针尖斑(小/低效噬菌体)。双层琼脂法。关键词: plaque, clear, turbid, pinpoint, double agar layer, phage therapy</desc>
+  <desc id="d-phage_plaque">噬菌斑(plaque)三种类型：清晰斑(烈性噬菌体完全裂解)、浑浊斑(温和噬菌体含溶原菌)、针尖斑(小/低效噬菌体)。双层琼脂法。</desc>
   <g id="layer-body-phage_plaque" data-name="body">
     <!-- Agar plate -->
     <circle cx="50" cy="45" r="35" fill="#F4F1EA" data-pp="bg" stroke="#93A0AC" stroke-width="1.5"/>

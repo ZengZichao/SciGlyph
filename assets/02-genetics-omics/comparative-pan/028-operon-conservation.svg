@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-operon_conservation d-operon_conservation" class="pp-diagram pp-comparative" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-operon_conservation d-operon_conservation" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="操纵子保守性" data-name-en="Operon conservation across species" data-tags="operon,conservation,gene order,rearrangement,操纵子保守性,operon conservation across species,across,species">
   <title id="t-operon_conservation">操纵子保守性 / Operon conservation across species</title>
-  <desc id="d-operon_conservation">操纵子基因顺序在物种间的保守性：SpA–SpC 共线性保守(✓)，SpD 的 gC/gE 与 SpE 的 gD/gE 发生重排(✗)。schematic, not to scale. 关键词: operon, conservation, gene order, rearrangement</desc>
+  <desc id="d-operon_conservation">操纵子基因顺序在物种间的保守性：SpA–SpC 共线性保守(✓)，SpD 的 gC/gE 与 SpE 的 gD/gE 发生重排(✗)。schematic, not to scale.</desc>
 
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="operon-tracks">

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     role="img" aria-labelledby="t-34 d-34" class="pp-diagram pp-tree-decor" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-34 d-34" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="祖先状态重建: 连续性状曲线" data-name-en="ASR: continuous" data-tags="tree decoration,asr,ancestral state reconstruction,continuous trait,trait curve,祖先状态重建: 连续性状曲线,asr: continuous,continuous">
   <title id="t-34">祖先状态重建: 连续性状曲线 / ASR: continuous</title>
-  <desc id="d-34">装饰零件，贴到树上用。连续性状曲线祖先状态重建。 关键词: tree decoration, ASR, ancestral state reconstruction, continuous trait, trait curve</desc>
+  <desc id="d-34">装饰零件，贴到树上用。连续性状曲线祖先状态重建。</desc>
   <rect x="0" y="0" width="400" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g data-name="asr-continuous">
     <path d="M 80 250 L 150 180 L 220 200 L 290 150 L 360 120" fill="none" stroke="#6C3FA0" stroke-width="2" data-pp="gene" stroke-linecap="round"/>

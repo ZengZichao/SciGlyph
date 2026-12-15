@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="多文档" data-name-en="multi-document" data-cat="flowchart-logic" aria-labelledby="t-15 d-15" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="多文档" data-name-en="Multi-Document" data-cat="11-diagrams-charts" aria-labelledby="t-15 d-15" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="flowchart,document,multi,多文档,multi-document">
   <title id="t-15">多文档 / Multi-Document</title>
-  <desc id="d-15">多文档输出</desc>
+  <desc id="d-15">多文档输出；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-15-多文档">
     <path d="M20,8 L108,8 L108,48 Q95,42 82,48 Q69,54 56,48 Q43,42 30,48 Q20,52 20,48 Z" fill="#E8EDF2" stroke="#1B2733" stroke-width="0.75"/>
     <path d="M15,14 L103,14 L103,54 Q90,48 77,54 Q64,60 51,54 Q38,48 25,54 Q15,58 15,54 Z" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="跨行首列" data-name-en="rowspan-first-col" data-cat="tables-frames" aria-labelledby="t-12 d-12" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="跨行首列" data-name-en="Rowspan-First-Col" data-cat="10-figure-elements" aria-labelledby="t-12 d-12" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="跨行,首列,合并单元格,跨行首列,rowspan-first-col,rowspan,first,col">
   <title id="t-12">跨行首列 / Rowspan-First-Col</title>
-  <desc id="d-12">首列跨行合并</desc>
+  <desc id="d-12">首列跨行合并；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-12-跨行首列">
     <line x1="40" y1="30" x2="280" y2="30" stroke="#1B2733" stroke-width="2" fill="none"/>
     <line x1="40" y1="55" x2="280" y2="55" stroke="#1B2733" stroke-width="1.5" fill="none"/>

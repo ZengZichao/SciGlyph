@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="t d" data-id="ls-centrifuge-tabletop" data-cat="ls" data-spec="128" data-tags="centrifuge,tabletop,rotor,angle,fixed,swing,rpm" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">台式离心机 / Tabletop Centrifuge</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="t d" data-id="ls-centrifuge-tabletop" data-cat="08-instruments-apparatus" data-spec="128" data-tags="centrifuge,tabletop,rotor,angle,fixed,swing,rpm,台式离心机,tabletop centrifuge" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="台式离心机（实验室流程与设备）" data-name-en="Tabletop Centrifuge">
+  <title id="t">台式离心机（实验室流程与设备） / Tabletop Centrifuge</title>
   <desc id="d">台式离心机：转子腔、角转子、盖锁、转速显示。</desc>
   <g id="body">
 <rect x="18" y="30" width="92" height="72" rx="10" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />

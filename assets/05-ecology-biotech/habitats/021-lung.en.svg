@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-lung d-lung" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-lung d-lung" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="肺部" data-name-en="Lung" data-tags="lung,alveoli,pseudomonas,肺部">
   <title id="t-lung">Lung</title>
   <desc id="d-lung">Lower respiratory tract with alveoli and occasional Pseudomonas rods</desc>
   

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-genomic_quality_stars d-genomic_quality_stars" class="pp-diagram pp-population-genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-genomic_quality_stars d-genomic_quality_stars" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="基因组质控刻度" data-name-en="Genome quality completeness vs contamination" data-tags="quality,completeness,contamination,gtdb,基因组质控刻度,genome quality completeness vs contamination,genome,genomic,stars">
   <title id="t-genomic_quality_stars">基因组质控刻度 / Genome quality completeness vs contamination</title>
-  <desc id="d-genomic_quality_stars">基因组完整性和污染散点。线性坐标 x = 80 + 4.8·completeness(%)、y = 340 − 29·contamination(%)，点色按 High/Medium/Low 分级与阈值线一致。schematic, not to scale. 关键词: quality, completeness, contamination, GTDB</desc>
+  <desc id="d-genomic_quality_stars">基因组完整性和污染散点。线性坐标 x = 80 + 4.8·completeness(%)、y = 340 − 29·contamination(%)，点色按 High/Medium/Low 分级与阈值线一致。schematic, not to scale.</desc>
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="axes">
   <line x1="80" y1="340" x2="560" y2="340" stroke="#1B2733" stroke-width="1.5" data-pp="ink"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-rrna_domains d-rrna_domains" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-rrna_domains d-rrna_domains" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="rRNA 二级结构域" data-name-en="rRNA Secondary Structure Domains" data-tags="rrna,16s,domain,secondary structure,rrna 二级结构域,rrna secondary structure domains,secondary,structure,domains">
   <title id="t-rrna_domains">rRNA 二级结构域 / rRNA Secondary Structure Domains</title>
-  <desc id="d-rrna_domains">16S rRNA 二级结构域示意。关键词: rRNA, 16S, domain, secondary structure</desc>
+  <desc id="d-rrna_domains">16S rRNA 二级结构域示意。</desc>
   <g data-name="body">
     <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
     <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">16S rRNA Secondary Structure Domains</text>

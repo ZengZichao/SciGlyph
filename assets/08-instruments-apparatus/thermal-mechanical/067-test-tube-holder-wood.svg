@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-test-tube-holder-wood" data-cat="hc" data-spec="128"
-     data-tags="test-tube,holder,wood,clamp" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">木质试管夹 / Wooden Test Tube Holder</title>
-  <desc id="d">试管夹，木质材料</desc>
+     data-id="hc-test-tube-holder-wood" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="test-tube,holder,wood,clamp,木质试管夹,wooden test tube holder,wooden,test,tube" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="木质试管夹（实验室流程与设备）" data-name-en="Wooden Test Tube Holder">
+  <title id="t">木质试管夹（实验室流程与设备） / Wooden Test Tube Holder</title>
+  <desc id="d">试管夹，木质材料；仪器与装置 · 热学与机械类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body"><path d="M30 30 L44 30 L44 100 L30 100 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <path d="M84 30 L98 30 L98 100 L84 100 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <path d="M44 50 L84 50 L84 58 L44 58 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/></g>

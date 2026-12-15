@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-n_glycosylation d-n_glycosylation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-n_glycosylation d-n_glycosylation" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="N-糖基化" data-name-en="N-Glycosylation" data-tags="n-glycosylation,glycoprotein,s-layer,n-糖基化,glycosylation">
   <title id="t-n_glycosylation">N-糖基化 / N-Glycosylation</title>
-  <desc id="d-n_glycosylation">Archaeal N-glycosylation pathway for S-layer glycoproteins. 关键词: N-glycosylation, glycoprotein, S-layer</desc>
+  <desc id="d-n_glycosylation">N-糖基化：细胞与微生物形态结构 · 古菌类插画素材，表现n-糖基化，用于科研图版示意。</desc>
   
   <g id="layer-body-n_glycosylation" data-name="body">
     <rect x="25" y="40" width="30" height="20" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" rx="3"/>

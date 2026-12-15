@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-hungate d-hungate" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-hungate d-hungate" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="滚管技术" data-name-en="Hungate Roll Tube" data-tags="hungate,roll tube,anaerobic technique,滚管技术,hungate roll tube,roll,tube">
   <title id="t-hungate">滚管技术 / Hungate Roll Tube</title>
-  <desc id="d-hungate">Hungate厌氧滚管技术: 含稀释菌液的琼脂管滚动凝固, 形成表面单菌落。关键词: Hungate, roll tube, anaerobic technique</desc>
+  <desc id="d-hungate">Hungate厌氧滚管技术: 含稀释菌液的琼脂管滚动凝固, 形成表面单菌落。</desc>
   <g id="layer-body" data-name="body">
     <rect x="40" y="10" width="20" height="70" rx="10" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>
     <rect x="42" y="35" width="16" height="43" rx="8" fill="#00857A" fill-opacity="0.2" stroke="#93A0AC" stroke-width="0.5" data-pp="metabolism"/>

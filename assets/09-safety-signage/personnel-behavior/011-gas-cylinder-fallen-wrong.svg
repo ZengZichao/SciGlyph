@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="pp-gas-cylinder-fallen-wrong" data-cat="pp" data-spec="128"
-     data-tags="gas cylinder,fallen,unsecured,wrong,unsafe" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pp-gas-cylinder-fallen-wrong" data-cat="09-safety-signage" data-spec="128"
+     data-tags="gas cylinder,fallen,unsecured,wrong,unsafe,气瓶倾倒未固定,gas cylinder fallen wrong,gas,cylinder" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="气瓶倾倒未固定" data-name-en="Gas Cylinder Fallen Wrong">
   <title id="t">气瓶倾倒未固定 / Gas Cylinder Fallen Wrong</title>
   <desc id="d">气瓶倾倒未固定的错误做法。</desc>
   

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ls-cell-sorter-facs" data-cat="ls" data-spec="128"
-     data-tags="facs,cell,sorter,fluorescence,activated,charging,deflection" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ls-cell-sorter-facs" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="facs,cell,sorter,fluorescence,activated,charging,deflection,荧光激活细胞分选仪,cell sorter (facs)" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="荧光激活细胞分选仪" data-name-en="Cell Sorter (FACS)">
   <title id="t">荧光激活细胞分选仪 / Cell Sorter (FACS)</title>
   <desc id="d">荧光激活细胞分选仪：液流、激光、充电偏转板、收集管。</desc>
   <g id="body">

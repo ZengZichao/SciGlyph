@@ -17,7 +17,9 @@
 
 ```bash
 python3 tools/check_repo.py        # asset and metadata gate
-python3 tools/check_site.py        # gallery index matches assets/, page is self-contained
+python3 tools/check_site.py        # gallery freshness, one-to-one mapping and published doc links
+python3 tools/reorg/docs_gen.py --check  # docs match the generator
+python3 tools/derive_en_variants.py --strict  # zh/en variant coverage
 python3 tools/build_site.py        # assemble the publishable artifact into site/
 python3 -m http.server -d site 8000  # local preview
 ```
@@ -33,56 +35,15 @@ Live site: <https://zengzichao.github.io/SciGlyph/>
 The site currently uses **branch deployment** (build-free and sufficient):
 
 1. In **Settings → Pages → Build and deployment**, set Source to *Deploy from a branch*, branch `main`, folder `/`.
-2. GitHub then builds the `main` root, i.e. `index.html` + `assets/` + `preview/`.
-3. Every later push to `main` republishes automatically.
+2. GitHub then builds the **whole repository tree** at the `main` root (about 19.4 MB at a 4 KB block estimate, including `tools/`, docs and per-category SPECs); the site entry is `index.html`.
+3. Visitors actually load about 12.1 MB of gallery and assets; `build_site.py` can assemble that lean artifact into `site/`, but branch deployment does not read `site/`.
+4. Every later push to `main` republishes automatically.
 
-## 3. Optional: run the gates via Actions
+## 3. Quality gates and optional Actions deployment
 
-The repository does **not** ship a workflow file today. To run the quality gates before each deployment, add `.github/workflows/pages.yml`, switch the Pages Source to **GitHub Actions**, and any failing gate will abort the deployment:
+The repository ships `.github/workflows/qa.yml`, which runs `check_repo.py`, `check_site.py`, `docs_gen.py --check`, `derive_en_variants.py --strict` and the gallery tests on pushes and pull requests; **it only runs QA, it does not deploy**.
 
-```yaml
-name: Deploy gallery to Pages
-on:
-  push:
-    branches: [main]
-  workflow_dispatch:
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-concurrency:
-  group: pages
-  cancel-in-progress: true
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Quality gates
-        run: |
-          python3 tools/check_repo.py
-          python3 tools/check_site.py
-      - name: Assemble site
-        run: python3 tools/build_site.py
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
-```
-
-Note: creating workflow files through the API/token requires the `workflow` scope — run `gh auth refresh -s workflow`, or paste the file in the web UI (*Add file → Create new file*). Make sure `check_site.py` passes first: a self-contained page is a hard requirement.
+Pages stays on branch deployment. Switching to GitHub Actions deployment requires a separate `pages.yml` and changing the Pages Source to **GitHub Actions**; that changes the publishing source, so verify on a fork or preview URL that the live site will not be interrupted before enabling it on the main repository.
 
 ## 4. After changing anything
 
@@ -99,7 +60,7 @@ Note: creating workflow files through the API/token requires the `workflow` scop
 ## 5. Access and capacity
 
 - Project Pages sites are public to anyone with the URL; the free plan cannot password-protect them.
-- Soft limits are 1 GB per site and 100 GB of monthly bandwidth. This publishable content is about 11.4 MB (2830 base assets plus 260 English variants, 3090 SVGs, averaging about 2.4 KB) — far below both.
+- Soft limits are 1 GB per site and 100 GB of monthly bandwidth. Branch deployment publishes the whole repository, about 19.4 MB at a 4 KB block estimate; the gallery and assets actually served (the lean `build_site.py` artifact) are about 12.1 MB (2830 base assets plus 260 English variants, 3090 SVGs, averaging about 2.6 KB) — far below both.
 - The root `.nojekyll` makes Pages skip Jekyll so underscore-prefixed paths are never dropped; `build_site.py` writes one into `site/` too.
 
 ## Related documents

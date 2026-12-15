@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="循环框" data-name-en="loop-frame" data-cat="flowchart-logic" aria-labelledby="t-19 d-19" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="循环框" data-name-en="Loop-Frame" data-cat="11-diagrams-charts" aria-labelledby="t-19 d-19" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="flowchart,loop,frame,循环框,loop-frame">
   <title id="t-19">循环框 / Loop-Frame</title>
-  <desc id="d-19">循环结构框架</desc>
+  <desc id="d-19">循环结构框架；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-19-循环框">
     <rect x="10" y="10" width="100" height="60" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
     <line fill="none" x1="10" y1="25" x2="110" y2="25" stroke="#1B2733" stroke-width="0.75"/>

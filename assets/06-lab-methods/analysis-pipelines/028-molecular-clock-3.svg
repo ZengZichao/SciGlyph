@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-28_molecular_clock d-28_molecular_clock" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-28_molecular_clock d-28_molecular_clock" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="分子钟定年流程" data-name-en="Molecular Clock Dating Pipeline" data-tags="bioinformatics workflow,molecular clock,dating,beast2,treetime,mcc,hpd,skeleton template,time calibration,confidence interval">
   <title id="t-28_molecular_clock">分子钟定年流程 / Molecular Clock Dating Pipeline</title>
-  <desc id="d-28_molecular_clock">骨架流程：序列比对→树拓扑→校准点设置→BEAST2/TreeTime分子钟分析→MCC树→HPD可信区间(95% CrI)→可视化。工具：BEAST2, TreeTime。输入：比对+校准信息；输出：时间校准树。 关键词: bioinformatics workflow, molecular clock, Dating, BEAST2, TreeTime, MCC, HPD, skeleton template, time calibration, confidence interval</desc>
+  <desc id="d-28_molecular_clock">骨架流程：序列比对→树拓扑→校准点设置→BEAST2/TreeTime分子钟分析→MCC树→HPD可信区间(95% CrI)→可视化。工具：BEAST2, TreeTime。输入：比对+校准信息；输出：时间校准树。</desc>
 <defs>
   <marker id="pp28__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

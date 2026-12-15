@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-sanger_chromatogram d-sanger_chromatogram" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-sanger_chromatogram d-sanger_chromatogram" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="Sanger 四色峰图" data-name-en="Sanger 4-Color Chromatogram" data-tags="sanger,chromatogram,sequencing,peaks,abi,sanger 四色峰图,sanger 4-color chromatogram,color">
   <title id="t-sanger_chromatogram">Sanger 四色峰图 / Sanger 4-Color Chromatogram</title>
-  <desc id="d-sanger_chromatogram">Sanger 测序四色荧光峰图示意；配色按 ABI 惯例 A=绿、C=蓝、G=黑、T=红。关键词: Sanger, chromatogram, sequencing, peaks, ABI</desc>
+  <desc id="d-sanger_chromatogram">Sanger 测序四色荧光峰图示意；配色按 ABI 惯例 A=绿、C=蓝、G=黑、T=红。</desc>
   <g data-name="body">
     <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
     <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Sanger Chromatogram</text>

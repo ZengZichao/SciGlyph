@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="gl-condenser-allihn" data-cat="gl" data-spec="128"
-     data-tags="condenser,allihn,ball,bulb,cooling,jacket,water" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="gl-condenser-allihn" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="condenser,allihn,ball,bulb,cooling,jacket,water,球泡冷凝管（卧式）,allihn condenser" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="球泡冷凝管（卧式）" data-name-en="Allihn Condenser">
   <title id="t">球泡冷凝管（卧式） / Allihn Condenser</title>
   <desc id="d">球泡冷凝管(Allihn)卧放，内管串接多个球泡增大冷却面积，外层水夹套，冷却水下进上出，用于蒸馏回流。</desc>
   <g id="body">

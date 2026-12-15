@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-25_network_inference d-25_network_inference" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-25_network_inference d-25_network_inference" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="网络推断与 keystone 分析" data-name-en="Network Inference and Keystone Analysis" data-tags="bioinformatics workflow,network inference,keystone,asv,sparcc,hub,igraph,skeleton template,网络推断与 keystone 分析,network inference and keystone analysis">
   <title id="t-25_network_inference">网络推断与 keystone 分析 / Network Inference and Keystone Analysis</title>
-  <desc id="d-25_network_inference">骨架流程：ASV表→SparCC共现相关→共现网络构建→Hub节点检测→Keystone物种鉴定→可视化。工具：SparCC, igraph R, Cytoscape。输入：ASV表；输出：共现网络、keystone物种列表。 关键词: bioinformatics workflow, network inference, Keystone, ASV, SparCC, Hub, igraph, skeleton template</desc>
+  <desc id="d-25_network_inference">骨架流程：ASV表→SparCC共现相关→共现网络构建→Hub节点检测→Keystone物种鉴定→可视化。工具：SparCC, igraph R, Cytoscape。输入：ASV表；输出：共现网络、keystone物种列表。</desc>
 <defs>
   <marker id="pp25__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

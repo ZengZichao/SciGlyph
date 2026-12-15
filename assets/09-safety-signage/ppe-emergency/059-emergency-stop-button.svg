@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-emergency-stop-button" data-cat="sf" data-spec="128"
-     data-tags="emergency stop,button,mushroom head,red,e-stop" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-emergency-stop-button" data-cat="09-safety-signage" data-spec="128"
+     data-tags="emergency stop,button,mushroom head,red,e-stop,急停按钮,emergency stop button,emergency,stop" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="急停按钮" data-name-en="Emergency Stop Button">
   <title id="t">急停按钮 / Emergency Stop Button</title>
   <desc id="d">急停蘑菇头按钮，红色，用于紧急停机。</desc>
   <g id="body"><rect x="32" y="60" width="64" height="48" rx="6" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

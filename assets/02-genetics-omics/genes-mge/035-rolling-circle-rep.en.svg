@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-35_rolling_circle_rep d-35_rolling_circle_rep" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-35_rolling_circle_rep d-35_rolling_circle_rep" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="滚环复制" data-name-en="Rolling Circle Replication" data-tags="rolling circle,rep,displacement,滚环复制,rolling circle replication,rolling,circle,replication">
   <title id="t-35_rolling_circle_rep">Rolling Circle Replication</title>
   <desc id="d-35_rolling_circle_rep">Rolling circle replication with Rep nick and displaced strand tail</desc>
   

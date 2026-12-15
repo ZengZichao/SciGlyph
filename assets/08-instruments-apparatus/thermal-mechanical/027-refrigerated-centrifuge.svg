@@ -1,5 +1,5 @@
-<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">冷冻高速离心机 / Refrigerated Centrifuge</title>
+<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-cat="08-instruments-apparatus" data-series="icon24" data-name-zh="冷冻高速离心机" data-name-en="Refrigerated Centrifuge (24x24 Icon)" data-tags="冷冻高速离心机,refrigerated centrifuge,refrigerated,centrifuge">
+  <title id="t">冷冻高速离心机 / Refrigerated Centrifuge (24x24 Icon)</title>
   <desc id="d">斜顶盖+圆形转子腔+控制面板+显示屏</desc>
   <path d="M4 10 L6 5 H18 L20 10" />
   <rect x="4" y="10" width="16" height="9" rx="1" />

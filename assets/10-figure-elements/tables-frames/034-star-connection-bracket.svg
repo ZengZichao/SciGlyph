@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="星联括号" data-name-en="star-connection-bracket" data-cat="tables-frames" aria-labelledby="t-34 d-34" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="星联括号" data-name-en="Star-Connection-Bracket" data-cat="10-figure-elements" aria-labelledby="t-34 d-34" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="星号,连接,显著性括号,星联括号,star-connection-bracket,star,connection,bracket">
   <title id="t-34">星联括号 / Star-Connection-Bracket</title>
-  <desc id="d-34">星号连接括号</desc>
+  <desc id="d-34">星号连接括号；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-34-星联括号" transform="translate(0,-26)">
     <rect x="80" y="120" width="40" height="80" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="200" y="120" width="40" height="100" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>

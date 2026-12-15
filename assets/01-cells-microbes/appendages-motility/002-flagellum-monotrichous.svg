@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-flagellum_monotrichous d-flagellum_monotrichous" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-flagellum_monotrichous d-flagellum_monotrichous" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="极生单毛鞭毛" data-name-en="Monotrichous Flagellum" data-tags="monotrichous,polar flagellum,spiral,hook,极生单毛鞭毛,monotrichous flagellum,flagellum">
   <title id="t-flagellum_monotrichous">极生单毛鞭毛 / Monotrichous Flagellum</title>
-  <desc id="d-flagellum_monotrichous">Rod-shaped bacterium with single polar flagellum. Spiral waveform with hook. 关键词: monotrichous, polar flagellum, spiral, hook</desc>
+  <desc id="d-flagellum_monotrichous">极生单毛鞭毛：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现极生单毛鞭毛，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <rect x="15" y="40" width="30" height="20" rx="10" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5"/>
     <path d="M45,50 Q50,50 52,48" fill="none" stroke="#1B2733" stroke-width="2" data-pp="ink" stroke-linecap="round"/>

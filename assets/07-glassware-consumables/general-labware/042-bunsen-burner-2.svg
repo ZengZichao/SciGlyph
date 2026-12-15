@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="本生灯" data-name-en="bunsen burner" data-cat="lab-equipment" aria-labelledby="t-44 d-44" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="本生灯" data-name-en="Bunsen Burner" data-cat="07-glassware-consumables" aria-labelledby="t-44 d-44" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="本生灯,bunsen,加热,火焰,bunsen_burner,burner">
   <title id="t-44">本生灯 / Bunsen Burner</title>
-  <desc id="d-44">提供高温可调节火焰</desc>
+  <desc id="d-44">提供高温可调节火焰；器皿·耗材与通用器材 · 通用器材类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-44-本生灯">
     <rect x="40" y="100" width="40" height="10" rx="3" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="52" y="40" width="16" height="62" rx="2" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>

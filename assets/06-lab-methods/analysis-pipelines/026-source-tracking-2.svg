@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-26_source_tracking d-26_source_tracking" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-26_source_tracking d-26_source_tracking" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="源追踪与扩散过程建模" data-name-en="Source Tracking and Dispersal Modeling" data-tags="bioinformatics workflow,source tracking,dispersal,modeling,sourcetracker2,feast,sink,skeleton template,源追踪与扩散过程建模,source tracking and dispersal modeling">
   <title id="t-26_source_tracking">源追踪与扩散过程建模 / Source Tracking and Dispersal Modeling</title>
-  <desc id="d-26_source_tracking">骨架流程：源样本→汇样本→SourceTracker2/FEAST源追踪→扩散模型→通量估计→结果映射。工具：SourceTracker2, FEAST。输入：源/汇群落数据；输出：源贡献比例、扩散通量。 关键词: bioinformatics workflow, source tracking, Dispersal, Modeling, SourceTracker2, FEAST, Sink, skeleton template</desc>
+  <desc id="d-26_source_tracking">骨架流程：源样本→汇样本→SourceTracker2/FEAST源追踪→扩散模型→通量估计→结果映射。工具：SourceTracker2, FEAST。输入：源/汇群落数据；输出：源贡献比例、扩散通量。</desc>
 <defs>
   <marker id="pp26__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

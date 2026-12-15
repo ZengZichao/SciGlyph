@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-nomenclature" role="img" aria-labelledby="t-type_species d-type_species" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-type_species d-type_species" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="模式种" data-name-en="Type species" data-tags="type species,nomenclature,模式种,type,species">
   <title id="t-type_species">Type species</title>
   <desc id="d-type_species">Type species marked with star symbol within genus</desc>
   

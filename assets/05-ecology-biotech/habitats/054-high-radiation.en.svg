@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-high_radiation d-high_radiation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-high_radiation d-high_radiation" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="高辐射" data-name-en="High radiation" data-tags="radiation,deinococcus,resistance,高辐射,high radiation,high">
   <title id="t-high_radiation">High radiation</title>
   <desc id="d-high_radiation">High-radiation environment with radiation trefoil and Deinococcus double cocci</desc>
   

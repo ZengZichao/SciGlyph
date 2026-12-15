@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="st-cryotube-external-thread" data-cat="st" data-spec="128"
-     data-tags="cryotube,external thread,cryogenic,frozen,storage,-80" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="st-cryotube-external-thread" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="cryotube,external thread,cryogenic,frozen,storage,-80,冻存管(外螺纹),cryotube (external thread),external,thread" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="冻存管(外螺纹)" data-name-en="Cryotube (External Thread)">
   <title id="t">冻存管(外螺纹) / Cryotube (External Thread)</title>
   <desc id="d">外螺纹冻存管，耐低温，用于-80°C或液氮保存样品。</desc>
   <g id="body"><path d="M48 26 L48 104 Q48 116 64 116 Q80 116 80 104 L80 26 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-migag_report d-migag_report" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-migag_report d-migag_report" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="MIMAG报告卡" data-name-en="MIMAG report card" data-tags="mimag,mag,completeness,contamination,n50,quality,mimag报告卡,mimag report card,report,card">
 <title id="t-migag_report">MIMAG报告卡 / MIMAG report card</title>
-<desc id="d-migag_report">MIMAG 分档：高质量 ≥90% 且 &lt;10%（示意阈值线为 90% completeness）；中质量 ≥50% 且 &lt;10%。多bin行, 每行completeness条与90%阈值虚线, contamination条, N50列, 标记基因数, 质量星 关键词: MIMAG, MAG, completeness, contamination, N50, quality</desc>
+<desc id="d-migag_report">MIMAG 分档：高质量 ≥90% 且 &lt;10%（示意阈值线为 90% completeness）；中质量 ≥50% 且 &lt;10%。多bin行, 每行completeness条与90%阈值虚线, contamination条, N50列, 标记基因数, 质量星</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="600.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="300.0" y="22.0" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">MIMAG Quality Report</text>

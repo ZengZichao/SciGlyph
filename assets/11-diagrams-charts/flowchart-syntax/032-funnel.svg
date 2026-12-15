@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="漏斗分层" data-name-en="funnel" data-cat="flowchart-logic" aria-labelledby="t-32 d-32" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="漏斗分层" data-name-en="Funnel" data-cat="11-diagrams-charts" aria-labelledby="t-32 d-32" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="funnel,filter,漏斗分层">
   <title id="t-32">漏斗分层 / Funnel</title>
-  <desc id="d-32">漏斗筛选分层</desc>
+  <desc id="d-32">漏斗筛选分层；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-32-漏斗分层">
     <polygon points="20,15 140,15 100,50 60,50" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <polygon points="60,50 100,50 90,80 70,80" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>

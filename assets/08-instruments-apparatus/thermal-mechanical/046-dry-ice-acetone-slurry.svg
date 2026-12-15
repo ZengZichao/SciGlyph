@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-dry-ice-acetone-slurry" data-cat="hc" data-spec="128"
-     data-tags="dry-ice,acetone,slurry,cooling,-78c" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hc-dry-ice-acetone-slurry" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="dry-ice,acetone,slurry,cooling,-78c,干冰丙酮浆,dry ice-acetone slurry,dry,ice" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="干冰丙酮浆" data-name-en="Dry Ice-Acetone Slurry">
   <title id="t">干冰丙酮浆 / Dry Ice-Acetone Slurry</title>
   <desc id="d">干冰丙酮冷却浴，-78°C</desc>
   <g id="body"><path d="M30 40 L98 40 L98 100 Q98 108 90 108 L38 108 Q30 108 30 100 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

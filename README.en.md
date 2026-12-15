@@ -74,7 +74,7 @@ Format mix: illustration 1102 · diagram 1224 · icon 504.
 | `python3 tools/check_site.py` | Gallery consistency: inline data in `index.html` matches `assets/` and manifests one-to-one, and the page is self-contained |
 | `python3 tools/reorg/docs_gen.py` | Generate all documentation (README / README-SERIES / 12×SPEC / CONTRIBUTING / DEPLOY / NOTICE / CITATION); do not edit the output by hand |
 
-> Rendering previews additionally needs the packages in `requirements-dev.txt` (cairosvg, Pillow, numpy, scipy); gallery interaction tests need Node ≥ 18 and jsdom.
+> Rendering previews additionally needs the packages in `requirements-dev.txt` (cairosvg, Pillow); gallery interaction tests need Node ≥ 18 and jsdom.
 
 ## Layout
 

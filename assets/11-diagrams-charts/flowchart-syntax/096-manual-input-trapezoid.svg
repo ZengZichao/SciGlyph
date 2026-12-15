@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="pf-manual-input-trapezoid" data-cat="pf" data-spec="160"
-     data-tags="manual,input,trapezoid,keyboard,flowchart" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pf-manual-input-trapezoid" data-cat="11-diagrams-charts" data-spec="160"
+     data-tags="manual,input,trapezoid,keyboard,flowchart,人工输入梯形,manual input trapezoid" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="人工输入梯形" data-name-en="Manual Input Trapezoid">
   <title id="t">人工输入梯形 / Manual Input Trapezoid</title>
   <desc id="d">流程图人工输入符号，顶边斜切的四边形。（与 SVG 内已修复的 desc 同步，去掉截断的半句与未闭合括号）</desc>
   <g id="body">

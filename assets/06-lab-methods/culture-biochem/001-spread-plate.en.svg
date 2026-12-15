@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-spread_plate d-spread_plate" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-spread_plate d-spread_plate" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="稀释涂布" data-name-en="Spread Plate" data-tags="spread plate,dilution,cfu,稀释涂布,spread,plate">
   <title id="t-spread_plate">Spread Plate</title>
-  <desc id="d-spread_plate">Spread-plate dilution method: a spreader distributes the suspension evenly over solid medium to isolate single colonies or count CFU. Keywords: spread plate, dilution, CFU</desc>
+  <desc id="d-spread_plate">Spread-plate dilution method: a spreader distributes the suspension evenly over solid medium to isolate single colonies or count CFU.</desc>
   <g id="layer-body" data-name="body">
     <circle cx="50" cy="52" r="30" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>
     <circle cx="50" cy="52" r="28" fill="#F4F1EA" stroke="#93A0AC" stroke-width="0.5" data-pp="bg"/>

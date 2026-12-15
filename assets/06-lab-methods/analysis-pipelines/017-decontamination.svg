@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-17_decontamination d-17_decontamination" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-17_decontamination d-17_decontamination" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="污染控制流程" data-name-en="Decontamination Pipeline" data-tags="bioinformatics workflow,decontamination,fastq,asv,sampling,neg,control,extract,skeleton template,污染控制流程">
   <title id="t-17_decontamination">污染控制流程 / Decontamination Pipeline</title>
-  <desc id="d-17_decontamination">骨架流程：采样→阴性对照→提取→测序→decontam污染识别→过滤→干净数据。工具：decontam R包。输入：FASTQ + 对照元数据；输出：去污染ASV表。 关键词: bioinformatics workflow, decontamination, FASTQ, ASV, Sampling, Neg, Control, Extract, skeleton template</desc>
+  <desc id="d-17_decontamination">骨架流程：采样→阴性对照→提取→测序→decontam污染识别→过滤→干净数据。工具：decontam R包。输入：FASTQ + 对照元数据；输出：去污染ASV表。</desc>
 <defs>
   <marker id="pp17__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

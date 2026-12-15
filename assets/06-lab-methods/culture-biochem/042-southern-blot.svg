@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-southern_blot d-southern_blot" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-southern_blot d-southern_blot" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="Southern blot" data-name-en="Southern Blot" data-tags="southern blot,dna,hybridization,probe,membrane,transfer,southern,blot">
   <title id="t-southern_blot">Southern blot / Southern Blot</title>
-  <desc id="d-southern_blot">Southern印迹杂交: DNA电泳→转膜→标记探针杂交检测特定序列。关键词: Southern blot, DNA, hybridization, probe, membrane, transfer</desc>
+  <desc id="d-southern_blot">Southern印迹杂交: DNA电泳→转膜→标记探针杂交检测特定序列。</desc>
   <g id="layer-body" data-name="body" transform="translate(0,10)">
     <rect x="15" y="15" width="30" height="34" rx="2" fill="#6C3FA0" fill-opacity="0.15" stroke="#1B2733" stroke-width="1" data-pp="gene"/>
     <rect x="18" y="17" width="6" height="2" rx="0.5" fill="#1B2733" fill-opacity="0.45" data-pp="ink"/>

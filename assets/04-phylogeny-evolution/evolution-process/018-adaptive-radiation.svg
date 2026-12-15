@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-adaptive_radiation d-adaptive_radiation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-adaptive_radiation d-adaptive_radiation" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="适应性辐射" data-name-en="Adaptive Radiation" data-tags="radiation,speciation,ecological,niche,darwin,适应性辐射,adaptive radiation,adaptive">
 <title id="t-adaptive_radiation">适应性辐射 / Adaptive Radiation</title>
-<desc id="d-adaptive_radiation">单祖先快速分化成多种生态型,占据不同生态位 关键词: radiation, speciation, ecological, niche, Darwin</desc>
+<desc id="d-adaptive_radiation">单祖先快速分化成多种生态型,占据不同生态位</desc>
 <defs>
 <marker id="pp18__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink"/>

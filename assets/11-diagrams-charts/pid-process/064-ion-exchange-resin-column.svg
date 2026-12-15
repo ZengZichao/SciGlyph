@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="uo-ion-exchange-resin-column" data-cat="uo" data-spec="128"
-     data-tags="ion-exchange,resin,column,regeneration,water-treatment" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">离子交换柱 / Ion Exchange Resin Column</title>
+     data-id="uo-ion-exchange-resin-column" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="ion-exchange,resin,column,regeneration,water-treatment,离子交换柱,ion exchange resin column,ion,exchange" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="离子交换柱（实验室流程与设备）" data-name-en="Ion Exchange Resin Column">
+  <title id="t">离子交换柱（实验室流程与设备） / Ion Exchange Resin Column</title>
   <desc id="d">离子交换柱，带树脂层和再生液入口。</desc>
   <g id="body">
     <rect x="42" y="10" width="36" height="100" rx="18" ry="18" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

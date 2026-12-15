@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     class="pp-diagram pp-tree-decor" role="img" aria-labelledby="t-26 d-26" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-26 d-26" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="演化事件旗标: 倍增" data-name-en="Evolutionary Event: dup" data-tags="duplication,gene,paralog,event,演化事件旗标: 倍增,evolutionary event: dup,evolutionary,dup">
 <title id="t-26">演化事件旗标: 倍增 / Evolutionary Event: dup</title>
-<desc id="d-26">节点分叉为两个平行拷贝色块, 后续各自丢失 关键词: duplication, gene, paralog, event</desc>
+<desc id="d-26">节点分叉为两个平行拷贝色块, 后续各自丢失</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="400.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <line x1="50.0" y1="200.0" x2="120.0" y2="200.0" stroke="#1B2733" stroke-width="1.5" data-pp="ink" stroke-linecap="round"/>

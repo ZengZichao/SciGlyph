@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-gut_mucosa d-gut_mucosa" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-gut_mucosa d-gut_mucosa" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="肠道黏膜" data-name-en="Gut mucosa" data-tags="gut,mucosa,villi,mucus,bacteroides,肠道黏膜,gut mucosa">
   <title id="t-gut_mucosa">肠道黏膜 / Gut mucosa</title>
-  <desc id="d-gut_mucosa">Intestinal mucosa with villi, mucus layer, Bacteroides rods and cocci 关键词: gut, mucosa, villi, mucus, Bacteroides</desc>
+  <desc id="d-gut_mucosa">肠道黏膜：生态·生境与应用 · 生境类插画素材，表现肠道黏膜，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="5" y="60" width="90" height="20" rx="2" fill="#8C6D3F" stroke="#1B2733" stroke-width="1" data-pp="host"/>

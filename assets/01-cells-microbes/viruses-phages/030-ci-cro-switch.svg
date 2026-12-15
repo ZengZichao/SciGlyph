@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-ci_cro_switch d-ci_cro_switch" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-ci_cro_switch d-ci_cro_switch" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="cI/Cro开关" data-name-en="cI Cro lysis lysogeny switch" data-tags="ci,cro,lysis-lysogeny decision,toggle switch,prm,pr,ci/cro开关,ci cro lysis lysogeny switch,lysis,lysogeny">
   <title id="t-ci_cro_switch">cI/Cro开关 / cI Cro lysis lysogeny switch</title>
-  <desc id="d-ci_cro_switch">λ噬菌体裂解-溶原决定开关：cI阻遏蛋白维持溶原态(抑制Cro)，Cro蛋白促进裂解(抑制cI)。双负反馈toggle switch。SOS反应(RecA)切割cI诱导裂解。关键词: cI, Cro, lysis-lysogeny decision, toggle switch, PRM, PR</desc>
+  <desc id="d-ci_cro_switch">λ噬菌体裂解-溶原决定开关：cI阻遏蛋白维持溶原态(抑制Cro)，Cro蛋白促进裂解(抑制cI)。双负反馈toggle switch。SOS反应(RecA)切割cI诱导裂解。</desc>
   <g id="layer-body-ci_cro_switch" data-name="body">
     <!-- Two states -->
     <!-- Lysogenic state (cI dominant) -->

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-nomenclature" role="img" aria-labelledby="t-34_domain_colors d-34_domain_colors" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-34_domain_colors d-34_domain_colors" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="域颜色" data-name-en="Domain colors" data-tags="domain,color,semantics,域颜色,domain colors,colors">
   <title id="t-34_domain_colors">域颜色 / Domain colors</title>
-  <desc id="d-34_domain_colors">域的颜色语义：Bacteria蓝/Archaea品红/Eukaryote青蓝/Virus绿，与调色板role一致。关键词: domain, color, semantics</desc>
+  <desc id="d-34_domain_colors">域的颜色语义：Bacteria蓝/Archaea品红/Eukaryote青蓝/Virus绿，与调色板role一致。</desc>
   <g id="layer-body" data-name="body">
     <circle cx="25" cy="30" r="14" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="25" y="33" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="white" text-anchor="middle">B</text>

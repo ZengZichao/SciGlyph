@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="陡升趋势线" data-name-en="trend up steep" data-cat="arrows-connectors" aria-labelledby="t-54 d-54" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="陡升趋势线" data-name-en="Trend Up Steep" data-cat="10-figure-elements" aria-labelledby="t-54 d-54" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="trend,up,steep,rise,increase,陡升趋势线,trend up steep">
   <title id="t-54">陡升趋势线 / Trend Up Steep</title>
-  <desc id="d-54">陡峭上升趋势曲线</desc>
+  <desc id="d-54">陡峭上升趋势曲线；图版构件 · 箭头与连接件类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-54-陡升趋势线">
     <line x1="10" y1="40" x2="10" y2="10" stroke="#6B7280" stroke-width="0.75" fill="none"/>
     <line x1="10" y1="40" x2="86" y2="40" stroke="#6B7280" stroke-width="0.75" fill="none"/>

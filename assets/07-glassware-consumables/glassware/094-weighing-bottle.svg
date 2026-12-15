@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="gl-weighing-bottle" data-cat="gl" data-spec="128"
-     data-tags="weighing,bottle,ground glass,cover,precise" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="gl-weighing-bottle" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="weighing,bottle,ground glass,cover,precise,称量瓶,weighing bottle" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="称量瓶" data-name-en="Weighing Bottle">
   <title id="t">称量瓶 / Weighing Bottle</title>
   <desc id="d">扁形称量瓶，带磨口盖，用于精确称量。</desc>
   <g id="body"><path d="M24 56 L24 92 Q24 100 32 100 L96 100 Q104 100 104 92 L104 56 Q104 48 96 48 L32 48 Q24 48 24 56 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

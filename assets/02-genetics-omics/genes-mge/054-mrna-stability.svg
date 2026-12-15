@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-54_mrna_stability d-54_mrna_stability" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-54_mrna_stability d-54_mrna_stability" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="mRNA稳定性" data-name-en="mRNA Stability (no 5&#x27; cap)" data-tags="mrna stability,rnase e,no 5&#x27; cap,short half-life,degradosome,mrna稳定性,mrna stability (no 5&#x27; cap),mrna,stability,cap">
   <title id="t-54_mrna_stability">mRNA稳定性 / mRNA Stability (no 5' cap)</title>
-  <desc id="d-54_mrna_stability">原核mRNA无5'帽结构，半衰期短(分钟级)。RNase E降解。多顺反子差异稳定性。关键词: mRNA stability, RNase E, no 5' cap, short half-life, degradosome</desc>
+  <desc id="d-54_mrna_stability">原核mRNA无5'帽结构，半衰期短(分钟级)。RNase E降解。多顺反子差异稳定性。</desc>
   <g id="layer-body" data-name="body">
     <line x1="10" y1="40" x2="90" y2="40" stroke="#6C3FA0" data-pp="gene" stroke-width="2"/>
     <text x="10" y="35" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">5' ppp</text>

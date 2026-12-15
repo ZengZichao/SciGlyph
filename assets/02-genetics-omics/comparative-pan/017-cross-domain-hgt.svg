@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-comparative" role="img" aria-labelledby="t-cross_domain_hgt d-cross_domain_hgt" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-cross_domain_hgt d-cross_domain_hgt" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="跨域 HGT" data-name-en="Cross-domain horizontal gene transfer" data-tags="hgt,transfer,cross-domain,跨域 hgt,cross-domain horizontal gene transfer,cross,domain,horizontal,gene">
 <title id="t-cross_domain_hgt">跨域 HGT / Cross-domain horizontal gene transfer</title>
-<desc id="d-cross_domain_hgt">跨域水平基因转移弧线与供体受体。schematic, not to scale. 关键词: HGT, transfer, cross-domain</desc>
+<desc id="d-cross_domain_hgt">跨域水平基因转移弧线与供体受体。schematic, not to scale.</desc>
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="domains">
 <rect x="40.0" y="100.0" width="160.0" height="100.0" fill="#2E86AB" data-pp="bacteria" fill-opacity="0.15" stroke="#2E86AB" stroke-width="2" rx="5"/>

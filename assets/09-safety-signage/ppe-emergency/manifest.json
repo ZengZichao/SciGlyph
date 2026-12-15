@@ -10,8 +10,8 @@
  "items": [
   {
    "file": "001-biosafety-cabinet.svg",
-   "name_zh": "二级生物安全柜",
-   "name_en": "Biosafety Cabinet",
+   "name_zh": "二级生物安全柜（24×24 线性图标）",
+   "name_en": "Biosafety Cabinet (24x24 Icon)",
    "tags": [
     "二级生物安全柜",
     "biosafety cabinet",
@@ -290,7 +290,7 @@
    "category": "09-safety-signage",
    "subdir": "ppe-emergency",
    "canvas": "0 0 24 24",
-   "desc": "桶+铁锹+砂面虚线",
+   "desc": "桶+铁锹+砂面虚线；安全·防护与标识 · 防护与应急类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -319,7 +319,7 @@
   {
    "file": "016-fume-hood.svg",
    "name_zh": "实验室通风橱",
-   "name_en": "Fume Hood",
+   "name_en": "Fume Hood (24x24 Icon)",
    "tags": [
     "实验室通风橱",
     "fume hood",
@@ -415,7 +415,7 @@
    "category": "09-safety-signage",
    "subdir": "ppe-emergency",
    "canvas": "0 0 24 24",
-   "desc": "薄腕卷边+五指",
+   "desc": "薄腕卷边+五指；安全·防护与标识 · 防护与应急类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -711,7 +711,7 @@
   },
   {
    "file": "035-signal-biohazard.svg",
-   "name_zh": "生物危害标志",
+   "name_zh": "生物危害标志（24×24 线性图标）",
    "name_en": "Signal Biohazard",
    "tags": [
     "生物危害标志",
@@ -724,7 +724,7 @@
    "category": "09-safety-signage",
    "subdir": "ppe-emergency",
    "canvas": "0 0 24 24",
-   "desc": "三新月瓣+中心圆环",
+   "desc": "三新月瓣+中心圆环；安全·防护与标识 · 防护与应急类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -752,7 +752,7 @@
   },
   {
    "file": "037-signal-corrosive.svg",
-   "name_zh": "腐蚀品标志",
+   "name_zh": "腐蚀品标志（24×24 线性图标）",
    "name_en": "Signal Corrosive",
    "tags": [
     "腐蚀品标志",
@@ -786,7 +786,7 @@
    "category": "09-safety-signage",
    "subdir": "ppe-emergency",
    "canvas": "0 0 24 24",
-   "desc": "火焰+圆桶+底边条",
+   "desc": "火焰+圆桶+底边条；安全·防护与标识 · 防护与应急类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -835,7 +835,7 @@
   },
   {
    "file": "041-signal-oxidizing-flame.svg",
-   "name_zh": "氧化剂标志",
+   "name_zh": "氧化剂标志（24×24 线性图标）",
    "name_en": "Signal Oxidizing Flame",
    "tags": [
     "氧化剂标志",
@@ -849,14 +849,14 @@
    "category": "09-safety-signage",
    "subdir": "ppe-emergency",
    "canvas": "0 0 24 24",
-   "desc": "圆环上方火焰+底边",
+   "desc": "圆环上方火焰+底边；安全·防护与标识 · 防护与应急类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "042-signal-radiation-trefoil.svg",
-   "name_zh": "电离辐射标志",
+   "name_zh": "电离辐射标志（24×24 线性图标）",
    "name_en": "Signal Radiation Trefoil",
    "tags": [
     "电离辐射标志",
@@ -870,7 +870,7 @@
    "category": "09-safety-signage",
    "subdir": "ppe-emergency",
    "canvas": "0 0 24 24",
-   "desc": "中心圆+三扇叶",
+   "desc": "中心圆+三扇叶；安全·防护与标识 · 防护与应急类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -891,7 +891,7 @@
    "category": "09-safety-signage",
    "subdir": "ppe-emergency",
    "canvas": "0 0 24 24",
-   "desc": "骷髅+交叉长骨",
+   "desc": "骷髅+交叉长骨；安全·防护与标识 · 防护与应急类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1218,7 +1218,7 @@
   {
    "file": "057-ear-plugs-2.svg",
    "name_zh": "耳塞",
-   "name_en": "Ear Plugs",
+   "name_en": "Ear Plugs (LabFlow)",
    "tags": [
     "ear plugs",
     "hearing protection",
@@ -1240,7 +1240,7 @@
   },
   {
    "file": "058-emergency-safety-shower.svg",
-   "name_zh": "紧急冲淋器",
+   "name_zh": "紧急冲淋器（实验室流程与设备）",
    "name_en": "Emergency Safety Shower",
    "tags": [
     "safety shower",
@@ -1413,8 +1413,8 @@
   },
   {
    "file": "065-fire-extinguisher-powder-2.svg",
-   "name_zh": "干粉灭火器",
-   "name_en": "Fire Extinguisher Powder",
+   "name_zh": "干粉灭火器（实验室流程与设备）",
+   "name_en": "Fire Extinguisher Powder (LabFlow)",
    "tags": [
     "fire extinguisher",
     "powder",
@@ -1439,7 +1439,7 @@
   {
    "file": "066-fire-extinguisher-water-2.svg",
    "name_zh": "水基灭火器",
-   "name_en": "Fire Extinguisher Water",
+   "name_en": "Fire Extinguisher Water (LabFlow)",
    "tags": [
     "fire extinguisher",
     "water",

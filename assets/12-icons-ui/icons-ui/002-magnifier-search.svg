@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="搜索放大镜" data-name-en="magnifier search" data-cat="basic-icons-ui" aria-labelledby="t-02 d-02" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="搜索放大镜" data-name-en="Magnifier Search" data-cat="12-icons-ui" aria-labelledby="t-02 d-02" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-tags="搜索,放大镜,magnifier,search,搜索放大镜,magnifier_search">
   <title id="t-02">搜索放大镜 / Magnifier Search</title>
-  <desc id="d-02">搜索与查找图标</desc>
+  <desc id="d-02">搜索与查找图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g transform="scale(0.5)">
   <g id="g-02-搜索放大镜">
     <circle cx="20" cy="20" r="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>

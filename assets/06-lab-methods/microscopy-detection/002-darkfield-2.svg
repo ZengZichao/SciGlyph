@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-darkfield d-darkfield" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-darkfield d-darkfield" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="暗场显微镜" data-name-en="Darkfield microscopy oblique illumination" data-tags="darkfield,oblique illumination,scattered light,condenser stop,暗场显微镜,darkfield microscopy oblique illumination,microscopy,oblique,illumination">
   <title id="t-darkfield">暗场显微镜 / Darkfield microscopy oblique illumination</title>
-  <desc id="d-darkfield">暗场显微镜：聚光镜中央遮光，只有斜射光到达样品。未散射光不进入物镜，只有样品散射的光成像→暗背景上的亮样品。关键词: darkfield, oblique illumination, scattered light, condenser stop</desc>
+  <desc id="d-darkfield">暗场显微镜：聚光镜中央遮光，只有斜射光到达样品。未散射光不进入物镜，只有样品散射的光成像→暗背景上的亮样品。</desc>
   <g id="layer-body-darkfield" data-name="body">
     <!-- Objective -->
     <rect x="40" y="10" width="20" height="12" rx="3" ry="3" fill="#93A0AC" data-pp="muted" stroke="#1B2733" stroke-width="1.5"/>

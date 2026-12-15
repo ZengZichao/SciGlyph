@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" data-name-zh="对数刻度轴" data-name-en="Axis Log Scale" data-cat="charts-plots" aria-labelledby="t-49 d-49" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" data-name-zh="对数刻度轴" data-name-en="Axis Log Scale" data-cat="11-diagrams-charts" aria-labelledby="t-49 d-49" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="axis,log,scale,对数刻度轴,axis log scale">
   <title id="t-49">对数刻度轴 / Axis Log Scale</title>
-  <desc id="d-49">对数刻度坐标轴</desc>
+  <desc id="d-49">对数刻度坐标轴；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-49-对数刻度轴">
     <line x1="30" y1="15" x2="30" y2="115" stroke="#1B2733" stroke-width="1.5"/>
     <line x1="30" y1="115" x2="215" y2="115" stroke="#1B2733" stroke-width="1.5"/>

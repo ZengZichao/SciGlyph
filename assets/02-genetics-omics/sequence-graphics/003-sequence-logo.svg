@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-sequence_logo d-sequence_logo" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-sequence_logo d-sequence_logo" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="序列 Logo" data-name-en="Sequence Logo" data-tags="sequence logo,information content,bits,序列 logo,sequence,logo">
   <title id="t-sequence_logo">序列 Logo / Sequence Logo</title>
-  <desc id="d-sequence_logo">信息量按 bits 计，单字母完全保守位 = 2 bits。信息含量 y 轴 + 字母堆叠 + IC 刻度。关键词: sequence logo, information content, bits</desc>
+  <desc id="d-sequence_logo">信息量按 bits 计，单字母完全保守位 = 2 bits。信息含量 y 轴 + 字母堆叠 + IC 刻度。</desc>
   <g data-name="body">
     <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
     <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Sequence Logo</text>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-nomenclature" role="img" aria-labelledby="t-uncultured d-uncultured" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-uncultured d-uncultured" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="未培养" data-name-en="Uncultured" data-tags="uncultured,environmental,未培养">
   <title id="t-uncultured">Uncultured</title>
   <desc id="d-uncultured">Uncultured organism known only from environmental sequences</desc>
   

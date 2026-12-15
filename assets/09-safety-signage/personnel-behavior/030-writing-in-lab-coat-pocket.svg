@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="pp-writing-in-lab-coat-pocket" data-cat="pp" data-spec="128"
-     data-tags="writing,lab notebook,recording,pocket,allowed" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pp-writing-in-lab-coat-pocket" data-cat="09-safety-signage" data-spec="128"
+     data-tags="writing,lab notebook,recording,pocket,allowed,记录于实验手册,writing in lab coat pocket,lab,coat" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="记录于实验手册" data-name-en="Writing in Lab Coat Pocket">
   <title id="t">记录于实验手册 / Writing in Lab Coat Pocket</title>
   <desc id="d">允许：在实验手册上记录数据，笔插白大褂口袋。</desc>
   

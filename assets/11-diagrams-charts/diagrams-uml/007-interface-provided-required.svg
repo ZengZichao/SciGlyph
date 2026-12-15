@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="提供与需求接口" data-name-en="Interface Provided Required" data-cat="diagrams-sw-uml" aria-labelledby="t-07 d-07" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="提供与需求接口" data-name-en="Interface Provided Required" data-cat="11-diagrams-charts" aria-labelledby="t-07 d-07" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="interface,provided,required,提供与需求接口,interface provided required">
   <title id="t-07">提供与需求接口 / Interface Provided Required</title>
   <desc id="d-07">提供接口(圆)与需求接口(半圆)</desc>
   <g id="g-07-提供与需求接口">

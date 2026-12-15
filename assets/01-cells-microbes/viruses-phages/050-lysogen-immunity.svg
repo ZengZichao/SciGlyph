@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-lysogen_immunity d-lysogen_immunity" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-lysogen_immunity d-lysogen_immunity" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="溶原菌免疫示意" data-name-en="Lysogen dual immunity prophage CRISPR" data-tags="lysogen,immunity,prophage,crispr,dual defense,superinfection,ci,lysogeny,溶原菌免疫示意,lysogen dual immunity prophage crispr">
   <title id="t-lysogen_immunity">溶原菌免疫示意 / Lysogen dual immunity prophage CRISPR</title>
-  <desc id="d-lysogen_immunity">溶原菌双重免疫：前噬菌体cI阻遏+CRISPR-Cas系统(含噬菌体来源spacer)共同防御同源噬菌体感染。关键词: lysogen, immunity, prophage, CRISPR, dual defense, superinfection, CI, lysogeny</desc>
+  <desc id="d-lysogen_immunity">溶原菌双重免疫：前噬菌体cI阻遏+CRISPR-Cas系统(含噬菌体来源spacer)共同防御同源噬菌体感染。</desc>
   <g id="layer-body-lysogen_immunity" data-name="body">
     <rect x="10" y="25" width="55" height="30" rx="15" ry="15" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="20" y="35" width="18" height="6" rx="1" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="0.8"/>

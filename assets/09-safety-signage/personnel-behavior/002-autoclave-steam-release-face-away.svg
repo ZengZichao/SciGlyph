@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="pp-autoclave-steam-release-face-away" data-cat="pp" data-spec="128"
-     data-tags="autoclave,steam,face away,safety,pressure release" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pp-autoclave-steam-release-face-away" data-cat="09-safety-signage" data-spec="128"
+     data-tags="autoclave,steam,face away,safety,pressure release,开灭菌锅避开面部,autoclave steam release face away,release,face,away" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="开灭菌锅避开面部" data-name-en="Autoclave Steam Release Face Away">
   <title id="t">开灭菌锅避开面部 / Autoclave Steam Release Face Away</title>
   <desc id="d">开灭菌锅时避开面部，蒸汽方向朝外。</desc>
   

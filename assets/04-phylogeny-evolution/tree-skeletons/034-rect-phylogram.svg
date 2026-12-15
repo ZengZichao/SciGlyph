@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-02 d-02" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-02 d-02" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="矩形分支长度树" data-name-en="Rectangular Phylogram" data-tags="phylogenetic tree,rect phylogram,rectangular,iq-tree,gtdb-tk,skeleton template,矩形分支长度树,rectangular phylogram,phylogram,rect">
   <title id="t-02">矩形分支长度树 / Rectangular Phylogram</title>
-  <desc id="d-02">骨架，配合 IQ-TREE/GTDB-Tk 输出使用。枝长正比于替换数/位点(subs/site)，比例尺 100 px = 0.1 subs/site。 关键词: phylogenetic tree, rect phylogram, Rectangular, IQ-TREE, GTDB-Tk, skeleton template</desc>
+  <desc id="d-02">骨架，配合 IQ-TREE/GTDB-Tk 输出使用。枝长正比于替换数/位点(subs/site)，比例尺 100 px = 0.1 subs/site。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp02__clades" data-name="clade-shading">
     <rect x="176.0" y="22.0" width="310.0" height="110.0" fill="#2E86AB" data-pp="bacteria" fill-opacity="0.12" data-name="clade-A"/>

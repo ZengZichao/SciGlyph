@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-fire-hose-reel" data-cat="sf" data-spec="128"
-     data-tags="fire hose,reel,nozzle,firefighting" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-fire-hose-reel" data-cat="09-safety-signage" data-spec="128"
+     data-tags="fire hose,reel,nozzle,firefighting,消防软管卷盘,fire hose reel,fire,hose" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="消防软管卷盘" data-name-en="Fire Hose Reel">
   <title id="t">消防软管卷盘 / Fire Hose Reel</title>
   <desc id="d">消防软管卷盘，圆形卷筒和喷嘴。</desc>
   <g id="body"><circle cx="64" cy="58" r="36" fill="#E02020" stroke="none" data-ls="danger"/>

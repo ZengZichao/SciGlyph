@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-rnaseq_expression d-rnaseq_expression" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-rnaseq_expression d-rnaseq_expression" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="RNA-seq 基因表达定量条" data-name-en="RNA-seq Gene Expression Bars" data-tags="rna-seq,expression,tpm,fpkm,gene,bar chart,rna-seq 基因表达定量条,rna-seq gene expression bars,rna,seq">
 <title id="t-rnaseq_expression">RNA-seq 基因表达定量条 / RNA-seq Gene Expression Bars</title>
-<desc id="d-rnaseq_expression">每基因 RNA-seq 表达量条形图(TPM), 颜色映射丰度区间。关键词: RNA-seq, expression, TPM, FPKM, gene, bar chart</desc>
+<desc id="d-rnaseq_expression">每基因 RNA-seq 表达量条形图(TPM), 颜色映射丰度区间。</desc>
 <defs><marker id="pp53__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink" /></marker></defs>
 <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
 <text x="300" y="26" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">RNA-seq Gene Expression</text>

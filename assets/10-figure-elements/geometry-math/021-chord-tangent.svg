@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="弦与切线" data-name-en="Chord Tangent" data-cat="geometry-math" aria-labelledby="t-21 d-21" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="弦与切线" data-name-en="Chord Tangent" data-cat="10-figure-elements" aria-labelledby="t-21 d-21" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="chord,tangent,circle,弦与切线,chord tangent">
   <title id="t-21">弦与切线 / Chord Tangent</title>
-  <desc id="d-21">圆中弦与切线示意</desc>
+  <desc id="d-21">圆中弦与切线示意；图版构件 · 几何与数学类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-21-弦与切线">
     <circle cx="55" cy="55" r="40" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
     <circle cx="55" cy="55" r="2" fill="#1B2733" stroke="none"/>

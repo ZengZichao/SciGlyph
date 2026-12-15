@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="球菌" data-name-en="Coccus" data-cat="01-morphology" data-tags="球菌,球形,coccus,形态,单细胞" role="img" aria-labelledby="t-01-coccus d-01-coccus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="球菌" data-name-en="Coccus" data-cat="01-cells-microbes" data-tags="球菌,球形,coccus,形态,单细胞" role="img" aria-labelledby="t-01-coccus d-01-coccus" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-01-coccus">球菌 / Coccus</title>
   <desc id="d-01-coccus">单细胞近球形，直径约 0.5–1.0 μm，是细菌最基本、最常见的形态</desc>
   <g stroke-linecap="round" stroke-linejoin="round">

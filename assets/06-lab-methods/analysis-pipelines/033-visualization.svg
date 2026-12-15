@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-33_visualization d-33_visualization" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-33_visualization d-33_visualization" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="结果可视化与出图流程" data-name-en="Results Visualization Pipeline" data-tags="bioinformatics workflow,visualization,ggplot2,itol,cytoscape,adobe,illustrator,raw,skeleton template,heatmap">
   <title id="t-33_visualization">结果可视化与出图流程 / Results Visualization Pipeline</title>
-  <desc id="d-33_visualization">骨架流程：原始结果→R/ggplot2绑图→iTOL树装饰→Cytoscape网络→热图→面板排版→最终出图。工具：ggplot2, iTOL, Cytoscape, Adobe Illustrator。输入：分析结果；输出：出版级图表。 关键词: bioinformatics workflow, visualization, ggplot2, iTOL, Cytoscape, Adobe, Illustrator, Raw, skeleton template, heatmap</desc>
+  <desc id="d-33_visualization">骨架流程：原始结果→R/ggplot2绑图→iTOL树装饰→Cytoscape网络→热图→面板排版→最终出图。工具：ggplot2, iTOL, Cytoscape, Adobe Illustrator。输入：分析结果；输出：出版级图表。</desc>
 <defs>
   <marker id="pp33__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

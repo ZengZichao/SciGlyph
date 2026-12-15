@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="cs-sterile-filter-unit" data-cat="cs" data-spec="128"
-     data-tags="sterile,filter unit,disposable,syringe,membrane" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="cs-sterile-filter-unit" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="sterile,filter unit,disposable,syringe,membrane,一次性滤器,sterile filter unit (disposable),filter,unit" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="一次性滤器" data-name-en="Sterile Filter Unit (Disposable)">
   <title id="t">一次性滤器 / Sterile Filter Unit (Disposable)</title>
   <desc id="d">一次性针头式无菌过滤器。</desc>
   <g id="body"><path d="M28 38 L28 90 Q28 98 36 98 L92 98 Q100 98 100 90 L100 38 Q100 30 92 30 L36 30 Q28 30 28 38 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/><path d="M100 56 L116 56 L116 50 L100 50 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/><path d="M12 56 L28 56 L28 50 L12 50 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

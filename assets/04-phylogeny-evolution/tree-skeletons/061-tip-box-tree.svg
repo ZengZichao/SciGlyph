@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-29 d-29" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-29 d-29" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="Tip标签框型树" data-name-en="Tip Box Tree" data-tags="phylogenetic tree,tip label box,label frame,itol,ggtree,skeleton template,tip标签框型树,tip box tree,tip,box">
   <title id="t-29">Tip标签框型树 / Tip Box Tree</title>
-  <desc id="d-29">骨架，配合iTOL使用。Tip标签带方框包围。 关键词: phylogenetic tree, tip label box, label frame, iTOL, ggtree, skeleton template</desc>
+  <desc id="d-29">骨架，配合iTOL使用。Tip标签带方框包围。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp29__clades" data-name="clade-shading">
     <rect x="165" y="20" width="345" height="112" fill="#93A0AC" data-pp="muted" fill-opacity="0.12" data-name="clade-I"/>

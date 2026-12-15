@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sp-dialysis-cassette" data-cat="sp" data-spec="128"
-     data-tags="dialysis,cassette,miniature,separation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">盒式透析装置（扁平盒） / Dialysis Cassette</title>
+     data-id="sp-dialysis-cassette" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="dialysis,cassette,miniature,separation,透析小盒,dialysis cassette" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="盒式透析装置（扁平盒）" data-name-en="Dialysis Cassette (LabFlow)">
+  <title id="t">盒式透析装置（扁平盒） / Dialysis Cassette (LabFlow)</title>
   <desc id="d">扁平盒式透析装置，半透膜两侧交换小分子以去除盐与杂质</desc>
   <g id="body"><rect x="28" y="28" width="72" height="72" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
     <rect x="32" y="32" width="64" height="64" rx="2" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-hazard-laser-class4" data-cat="hz" data-spec="128"
-     data-tags="laser,class4,beam,eye,激光,4级" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-hazard-laser-class4" data-cat="09-safety-signage" data-spec="128"
+     data-tags="laser,class4,beam,eye,激光,4级,激光危险4级标志,laser class 4 hazard,class,hazard" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="激光危险4级标志" data-name-en="Laser Class 4 Hazard">
   <title id="t">激光危险4级标志 / Laser Class 4 Hazard</title>
   <desc id="d">4级激光危险标志：激光束+眼睛+等级文字。</desc>
   <g id="body"><rect x="14" y="14" width="100" height="100" rx="6" fill="#F5A623" stroke="#1B2733" stroke-width="2.5" data-ls="warn" data-ls-stroke="stroke"/>

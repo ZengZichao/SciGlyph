@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="圆环" data-name-en="Annulus" data-cat="geometry-math" aria-labelledby="t-19 d-19" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="圆环" data-name-en="Annulus" data-cat="10-figure-elements" aria-labelledby="t-19 d-19" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="annulus,ring,geometry,圆环">
   <title id="t-19">圆环 / Annulus</title>
-  <desc id="d-19">标注内外半径R和r</desc>
+  <desc id="d-19">标注内外半径R和r；图版构件 · 几何与数学类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-19-圆环">
     <circle cx="60" cy="60" r="48" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <circle cx="60" cy="60" r="25" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>

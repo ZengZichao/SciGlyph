@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-trees" role="img" aria-labelledby="t-24 d-24" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-24 d-24" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="压缩长枝树" data-name-en="Collapsed Long Branch" data-tags="phylogenetic tree,collapsed clade,triangle,clade collapse,tip count annotation,expanded inset,ggtree,itol,压缩长枝树,collapsed long branch">
 <title id="t-24">压缩长枝树 / Collapsed Long Branch</title>
-<desc id="d-24">低分辨/冗余的 clade(进化枝)被折叠为三角形，并标注该 clade 包含的 tip 数目(~5 tips)，右上角小窗是同一 clade 展开后的 5 个 tip，两者数目一致。schematic, not to scale. 关键词: phylogenetic tree, collapsed clade, triangle, clade collapse, tip count annotation, expanded inset, ggtree, iTOL</desc>
+<desc id="d-24">低分辨/冗余的 clade(进化枝)被折叠为三角形，并标注该 clade 包含的 tip 数目(~5 tips)，右上角小窗是同一 clade 展开后的 5 个 tip，两者数目一致。schematic, not to scale.</desc>
 <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
 <g data-name="branches">
 <line x1="60.0" y1="180.0" x2="150.0" y2="180.0" stroke="#1B2733" stroke-width="1.5" data-pp="ink" stroke-linecap="round"/>

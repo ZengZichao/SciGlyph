@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="uo-cyclone-separator" data-cat="uo" data-spec="128"
-     data-tags="cyclone,separator,tangential,cone,vortex" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">旋风分离器 / Cyclone Separator</title>
+     data-id="uo-cyclone-separator" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="cyclone,separator,tangential,cone,vortex,旋风分离器,cyclone separator" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="旋风分离器（实验室流程与设备）" data-name-en="Cyclone Separator">
+  <title id="t">旋风分离器（实验室流程与设备） / Cyclone Separator</title>
   <desc id="d">旋风分离器，切向进气，锥底出料。</desc>
   <g id="body">
     <path d="M36,16 L92,16 L92,50 L64,112 L36,50 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

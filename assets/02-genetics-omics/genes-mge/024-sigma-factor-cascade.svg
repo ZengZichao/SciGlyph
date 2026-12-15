@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-24_sigma_factor_cascade d-24_sigma_factor_cascade" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-24_sigma_factor_cascade d-24_sigma_factor_cascade" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="σ因子级联" data-name-en="Sigma Factor Cascade" data-tags="sigma factor,sporulation,bacillus,σh,σf,σe,σg,cascade,σ因子级联,sigma factor cascade">
   <title id="t-24_sigma_factor_cascade">σ因子级联 / Sigma Factor Cascade</title>
-  <desc id="d-24_sigma_factor_cascade">真实时序级联示例——枯草芽孢杆菌孢子化: σH→σF(前孢子)→σE(母细胞)→σG(前孢子)，最终σK(图中略)。各σ识别不同启动子-35/-10。(管家σ70、热激σ32、氮σ54、鞭毛σ28为并行调控而非线性级联。) 关键词: sigma factor, sporulation, Bacillus, σH, σF, σE, σG, cascade</desc>
+  <desc id="d-24_sigma_factor_cascade">真实时序级联示例——枯草芽孢杆菌孢子化: σH→σF(前孢子)→σE(母细胞)→σG(前孢子)，最终σK(图中略)。各σ识别不同启动子-35/-10。(管家σ70、热激σ32、氮σ54、鞭毛σ28为并行调控而非线性级联。)</desc>
   <defs>
     <marker id="pp24__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink" />

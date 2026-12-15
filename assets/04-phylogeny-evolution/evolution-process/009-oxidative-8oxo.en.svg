@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-oxidative_8oxo d-oxidative_8oxo" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-oxidative_8oxo d-oxidative_8oxo" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="氧化损伤 8-oxoG" data-name-en="Oxidative 8-oxoG Lesion" data-tags="8-oxog,ros,oxidative,transversion,g-to-t,氧化损伤 8-oxog,oxidative 8-oxog lesion,oxog,lesion,8oxo">
 <title id="t-oxidative_8oxo">Oxidative 8-oxoG Lesion</title>
-<desc id="d-oxidative_8oxo">Reactive oxygen species attack guanine to form 8-oxo-dG, causing a G:C→T:A transversion. Keywords: 8-oxoG, ROS, oxidative, transversion, G-to-T</desc>
+<desc id="d-oxidative_8oxo">Reactive oxygen species attack guanine to form 8-oxo-dG, causing a G:C→T:A transversion.</desc>
 <defs>
 <marker id="pp09__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink"/>

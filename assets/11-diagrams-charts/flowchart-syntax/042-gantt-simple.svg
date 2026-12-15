@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" data-name-zh="简易甘特" data-name-en="gantt-simple" data-cat="flowchart-logic" aria-labelledby="t-42 d-42" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" data-name-zh="简易甘特" data-name-en="Gantt-Simple" data-cat="11-diagrams-charts" aria-labelledby="t-42 d-42" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="gantt,schedule,简易甘特,gantt-simple,simple">
   <title id="t-42">简易甘特 / Gantt-Simple</title>
-  <desc id="d-42">四任务简易甘特图</desc>
+  <desc id="d-42">四任务简易甘特图；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-42-简易甘特">
     <line fill="none" x1="60" y1="30" x2="60" y2="210" stroke="#1B2733" stroke-width="1.5"/>
     <line fill="none" x1="60" y1="210" x2="380" y2="210" stroke="#1B2733" stroke-width="1.5"/>

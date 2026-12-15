@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="st-storage-square-mp" data-cat="st" data-spec="128"
-     data-tags="storage,bottle,square,screw cap,sample,solution" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="st-storage-square-mp" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="storage,bottle,square,screw cap,sample,solution,方形样品储液瓶,square storage bottle with screw cap,with,screw" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="方形样品储液瓶" data-name-en="Square Storage Bottle with Screw Cap">
   <title id="t">方形样品储液瓶 / Square Storage Bottle with Screw Cap</title>
   <desc id="d">方形螺帽样品储液瓶，用于储存样品溶液。</desc>
   <g id="body"><path d="M38 22 L38 108 Q38 114 44 114 L84 114 Q90 114 90 108 L90 22 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

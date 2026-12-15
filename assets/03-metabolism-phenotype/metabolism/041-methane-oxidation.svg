@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-41_methane_oxidation d-41_methane_oxidation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-41_methane_oxidation d-41_methane_oxidation" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="甲烷氧化" data-name-en="Methane Oxidation" data-tags="methanotrophy,pmmo,smmo,rump,甲烷氧化,methane oxidation,methane,oxidation">
   <title id="t-41_methane_oxidation">甲烷氧化 / Methane Oxidation</title>
-  <desc id="d-41_methane_oxidation">CH₄→CH₃OH→HCHO→甲酸→CO₂。pMMO(颗粒性,含铜)或sMMO(可溶性,双铁)甲烷单加氧酶。RuMP循环或丝氨酸途径同化。关键词: methanotrophy, pMMO, sMMO, RuMP</desc>
+  <desc id="d-41_methane_oxidation">CH₄→CH₃OH→HCHO→甲酸→CO₂。pMMO(颗粒性,含铜)或sMMO(可溶性,双铁)甲烷单加氧酶。RuMP循环或丝氨酸途径同化。</desc>
   <defs>
     <marker id="pp41__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

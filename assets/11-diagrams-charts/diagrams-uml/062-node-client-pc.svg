@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="台式客户端" data-name-en="Node Client PC" data-cat="diagrams-sw-uml" aria-labelledby="t-62 d-62" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="台式客户端" data-name-en="Node Client Pc" data-cat="11-diagrams-charts" aria-labelledby="t-62 d-62" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="client,pc,desktop,台式客户端,node client pc,node">
   <title id="t-62">台式客户端 / Node Client Pc</title>
-  <desc id="d-62">台式电脑客户端图标</desc>
+  <desc id="d-62">台式电脑客户端图标；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-62-台式客户端">
     <rect x="25" y="15" width="70" height="45" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="30" y="20" width="60" height="30" fill="#0072B2" data-drole="series-1"/>

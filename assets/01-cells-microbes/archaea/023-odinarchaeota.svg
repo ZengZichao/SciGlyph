@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-odinarchaeota d-odinarchaeota" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-odinarchaeota d-odinarchaeota" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="奥丁古菌" data-name-en="Odinarchaeota" data-tags="odinarchaeota,asgard,histone,intron,奥丁古菌">
   <title id="t-odinarchaeota">奥丁古菌 / Odinarchaeota</title>
-  <desc id="d-odinarchaeota">Asgard with histones and introns. 关键词: Odinarchaeota, Asgard, histone, intron</desc>
+  <desc id="d-odinarchaeota">奥丁古菌：细胞与微生物形态结构 · 古菌类插画素材，表现奥丁古菌，用于科研图版示意。</desc>
   
   <g id="layer-body-odinarchaeota" data-name="body">
     <circle cx="50" cy="50" r="18" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

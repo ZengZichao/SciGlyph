@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="pf-preparation-hexagon" data-cat="pf" data-spec="160"
-     data-tags="preparation,hexagon,setup,flowchart" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pf-preparation-hexagon" data-cat="11-diagrams-charts" data-spec="160"
+     data-tags="preparation,hexagon,setup,flowchart,准备六边形,preparation hexagon" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="准备六边形（空白符号）" data-name-en="Preparation Hexagon">
   <title id="t">准备六边形（空白符号） / Preparation Hexagon</title>
   <desc id="d">流程图准备步骤符号，六边形。</desc>
   <g id="body">

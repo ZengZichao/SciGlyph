@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="an-ce-capillary-electrophoresis" data-cat="an" data-spec="128"
-     data-tags="ce,capillary,electrophoresis,high,voltage,separation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="an-ce-capillary-electrophoresis" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="ce,capillary,electrophoresis,high,voltage,separation,毛细管电泳仪,capillary electrophoresis" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="毛细管电泳仪" data-name-en="Capillary Electrophoresis">
   <title id="t">毛细管电泳仪 / Capillary Electrophoresis</title>
   <desc id="d">毛细管电泳仪：高压电源、毛细管、进样端、检测窗口。</desc>
   <g id="body">

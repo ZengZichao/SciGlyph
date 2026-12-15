@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-cryoem d-cryoem" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-cryoem d-cryoem" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="冷冻电镜cryo-EM" data-name-en="Cryo-EM vitrification 3D reconstruction" data-tags="cryo-em,vitrification,single particle,3d reconstruction,glass ice,冷冻电镜cryo-em,cryo-em vitrification 3d reconstruction,cryo,reconstruction,cryoem">
   <title id="t-cryoem">冷冻电镜cryo-EM / Cryo-EM vitrification 3D reconstruction</title>
-  <desc id="d-cryoem">冷冻电镜(cryo-EM)流程：样品快速冷冻(液态乙烷浴约-183°C，由-196°C液氮冷却)→玻璃态冰保持天然构象→TEM采集数千张投影→对齐平均→三维重构。近原子分辨率。关键词: cryo-EM, vitrification, single particle, 3D reconstruction, glass ice</desc>
+  <desc id="d-cryoem">冷冻电镜(cryo-EM)流程：样品快速冷冻(液态乙烷浴约-183°C，由-196°C液氮冷却)→玻璃态冰保持天然构象→TEM采集数千张投影→对齐平均→三维重构。近原子分辨率。</desc>
   <g id="layer-body-cryoem" data-name="body">
     <!-- Sample preparation: vitrification -->
     <rect x="10" y="10" width="25" height="15" rx="2" ry="2" fill="#F4F1EA" data-pp="bg" stroke="#1B2733" stroke-width="1"/>

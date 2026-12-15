@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="微生物生物传感器" data-name-en="Microbial Biosensor" data-cat="05-eco-seq" data-tags="生物传感器,受体,信号转导,报告基因,电极,生物发光,剂量响应" role="img" aria-labelledby="t-37-biosensor d-37-biosensor" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="微生物生物传感器" data-name-en="Microbial Biosensor" data-cat="05-ecology-biotech" data-tags="生物传感器,受体,信号转导,报告基因,电极,生物发光,剂量响应,微生物生物传感器,microbial biosensor,microbial" role="img" aria-labelledby="t-37-biosensor d-37-biosensor" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-37-biosensor">Microbial Biosensor</title>
   <desc id="d-37-biosensor">A membrane receptor on an engineered bacterium recognizes the analyte and drives an intracellular cascade that activates a reporter gene; electrodes and bioluminescence read out the signal as a dose–response curve.</desc>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">

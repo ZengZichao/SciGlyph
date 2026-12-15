@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="支序高亮框" data-name-en="Highlighted clade" data-cat="04-phylo" data-tags="支序,高亮,圈选,clade,注释" aria-labelledby="t-11-clade-box d-11-clade-box" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="支序高亮框" data-name-en="Highlighted clade" data-cat="04-phylogeny-evolution" data-tags="支序,高亮,圈选,clade,注释,支序高亮框,highlighted clade,highlighted,box" aria-labelledby="t-11-clade-box d-11-clade-box" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-11-clade-box">支序高亮框 / Highlighted clade</title>
   <desc id="d-11-clade-box">半透明圆角虚线框圈定需要强调的支序，框内成员共享更近的最近共同祖先，常用于标注讨论类群</desc>
   <g stroke-linecap="round" stroke-linejoin="round">

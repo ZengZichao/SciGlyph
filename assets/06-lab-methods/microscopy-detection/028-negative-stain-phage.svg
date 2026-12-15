@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-negative_stain_phage d-negative_stain_phage" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-negative_stain_phage d-negative_stain_phage" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="负染噬菌体TEM" data-name-en="Negative stain phage TEM uranyl acetate" data-tags="negative stain,tem,uranyl acetate,phosphotungstic acid,phage morphology,负染噬菌体tem,negative stain phage tem uranyl acetate,negative,stain,phage">
   <title id="t-negative_stain_phage">负染噬菌体TEM / Negative stain phage TEM uranyl acetate</title>
-  <desc id="d-negative_stain_phage">负染噬菌体TEM：磷钨酸/醋酸铀负染→背景暗，噬菌体颗粒亮。快速鉴定噬菌体形态(头尾结构)。关键词: negative stain, TEM, uranyl acetate, phosphotungstic acid, phage morphology</desc>
+  <desc id="d-negative_stain_phage">负染噬菌体TEM：磷钨酸/醋酸铀负染→背景暗，噬菌体颗粒亮。快速鉴定噬菌体形态(头尾结构)。</desc>
   <g id="layer-body-negative_stain_phage" data-name="body">
     <!-- Dark background (stain) -->
     <rect x="10" y="15" width="80" height="40" rx="3" ry="3" fill="#1B2733" data-pp="ink" fill-opacity="0.85" stroke="#1B2733" stroke-width="1"/>

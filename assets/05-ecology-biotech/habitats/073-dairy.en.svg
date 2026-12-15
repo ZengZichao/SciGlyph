@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-dairy d-dairy" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-dairy d-dairy" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="乳制品" data-name-en="Dairy product" data-tags="dairy,milk,lactococcus,streptococcus thermophilus,starter culture,fermentation,乳制品,dairy product,product">
   <title id="t-dairy">Dairy product</title>
   <desc id="d-dairy">Dairy product with Lactococcus and Streptococcus thermophilus</desc>
   <g id="l-dairy-bg" data-name="habitat-bg">

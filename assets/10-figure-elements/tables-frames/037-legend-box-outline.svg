@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="图例边框盒" data-name-en="legend-box-outline" data-cat="tables-frames" aria-labelledby="t-37 d-37" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="图例边框盒" data-name-en="Legend-Box-Outline" data-cat="10-figure-elements" aria-labelledby="t-37 d-37" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="图例,边框,图例盒,图例边框盒,legend-box-outline,legend,box,outline">
   <title id="t-37">图例边框盒 / Legend-Box-Outline</title>
-  <desc id="d-37">带边框的图例盒</desc>
+  <desc id="d-37">带边框的图例盒；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-37-图例边框盒">
     <rect x="100" y="60" width="120" height="120" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="110" y="75" width="12" height="12" fill="#0072B2" stroke="#1B2733" stroke-width="0.75" data-drole="series-1"/>

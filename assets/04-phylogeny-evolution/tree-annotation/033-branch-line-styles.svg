@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     role="img" aria-labelledby="t-33 d-33" class="pp-diagram pp-tree-decor" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-33 d-33" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="分支线型对比" data-name-en="Branch Line Styles" data-tags="tree decoration,branch line styles,dotted,double,dash-dot,segmented,分支线型对比,branch,line,styles">
   <title id="t-33">分支线型对比 / Branch Line Styles</title>
-  <desc id="d-33">装饰零件，贴到树上用。分支线型对比(实/虚/点/双/渐粗/渐细/彩色分段)。 关键词: tree decoration, branch line styles, dotted, double, dash-dot, segmented</desc>
+  <desc id="d-33">装饰零件，贴到树上用。分支线型对比(实/虚/点/双/渐粗/渐细/彩色分段)。</desc>
   <rect x="0" y="0" width="400" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g data-name="line-styles">
     <line x1="80" y1="80" x2="320" y2="80" stroke="#1B2733" stroke-width="2" data-pp="ink" stroke-linecap="round"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ls-incubator-co2" data-cat="ls" data-spec="128"
-     data-tags="incubator,co2,cell,culture,temperature,humidity,sterile,hepa" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ls-incubator-co2" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="incubator,co2,cell,culture,temperature,humidity,sterile,hepa,co₂细胞培养箱,co₂ incubator" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="CO₂细胞培养箱" data-name-en="CO₂ Incubator">
   <title id="t">CO₂细胞培养箱 / CO₂ Incubator</title>
   <desc id="d">CO₂细胞培养箱：腔体、托盘层、HEPA过滤器、CO₂传感器。</desc>
   <g id="body">

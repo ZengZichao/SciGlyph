@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-activated_sludge d-activated_sludge" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-activated_sludge d-activated_sludge" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="活性污泥（生境）" data-name-en="Activated Sludge (habitat)" data-tags="activated,sludge,floc,filamentous,活性污泥,activated sludge">
   <title id="t-activated_sludge">Activated Sludge (habitat)</title>
   <desc id="d-activated_sludge">Activated sludge floc with Zoogloea, filamentous bacteria and ciliate protozoa</desc>
   

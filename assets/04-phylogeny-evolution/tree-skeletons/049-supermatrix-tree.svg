@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-17 d-17" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-17 d-17" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="标记基因串联超级矩阵树" data-name-en="Concatenated Supermatrix Tree" data-tags="phylogenetic tree,supermatrix,concatenated,phylophlan,checkm,skeleton template,标记基因串联超级矩阵树,concatenated supermatrix tree,tree">
   <title id="t-17">标记基因串联超级矩阵树 / Concatenated Supermatrix Tree</title>
-  <desc id="d-17">骨架，配合PhyloPhlAn/CheckM使用。标记基因串联(supermatrix/超级矩阵法)后建树；注意supermatrix(先串联后建树)不同于supertree(先分别建树再合成)。 关键词: phylogenetic tree, supermatrix, concatenated, PhyloPhlAn, CheckM, skeleton template</desc>
+  <desc id="d-17">骨架，配合PhyloPhlAn/CheckM使用。标记基因串联(supermatrix/超级矩阵法)后建树；注意supermatrix(先串联后建树)不同于supertree(先分别建树再合成)。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp17__clades" data-name="clade-shading">
     <rect x="174" y="24" width="248" height="174" fill="#2E86AB" data-pp="bacteria" fill-opacity="0.10" data-name="clade-A"/>

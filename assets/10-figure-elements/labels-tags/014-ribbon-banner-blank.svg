@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="lb-ribbon-banner-blank" data-cat="lb" data-spec="160"
-     data-tags="ribbon,banner,blank,decorative,title" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lb-ribbon-banner-blank" data-cat="10-figure-elements" data-spec="160"
+     data-tags="ribbon,banner,blank,decorative,title,空白缎带横幅,ribbon banner blank" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="空白缎带横幅" data-name-en="Ribbon Banner Blank">
   <title id="t">空白缎带横幅 / Ribbon Banner Blank</title>
-  <desc id="d">空白缎带横幅。</desc>
+  <desc id="d">空白缎带横幅；图版构件 · 标签与标牌类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body">
     <path d="M20,36 L140,36 L140,60 L20,60 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <path d="M20,36 L10,30 L10,66 L20,60 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

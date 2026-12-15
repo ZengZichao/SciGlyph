@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="支路抽头连接" data-name-en="conn bracket tap" data-cat="arrows-connectors" aria-labelledby="t-42 d-42" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="支路抽头连接" data-name-en="Conn Bracket Tap" data-cat="10-figure-elements" aria-labelledby="t-42 d-42" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="conn,bracket,tap,branch,支路抽头连接,conn bracket tap">
   <title id="t-42">支路抽头连接 / Conn Bracket Tap</title>
-  <desc id="d-42">主线支路抽头连接</desc>
+  <desc id="d-42">主线支路抽头连接；图版构件 · 箭头与连接件类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-42-支路抽头连接">
     <line x1="10" y1="15" x2="82" y2="15" stroke="#1B2733" stroke-width="2" fill="none"/>
     <line x1="50" y1="15" x2="50" y2="29" stroke="#1B2733" stroke-width="1.5" fill="none"/>

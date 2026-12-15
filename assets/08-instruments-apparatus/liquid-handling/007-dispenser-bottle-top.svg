@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="lh-dispenser-bottle-top" data-cat="lh" data-spec="128"
-     data-tags="dispenser,bottle-top,reagent,liquid handling" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lh-dispenser-bottle-top" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="dispenser,bottle-top,reagent,liquid handling,瓶口分液器,bottle-top dispenser,bottle,top" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="瓶口分液器" data-name-en="Bottle-Top Dispenser">
   <title id="t">瓶口分液器 / Bottle-Top Dispenser</title>
   <desc id="d">瓶口分液器，安装在试剂瓶上，可调体积分液</desc>
   <g id="body"><path d="M48 10 L80 10 L80 16 L76 16 L76 40 L52 40 L52 16 L48 16 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

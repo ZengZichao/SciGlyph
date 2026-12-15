@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="lb-status-card-out-of-service" data-cat="lb" data-spec="160"
-     data-tags="status,card,out-of-service,red,equipment,broken" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lb-status-card-out-of-service" data-cat="10-figure-elements" data-spec="160"
+     data-tags="status,card,out-of-service,red,equipment,broken,状态牌停用,status card out of service red,out,service" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="状态牌停用" data-name-en="Status Card Out of Service Red">
   <title id="t">状态牌停用 / Status Card Out of Service Red</title>
-  <desc id="d">状态牌，停用红色。</desc>
+  <desc id="d">状态牌，停用红色；图版构件 · 标签与标牌类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body">
     <rect x="10" y="10" width="140" height="76" rx="4" ry="4" fill="#E02020" stroke="none" data-ls="danger"/>
     <text x="80" y="48" fill="#1B2733" font-family="Inter,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" text-anchor="middle" data-ls="stroke">OUT OF</text>

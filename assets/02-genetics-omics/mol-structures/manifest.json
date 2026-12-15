@@ -160,7 +160,7 @@
    "category": "02-genetics-omics",
    "subdir": "mol-structures",
    "canvas": "0 0 160 120",
-   "desc": "展示同源染色体对",
+   "desc": "展示同源染色体对；遗传信息与组学 · 分子结构类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -226,7 +226,7 @@
    "category": "02-genetics-omics",
    "subdir": "mol-structures",
    "canvas": "0 0 320 240",
-   "desc": "展示脂双层剖面结构",
+   "desc": "展示脂双层剖面结构；遗传信息与组学 · 分子结构类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -247,7 +247,7 @@
    "category": "02-genetics-omics",
    "subdir": "mol-structures",
    "canvas": "0 0 120 120",
-   "desc": "展示磷脂胶束结构",
+   "desc": "展示磷脂胶束结构；遗传信息与组学 · 分子结构类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -293,7 +293,7 @@
    "category": "02-genetics-omics",
    "subdir": "mol-structures",
    "canvas": "0 0 160 120",
-   "desc": "展示受体与配体结合",
+   "desc": "展示受体与配体结合；遗传信息与组学 · 分子结构类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -364,7 +364,7 @@
    "category": "02-genetics-omics",
    "subdir": "mol-structures",
    "canvas": "0 0 320 240",
-   "desc": "展示肽键及二肽结构",
+   "desc": "展示肽键及二肽结构；遗传信息与组学 · 分子结构类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -481,7 +481,7 @@
    "category": "02-genetics-omics",
    "subdir": "mol-structures",
    "canvas": "0 0 120 120",
-   "desc": "展示抗体Y形结构",
+   "desc": "展示抗体Y形结构；遗传信息与组学 · 分子结构类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -548,7 +548,7 @@
    "category": "02-genetics-omics",
    "subdir": "mol-structures",
    "canvas": "0 0 160 120",
-   "desc": "展示酶诱导契合模型",
+   "desc": "展示酶诱导契合模型；遗传信息与组学 · 分子结构类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -612,7 +612,7 @@
    "category": "02-genetics-omics",
    "subdir": "mol-structures",
    "canvas": "0 0 160 120",
-   "desc": "展示甘油三酯结构",
+   "desc": "展示甘油三酯结构；遗传信息与组学 · 分子结构类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-morphology" role="img" aria-labelledby="t-tetrad d-tetrad" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-tetrad">四联球菌 / Tetrad</title>
-  <desc id="d-tetrad">四个球菌排列成正方形。关键词: tetrad, four cells</desc>
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-tetrad d-tetrad" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="四联球菌（微生物图谱）" data-name-en="Tetrad (Atlas)" data-tags="tetrad,four cells,四联球菌">
+  <title id="t-tetrad">四联球菌（微生物图谱） / Tetrad (Atlas)</title>
+  <desc id="d-tetrad">四个球菌排列成正方形。</desc>
   
   <g id="layer-body-1" data-name="body">
     <circle cx="35" cy="35" r="13" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/><circle cx="65" cy="35" r="13" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/><circle cx="35" cy="65" r="13" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/><circle cx="65" cy="65" r="13" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/>

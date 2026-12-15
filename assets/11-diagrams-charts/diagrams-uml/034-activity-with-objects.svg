@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="带对象池活动图" data-name-en="Activity with Objects" data-cat="diagrams-sw-uml" aria-labelledby="t-34 d-34" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="带对象池活动图" data-name-en="Activity With Objects" data-cat="11-diagrams-charts" aria-labelledby="t-34 d-34" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="swimlane,object,activity,带对象池活动图,activity with objects,with,objects">
   <title id="t-34">带对象池活动图 / Activity With Objects</title>
-  <desc id="d-34">活动图含对象池</desc>
+  <desc id="d-34">活动图含对象池；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-34-带对象池活动图">
     <circle cx="30" cy="120" r="10" fill="#1B2733"/>
     <rect x="60" y="100" width="70" height="36" rx="14" ry="14" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>

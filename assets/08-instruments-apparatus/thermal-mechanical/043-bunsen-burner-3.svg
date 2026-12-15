@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-bunsen-burner" data-cat="hc" data-spec="128"
-     data-tags="bunsen,burner,gas,flame,heating,laboratory" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">本生灯 / Bunsen Burner</title>
+     data-id="hc-bunsen-burner" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="bunsen,burner,gas,flame,heating,laboratory,本生灯,bunsen burner" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="本生灯（实验室流程与设备）" data-name-en="Bunsen Burner (LabFlow)">
+  <title id="t">本生灯（实验室流程与设备） / Bunsen Burner (LabFlow)</title>
   <desc id="d">本生灯：底座+管+进气口调节环+内外双层火焰</desc>
   <g id="body"><path d="M40 104 L88 104 L88 116 L40 116 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
     <path d="M56 104 L56 50 L72 50 L72 104" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

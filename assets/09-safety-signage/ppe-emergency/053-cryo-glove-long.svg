@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-cryo-glove-long" data-cat="sf" data-spec="128"
-     data-tags="cryo,glove,long,cold protection,insulated" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-cryo-glove-long" data-cat="09-safety-signage" data-spec="128"
+     data-tags="cryo,glove,long,cold protection,insulated,防寒长手套,cryo glove long" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="防寒长手套" data-name-en="Cryo Glove Long">
   <title id="t">防寒长手套 / Cryo Glove Long</title>
   <desc id="d">防寒长手套，延伸至前臂，用于低温操作。</desc>
   <g id="body"><path d="M40 116 L38 60 L32 48 L32 34 L38 32 L40 46 L44 30 L50 28 L52 44 L56 26 L62 24 L62 44 L66 30 L72 32 L68 52 L72 58 L76 116 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

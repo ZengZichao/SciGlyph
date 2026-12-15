@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
      role="img" aria-labelledby="t d"
-     data-id="ic-filter-funnel" data-cat="ic" data-spec="24"
-     data-tags="icon,filter,funnel,separation,filtration" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ic-filter-funnel" data-cat="12-icons-ui" data-spec="24"
+     data-tags="icon,filter,funnel,separation,filtration,过滤漏斗图标,icon filter funnel" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-name-zh="过滤漏斗图标" data-name-en="Icon Filter Funnel">
   <title id="t">过滤漏斗图标 / Icon Filter Funnel</title>
-  <desc id="d">过滤漏斗微型图标。</desc>
+  <desc id="d">过滤漏斗微型图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g id="body">
     <path d="M6,6 L18,6 L14,12 L14,20 L10,20 L10,12 Z" fill="#FFFFFF" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5" data-ls="fill" data-ls-stroke="stroke"/>
     <line x1="8" y1="8" x2="16" y2="8" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.0" data-ls="thin"/>

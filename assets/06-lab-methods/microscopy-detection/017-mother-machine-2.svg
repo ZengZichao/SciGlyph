@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-mother_machine d-mother_machine" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-mother_machine d-mother_machine" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="微流控Mother Machine" data-name-en="Mother machine microfluidic single cell" data-tags="mother machine,microfluidic,single cell,lineage tracking,dead-end channel,微流控mother machine,mother machine microfluidic single cell,mother,machine,single">
   <title id="t-mother_machine">微流控Mother Machine / Mother machine microfluidic single cell</title>
-  <desc id="d-mother_machine">Mother Machine微流控芯片：死端通道中细菌生长，母细胞始终在通道底部被追踪。连续培养基流动冲走子细胞。长期单细胞谱系追踪。关键词: Mother Machine, microfluidic, single cell, lineage tracking, dead-end channel</desc>
+  <desc id="d-mother_machine">Mother Machine微流控芯片：死端通道中细菌生长，母细胞始终在通道底部被追踪。连续培养基流动冲走子细胞。长期单细胞谱系追踪。</desc>
   <g id="layer-body-mother_machine" data-name="body">
     
     <rect x="10" y="15" width="80" height="55" rx="3" ry="3" fill="#F4F1EA" data-pp="bg" stroke="#1B2733" stroke-width="1.5" />

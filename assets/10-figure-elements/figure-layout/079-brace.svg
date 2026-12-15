@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-figure-layout" role="img" aria-labelledby="t-79_brace d-79_brace" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-79_brace d-79_brace" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="10-figure-elements" data-series="atlas" data-name-zh="括号线" data-name-en="Brace" data-tags="brace,bracket,grouping,括号线">
   <title id="t-79_brace">括号线 / Brace</title>
-  <desc id="d-79_brace">括号线。骨架，配合分组标注使用。关键词: brace, bracket, grouping</desc>
+  <desc id="d-79_brace">括号线。骨架，配合分组标注使用。</desc>
   <g id="layer-body" data-name="body">
     <path d="M55,15 Q50,15 50,25 L50,40 Q50,45 45,50 Q50,55 50,60 L50,75 Q50,85 55,85" fill="none" stroke="#1B2733" data-pp="ink" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-name="brace"/>
   </g>

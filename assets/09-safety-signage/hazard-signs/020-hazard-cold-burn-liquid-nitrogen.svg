@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-hazard-cold-burn-liquid-nitrogen" data-cat="hz" data-spec="128"
-     data-tags="cold,cryogenic,ln2,frostbite,冻伤,液氮" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-hazard-cold-burn-liquid-nitrogen" data-cat="09-safety-signage" data-spec="128"
+     data-tags="cold,cryogenic,ln2,frostbite,冻伤,液氮,低温冻伤（液氮）,cryogenic burn (ln2),burn,hazard" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="低温冻伤（液氮）" data-name-en="Cryogenic Burn (LN2)">
   <title id="t">低温冻伤（液氮） / Cryogenic Burn (LN2)</title>
   <desc id="d">低温冻伤警告：雪花+LN2液氮标识。</desc>
   <g id="body"><rect x="14" y="14" width="100" height="100" rx="6" fill="#2B7DE9" stroke="#1B2733" stroke-width="2.5" data-ls="accent" data-ls-stroke="stroke"/>

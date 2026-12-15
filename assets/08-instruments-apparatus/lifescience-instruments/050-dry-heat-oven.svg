@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ls-dry-heat-oven" data-cat="ls" data-spec="128"
-     data-tags="dry,heat,oven,sterilization,glassware,depyrogenation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ls-dry-heat-oven" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="dry,heat,oven,sterilization,glassware,depyrogenation,干热灭菌箱,dry heat oven" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="干热灭菌箱" data-name-en="Dry Heat Oven">
   <title id="t">干热灭菌箱 / Dry Heat Oven</title>
   <desc id="d">干热灭菌箱：加热腔体、搁架、门、温度控制。</desc>
   <g id="body">

@@ -17,7 +17,7 @@
 ## 1. Environment
 
 - **Python 3**: every gate uses the standard library only, with no third-party dependency.
-- **Optional rendering deps**: `pip install -r requirements-dev.txt` (cairosvg / Pillow / numpy / scipy), only for rendering tools.
+- **Optional rendering deps**: `pip install -r requirements-dev.txt` (cairosvg / Pillow), only for rendering tools.
 - **Optional Node**: Node ≥ 18 and `npm i -D jsdom`, only for gallery interaction tests (`tools/reorg/gallery.test.mjs`).
 
 ## 2. Adding or editing assets

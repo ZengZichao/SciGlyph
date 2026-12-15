@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="左向实心箭头" data-name-en="arrow left solid" data-cat="arrows-connectors" aria-labelledby="t-02 d-02" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="左向实心箭头" data-name-en="Arrow Left Solid" data-cat="10-figure-elements" aria-labelledby="t-02 d-02" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="arrow,left,solid,indicator,左向实心箭头,arrow left solid">
   <title id="t-02">左向实心箭头 / Arrow Left Solid</title>
-  <desc id="d-02">基础左向指示箭头</desc>
+  <desc id="d-02">基础左向指示箭头；图版构件 · 箭头与连接件类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-02-左向实心箭头">
     <rect x="28" y="21" width="58" height="6" fill="#1B2733"/>
     <polygon points="30,10 6,24 30,38" fill="#1B2733"/>

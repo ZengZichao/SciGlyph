@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-size_2um_ecoli d-size_2um_ecoli" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-size_2um_ecoli d-size_2um_ecoli" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="10-figure-elements" data-series="atlas" data-name-zh="2µm大肠杆菌" data-name-en="2µm E.coli" data-tags="size scale,2 µm,scale bar,2µm大肠杆菌,2µm e.coli,coli,size,2um,ecoli">
   <title id="t-size_2um_ecoli">2µm大肠杆菌 / 2µm E.coli</title>
-  <desc id="d-size_2um_ecoli">尺度图标：2µm大肠杆菌，大小约2 µm。典型大肠杆菌长约2µm，宽约0.5µm（图中 55×14 单位按 1 单位≈0.036µm 换算）。 Scale bar=2 µm。假设放大倍率: ×500 (1cm = 20µm)。关键词: size scale, 2 µm, scale bar</desc>
+  <desc id="d-size_2um_ecoli">尺度图标：2µm大肠杆菌，大小约2 µm。典型大肠杆菌长约2µm，宽约0.5µm（图中 55×14 单位按 1 单位≈0.036µm 换算）。 Scale bar=2 µm。假设放大倍率: ×500 (1cm = 20µm)。</desc>
   <g id="layer-body-size_2um_ecoli" data-name="body">
     <!-- E. coli ~2µm -->
     <rect x="15" y="32" width="55" height="14" rx="7" ry="7" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-splash-jacket" data-cat="sf" data-spec="128"
-     data-tags="splash jacket,chemical,protective,sealed,ppe" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-splash-jacket" data-cat="09-safety-signage" data-spec="128"
+     data-tags="splash jacket,chemical,protective,sealed,ppe,防化溅液服,chemical splash jacket,splash,jacket" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="防化溅液服" data-name-en="Chemical Splash Jacket">
   <title id="t">防化溅液服 / Chemical Splash Jacket</title>
   <desc id="d">防化学溅液的防护服，密封前襟、高领、袖口收紧。</desc>
   <g id="body"><path d="M44 20 L34 30 L18 38 L18 48 L30 44 L28 108 L100 108 L98 44 L110 48 L110 38 L94 30 L84 20 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

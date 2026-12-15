@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="总线拓扑" data-name-en="Topology Bus" data-cat="diagrams-sw-uml" aria-labelledby="t-53 d-53" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="总线拓扑" data-name-en="Topology Bus" data-cat="11-diagrams-charts" aria-labelledby="t-53 d-53" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="bus,topology,network,总线拓扑,topology bus">
   <title id="t-53">总线拓扑 / Topology Bus</title>
-  <desc id="d-53">总线型网络拓扑</desc>
+  <desc id="d-53">总线型网络拓扑；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-53-总线拓扑">
     <line fill="none" x1="30" y1="120" x2="290" y2="120" stroke="#1B2733" stroke-width="2"/>
     <circle cx="60" cy="120" r="4" fill="#1B2733"/>

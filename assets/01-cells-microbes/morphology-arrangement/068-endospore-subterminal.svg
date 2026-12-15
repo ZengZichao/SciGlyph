@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-morphology" role="img" aria-labelledby="t-endospore_subterminal d-endospore_subterminal" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-endospore_subterminal d-endospore_subterminal" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="内生孢子(副端生)" data-name-en="Subterminal Endospore" data-tags="endospore,subterminal,bacillus,clostridium,spore coat,内生孢子(副端生),subterminal endospore">
   <title id="t-endospore_subterminal">内生孢子(副端生) / Subterminal Endospore</title>
-  <desc id="d-endospore_subterminal">subterminal endospore within rod-shaped bacterium. Bacillus/Clostridium. 关键词: endospore, subterminal, Bacillus, Clostridium, spore coat</desc>
+  <desc id="d-endospore_subterminal">内生孢子(副端生)：细胞与微生物形态结构 · 形态与排列类插画素材，表现内生孢子(副端生)，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <rect x="12" y="38" width="76" height="24" rx="12" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5"/>
     <ellipse cx="65" cy="50" rx="10" ry="9" fill="#F4F1EA" data-pp="bg" stroke="#1B2733" stroke-width="1.5"/>

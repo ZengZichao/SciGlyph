@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-qpcr d-qpcr" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-qpcr d-qpcr" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="qPCR" data-name-en="Real-Time PCR" data-tags="qpcr,real-time,ct,amplification,real-time pcr,real,time,pcr">
   <title id="t-qpcr">qPCR / Real-Time PCR</title>
-  <desc id="d-qpcr">qPCR with schematic microplate wells (well count not to scale) and S-shaped amplification curve with Ct 关键词: qPCR, real-time, Ct, amplification</desc>
+  <desc id="d-qpcr">qPCR：实验方法与流程 · 培养与生化鉴定类示意图表素材，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="20" y="25" width="35" height="25" rx="2" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>

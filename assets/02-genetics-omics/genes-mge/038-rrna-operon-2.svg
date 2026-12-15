@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-38_rrna_operon d-38_rrna_operon" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-38_rrna_operon d-38_rrna_operon" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="rRNA操纵子" data-name-en="rRNA Operon (16S-23S-5S)" data-tags="rrna operon,16s,23s,5s,its,rrn copy number,rrna操纵子,rrna operon (16s-23s-5s),rrna,operon">
   <title id="t-38_rrna_operon">rRNA操纵子 / rRNA Operon (16S-23S-5S)</title>
-  <desc id="d-38_rrna_operon">rRNA操纵子: 16S-ITS-23S-ITS-5S。大肠杆菌7个rrn拷贝。ITS(内转录间隔区)用于分型。关键词: rRNA operon, 16S, 23S, 5S, ITS, rrn copy number</desc>
+  <desc id="d-38_rrna_operon">rRNA操纵子: 16S-ITS-23S-ITS-5S。大肠杆菌7个rrn拷贝。ITS(内转录间隔区)用于分型。</desc>
   <g id="layer-body" data-name="body">
         <rect x="5" y="40" width="20" height="12" rx="1" fill="#6C3FA0" data-pp="gene" stroke="#1B2733" stroke-width="1"/>
     <text x="15.0" y="47.5" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="ink">16S</text>

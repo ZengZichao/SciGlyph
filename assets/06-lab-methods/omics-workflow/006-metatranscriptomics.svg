@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="宏转录组" data-name-en="Metatranscriptomics" data-cat="05-eco-seq" data-tags="宏转录组,RNA,转录,核糖体,cDNA,表达量" role="img" aria-labelledby="t-22-metatranscriptomics d-22-metatranscriptomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="宏转录组" data-name-en="Metatranscriptomics" data-cat="06-lab-methods" data-tags="宏转录组,rna,转录,核糖体,cdna,表达量,metatranscriptomics" role="img" aria-labelledby="t-22-metatranscriptomics d-22-metatranscriptomics" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-22-metatranscriptomics">宏转录组 / Metatranscriptomics</title>
   <desc id="d-22-metatranscriptomics">捕获群落全部 mRNA，经逆转录得到 cDNA 后测序，可同时比较多个物种的基因表达活性</desc>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">

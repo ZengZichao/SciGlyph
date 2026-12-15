@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ls-microplate-reader" data-cat="ls" data-spec="128"
-     data-tags="microplate,reader,elisa,absorbance,fluorescence,96,well,plate" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">酶标仪 / Microplate Reader</title>
+     data-id="ls-microplate-reader" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="microplate,reader,elisa,absorbance,fluorescence,96,well,plate,酶标仪,microplate reader" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="酶标仪（实验室流程与设备）" data-name-en="Microplate Reader (LabFlow)">
+  <title id="t">酶标仪（实验室流程与设备） / Microplate Reader (LabFlow)</title>
   <desc id="d">微孔板读数仪：96/384孔板托盘、光源、滤光片轮、检测器。</desc>
   <g id="body">
     <rect x="14" y="20" width="100" height="88" rx="5" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

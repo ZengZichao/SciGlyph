@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="en-weather-vane" data-cat="en" data-spec="128"
-     data-tags="weather,vane,wind,direction,风向标" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="en-weather-vane" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="weather,vane,wind,direction,风向标,weather vane" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="风向标" data-name-en="Weather Vane">
   <title id="t">风向标 / Weather Vane</title>
   <desc id="d">风向标，箭头指示来风方向并配合方位刻度</desc>
   <g id="body"><line x1="64" y1="40" x2="64" y2="118" stroke="#1B2733" stroke-linecap="round" stroke-width="3" data-ls="stroke"/>

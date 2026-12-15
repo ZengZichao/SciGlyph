@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     class="pp-diagram pp-tree-decor" role="img" aria-labelledby="t-45 d-45" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-45 d-45" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="树+基因组面板" data-name-en="Tree+Genome Panel Template" data-tags="tree,genome,panel,gene,synteny,树+基因组面板,tree+genome panel template,template">
 <title id="t-45">树+基因组面板 / Tree+Genome Panel Template</title>
 <desc id="d-45">树每末端微型基因组条，基因方块按 CDS/Met/MGE 三类着色并与 tip 对齐</desc>
 <g data-name="body">

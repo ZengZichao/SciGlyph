@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-emergency-safety-shower" data-cat="sf" data-spec="128"
-     data-tags="safety shower,emergency,pull rod,spray,decontamination" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">紧急冲淋器 / Emergency Safety Shower</title>
+     data-id="sf-emergency-safety-shower" data-cat="09-safety-signage" data-spec="128"
+     data-tags="safety shower,emergency,pull rod,spray,decontamination,紧急冲淋器,emergency safety shower,safety,shower" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="紧急冲淋器（实验室流程与设备）" data-name-en="Emergency Safety Shower">
+  <title id="t">紧急冲淋器（实验室流程与设备） / Emergency Safety Shower</title>
   <desc id="d">紧急冲淋器，拉杆、花洒头、水柱，用于全身化学污染冲洗。</desc>
   <g id="body"><rect x="58" y="8" width="12" height="16" rx="2" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
      <path d="M64 24 L64 40" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>

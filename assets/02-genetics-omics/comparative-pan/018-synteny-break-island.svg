@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-synteny_break_island d-synteny_break_island" class="pp-diagram pp-comparative" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-synteny_break_island d-synteny_break_island" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="共线性阻断与基因组岛" data-name-en="Synteny break and genomic island" data-tags="synteny break,genomic island,hgt,共线性阻断与基因组岛,synteny break and genomic island,synteny,break,and,genomic,island">
   <title id="t-synteny_break_island">共线性阻断与基因组岛 / Synteny break and genomic island</title>
-  <desc id="d-synteny_break_island">共线性阻断与基因组岛。schematic, not to scale. 关键词: synteny break, genomic island, HGT</desc>
+  <desc id="d-synteny_break_island">共线性阻断与基因组岛。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="genome-track">

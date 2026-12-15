@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-acid-cabinet-corrosive" data-cat="sf" data-spec="128"
-     data-tags="acid cabinet,corrosive,storage,safety,chemical" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-acid-cabinet-corrosive" data-cat="09-safety-signage" data-spec="128"
+     data-tags="acid cabinet,corrosive,storage,safety,chemical,腐蚀品安全柜,acid cabinet corrosive,acid,cabinet" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="腐蚀品安全柜" data-name-en="Acid Cabinet Corrosive">
   <title id="t">腐蚀品安全柜 / Acid Cabinet Corrosive</title>
   <desc id="d">腐蚀品安全储存柜，耐酸碱内衬。</desc>
   <g id="body"><rect x="20" y="12" width="88" height="104" rx="4" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-42 d-42" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-42 d-42" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="有尾病毒分类树" data-name-en="Tailed viruses (Caudoviricetes)" data-tags="tailed virus,caudoviricetes,caudovirales obsolete,ictv,phage taxonomy,myoviridae,siphoviridae,podoviridae,autographiviridae,skeleton template">
   <title id="t-42">有尾病毒分类树 / Tailed viruses (Caudoviricetes)</title>
-  <desc id="d-42">骨架，配合ICTV/PhaGCNS使用。有尾病毒(class Caudoviricetes)分类树，tip 按尾型分组：Myo=肌尾型、Siph=长尾型、Pod=短尾型、Auto=Autographiviridae。旧称“目 Caudovirales”已被 ICTV 废止，仅作历史名保留在本描述中。绿色带=形态群 A(肌尾/长尾)，紫色带=形态群 B(短尾/自转录型)，色带仅区分分支群，不表示宿主域。 关键词: tailed virus, Caudoviricetes, Caudovirales obsolete, ICTV, phage taxonomy, Myoviridae, Siphoviridae, Podoviridae, Autographiviridae, skeleton template</desc>
+  <desc id="d-42">骨架，配合ICTV/PhaGCNS使用。有尾病毒(class Caudoviricetes)分类树，tip 按尾型分组：Myo=肌尾型、Siph=长尾型、Pod=短尾型、Auto=Autographiviridae。旧称“目 Caudovirales”已被 ICTV 废止，仅作历史名保留在本描述中。绿色带=形态群 A(肌尾/长尾)，紫色带=形态群 B(短尾/自转录型)，色带仅区分分支群，不表示宿主域。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp42__clades" data-name="clade-shading">
     <rect x="306.0" y="24.0" width="118.0" height="149.1" fill="#5B8C3E" data-pp="virus" fill-opacity="0.12" data-name="clade-A"/>

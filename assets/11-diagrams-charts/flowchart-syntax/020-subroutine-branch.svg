@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="子程序分支" data-name-en="subroutine-branch" data-cat="flowchart-logic" aria-labelledby="t-20 d-20" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="子程序分支" data-name-en="Subroutine-Branch" data-cat="11-diagrams-charts" aria-labelledby="t-20 d-20" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="flowchart,subroutine,子程序分支,subroutine-branch,branch">
   <title id="t-20">子程序分支 / Subroutine-Branch</title>
-  <desc id="d-20">子程序调用分支</desc>
+  <desc id="d-20">子程序调用分支；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-20-子程序分支">
     <rect x="10" y="15" width="70" height="50" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
     <line fill="none" x1="22" y1="15" x2="22" y2="65" stroke="#1B2733" stroke-width="1.5"/>

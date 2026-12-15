@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-size_200nm_nanoarchaeum d-size_200nm_nanoarchaeum" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-size_200nm_nanoarchaeum d-size_200nm_nanoarchaeum" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="10-figure-elements" data-series="atlas" data-name-zh="0.2µm超小细胞" data-name-en="0.2µm ultra-small cell" data-tags="size scale,200 nm,ultra-small cell,scale bar,0.2µm超小细胞,0.2µm ultra-small cell,ultra,small,cell,size">
   <title id="t-size_200nm_nanoarchaeum">0.2µm超小细胞 / 0.2µm ultra-small cell</title>
-  <desc id="d-size_200nm_nanoarchaeum">尺度图标：超小细胞(ultra-small cell, DPANN类超小古菌/超小细菌)直径约0.2 µm，接近细胞生命的尺寸下限；注意 Nanoarchaeum equitans 实测约 0.4 µm，本图取的是 DPANN 超小细胞的 0.2 µm 量级。 Scale bar=200 nm。假设放大倍率: ×5×10^4 (1cm = 200nm)。关键词: size scale, 200 nm, ultra-small cell, scale bar</desc>
+  <desc id="d-size_200nm_nanoarchaeum">尺度图标：超小细胞(ultra-small cell, DPANN类超小古菌/超小细菌)直径约0.2 µm，接近细胞生命的尺寸下限；注意 Nanoarchaeum equitans 实测约 0.4 µm，本图取的是 DPANN 超小细胞的 0.2 µm 量级。 Scale bar=200 nm。假设放大倍率: ×5×10^4 (1cm = 200nm)。</desc>
   <g id="layer-body-size_200nm_nanoarchaeum" data-name="body">
     
     <circle cx="40" cy="40" r="15" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5" />

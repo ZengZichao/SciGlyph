@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-oven-drying-105" data-cat="hc" data-spec="128"
-     data-tags="oven,drying,105c,temperature,laboratory" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hc-oven-drying-105" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="oven,drying,105c,temperature,laboratory,烘箱（105℃）,drying oven (105°c),105" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="烘箱（105°C）" data-name-en="Drying Oven (105°C)">
   <title id="t">烘箱（105°C） / Drying Oven (105°C)</title>
   <desc id="d">烘箱：门+腔+搁板+温度显示</desc>
   <g id="body"><rect x="20" y="16" width="88" height="100" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

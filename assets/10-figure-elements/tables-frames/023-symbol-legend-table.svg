@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="符号说明表" data-name-en="symbol-legend-table" data-cat="tables-frames" aria-labelledby="t-23 d-23" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="符号说明表" data-name-en="Symbol-Legend-Table" data-cat="10-figure-elements" aria-labelledby="t-23 d-23" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="符号说明,图例,符号表,符号说明表,symbol-legend-table,symbol,legend,table">
   <title id="t-23">符号说明表 / Symbol-Legend-Table</title>
-  <desc id="d-23">符号含义说明表</desc>
+  <desc id="d-23">符号含义说明表；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-23-符号说明表">
     <line x1="40" y1="30" x2="280" y2="30" stroke="#1B2733" stroke-width="2" fill="none"/>
     <line x1="40" y1="55" x2="280" y2="55" stroke="#1B2733" stroke-width="1.5" fill="none"/>

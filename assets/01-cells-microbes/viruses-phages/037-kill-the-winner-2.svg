@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-kill_the_winner d-kill_the_winner" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-kill_the_winner d-kill_the_winner" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="杀死赢家动态" data-name-en="Kill the winner phage host oscillation" data-tags="kill-the-winner,ktw,oscillation,diversity,lotka-volterra,杀死赢家动态,kill the winner phage host oscillation,kill,the,winner">
   <title id="t-kill_the_winner">杀死赢家动态 / Kill the winner phage host oscillation</title>
-  <desc id="d-kill_the_winner">噬菌体-宿主'杀死赢家'(Kill-the-Winner)动态：优势宿主种群被特异性噬菌体裂解后下降，稀有种群上升，维持多样性。Lotka-Volterra振荡模型。关键词: kill-the-winner, KtW, oscillation, diversity, Lotka-Volterra</desc>
+  <desc id="d-kill_the_winner">噬菌体-宿主'杀死赢家'(Kill-the-Winner)动态：优势宿主种群被特异性噬菌体裂解后下降，稀有种群上升，维持多样性。Lotka-Volterra振荡模型。</desc>
   <g id="layer-body-kill_the_winner" data-name="body">
     <line x1="10" y1="80" x2="90" y2="80" stroke="#1B2733" data-pp="ink" stroke-width="1"/>
     <line x1="10" y1="15" x2="10" y2="80" stroke="#1B2733" data-pp="ink" stroke-width="1"/>

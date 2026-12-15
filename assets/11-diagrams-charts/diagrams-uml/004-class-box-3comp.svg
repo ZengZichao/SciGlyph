@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="三栏类框" data-name-en="Class Box 3Comp" data-cat="diagrams-sw-uml" aria-labelledby="t-04 d-04" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="三栏类框" data-name-en="Class Box 3Comp" data-cat="11-diagrams-charts" aria-labelledby="t-04 d-04" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="class,uml,attribute,method,三栏类框,class box 3comp,box,3comp">
   <title id="t-04">三栏类框 / Class Box 3Comp</title>
   <desc id="d-04">UML类框：名称/属性/方法三栏</desc>
   <g id="g-04-三栏类框">

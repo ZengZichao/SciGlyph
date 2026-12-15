@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-23_env_chemistry d-23_env_chemistry" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-23_env_chemistry d-23_env_chemistry" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="生境理化参数测定与关联分析" data-name-en="Environmental Chemistry Analysis" data-tags="bioinformatics workflow,env chemistry,environmental,envfit,meter,vegan,field,physchem,skeleton template,生境理化参数测定与关联分析">
   <title id="t-23_env_chemistry">生境理化参数测定与关联分析 / Environmental Chemistry Analysis</title>
-  <desc id="d-23_env_chemistry">骨架流程：野外采样→理化参数测定→实验室分析→数据矩阵→相关性分析→envfit环境拟合→可视化。工具：pH/EC meter, envfit (vegan R)。输入：环境样本；输出：理化-生物关联图。 关键词: bioinformatics workflow, env chemistry, Environmental, envfit, meter, vegan, Field, PhysChem, skeleton template</desc>
+  <desc id="d-23_env_chemistry">骨架流程：野外采样→理化参数测定→实验室分析→数据矩阵→相关性分析→envfit环境拟合→可视化。工具：pH/EC meter, envfit (vegan R)。输入：环境样本；输出：理化-生物关联图。</desc>
 <defs>
   <marker id="pp23__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

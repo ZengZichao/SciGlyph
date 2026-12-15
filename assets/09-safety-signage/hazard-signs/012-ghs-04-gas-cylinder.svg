@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-ghs-04-gas-cylinder" data-cat="hz" data-spec="128"
-     data-tags="ghs,gas cylinder,compressed gas,气瓶,压缩气体" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-ghs-04-gas-cylinder" data-cat="09-safety-signage" data-spec="128"
+     data-tags="ghs,gas cylinder,compressed gas,气瓶,压缩气体,ghs04 气瓶,ghs04 gas cylinder,ghs04,gas,cylinder" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="GHS04 气瓶" data-name-en="GHS04 Gas Cylinder">
   <title id="t">GHS04 气瓶 / GHS04 Gas Cylinder</title>
   <desc id="d">GHS象形图：压缩气瓶剪影，表示压力下气体危险。</desc>
   <g id="body"><rect x="24" y="24" width="80" height="80" rx="4" transform="rotate(45 64 64)" fill="#FFFFFF" stroke="#D93025" stroke-linejoin="round" stroke-width="6" data-ls="fill" data-ls-stroke="ghs-border"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ch-chart-dose-response-curve" data-cat="ch" data-spec="128"
-     data-tags="chart,dose-response,s-curve,ec50,pharmacology,sigmoidal" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ch-chart-dose-response-curve" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="chart,dose-response,s-curve,ec50,pharmacology,sigmoidal,剂量反应曲线,chart dose response curve,dose,response" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="剂量反应曲线" data-name-en="Chart Dose Response Curve">
   <title id="t">剂量反应曲线 / Chart Dose Response Curve</title>
   <desc id="d">S型剂量曲线加EC50虚线。</desc>
   <g id="body">

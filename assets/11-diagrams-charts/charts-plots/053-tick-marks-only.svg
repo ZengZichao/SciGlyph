@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="48" viewBox="0 0 160 48" role="img" data-name-zh="刻度标记" data-name-en="Tick Marks Only" data-cat="charts-plots" aria-labelledby="t-53 d-53" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="48" viewBox="0 0 160 48" role="img" data-name-zh="刻度标记" data-name-en="Tick Marks Only" data-cat="11-diagrams-charts" aria-labelledby="t-53 d-53" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="tick,marks,minor,刻度标记,tick marks only,only">
   <title id="t-53">刻度标记 / Tick Marks Only</title>
-  <desc id="d-53">仅刻度线组件</desc>
+  <desc id="d-53">仅刻度线组件；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-53-刻度标记" transform="translate(0,-69)">
     <line x1="20" y1="90" x2="140" y2="90" stroke="#1B2733" stroke-width="1.5"/>
     <line x1="20" y1="90" x2="20" y2="96" stroke="#1B2733" stroke-width="0.75"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sp-centrifuge-tube-bottle-fixed-angle" data-cat="sp" data-spec="128"
-     data-tags="centrifuge,tube,fixed-angle,rotor" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sp-centrifuge-tube-bottle-fixed-angle" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="centrifuge,tube,fixed-angle,rotor,离心瓶+固定角转头,centrifuge tube with fixed-angle rotor,with,fixed,angle,bottle" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="离心瓶+固定角转头" data-name-en="Centrifuge Tube with Fixed-Angle Rotor">
   <title id="t">离心瓶+固定角转头 / Centrifuge Tube with Fixed-Angle Rotor</title>
   <desc id="d">离心瓶配固定角转头剖面</desc>
   <g id="body"><circle cx="64" cy="64" r="40" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

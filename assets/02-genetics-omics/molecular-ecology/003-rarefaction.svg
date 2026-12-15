@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-rarefaction d-rarefaction" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-rarefaction d-rarefaction" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="稀释曲线" data-name-en="Rarefaction curve" data-tags="microbial ecology,rarefaction,plateau,sequencing,depth,otus,soil,water,sediment,稀释曲线">
 <title id="t-rarefaction">稀释曲线 / Rarefaction curve</title>
-<desc id="d-rarefaction">Multiple rarefaction curves per sample with plateau indicator. schematic. 关键词: microbial ecology, rarefaction, plateau, Sequencing, Depth, OTUs, Soil, Water, Sediment</desc>
+<desc id="d-rarefaction">稀释曲线：遗传信息与组学 · 分子生态类示意图表素材，表现稀释曲线，用于科研图版示意。</desc>
 <g id="l-rarefaction" data-name="rarefaction">
 <rect x="0.0" y="0.0" width="600.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="300.0" y="28.0" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Rarefaction Curves</text>

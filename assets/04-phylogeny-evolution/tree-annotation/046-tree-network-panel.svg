@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     class="pp-diagram pp-tree-decor" role="img" aria-labelledby="t-46 d-46" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-46 d-46" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="树+共现网络" data-name-en="Tree+Network Panel Template" data-tags="tree,network,co-occurrence,conflict,overlay,树+共现网络,tree+network panel template,panel,template">
 <title id="t-46">树+共现网络 / Tree+Network Panel Template</title>
 <desc id="d-46">树叠加灰色共现网络弧边、红色虚线弧为冲突边，树网冲突可视化（图内冲突边与图例均为 #C42D2D 红，"橙色"为错述）</desc>
 <g data-name="body">

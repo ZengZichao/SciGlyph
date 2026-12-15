@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
      role="img" aria-labelledby="t d"
-     data-id="ic-radiation-trefoil" data-cat="ic" data-spec="24"
-     data-tags="icon,radiation,trefoil,nuclear,hazard" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ic-radiation-trefoil" data-cat="12-icons-ui" data-spec="24"
+     data-tags="icon,radiation,trefoil,nuclear,hazard,辐射三叶图标,icon radiation trefoil" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-name-zh="辐射三叶图标" data-name-en="Icon Radiation Trefoil">
   <title id="t">辐射三叶图标 / Icon Radiation Trefoil</title>
-  <desc id="d">辐射三叶微型图标。</desc>
+  <desc id="d">辐射三叶微型图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g id="body">
     <circle cx="12" cy="12" r="3" fill="#F5A623" stroke="currentColor" stroke-width="1.5" data-ls="warn"/>
     <path d="M13.8,8.88 L16,5.07 A8,8 0 0 0 8,5.07 L10.2,8.88 A3.6,3.6 0 0 1 13.8,8.88 Z" fill="#F5A623" stroke="currentColor" stroke-width="1.5" data-ls="warn"/>

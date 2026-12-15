@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-34 d-34" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-34 d-34" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="时间校准树+HPD区间" data-name-en="Time Tree with HPD Intervals" data-tags="phylogenetic tree,time tree,beast,mcmctree,hpd,credible interval,present,skeleton template,time calibration,时间校准树+hpd区间">
   <title id="t-34">时间校准树+HPD区间 / Time Tree with HPD Intervals</title>
-  <desc id="d-34">骨架，配合BEAST/MCMCTree使用。时间校准树带节点95%最高后验密度(HPD)可信区间带(credible interval；贝叶斯后验区间，非频率学派置信区间)。 关键词: phylogenetic tree, time tree, BEAST, MCMCTree, HPD, credible interval, Present, skeleton template, time calibration</desc>
+  <desc id="d-34">骨架，配合BEAST/MCMCTree使用。时间校准树带节点95%最高后验密度(HPD)可信区间带(credible interval；贝叶斯后验区间，非频率学派置信区间)。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g data-name="confidence-bands">
     <rect x="140" y="60" width="40" height="280" fill="#93A0AC" fill-opacity="0.15" data-pp="muted"/>

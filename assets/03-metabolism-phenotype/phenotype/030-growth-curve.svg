@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="细菌生长曲线四相" data-name-en="Bacterial Growth Curve" data-cat="03-phenotype" data-tags="生长曲线,延滞期,对数期,稳定期,衰亡期,四相" role="img" aria-labelledby="t-30-growth-curve d-30-growth-curve" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="细菌生长曲线四相" data-name-en="Bacterial Growth Curve" data-cat="03-metabolism-phenotype" data-tags="生长曲线,延滞期,对数期,稳定期,衰亡期,四相,细菌生长曲线四相,bacterial growth curve,bacterial,growth" role="img" aria-labelledby="t-30-growth-curve d-30-growth-curve" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-30-growth-curve">细菌生长曲线四相 / Bacterial Growth Curve</title>
   <desc id="d-30-growth-curve">以 OD 或活菌数对时间作图：延滞期适应后进入快速增殖的对数期，随后因营养耗尽与代谢产物积累进入稳定期，最终菌体死亡进入衰亡期</desc>
 <g stroke-linecap="round" stroke-linejoin="round">

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-magnetic-stirrer-noheat" data-cat="hc" data-spec="128"
-     data-tags="magnetic,stirrer,no-heat,mixing" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hc-magnetic-stirrer-noheat" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="magnetic,stirrer,no-heat,mixing,磁力搅拌器（不加热）,magnetic stirrer (no heat),heat,noheat" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="磁力搅拌器（不加热）" data-name-en="Magnetic Stirrer (No Heat)">
   <title id="t">磁力搅拌器（不加热） / Magnetic Stirrer (No Heat)</title>
   <desc id="d">磁力搅拌器，无加热功能</desc>
   <g transform="translate(0,-32)" id="body"><path d="M20 80 L108 80 L108 108 Q108 116 100 116 L28 116 Q20 116 20 108 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" data-name-zh="比例符号" data-name-en="Symbol Propto" data-cat="geometry-math" aria-labelledby="t-56 d-56" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" data-name-zh="比例符号" data-name-en="Symbol Propto" data-cat="10-figure-elements" aria-labelledby="t-56 d-56" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="proportional,symbol,math,比例符号,symbol propto,propto">
   <title id="t-56">比例符号 / Symbol Propto</title>
-  <desc id="d-56">正比符号∝</desc>
+  <desc id="d-56">正比符号∝；图版构件 · 几何与数学类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-56-比例符号">
     <text x="24" y="31" font-family="Cambria Math,STIX Two Math,Latin Modern Math,DejaVu Serif,Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#0072B2" text-anchor="middle" data-drole="series-1">∝</text>
   </g>

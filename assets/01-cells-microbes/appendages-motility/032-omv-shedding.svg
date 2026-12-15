@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-appendages" role="img" aria-labelledby="t-omv_shedding d-omv_shedding" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-omv_shedding d-omv_shedding" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="外膜囊泡脱落" data-name-en="OMV Shedding" data-tags="omv,outer membrane vesicle,blebbing,gram-negative,外膜囊泡脱落,omv shedding,shedding">
   <title id="t-omv_shedding">外膜囊泡脱落 / OMV Shedding</title>
-  <desc id="d-omv_shedding">Outer membrane vesicles budding and releasing from Gram-negative cell. 关键词: OMV, outer membrane vesicle, blebbing, Gram-negative</desc>
+  <desc id="d-omv_shedding">外膜囊泡脱落：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现外膜囊泡脱落，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <rect x="5" y="32" width="45" height="36" rx="8" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" />
     <rect x="3" y="30" width="49" height="40" rx="10" fill="none" stroke="#1B2733" stroke-width="1" data-pp="ink" stroke-dasharray="2,1" />

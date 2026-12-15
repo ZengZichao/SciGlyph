@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-07_transposon d-07_transposon" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-07_transposon d-07_transposon" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="转座子" data-name-en="Transposon (Tn)" data-tags="transposon,tn,composite,antibiotic resistance,转座子,transposon (tn)">
   <title id="t-07_transposon">转座子 / Transposon (Tn)</title>
-  <desc id="d-07_transposon">复合转座子: IS-抗性基因-IS。非复合转座子含tnpA/tnpR+抗性基因。关键词: transposon, Tn, composite, antibiotic resistance</desc>
+  <desc id="d-07_transposon">复合转座子: IS-抗性基因-IS。非复合转座子含tnpA/tnpR+抗性基因。</desc>
   <g id="layer-body" data-name="body">
         <rect x="5" y="40" width="10" height="12" rx="1" fill="#E8871E" data-pp="mge" stroke="#1B2733" stroke-width="1"/>
     <text x="10.0" y="47.5" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">IS</text>

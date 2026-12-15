@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-incubator d-incubator" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-incubator d-incubator" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="培养箱" data-name-en="Incubator" data-tags="incubator,temperature,37c,培养箱">
   <title id="t-incubator">培养箱 / Incubator</title>
-  <desc id="d-incubator">Temperature-controlled incubator with shelves and plates 关键词: incubator, temperature, 37C</desc>
+  <desc id="d-incubator">培养箱：实验方法与流程 · 培养与生化鉴定类示意图表素材，表现培养箱，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="20" y="20" width="60" height="55" rx="3" fill="#93A0AC" stroke="#1B2733" stroke-width="1.5" data-pp="muted"/>

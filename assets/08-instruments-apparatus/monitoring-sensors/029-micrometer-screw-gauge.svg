@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="mt-micrometer-screw-gauge" data-cat="mt" data-spec="128"
-     data-tags="micrometer,screw,gauge,千分尺" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="mt-micrometer-screw-gauge" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="micrometer,screw,gauge,千分尺,外径千分尺,micrometer screw gauge" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="外径千分尺" data-name-en="Micrometer Screw Gauge">
   <title id="t">外径千分尺 / Micrometer Screw Gauge</title>
   <desc id="d">外径千分尺：弓架+测微筒+棘轮。</desc>
   <g id="body"><path d="M22 50 L22 68 Q22 90 44 90 L58 90 L58 56 L48 56 L48 72 Q48 80 40 80 L36 80 L36 50 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
      role="img" aria-labelledby="t d"
-     data-id="ic-gear" data-cat="ic" data-spec="24"
-     data-tags="icon,gear,settings,mechanical,configuration" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ic-gear" data-cat="12-icons-ui" data-spec="24"
+     data-tags="icon,gear,settings,mechanical,configuration,齿轮图标,icon gear" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-name-zh="齿轮图标" data-name-en="Icon Gear">
   <title id="t">齿轮图标 / Icon Gear</title>
-  <desc id="d">齿轮微型图标。</desc>
+  <desc id="d">齿轮微型图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g id="body">
     <circle cx="12" cy="12" r="4" fill="#FFFFFF" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5" data-ls="fill" data-ls-stroke="stroke"/>
     <circle cx="12" cy="12" r="2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" data-ls="stroke"/>

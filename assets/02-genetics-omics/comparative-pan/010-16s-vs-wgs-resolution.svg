@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-16s_vs_wgs_resolution d-16s_vs_wgs_resolution" class="pp-diagram pp-comparative" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-16s_vs_wgs_resolution d-16s_vs_wgs_resolution" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="16S vs 全基因组分辨率" data-name-en="16S vs WGS taxonomic resolution" data-tags="16s,wgs,resolution,16s vs 全基因组分辨率,16s vs wgs taxonomic resolution,taxonomic">
   <title id="t-16s_vs_wgs_resolution">16S vs 全基因组分辨率 / 16S vs WGS taxonomic resolution</title>
-  <desc id="d-16s_vs_wgs_resolution">16S与全基因组分类分辨率对比。schematic, not to scale. 关键词: 16S, WGS, resolution</desc>
+  <desc id="d-16s_vs_wgs_resolution">16S与全基因组分类分辨率对比。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="16s-tree">

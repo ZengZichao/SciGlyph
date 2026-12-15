@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-eco-interactions" role="img" aria-labelledby="t-phage_host_arms_race d-phage_host_arms_race" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-phage_host_arms_race d-phage_host_arms_race" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="噬菌体军备竞赛" data-name-en="Phage-Host Arms Race" data-tags="phage,host,arms race,coevolution,噬菌体军备竞赛,phage-host arms race,arms,race">
   <title id="t-phage_host_arms_race">Phage-Host Arms Race</title>
   <desc id="d-phage_host_arms_race">Phage-host coevolution with resistance and counter-adaptation cycle arrows</desc>
   

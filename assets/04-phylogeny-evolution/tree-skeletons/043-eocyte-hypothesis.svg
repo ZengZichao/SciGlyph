@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-11 d-11" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-11 d-11" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="Eocyte假说" data-name-en="Eocyte Hypothesis Tree" data-tags="phylogenetic tree,eocyte hypothesis,williams,asgard,two-domain,skeleton template,eocyte假说,eocyte hypothesis tree,eocyte,hypothesis">
   <title id="t-11">Eocyte假说 / Eocyte Hypothesis Tree</title>
-  <desc id="d-11">骨架，配合Williams et al. 2013 (Nature 504:231-236)使用。两域假说：真核生物起源于古菌内部，与TACK(eocyte)支构成姐妹群。 关键词: phylogenetic tree, eocyte hypothesis, Williams, TACK, two-domain, skeleton template</desc>
+  <desc id="d-11">骨架，配合Williams et al. 2013 (Nature 504:231-236)使用。两域假说：真核生物起源于古菌内部，与TACK(eocyte)支构成姐妹群。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp11__clades" data-name="clade-shading">
     <rect x="194" y="34" width="268" height="76" fill="#2E86AB" data-pp="bacteria" fill-opacity="0.12" data-name="clade-A"/>

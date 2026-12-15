@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="uo-clean-in-place-cip" data-cat="uo" data-spec="128"
-     data-tags="cip,clean-in-place,wash,sanitation,tanks" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="uo-clean-in-place-cip" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="cip,clean-in-place,wash,sanitation,tanks,cip清洗系统,clean-in-place system,clean,place,system" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="CIP清洗系统" data-name-en="Clean-In-Place System">
   <title id="t">CIP清洗系统 / Clean-In-Place System</title>
   <desc id="d">CIP在位清洗系统，多罐组合。</desc>
   <g id="body">

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="lb-qr-code-matrix-placeholder" data-cat="lb" data-spec="160"
-     data-tags="qr-code,matrix,2d,scan,placeholder" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lb-qr-code-matrix-placeholder" data-cat="10-figure-elements" data-spec="160"
+     data-tags="qr-code,matrix,2d,scan,placeholder,二维码,qr code matrix placeholder,code" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="二维码" data-name-en="QR Code Matrix Placeholder">
   <title id="t">二维码 / QR Code Matrix Placeholder</title>
   <desc id="d">二维码21×21模块示意，定位三角加散点。</desc>
   <g id="body">

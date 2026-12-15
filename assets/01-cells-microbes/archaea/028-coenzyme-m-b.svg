@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-coenzyme_m_b d-coenzyme_m_b" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-coenzyme_m_b d-coenzyme_m_b" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="辅酶M与辅酶B" data-name-en="Coenzyme M &amp; Coenzyme B" data-tags="com,cob,heterodisulfide,methanogenesis,s-s bond,辅酶m与辅酶b,coenzyme m &amp; coenzyme b,coenzyme">
   <title id="t-coenzyme_m_b">辅酶M与辅酶B / Coenzyme M &amp; Coenzyme B</title>
-  <desc id="d-coenzyme_m_b">CoM-S-S-CoB heterodisulfide intermediate in methanogenesis final step. 关键词: CoM, CoB, heterodisulfide, methanogenesis, S-S bond</desc>
+  <desc id="d-coenzyme_m_b">辅酶M与辅酶B：细胞与微生物形态结构 · 古菌类插画素材，表现辅酶m与辅酶b，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <rect x="12" y="40" width="22" height="20" rx="4" fill="#6C3FA0" data-pp="gene" stroke="#1B2733" stroke-width="1.5"/>
     <text x="15" y="54" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="white">CoM</text>

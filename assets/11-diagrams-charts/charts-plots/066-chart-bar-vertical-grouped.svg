@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ch-chart-bar-vertical-grouped" data-cat="ch" data-spec="128"
-     data-tags="chart,bar,vertical,grouped,axis,comparison" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ch-chart-bar-vertical-grouped" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="chart,bar,vertical,grouped,axis,comparison,柱状分组图,chart bar vertical grouped" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="柱状分组图" data-name-en="Chart Bar Vertical Grouped">
   <title id="t">柱状分组图 / Chart Bar Vertical Grouped</title>
   <desc id="d">柱状分组图，含坐标轴。</desc>
   <g id="body">

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="连接点" data-name-en="connector-circle-on" data-cat="flowchart-logic" aria-labelledby="t-09 d-09" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="连接点" data-name-en="Connector-Circle-On" data-cat="11-diagrams-charts" aria-labelledby="t-09 d-09" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="flowchart,connector,连接点,connector-circle-on,circle">
   <title id="t-09">连接点 / Connector-Circle-On</title>
-  <desc id="d-09">页内连接点</desc>
+  <desc id="d-09">页内连接点；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-09-连接点">
     <circle cx="60" cy="40" r="18" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
     <circle cx="60" cy="40" r="4" fill="#1B2733" stroke="none"/>

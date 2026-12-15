@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-35_rolling_circle_rep d-35_rolling_circle_rep" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-35_rolling_circle_rep d-35_rolling_circle_rep" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="滚环复制" data-name-en="Rolling Circle Replication" data-tags="rolling circle,rep,displacement,滚环复制,rolling circle replication,rolling,circle,replication">
   <title id="t-35_rolling_circle_rep">滚环复制 / Rolling Circle Replication</title>
-  <desc id="d-35_rolling_circle_rep">Rolling circle replication with Rep nick and displaced strand tail 关键词: rolling circle, Rep, displacement</desc>
+  <desc id="d-35_rolling_circle_rep">滚环复制：遗传信息与组学 · 基因与移动遗传元件类示意图表素材，表现滚环复制，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <circle cx="50" cy="45" r="15" fill="none" stroke="#E8871E" stroke-width="2" data-pp="mge"/>

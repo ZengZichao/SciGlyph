@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-flagellum_lophotrichous d-flagellum_lophotrichous" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-flagellum_lophotrichous d-flagellum_lophotrichous" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="丛毛鞭毛" data-name-en="Lophotrichous Flagella" data-tags="lophotrichous,tuft,丛毛鞭毛,lophotrichous flagella,flagella,flagellum">
   <title id="t-flagellum_lophotrichous">丛毛鞭毛 / Lophotrichous Flagella</title>
-  <desc id="d-flagellum_lophotrichous">Tuft of flagella at one or both poles. 关键词: lophotrichous, tuft</desc>
+  <desc id="d-flagellum_lophotrichous">丛毛鞭毛：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现丛毛鞭毛，用于科研图版示意。</desc>
   
   <g id="layer-body-flagellum_lophotrichous" data-name="body">
     <ellipse cx="40" cy="50" rx="15.0" ry="8.0" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

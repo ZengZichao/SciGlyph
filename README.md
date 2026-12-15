@@ -74,7 +74,7 @@
 | `python3 tools/check_site.py` | 画廊一致性：`index.html` 内联数据与 `assets/`、manifest 一一对应，且页面自包含 |
 | `python3 tools/reorg/docs_gen.py` | 统一生成全部文档（README / README-SERIES / 12×SPEC / CONTRIBUTING / DEPLOY / NOTICE / CITATION）；产物请勿手工修改 |
 
-> 渲染预览图还需安装 `requirements-dev.txt` 中的依赖（cairosvg、Pillow、numpy、scipy）；画廊交互测试需 Node ≥ 18 与 jsdom。
+> 渲染预览图还需安装 `requirements-dev.txt` 中的依赖（cairosvg、Pillow）；画廊交互测试需 Node ≥ 18 与 jsdom。
 
 ## 目录结构
 

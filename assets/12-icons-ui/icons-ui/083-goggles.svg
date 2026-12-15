@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
      role="img" aria-labelledby="t d"
-     data-id="ic-goggles" data-cat="ic" data-spec="24"
-     data-tags="icon,goggles,safety,ppe,eye-protection" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ic-goggles" data-cat="12-icons-ui" data-spec="24"
+     data-tags="icon,goggles,safety,ppe,eye-protection,护目镜图标,icon goggles" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-name-zh="护目镜图标" data-name-en="Icon Goggles">
   <title id="t">护目镜图标 / Icon Goggles</title>
-  <desc id="d">护目镜微型图标。</desc>
+  <desc id="d">护目镜微型图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g id="body">
     <ellipse cx="8" cy="12" rx="4" ry="5" fill="#FFFFFF" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5" data-ls="fill" data-ls-stroke="stroke"/>
     <ellipse cx="16" cy="12" rx="4" ry="5" fill="#FFFFFF" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5" data-ls="fill" data-ls-stroke="stroke"/>

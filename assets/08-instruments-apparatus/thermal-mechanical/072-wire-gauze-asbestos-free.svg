@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-wire-gauze-asbestos-free" data-cat="hc" data-spec="128"
-     data-tags="wire-gauze,asbestos-free,ceramic-fiber,tripod,support" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hc-wire-gauze-asbestos-free" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="wire-gauze,asbestos-free,ceramic-fiber,tripod,support,陶瓷纤维网（石棉网替代）,ceramic fiber wire gauze,ceramic,fiber,wire" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="陶瓷纤维网（石棉网替代）" data-name-en="Ceramic Fiber Wire Gauze">
   <title id="t">陶瓷纤维网（石棉网替代） / Ceramic Fiber Wire Gauze</title>
   <desc id="d">陶瓷纤维隔热网+三脚架（替代传统石棉网），网格</desc>
   <g transform="translate(0,-19)" id="body"><rect x="24" y="50" width="80" height="8" rx="1" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

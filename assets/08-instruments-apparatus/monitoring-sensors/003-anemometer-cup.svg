@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="en-anemometer-cup" data-cat="en" data-spec="128"
-     data-tags="anemometer,wind,cup,speed,风速计,三杯" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="en-anemometer-cup" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="anemometer,wind,cup,speed,风速计,三杯,三杯风速计,cup anemometer" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="三杯风速计" data-name-en="Cup Anemometer">
   <title id="t">三杯风速计 / Cup Anemometer</title>
-  <desc id="d">三杯风速计。</desc>
+  <desc id="d">三杯风速计；仪器与装置 · 监测与传感类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body"><line x1="64" y1="64" x2="64" y2="118" stroke="#1B2733" stroke-linecap="round" stroke-width="3" data-ls="stroke"/>
     <circle cx="64" cy="64" r="6" fill="#E8EDF2" stroke="#1B2733" stroke-width="2" data-ls="body" data-ls-stroke="stroke"/>
     <line x1="64" y1="64" x2="34" y2="40" stroke="#1B2733" stroke-width="2" data-ls="stroke"/>

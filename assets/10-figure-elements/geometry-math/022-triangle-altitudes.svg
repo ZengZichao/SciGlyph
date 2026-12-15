@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="三角形三条高" data-name-en="Triangle Altitudes" data-cat="geometry-math" aria-labelledby="t-22 d-22" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="三角形三条高" data-name-en="Triangle Altitudes" data-cat="10-figure-elements" aria-labelledby="t-22 d-22" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="triangle,altitude,geometry,三角形三条高,triangle altitudes,altitudes">
   <title id="t-22">三角形三条高 / Triangle Altitudes</title>
-  <desc id="d-22">三条高线用虚线标出</desc>
+  <desc id="d-22">三条高线用虚线标出；图版构件 · 几何与数学类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-22-三角形三条高">
     <polygon points="20,100 100,100 50,15" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
     <line fill="none" x1="50" y1="15" x2="50" y2="100" stroke="#D55E00" stroke-width="0.75" stroke-dasharray="4 3" data-drole="series-1"/>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="初始转移" data-name-en="State Initial Arrow" data-cat="diagrams-sw-uml" aria-labelledby="t-38 d-38" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="初始转移" data-name-en="State Initial Arrow" data-cat="11-diagrams-charts" aria-labelledby="t-38 d-38" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="initial,transition,state,初始转移,state initial arrow,arrow">
   <title id="t-38">初始转移 / State Initial Arrow</title>
   <desc id="d-38">初始伪状态到状态的转移</desc>
   <g id="g-38-初始转移">

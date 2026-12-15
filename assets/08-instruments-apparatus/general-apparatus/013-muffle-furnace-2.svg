@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="马弗炉" data-name-en="muffle furnace" data-cat="lab-equipment" aria-labelledby="t-56 d-56" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="马弗炉" data-name-en="Muffle Furnace" data-cat="08-instruments-apparatus" aria-labelledby="t-56 d-56" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="马弗炉,muffle,高温,灼烧,muffle_furnace,furnace">
   <title id="t-56">马弗炉 / Muffle Furnace</title>
-  <desc id="d-56">高温灼烧灰分和烧结</desc>
+  <desc id="d-56">高温灼烧灰分和烧结；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-56-马弗炉">
     <rect x="40" y="30" width="240" height="180" rx="8" fill="#E8EDF2" stroke="#1B2733" stroke-width="2"/>
     <rect x="60" y="50" width="150" height="120" rx="4" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>

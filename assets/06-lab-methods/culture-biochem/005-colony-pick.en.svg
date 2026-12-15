@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-colony_pick d-colony_pick" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-colony_pick d-colony_pick" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="菌落挑取" data-name-en="Colony Pick" data-tags="colony picking,isolate,subculture,菌落挑取,colony pick,colony,pick">
   <title id="t-colony_pick">Colony Pick</title>
-  <desc id="d-colony_pick">Pick a single colony with an inoculation loop or pipette tip and transfer it to fresh medium. Keywords: colony picking, isolate, subculture</desc>
+  <desc id="d-colony_pick">Pick a single colony with an inoculation loop or pipette tip and transfer it to fresh medium.</desc>
   <g id="layer-body" data-name="body">
     <circle cx="50" cy="60" r="25" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>
     <circle cx="45" cy="58" r="4" fill="#2E86AB" data-pp="bacteria"/>

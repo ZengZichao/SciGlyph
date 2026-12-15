@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="lh-bulb-safety-fill" data-cat="lh" data-spec="128"
-     data-tags="bulb,safety,fill,rubber,aspirator" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">洗耳球 / Safety Bulb (Rubber Aspirator)</title>
+     data-id="lh-bulb-safety-fill" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="bulb,safety,fill,rubber,aspirator,洗耳球,safety bulb (rubber aspirator)" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="洗耳球（实验室流程与设备）" data-name-en="Safety Bulb (Rubber Aspirator)">
+  <title id="t">洗耳球（实验室流程与设备） / Safety Bulb (Rubber Aspirator)</title>
   <desc id="d">橡胶洗耳球，用于辅助玻璃吸管吸液</desc>
   <g id="body"><path d="M64 24 C42 24 26 42 26 60 C26 78 40 92 52 96 L56 112 L72 112 L76 96 C88 92 102 78 102 60 C102 42 86 24 64 24 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <ellipse cx="64" cy="21" rx="5.5" ry="4" fill="#33414F" stroke="none" data-ls="dark"/></g>

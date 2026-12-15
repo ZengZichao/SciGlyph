@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="酸度计" data-name-en="ph meter" data-cat="lab-equipment" aria-labelledby="t-38 d-38" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-38">酸度计 / Ph Meter</title>
-  <desc id="d-38">精确测量溶液pH值</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="酸度计（科研通用图元）" data-name-en="Ph Meter (Primitives)" data-cat="08-instruments-apparatus" aria-labelledby="t-38 d-38" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="酸度计,ph,测量,溶液,ph_meter,meter">
+  <title id="t-38">酸度计（科研通用图元） / Ph Meter (Primitives)</title>
+  <desc id="d-38">精确测量溶液pH值；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-38-酸度计">
     <rect x="40" y="30" width="150" height="180" rx="10" fill="#E8EDF2" stroke="#1B2733" stroke-width="2"/>
     <rect x="55" y="45" width="120" height="50" rx="4" fill="#FFFFFF" stroke="#6B7280" stroke-width="0.75"/>

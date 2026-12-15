@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-eco-interactions" role="img" aria-labelledby="t-nitrogen_fixation d-nitrogen_fixation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-nitrogen_fixation d-nitrogen_fixation" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="固氮共生" data-name-en="Nitrogen-fixing symbiosis" data-tags="nitrogen,fixation,rhizobia,nodule,固氮共生,nitrogen fixation">
   <title id="t-nitrogen_fixation">固氮共生 / Nitrogen-fixing symbiosis</title>
-  <desc id="d-nitrogen_fixation">Root nodule with Y-shaped Rhizobium bacteroids fixing N2 关键词: nitrogen, fixation, rhizobia, nodule</desc>
+  <desc id="d-nitrogen_fixation">固氮共生：生态·生境与应用 · 互作与物质流类插画素材，表现固氮共生，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <path d="M10,45 L50,45" fill="#00857A" stroke="#00857A" stroke-width="3" stroke-linecap="round" data-pp="metabolism"/>

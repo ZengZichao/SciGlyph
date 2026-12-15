@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="lb-status-card-cleaned" data-cat="lb" data-spec="160"
-     data-tags="status,card,cleaned,blue,equipment" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lb-status-card-cleaned" data-cat="10-figure-elements" data-spec="160"
+     data-tags="status,card,cleaned,blue,equipment,状态牌已清洁,status card cleaned blue" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="状态牌已清洁" data-name-en="Status Card Cleaned Blue">
   <title id="t">状态牌已清洁 / Status Card Cleaned Blue</title>
   <desc id="d">状态牌，已清洁蓝色。</desc>
   <g id="body">

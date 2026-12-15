@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     class="pp-diagram pp-tree-decor" role="img" aria-labelledby="t-31 d-31" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-31 d-31" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="物种缩略图图标" data-name-en="Species Thumbnail Icons" data-tags="species,thumbnail,coccus,bacillus,spirillum,archaea,物种缩略图图标,species thumbnail icons,icons,thumbnails">
 <title id="t-31">物种缩略图图标 / Species Thumbnail Icons</title>
-<desc id="d-31">4末端旁贴微型细胞剪影球杆螺旋古菌, 引线 关键词: species, thumbnail, coccus, bacillus, spirillum, archaea</desc>
+<desc id="d-31">4末端旁贴微型细胞剪影球杆螺旋古菌, 引线</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="400.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <line x1="40.0" y1="200.0" x2="90.0" y2="200.0" stroke="#1B2733" stroke-width="1.5" data-pp="ink" stroke-linecap="round"/>

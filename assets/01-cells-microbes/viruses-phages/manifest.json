@@ -28,7 +28,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "有尾病毒纲 Caudoviricetes 收缩尾形态群典型形态：二十面体头部+collar+尾髓+收缩尾鞘+基板+6根尾丝。旧称：Myoviridae 肌病毒科、Caudovirales 目名均已废止。关键词: myovirus, contractile tail, phage morphology",
+   "desc": "有尾病毒纲 Caudoviricetes 收缩尾形态群典型形态：二十面体头部+collar+尾髓+收缩尾鞘+基板+6根尾丝。旧称：Myoviridae 肌病毒科、Caudovirales 目名均已废止。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -54,7 +54,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "有尾病毒纲 Caudoviricetes 长尾形态群，长而柔韧的非收缩尾。旧称：Siphoviridae 长尾噬菌体科、Caudovirales 目名均已废止。关键词: siphovirus, lambda-like, flexible tail",
+   "desc": "有尾病毒纲 Caudoviricetes 长尾形态群，长而柔韧的非收缩尾。旧称：Siphoviridae 长尾噬菌体科、Caudovirales 目名均已废止。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -79,7 +79,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "有尾病毒纲 Caudoviricetes 短尾形态群，短而不收缩的尾部，含短尾纤维和尖端蛋白。旧称：Podoviridae 短尾噬菌体科、Caudovirales 目名均已废止。关键词: podovirus, T7-like, short tail",
+   "desc": "有尾病毒纲 Caudoviricetes 短尾形态群，短而不收缩的尾部，含短尾纤维和尖端蛋白。旧称：Podoviridae 短尾噬菌体科、Caudovirales 目名均已废止。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -102,7 +102,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "种 Lederbergvirus P22（属 Lederbergvirus），感染Salmonella的短尾噬菌体，含尾刺(trimeric tailspike protein)用于识别O-抗原。现归 Caudoviricetes（旧称 Podoviridae 短尾噬菌体科已废止）。关键词: P22, Salmonella, tailspike, Lederbergvirus",
+   "desc": "种 Lederbergvirus P22（属 Lederbergvirus），感染Salmonella的短尾噬菌体，含尾刺(trimeric tailspike protein)用于识别O-抗原。现归 Caudoviricetes（旧称 Podoviridae 短尾噬菌体科已废止）。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -128,7 +128,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "T4噬菌体，收缩尾形态群(myovirus)代表。收缩尾+6根长尾纤维锚定于基板，感染大肠杆菌。旧称：Myoviridae 肌病毒科（已废止并入 Caudoviricetes）。关键词: T4, myovirus, contractile tail, tail fiber, E.coli phage",
+   "desc": "T4噬菌体，收缩尾形态群(myovirus)代表。收缩尾+6根长尾纤维锚定于基板，感染大肠杆菌。旧称：Myoviridae 肌病毒科（已废止并入 Caudoviricetes）。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -151,7 +151,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "λ噬菌体，温和噬菌体代表，长尾形态群(siphovirus)。可进入溶原态(线状DNA注入后环化并integration到宿主染色体attB位点)，不裂解宿主。头部含线状dsDNA(cos末端)示意。旧称：Siphoviridae 长尾噬菌体科（已废止并入 Caudoviricetes）。关键词: lambda, temperate, lysogeny, siphovirus",
+   "desc": "λ噬菌体，温和噬菌体代表，长尾形态群(siphovirus)。可进入溶原态(线状DNA注入后环化并integration到宿主染色体attB位点)，不裂解宿主。头部含线状dsDNA(cos末端)示意。旧称：Siphoviridae 长尾噬菌体科（已废止并入 Caudoviricetes）。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -176,7 +176,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "T7噬菌体，短尾形态群(podovirus)代表。短尾含尾纤维，烈性噬菌体。基因组~40kb线性dsDNA。旧称：Podoviridae 短尾噬菌体科（已废止并入 Caudoviricetes）。关键词: T7, podovirus, short tail, virulent",
+   "desc": "T7噬菌体，短尾形态群(podovirus)代表。短尾含尾纤维，烈性噬菌体。基因组~40kb线性dsDNA。旧称：Podoviridae 短尾噬菌体科（已废止并入 Caudoviricetes）。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -200,7 +200,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "crAssphage，人类肠道中最丰富的噬菌体（目 Crassvirales，属 Caudoviricetes）。小二十面体衣壳+顶部星形(stargate)门复合物；冷冻电镜研究显示其颗粒具短尾。2014年通过宏基因组组装发现。关键词: crAssphage, gut virome, Crassvirales, stargate",
+   "desc": "crAssphage，人类肠道中最丰富的噬菌体（目 Crassvirales，属 Caudoviricetes）。小二十面体衣壳+顶部星形(stargate)门复合物；冷冻电镜研究显示其颗粒具短尾。2014年通过宏基因组组装发现。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -223,7 +223,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "φX174噬菌体，Microviridae科。无尾二十面体衣壳，含环状单链DNA(+)基因组(~5.4kb)。首个被完整测序的DNA基因组(Sanger 1977)。T=1对称。关键词: phiX174, Microviridae, ssDNA, icosahedral",
+   "desc": "φX174噬菌体，Microviridae科。无尾二十面体衣壳，含环状单链DNA(+)基因组(~5.4kb)。首个被完整测序的DNA基因组(Sanger 1977)。T=1对称。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -246,7 +246,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "T=4二十面体三角剖分示意(Caspar-Klug理论)。不对称单元数=60T=240；壳微粒=12个五聚体+10(T-1)=30个六聚体，共42个。球面投影网格为示意，不按比例(schematic, not to scale)。关键词: icosahedral, T=4, triangulation, capsid symmetry, Caspar-Klug",
+   "desc": "T=4二十面体三角剖分示意(Caspar-Klug理论)。不对称单元数=60T=240；壳微粒=12个五聚体+10(T-1)=30个六聚体，共42个。球面投影网格为示意，不按比例(schematic, not to scale)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -269,7 +269,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "T=7二十面体三角剖分示意(Caspar-Klug理论)。不对称单元数=60T=420；壳微粒=12个五聚体+10(T-1)=60个六聚体，共72个。常见于有尾噬菌体头部(如HK97、P22)；乳头瘤病毒为T=7d特例，72个壳微粒全为五聚体。球面投影网格为示意，不按比例。关键词: icosahedral, T=7, triangulation, phage head, capsomere",
+   "desc": "T=7二十面体三角剖分示意(Caspar-Klug理论)。不对称单元数=60T=420；壳微粒=12个五聚体+10(T-1)=60个六聚体，共72个。常见于有尾噬菌体头部(如HK97、P22)；乳头瘤病毒为T=7d特例，72个壳微粒全为五聚体。球面投影网格为示意，不按比例。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -293,7 +293,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "T=13二十面体三角剖分示意(Caspar-Klug理论)。不对称单元数=60T=780；壳微粒=12个五聚体+10(T-1)=120个六聚体，共132个。见于呼肠孤病毒外层衣壳(T=13l)等。球面投影网格为示意，不按比例。关键词: icosahedral, T=13, triangulation, reovirus, capsomere",
+   "desc": "T=13二十面体三角剖分示意(Caspar-Klug理论)。不对称单元数=60T=780；壳微粒=12个五聚体+10(T-1)=120个六聚体，共132个。见于呼肠孤病毒外层衣壳(T=13l)等。球面投影网格为示意，不按比例。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -317,7 +317,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "二十面体衣壳由pentamer(五聚体,5-fold顶点)和hexamer(六聚体,面心)两种capsomere装配而成。12个pentamer+可变数量hexamer。关键词: capsomere, pentamer, hexamer, capsid assembly",
+   "desc": "二十面体衣壳由pentamer(五聚体,5-fold顶点)和hexamer(六聚体,面心)两种capsomere装配而成。12个pentamer+可变数量hexamer。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -343,7 +343,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "噬菌体装配：前衣壳(procapsid)为球形空壳，通过portal vertex包装DNA后发生构象变化(expansion)成为角状成熟衣壳。DNA在头内堆积密度约500 mg/mL。关键词: procapsid, DNA packaging, capsid expansion, portal",
+   "desc": "噬菌体装配：前衣壳(procapsid)为球形空壳，通过portal vertex包装DNA后发生构象变化(expansion)成为角状成熟衣壳。DNA在头内堆积密度约500 mg/mL。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -368,7 +368,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "Portal vertex：二十面体一个顶点处的十二聚体环通道，DNA通过此通道进入/离开衣壳。连接衣壳与尾部结构。关键词: portal vertex, dodecameric, DNA packaging channel, connector",
+   "desc": "Portal vertex：二十面体一个顶点处的十二聚体环通道，DNA通过此通道进入/离开衣壳。连接衣壳与尾部结构。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -394,7 +394,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "流感病毒(Orthomyxoviridae科)。有脂质包膜，表面HA(血凝素三聚体)+NA(神经氨酸酶四聚体)+M2离子通道。8条分段ssRNA(-)基因组。关键词: influenza, HA, NA, M2, segmented genome, enveloped",
+   "desc": "流感病毒(Orthomyxoviridae科)。有脂质包膜，表面HA(血凝素三聚体)+NA(神经氨酸酶四聚体)+M2离子通道。8条分段ssRNA(-)基因组。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -419,7 +419,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "HIV(逆转录病毒科Retroviridae)。脂质包膜含gp120/gp41刺突复合物。内部锥形衣壳(conical capsid)含两条ssRNA(+)。关键词: HIV, retrovirus, conical capsid, gp120, gp41",
+   "desc": "HIV(逆转录病毒科Retroviridae)。脂质包膜含gp120/gp41刺突复合物。内部锥形衣壳(conical capsid)含两条ssRNA(+)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -445,7 +445,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "SARS-CoV-2(Coronaviridae科)。脂质包膜含S刺突三聚体(冠形)、M蛋白、E蛋白。内部螺旋核衣壳(N蛋白+ssRNA(+)约30kb)。关键词: SARS-CoV-2, coronavirus, spike trimer, M, E, nucleocapsid",
+   "desc": "SARS-CoV-2(Coronaviridae科)。脂质包膜含S刺突三聚体(冠形)、M蛋白、E蛋白。内部螺旋核衣壳(N蛋白+ssRNA(+)约30kb)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -469,7 +469,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "疱疹病毒(Herpesviridae科)。四层结构：外脂质包膜(含糖蛋白刺突)→tegument被膜层(含病毒蛋白)→T=16二十面体衣壳→线性dsDNA。~150-200nm。关键词: herpesvirus, tegument, T=16, enveloped, dsDNA",
+   "desc": "疱疹病毒(Herpesviridae科)。四层结构：外脂质包膜(含糖蛋白刺突)→tegument被膜层(含病毒蛋白)→T=16二十面体衣壳→线性dsDNA。~150-200nm。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -494,7 +494,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "痘病毒(Poxviridae科)。砖形/卵形复杂结构，~200-350nm。含表面管状元素、侧体、哑铃形核心(含dsDNA)。最大的动物DNA病毒之一，胞质复制。关键词: poxvirus, brick-shaped, complex, vaccinia, dsDNA",
+   "desc": "痘病毒(Poxviridae科)。砖形/卵形复杂结构，~200-350nm。含表面管状元素、侧体、哑铃形核心(含dsDNA)。最大的动物DNA病毒之一，胞质复制。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -518,7 +518,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "埃博拉病毒(Filoviridae科)。丝状/卷曲形态，有脂质包膜含GP糖蛋白刺突。内部螺旋核衣壳含ssRNA(-)约19kb。可呈6形/环形。关键词: Ebola, filovirus, filamentous, enveloped, GP spike",
+   "desc": "埃博拉病毒(Filoviridae科)。丝状/卷曲形态，有脂质包膜含GP糖蛋白刺突。内部螺旋核衣壳含ssRNA(-)约19kb。可呈6形/环形。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -544,7 +544,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "fd/M13丝状噬菌体(Inoviridae科)。长丝形(~6.5nm×880nm)，~2700个pVIII主衣壳蛋白螺旋排列包裹ssDNA(+)。pIII(与pVI)位于同一端介导F-pilus识别，另一端为pVII/pIX。非裂解挤出释放。关键词: M13, fd, filamentous phage, Inoviridae, pVIII, pIII, pVI",
+   "desc": "fd/M13丝状噬菌体(Inoviridae科)。长丝形(~6.5nm×880nm)，~2700个pVIII主衣壳蛋白螺旋排列包裹ssDNA(+)。pIII(与pVI)位于同一端介导F-pilus识别，另一端为pVII/pIX。非裂解挤出释放。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -569,7 +569,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "Mimivirus(Mimiviridae科)。已知最大病毒之一(衣壳~500nm，含纤维冠~600nm)，二十面体+stargate门户结构+纤维冠。含内部脂质膜和核心。dsDNA基因组~1.2Mb。感染阿米巴。关键词: Mimivirus, giant virus, stargate, NCLDV, fiber",
+   "desc": "Mimivirus(Mimiviridae科)。已知最大病毒之一(衣壳~500nm，含纤维冠~600nm)，二十面体+stargate门户结构+纤维冠。含内部脂质膜和核心。dsDNA基因组~1.2Mb。感染阿米巴。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -594,7 +594,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "Pandoravirus(Pandoraviridae科)。卵形巨病毒(~1µm长)，有包膜和顶端孔(apical pore)。dsDNA基因组~2.5Mb，>90% ORF无已知同源物。感染阿米巴。关键词: Pandoravirus, giant virus, ovoid, apical pore, NCLDV",
+   "desc": "Pandoravirus(Pandoraviridae科)。卵形巨病毒(~1µm长)，有包膜和顶端孔(apical pore)。dsDNA基因组~2.5Mb，>90% ORF无已知同源物。感染阿米巴。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -620,7 +620,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "病毒四种基本形态：二十面体对称(icosahedral)、螺旋对称(helical/filament)、包膜多形性(enveloped pleomorphic)、复杂头尾复合体(complex head-tail)。关键词: virus morphology, icosahedral, helical, enveloped, complex",
+   "desc": "病毒四种基本形态：二十面体对称(icosahedral)、螺旋对称(helical/filament)、包膜多形性(enveloped pleomorphic)、复杂头尾复合体(complex head-tail)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -645,7 +645,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "噬菌体生活史第一步：吸附(adsorption)。尾纤维尖端蛋白识别宿主表面特异性受体(LPS/鞭毛/菌毛/膜蛋白)。关键词: adsorption, receptor binding, tail fiber, host recognition",
+   "desc": "噬菌体生活史第一步：吸附(adsorption)。尾纤维尖端蛋白识别宿主表面特异性受体(LPS/鞭毛/菌毛/膜蛋白)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -671,7 +671,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "噬菌体DNA注入：尾鞘收缩驱动尾管穿透细胞壁/膜，将dsDNA从头部通过tail tube注入胞质。空衣壳留在胞外(ghost)。关键词: DNA injection, sheath contraction, ghost, DNA translocation",
+   "desc": "噬菌体DNA注入：尾鞘收缩驱动尾管穿透细胞壁/膜，将dsDNA从头部通过tail tube注入胞质。空衣壳留在胞外(ghost)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -697,7 +697,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "噬菌体裂解周期(复制与装配合并展示，共四阶段)：1)吸附adsorption 2)DNA注入 3)复制与装配replication & assembly 4)裂解释放(lysin破壁, burst size~50-200 PFU/cell)。关键词: lytic cycle, replication, lysis, burst size, holin, lysin",
+   "desc": "噬菌体裂解周期(复制与装配合并展示，共四阶段)：1)吸附adsorption 2)DNA注入 3)复制与装配replication & assembly 4)裂解释放(lysin破壁, burst size~50-200 PFU/cell)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -722,7 +722,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "溶原化：温和噬菌体DNA通过attP-attB位点重组(integrase/Int)整合到宿主染色体，成为前噬菌体(prophage)。xis参与切除。关键词: lysogeny, integration, prophage, attP, attB, integrase, xis",
+   "desc": "溶原化：温和噬菌体DNA通过attP-attB位点重组(integrase/Int)整合到宿主染色体，成为前噬菌体(prophage)。xis参与切除。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -748,7 +748,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "λ噬菌体裂解-溶原决定开关：cI阻遏蛋白维持溶原态(抑制Cro)，Cro蛋白促进裂解(抑制cI)。双负反馈toggle switch。SOS反应(RecA)切割cI诱导裂解。关键词: cI, Cro, lysis-lysogeny decision, toggle switch, PRM, PR",
+   "desc": "λ噬菌体裂解-溶原决定开关：cI阻遏蛋白维持溶原态(抑制Cro)，Cro蛋白促进裂解(抑制cI)。双负反馈toggle switch。SOS反应(RecA)切割cI诱导裂解。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -771,7 +771,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "溶原菌超感染免疫：前噬菌体持续表达cI阻遏蛋白，抑制同源噬菌体基因表达，阻止二次感染建立裂解。关键词: superinfection immunity, lysogen, cI repressor, immunity",
+   "desc": "溶原菌超感染免疫：前噬菌体持续表达cI阻遏蛋白，抑制同源噬菌体基因表达，阻止二次感染建立裂解。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -797,7 +797,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "抗CRISPR(Acr)蛋白：噬菌体编码的小蛋白，通过模拟DNA底物、二聚化Cas、或阻断crRNA加载等方式抑制CRISPR-Cas系统。关键词: anti-CRISPR, Acr, Cas inhibition, phage defense evasion",
+   "desc": "抗CRISPR(Acr)蛋白：噬菌体编码的小蛋白，通过模拟DNA底物、二聚化Cas、或阻断crRNA加载等方式抑制CRISPR-Cas系统。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -823,7 +823,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "普遍性转导：裂解期噬菌体错误包装宿主DNA片段(而非噬菌体DNA)形成转导颗粒。感染新宿主后可转移任意基因。关键词: generalized transduction, packaging error, transducing particle, P1, P22",
+   "desc": "普遍性转导：裂解期噬菌体错误包装宿主DNA片段(而非噬菌体DNA)形成转导颗粒。感染新宿主后可转移任意基因。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -849,7 +849,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "特殊性转导：温和噬菌体不精确切除(excision)时携带相邻宿主基因(如gal/bio)。只转移整合位点附近的基因。λ噬菌体经典模型。关键词: specialized transduction, imprecise excision, lambda, gal, bio",
+   "desc": "特殊性转导：温和噬菌体不精确切除(excision)时携带相邻宿主基因(如gal/bio)。只转移整合位点附近的基因。λ噬菌体经典模型。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -875,7 +875,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "丝状噬菌体(M13/fd)非裂解释放：pVIII在宿主内膜组装包裹ssDNA，颗粒经外膜通道挤出(extrusion)分泌，不杀死宿主细胞。宿主持续生长但速率降低。关键词: filamentous phage, non-lytic, extrusion, secretion, M13, chronic infection",
+   "desc": "丝状噬菌体(M13/fd)非裂解释放：pVIII在宿主内膜组装包裹ssDNA，颗粒经外膜通道挤出(extrusion)分泌，不杀死宿主细胞。宿主持续生长但速率降低。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -901,7 +901,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "PRD1噬菌体(Tectiviridae科, 纲 Tectiliviricetes)。二十面体衣壳内含宿主来源脂质双层膜。vertex spike蛋白P5介导膜穿透。dsDNA基因组。关键词: PRD1, internal lipid bilayer, Tectiliviricetes, membrane-containing virus",
+   "desc": "PRD1噬菌体(Tectiviridae科, 纲 Tectiliviricetes)。二十面体衣壳内含宿主来源脂质双层膜。vertex spike蛋白P5介导膜穿透。dsDNA基因组。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -927,7 +927,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "噬菌体-宿主'杀死赢家'(Kill-the-Winner)动态：优势宿主种群被特异性噬菌体裂解后下降，稀有种群上升，维持多样性。Lotka-Volterra振荡模型。关键词: kill-the-winner, KtW, oscillation, diversity, Lotka-Volterra",
+   "desc": "噬菌体-宿主'杀死赢家'(Kill-the-Winner)动态：优势宿主种群被特异性噬菌体裂解后下降，稀有种群上升，维持多样性。Lotka-Volterra振荡模型。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -953,7 +953,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "病毒分流(viral shunt)：噬菌体裂解细菌→释放细胞内容物为溶解有机质(DOM)→被其他细菌再利用→促进细菌再生产。海洋碳循环关键过程，将碳从食物链转向微生物环。关键词: viral shunt, DOM, microbial loop, carbon cycling",
+   "desc": "病毒分流(viral shunt)：噬菌体裂解细菌→释放细胞内容物为溶解有机质(DOM)→被其他细菌再利用→促进细菌再生产。海洋碳循环关键过程，将碳从食物链转向微生物环。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -979,7 +979,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "海洋中噬菌体丰度约10^7/mL，是细菌丰度(~10^6/mL)的约10倍。是海洋中数量最多的生物实体。每天裂解约20-40%海洋细菌。关键词: marine phage, abundance, 10^7/mL, phage-to-bacteria ratio, ocean virology",
+   "desc": "海洋中噬菌体丰度约10^7/mL，是细菌丰度(~10^6/mL)的约10倍。是海洋中数量最多的生物实体。每天裂解约20-40%海洋细菌。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1004,7 +1004,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "噬菌斑(plaque)三种类型：清晰斑(烈性噬菌体完全裂解)、浑浊斑(温和噬菌体含溶原菌)、针尖斑(小/低效噬菌体)。双层琼脂法。关键词: plaque, clear, turbid, pinpoint, double agar layer, phage therapy",
+   "desc": "噬菌斑(plaque)三种类型：清晰斑(烈性噬菌体完全裂解)、浑浊斑(温和噬菌体含溶原菌)、针尖斑(小/低效噬菌体)。双层琼脂法。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1030,7 +1030,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "病毒尺寸对照：蛋白(~5nm)、小病毒φX174(~25nm)、核糖体(~20nm)、流感(~100nm)、Mimivirus(衣壳~500nm，含纤维~600nm)、大肠杆菌(~2µm)。scale bar=100nm；前四者按比例绘制，Mimivirus与大肠杆菌超出画幅，按缩小示意并标注真实尺寸。关键词: virus size, comparison, scale bar, nanometer",
+   "desc": "病毒尺寸对照：蛋白(~5nm)、小病毒φX174(~25nm)、核糖体(~20nm)、流感(~100nm)、Mimivirus(衣壳~500nm，含纤维~600nm)、大肠杆菌(~2µm)。scale bar=100nm；前四者按比例绘制，Mimivirus与大肠杆菌超出画幅，按缩小示意并标注真实尺寸。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1055,7 +1055,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "Tupanvirus，Mimiviridae科巨病毒(NCLDV)，2018年分离自巴西碱湖，深海亦有发现。二十面体衣壳(约450nm)上加极长的尾状结构(约500nm)，总长约1.2um，感染阿米巴。含内部脂质膜、致密核心与纤维冠，基因组携带大量翻译相关基因。关键词: Tupanvirus, giant virus, Mimiviridae, NCLDV, long tail",
+   "desc": "Tupanvirus，Mimiviridae科巨病毒(NCLDV)，2018年分离自巴西碱湖，深海亦有发现。二十面体衣壳(约450nm)上加极长的尾状结构(约500nm)，总长约1.2um，感染阿米巴。含内部脂质膜、致密核心与纤维冠，基因组携带大量翻译相关基因。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1081,7 +1081,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "有尾病毒(class Caudoviricetes，旧称“目 Caudovirales”已被 ICTV 废止)三个形态群的对比与占比示意：Myoviridae 粗收缩尾、Siphoviridae 长细尾、Podoviridae 短尾。底部堆叠条按三档占比归一化绘制（35/45/15，合计 95%，余 5% 为其他/未定），数值为基于培养噬菌体与宏基因组数据的示意估计(schematic, not to scale)。三段均用 virus 绿的三档透明度区分，不表示宿主域。关键词: Caudoviricetes, Caudovirales obsolete, tailed virus, composition, proportion, Myoviridae, Siphoviridae, Podoviridae, phage morphology",
+   "desc": "有尾病毒(class Caudoviricetes，旧称“目 Caudovirales”已被 ICTV 废止)三个形态群的对比与占比示意：Myoviridae 粗收缩尾、Siphoviridae 长细尾、Podoviridae 短尾。底部堆叠条按三档占比归一化绘制（35/45/15，合计 95%，余 5% 为其他/未定），数值为基于培养噬菌体与宏基因组数据的示意估计(schematic, not to scale)。三段均用 virus 绿的三档透明度区分，不表示宿主域。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)",
@@ -1108,7 +1108,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "辅助代谢基因(AMG)：噬菌体基因组中编码的宿主代谢基因(如psbA光合作用基因、糖代谢基因)。感染时表达以增强宿主代谢，促进噬菌体复制。关键词: auxiliary metabolic gene, AMG, psbA, metabolism hijack, viral gene",
+   "desc": "辅助代谢基因(AMG)：噬菌体基因组中编码的宿主代谢基因(如psbA光合作用基因、糖代谢基因)。感染时表达以增强宿主代谢，促进噬菌体复制。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1131,7 +1131,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "溶原性比例随温度变化：低温/寡营养环境中溶原性比例升高(温带噬菌体策略)，高温/富营养环境中裂解性比例升高。海洋和土壤中的观测趋势。图中温度刻度与比例为示意(非定量曲线, 数值为示例)。关键词: lysogeny, temperature, prophage ratio, environmental gradient",
+   "desc": "溶原性比例随温度变化：低温/寡营养环境中溶原性比例升高(温带噬菌体策略)，高温/富营养环境中裂解性比例升高。海洋和土壤中的观测趋势。图中温度刻度与比例为示意(非定量曲线, 数值为示例)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1157,7 +1157,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "巨型病毒(如Mimivirus)感染阿米巴(Acanthamoeba)。病毒通过吞噬进入，在胞质病毒工厂中复制。单层二十面体衣壳+衣壳下脂质内膜+表面纤维冠。与细菌小细胞并置比尺寸。关键词: giant virus, Mimivirus, amoeba, Acanthamoeba, virus factory",
+   "desc": "巨型病毒(如Mimivirus)感染阿米巴(Acanthamoeba)。病毒通过吞噬进入，在胞质病毒工厂中复制。单层二十面体衣壳+衣壳下脂质内膜+表面纤维冠。与细菌小细胞并置比尺寸。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1183,7 +1183,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "噬菌体展示：将外源蛋白/多肽(如scFv抗体)融合到丝状噬菌体pIII(或pVIII)蛋白上，展示在噬菌体表面。用于筛选结合配体。关键词: phage display, pIII, fusion protein, M13, library, biopanning",
+   "desc": "噬菌体展示：将外源蛋白/多肽(如scFv抗体)融合到丝状噬菌体pIII(或pVIII)蛋白上，展示在噬菌体表面。用于筛选结合配体。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1209,7 +1209,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "CRISPR免疫：spacer序列来自噬菌体DNA片段，转录为crRNA引导Cas核酸酶识别并切割入侵噬菌体DNA。R=repeat。关键词: CRISPR, spacer, cas, protospacer, guide RNA, immunity, adaptation",
+   "desc": "CRISPR免疫：spacer序列来自噬菌体DNA片段，转录为crRNA引导Cas核酸酶识别并切割入侵噬菌体DNA。R=repeat。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1235,7 +1235,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "P2样噬菌体颗粒(Peduoviridae科)：二十面体头+可收缩尾+6尾丝，头内DNA。P2为收缩尾(myovirus形态群)噬菌体，与长尾形态群(siphovirus)不同。用于噬菌体治疗研究。关键词: P2-like, Peduoviridae, phage therapy, contractile tail",
+   "desc": "P2样噬菌体颗粒(Peduoviridae科)：二十面体头+可收缩尾+6尾丝，头内DNA。P2为收缩尾(myovirus形态群)噬菌体，与长尾形态群(siphovirus)不同。用于噬菌体治疗研究。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1261,7 +1261,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 100 100",
-   "desc": "溶原菌双重免疫：前噬菌体cI阻遏+CRISPR-Cas系统(含噬菌体来源spacer)共同防御同源噬菌体感染。关键词: lysogen, immunity, prophage, CRISPR, dual defense, superinfection, CI, lysogeny",
+   "desc": "溶原菌双重免疫：前噬菌体cI阻遏+CRISPR-Cas系统(含噬菌体来源spacer)共同防御同源噬菌体感染。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1304,7 +1304,7 @@
    "category": "01-cells-microbes",
    "subdir": "viruses-phages",
    "canvas": "0 0 160 120",
-   "desc": "展示噬菌体结构",
+   "desc": "展示噬菌体结构；细胞与微生物形态结构 · 病毒与噬菌体类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

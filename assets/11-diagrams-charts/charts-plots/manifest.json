@@ -90,7 +90,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "堆叠柱状图展示组成",
+   "desc": "堆叠柱状图展示组成；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -113,7 +113,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "柱状图与折线组合",
+   "desc": "柱状图与折线组合；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -134,7 +134,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "频率分布直方图",
+   "desc": "频率分布直方图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -156,7 +156,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "单条数据折线图",
+   "desc": "单条数据折线图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -178,7 +178,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "双系列折线带图例",
+   "desc": "双系列折线带图例；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -200,7 +200,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "实线与虚线折线对比",
+   "desc": "实线与虚线折线对比；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -221,7 +221,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "堆叠面积展示趋势",
+   "desc": "堆叠面积展示趋势；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -242,7 +242,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "数据点散布图",
+   "desc": "数据点散布图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -264,7 +264,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "散点图加趋势线",
+   "desc": "散点图加趋势线；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -285,7 +285,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "三变量气泡图",
+   "desc": "三变量气泡图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -307,7 +307,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 240 240",
-   "desc": "三部分饼图",
+   "desc": "三部分饼图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -330,7 +330,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 240 240",
-   "desc": "四瓣分离饼图",
+   "desc": "四瓣分离饼图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -353,7 +353,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 240 240",
-   "desc": "三段环形图",
+   "desc": "三段环形图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -376,7 +376,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 240 240",
-   "desc": "五轴雷达图",
+   "desc": "五轴雷达图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -418,7 +418,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "茎叶图展示分布",
+   "desc": "茎叶图展示分布；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -439,7 +439,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "单个箱线图展示分布",
+   "desc": "单个箱线图展示分布；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -460,7 +460,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "三组箱线对比",
+   "desc": "三组箱线对比；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -481,7 +481,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "两组小提琴图对比",
+   "desc": "两组小提琴图对比；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -502,7 +502,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "条带点阵图",
+   "desc": "条带点阵图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -524,7 +524,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "蜂群散点图",
+   "desc": "蜂群散点图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -546,7 +546,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "4x4热力矩阵",
+   "desc": "4x4热力矩阵；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -590,7 +590,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "瀑布图展示增减",
+   "desc": "瀑布图展示增减；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -612,7 +612,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "三任务甘特图",
+   "desc": "三任务甘特图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -634,7 +634,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "漏斗式双饼对比",
+   "desc": "漏斗式双饼对比；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -657,7 +657,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 240 240",
-   "desc": "双环旭日图",
+   "desc": "双环旭日图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -679,7 +679,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "四块矩形树图",
+   "desc": "四块矩形树图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -701,7 +701,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "帕累托柱线组合图",
+   "desc": "帕累托柱线组合图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -723,7 +723,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "单点竖向误差棒",
+   "desc": "单点竖向误差棒；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -744,7 +744,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "横向误差棒展示",
+   "desc": "横向误差棒展示；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -766,7 +766,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "三点均值带误差棒",
+   "desc": "三点均值带误差棒；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -810,7 +810,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "折线加置信区间带",
+   "desc": "折线加置信区间带；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -853,7 +853,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "散点加回归虚线",
+   "desc": "散点加回归虚线；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -874,7 +874,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "残差散点图",
+   "desc": "残差散点图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -896,7 +896,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "正态钟形曲线",
+   "desc": "正态钟形曲线；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -918,7 +918,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "两条核密度估计曲线",
+   "desc": "两条核密度估计曲线；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -940,7 +940,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "阶梯经验累积分布",
+   "desc": "阶梯经验累积分布；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -963,7 +963,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "分位数对比QQ图",
+   "desc": "分位数对比QQ图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1006,7 +1006,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "累积面积填充图",
+   "desc": "累积面积填充图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1027,7 +1027,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 240 160",
-   "desc": "干净直角L形坐标轴",
+   "desc": "干净直角L形坐标轴；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1049,7 +1049,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 240 160",
-   "desc": "带刻度短线的坐标轴",
+   "desc": "带刻度短线的坐标轴；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1070,7 +1070,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 240 160",
-   "desc": "对数刻度坐标轴",
+   "desc": "对数刻度坐标轴；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1092,7 +1092,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 240 160",
-   "desc": "浅网格底图",
+   "desc": "浅网格底图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1113,7 +1113,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 240 160",
-   "desc": "折断轴带斜线断口",
+   "desc": "折断轴带斜线断口；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1135,7 +1135,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 240 160",
-   "desc": "左右双Y轴",
+   "desc": "左右双Y轴；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1157,7 +1157,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 160 48",
-   "desc": "仅刻度线组件",
+   "desc": "仅刻度线组件；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1178,7 +1178,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 160 120",
-   "desc": "两项图例组件",
+   "desc": "两项图例组件；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1199,7 +1199,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 160 120",
-   "desc": "四色色块图例",
+   "desc": "四色色块图例；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1220,7 +1220,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 160 120",
-   "desc": "浅色虚线网格组件",
+   "desc": "浅色虚线网格组件；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1242,7 +1242,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 240 160",
-   "desc": "加粗零参考线",
+   "desc": "加粗零参考线；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1331,7 +1331,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 240",
-   "desc": "内嵌迷你折线图",
+   "desc": "内嵌迷你折线图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1352,7 +1352,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 240",
-   "desc": "时间轴标记事件点",
+   "desc": "时间轴标记事件点；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1373,7 +1373,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "折线与面积组合图",
+   "desc": "折线与面积组合图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1394,7 +1394,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 400 320",
-   "desc": "两侧对比蝴蝶图",
+   "desc": "两侧对比蝴蝶图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1417,7 +1417,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 128 128",
-   "desc": "水平堆叠条形图。",
+   "desc": "水平堆叠条形图；图示语法·流程与图表 · 图表与绘图类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1497,7 +1497,7 @@
   },
   {
    "file": "069-chart-donut-ring.svg",
-   "name_zh": "环形图",
+   "name_zh": "环形图（实验室流程与设备）",
    "name_en": "Chart Donut Ring",
    "tags": [
     "chart",
@@ -1565,7 +1565,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 128 128",
-   "desc": "均值加减误差棒。",
+   "desc": "均值加减误差棒；图示语法·流程与图表 · 图表与绘图类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1695,7 +1695,7 @@
   },
   {
    "file": "077-chart-pareto-bars-line.svg",
-   "name_zh": "帕累托图",
+   "name_zh": "帕累托图（实验室流程与设备）",
    "name_en": "Chart Pareto Bars Line",
    "tags": [
     "chart",
@@ -1737,14 +1737,14 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 128 128",
-   "desc": "饼图4扇区。",
+   "desc": "饼图4扇区；图示语法·流程与图表 · 图表与绘图类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "079-chart-qq-plot-line-points.svg",
-   "name_zh": "QQ图",
+   "name_zh": "QQ图（实验室流程与设备）",
    "name_en": "Chart QQ Plot Line Points",
    "tags": [
     "chart",
@@ -1763,7 +1763,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 128 128",
-   "desc": "QQ图线加点。",
+   "desc": "QQ图线加点；图示语法·流程与图表 · 图表与绘图类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1868,7 +1868,7 @@
   },
   {
    "file": "084-chart-timeline-gantt.svg",
-   "name_zh": "甘特图",
+   "name_zh": "甘特图（实验室流程与设备）",
    "name_en": "Chart Timeline Gantt",
    "tags": [
     "chart",
@@ -1885,7 +1885,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 128 128",
-   "desc": "甘特条4行。",
+   "desc": "甘特条4行；图示语法·流程与图表 · 图表与绘图类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1909,7 +1909,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 128 128",
-   "desc": "三集合韦恩图。",
+   "desc": "三集合韦恩图；图示语法·流程与图表 · 图表与绘图类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1932,7 +1932,7 @@
    "category": "11-diagrams-charts",
    "subdir": "charts-plots",
    "canvas": "0 0 128 128",
-   "desc": "半小提琴图。",
+   "desc": "半小提琴图；图示语法·流程与图表 · 图表与绘图类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

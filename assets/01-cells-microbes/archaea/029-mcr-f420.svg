@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-mcr_f420 d-mcr_f420" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-mcr_f420 d-mcr_f420" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="甲基辅酶M还原酶F430" data-name-en="Methyl-CoM Reductase &amp; cofactor F430" data-tags="mcr,methyl-coenzyme m reductase,f430,f420 autofluorescence,cofactor,甲基辅酶m还原酶f430,methyl-com reductase &amp; cofactor f430,methyl,com,reductase">
   <title id="t-mcr_f420">甲基辅酶M还原酶F430 / Methyl-CoM Reductase &amp; cofactor F430</title>
-  <desc id="d-mcr_f420">MCR enzyme active site with nickel-tetrapyrrole cofactor F430. Methanogen autofluorescence comes from coenzyme F420, a different cofactor (F420-dependent enzymes). 关键词: MCR, methyl-coenzyme M reductase, F430, F420 autofluorescence, cofactor</desc>
+  <desc id="d-mcr_f420">甲基辅酶M还原酶F430：细胞与微生物形态结构 · 古菌类插画素材，表现甲基辅酶m还原酶f430，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <rect x="15" y="30" width="35" height="40" rx="6" fill="#00857A" data-pp="metabolism" stroke="#1B2733" stroke-width="1.5"/>
     <circle cx="32" cy="50" r="8" fill="#1B2733" data-pp="ink" fill-opacity="0.3"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-hazard-magnet" data-cat="hz" data-spec="128"
-     data-tags="magnet,magnetic,field,强磁,磁场" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-hazard-magnet" data-cat="09-safety-signage" data-spec="128"
+     data-tags="magnet,magnetic,field,强磁,磁场,强磁危险标志,strong magnet hazard,strong,hazard" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="强磁危险标志" data-name-en="Strong Magnet Hazard">
   <title id="t">强磁危险标志 / Strong Magnet Hazard</title>
   <desc id="d">强磁警告：马蹄铁+箭头。</desc>
   <g id="body"><rect x="14" y="14" width="100" height="100" rx="6" fill="#F5A623" stroke="#1B2733" stroke-width="2.5" data-ls="warn" data-ls-stroke="stroke"/>

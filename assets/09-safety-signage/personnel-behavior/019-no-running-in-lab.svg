@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="pp-no-running-in-lab" data-cat="pp" data-spec="128"
-     data-tags="running,prohibited,lab,safety,walking" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pp-no-running-in-lab" data-cat="09-safety-signage" data-spec="128"
+     data-tags="running,prohibited,lab,safety,walking,禁止奔跑,no running in lab" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="禁止奔跑" data-name-en="No Running in Lab">
   <title id="t">禁止奔跑 / No Running in Lab</title>
-  <desc id="d">实验室内禁止奔跑。</desc>
+  <desc id="d">实验室内禁止奔跑；安全·防护与标识 · 人员行为类实验室流程与设备素材，用于科研图版示意。</desc>
   
   <g id="figure" transform="translate(10 19)"><circle cx="52" cy="18" r="10" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
      <path d="M42 28 L40 56 L36 68 L46 68 L48 56 L56 68 L66 68 L58 56 L62 28 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-population-genomics" role="img" aria-labelledby="t-gene_flow_migration d-gene_flow_migration" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-gene_flow_migration d-gene_flow_migration" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="基因流方向与强度" data-name-en="Gene flow migration arrows" data-tags="population genomics,gene flow migration,boxes,width-encoded,direction,amp,基因流方向与强度,gene flow migration arrows,gene,flow">
 <title id="t-gene_flow_migration">基因流方向与强度 / Gene flow migration arrows</title>
-<desc id="d-gene_flow_migration">Population boxes with migration arrows width-encoded and m values. schematic. 关键词: population genomics, gene flow migration, boxes, width-encoded, Direction, amp</desc>
+<desc id="d-gene_flow_migration">基因流方向与强度：遗传信息与组学 · 群体基因组类示意图表素材，表现基因流方向与强度，用于科研图版示意。</desc>
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <text x="300.0" y="25.0" font-size="12" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Gene Flow Direction &amp; Strength (schematic)</text>
 <circle cx="120.0" cy="120.0" r="35.0" fill="#2E86AB" data-pp="bacteria" fill-opacity="0.2" stroke="#2E86AB" stroke-width="2"/>

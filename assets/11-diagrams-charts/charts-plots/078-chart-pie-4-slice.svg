@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ch-chart-pie-4-slice" data-cat="ch" data-spec="128"
-     data-tags="chart,pie,4-slice,proportion,percentage" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ch-chart-pie-4-slice" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="chart,pie,4-slice,proportion,percentage,饼图四扇,chart pie 4 slice,slice" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="饼图四扇" data-name-en="Chart Pie 4 Slice">
   <title id="t">饼图四扇 / Chart Pie 4 Slice</title>
-  <desc id="d">饼图4扇区。</desc>
+  <desc id="d">饼图4扇区；图示语法·流程与图表 · 图表与绘图类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body">
     <circle cx="64" cy="64" r="44" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <path d="M64,64 L64,20 A44,44 0 0,1 108,64 Z" fill="#2B7DE9" stroke="none" data-ls="accent"/>

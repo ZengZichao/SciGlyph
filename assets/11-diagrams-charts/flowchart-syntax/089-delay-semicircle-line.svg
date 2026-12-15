@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="pf-delay-semicircle-line" data-cat="pf" data-spec="160"
-     data-tags="delay,semicircle,wait,pause,flowchart" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pf-delay-semicircle-line" data-cat="11-diagrams-charts" data-spec="160"
+     data-tags="delay,semicircle,wait,pause,flowchart,延迟半圆竖线,delay d-shaped,shaped,line" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="延迟半圆竖线" data-name-en="Delay D-Shaped">
   <title id="t">延迟半圆竖线 / Delay D-Shaped</title>
   <desc id="d">流程图延迟符号，D形半圆加竖线。</desc>
   <g id="body">

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-15_generalized_transduction d-15_generalized_transduction" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-15_generalized_transduction">普遍性转导 / Generalized Transduction</title>
-  <desc id="d-15_generalized_transduction">噬菌体错误包装宿主DNA片段。P1/P22噬菌体。任何基因均可转移。关键词: generalized transduction, P1, P22, packaging error</desc>
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-15_generalized_transduction d-15_generalized_transduction" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="普遍性转导（微生物图谱）" data-name-en="Generalized Transduction" data-tags="generalized transduction,p1,p22,packaging error,普遍性转导,generalized,transduction">
+  <title id="t-15_generalized_transduction">普遍性转导（微生物图谱） / Generalized Transduction</title>
+  <desc id="d-15_generalized_transduction">噬菌体错误包装宿主DNA片段。P1/P22噬菌体。任何基因均可转移。</desc>
   <defs>
     <marker id="pp15__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

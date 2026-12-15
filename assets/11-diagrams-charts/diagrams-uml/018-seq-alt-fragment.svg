@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="ALT框" data-name-en="Seq Alt Fragment" data-cat="diagrams-sw-uml" aria-labelledby="t-18 d-18" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="ALT框" data-name-en="Seq Alt Fragment" data-cat="11-diagrams-charts" aria-labelledby="t-18 d-18" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="alt,fragment,sequence,alt框,seq alt fragment,seq">
   <title id="t-18">ALT框 / Seq Alt Fragment</title>
   <desc id="d-18">时序图ALT条件分支片段</desc>
   <g id="g-18-ALT框">

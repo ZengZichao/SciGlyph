@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-trna_rrna_copy_number d-trna_rrna_copy_number" class="pp-diagram pp-comparative" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-trna_rrna_copy_number d-trna_rrna_copy_number" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="tRNA/rRNA 拷贝数比较" data-name-en="tRNA/rRNA copy number comparison" data-tags="trna,rrna,copy number,trna/rrna 拷贝数比较,trna/rrna copy number comparison,copy,number,comparison">
   <title id="t-trna_rrna_copy_number">tRNA/rRNA 拷贝数比较 / tRNA/rRNA copy number comparison</title>
-  <desc id="d-trna_rrna_copy_number">tRNA和rRNA拷贝数比较。schematic, not to scale. 关键词: tRNA, rRNA, copy number</desc>
+  <desc id="d-trna_rrna_copy_number">tRNA/rRNA 拷贝数比较：遗传信息与组学 · 比较基因组与泛基因组类示意图表素材，表现trna/rrna 拷贝数比较，用于科研图版示意。</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="axes">

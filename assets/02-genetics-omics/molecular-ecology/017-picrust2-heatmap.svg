@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-picrust2_heatmap d-picrust2_heatmap" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-picrust2_heatmap d-picrust2_heatmap" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="PICRUSt2通路" data-name-en="PICRUSt2 pathways" data-tags="microbial ecology,picrust2 heatmap,pathways,predicted,functional,abundance,glycolysis,picrust2通路,picrust2 pathways,picrust2">
   <title id="t-picrust2_heatmap">PICRUSt2通路 / PICRUSt2 pathways</title>
-  <desc id="d-picrust2_heatmap">Predicted functional pathway abundance heatmap: rows = samples, columns = MetaCyc pathways, cell colour + number = predicted relative abundance (%), colour scale at right。 关键词: microbial ecology, picrust2 heatmap, pathways, Predicted, functional, abundance, Glycolysis</desc>
+  <desc id="d-picrust2_heatmap">PICRUSt2通路：遗传信息与组学 · 分子生态类示意图表素材，表现picrust2通路，用于科研图版示意。</desc>
 <g id="l-picrust2_heatmap" data-name="heatmap">
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <text x="300" y="30" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">PICRUSt2 Pathway Abundance</text>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-14 d-14" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-14 d-14" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="GTDB简化门级树" data-name-en="GTDB Phylum-level Tree" data-tags="phylogenetic tree,gtdb phylum tree,phylum-level,gtdb-tk,skeleton template,phylogenetics,gtdb简化门级树,gtdb phylum-level tree,gtdb,phylum">
   <title id="t-14">GTDB简化门级树 / GTDB Phylum-level Tree</title>
   <desc id="d-14">…简化GTDB门级系统发育树(9个门，每门1个tip，门名用GTDB全称)。…"（图内已取消 Ac/Fi/Pr 缩略码）</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>

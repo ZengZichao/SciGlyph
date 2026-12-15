@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" data-name-zh="三瓣饼图" data-name-en="Pie 3 Slice" data-cat="charts-plots" aria-labelledby="t-14 d-14" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" data-name-zh="三瓣饼图" data-name-en="Pie 3 Slice" data-cat="11-diagrams-charts" aria-labelledby="t-14 d-14" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="pie,three,slice,三瓣饼图,pie 3 slice,3slice">
   <title id="t-14">三瓣饼图 / Pie 3 Slice</title>
-  <desc id="d-14">三部分饼图</desc>
+  <desc id="d-14">三部分饼图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-14-三瓣饼图">
     <path d="M120,120 L120.0,30.0 A90,90 0 0 1 172.9,192.8 Z" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
     <text x="171" y="106" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle">40%</text>

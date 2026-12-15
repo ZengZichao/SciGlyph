@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-virology" role="img" aria-labelledby="t-phage_display d-phage_display" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-phage_display d-phage_display" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="噬菌体展示(pIII融合)" data-name-en="Phage display filamentous pIII fusion" data-tags="phage display,piii,fusion protein,m13,library,biopanning,噬菌体展示(piii融合),phage display filamentous piii fusion,phage,display">
   <title id="t-phage_display">噬菌体展示(pIII融合) / Phage display filamentous pIII fusion</title>
-  <desc id="d-phage_display">噬菌体展示：将外源蛋白/多肽(如scFv抗体)融合到丝状噬菌体pIII(或pVIII)蛋白上，展示在噬菌体表面。用于筛选结合配体。关键词: phage display, pIII, fusion protein, M13, library, biopanning</desc>
+  <desc id="d-phage_display">噬菌体展示：将外源蛋白/多肽(如scFv抗体)融合到丝状噬菌体pIII(或pVIII)蛋白上，展示在噬菌体表面。用于筛选结合配体。</desc>
   <g id="layer-body-phage_display" data-name="body">
     
     <rect x="15" y="35" width="55" height="12" rx="6" ry="6" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1.5" />

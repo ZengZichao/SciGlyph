@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="对象框连线" data-name-en="Object Box Link" data-cat="diagrams-sw-uml" aria-labelledby="t-08 d-08" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="对象框连线" data-name-en="Object Box Link" data-cat="11-diagrams-charts" aria-labelledby="t-08 d-08" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="object,link,instance,对象框连线,object box link,box">
   <title id="t-08">对象框连线 / Object Box Link</title>
-  <desc id="d-08">对象实例框及关联线</desc>
+  <desc id="d-08">对象实例框及关联线；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-08-对象框连线" transform="translate(0,25)">
     <rect x="10" y="20" width="50" height="30" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <text x="35" y="40" fill="#1B2733" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">u1:User</text>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="圆柱截面" data-name-en="Cylinder Cross Section" data-cat="geometry-math" aria-labelledby="t-46 d-46" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="圆柱截面" data-name-en="Cylinder Cross Section" data-cat="10-figure-elements" aria-labelledby="t-46 d-46" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="cross section,cylinder,solid,圆柱截面,cylinder cross section,cross,section">
   <title id="t-46">圆柱截面 / Cylinder Cross Section</title>
-  <desc id="d-46">水平截切圆柱</desc>
+  <desc id="d-46">水平截切圆柱；图版构件 · 几何与数学类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-46-圆柱截面">
     <ellipse cx="60" cy="25" rx="35" ry="12" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <line fill="none" x1="25" y1="25" x2="25" y2="95" stroke="#1B2733" stroke-width="1.5"/>

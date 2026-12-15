@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-comparative" role="img" aria-labelledby="t-adaptive_landscape d-adaptive_landscape" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-adaptive_landscape d-adaptive_landscape" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="跨物种适应景观" data-name-en="Cross-species adaptive landscape" data-tags="comparative genomics,adaptive landscape,cross-species,contour,peaks,population,trajectories,fitness,跨物种适应景观,cross-species adaptive landscape">
 <title id="t-adaptive_landscape">跨物种适应景观 / Cross-species adaptive landscape</title>
-<desc id="d-adaptive_landscape">Contour landscape with multiple peaks, population trajectories, and fitness axis. schematic. 关键词: comparative genomics, adaptive landscape, Cross-species, Contour, peaks, population, trajectories, fitness</desc>
+<desc id="d-adaptive_landscape">跨物种适应景观：遗传信息与组学 · 比较基因组与泛基因组类示意图表素材，表现跨物种适应景观，用于科研图版示意。</desc>
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <text x="300.0" y="25.0" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Adaptive Landscape (schematic)</text>
 <line x1="80.0" y1="340.0" x2="560.0" y2="340.0" stroke="#1B2733" stroke-width="1.5" data-pp="ink" stroke-linecap="round"/>

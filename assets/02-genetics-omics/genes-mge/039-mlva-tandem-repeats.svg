@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-39_mlva_tandem_repeats d-39_mlva_tandem_repeats" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-39_mlva_tandem_repeats d-39_mlva_tandem_repeats" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="串联重复与MLVA" data-name-en="Tandem Repeats and MLVA" data-tags="mlva,vntr,tandem repeat,strain typing,microsatellite,串联重复与mlva,tandem repeats and mlva,tandem,repeats,and">
   <title id="t-39_mlva_tandem_repeats">串联重复与MLVA / Tandem Repeats and MLVA</title>
-  <desc id="d-39_mlva_tandem_repeats">多位点可变数目串联重复分析(MLVA)。VNTR位点数目多态性用于菌株分型。关键词: MLVA, VNTR, tandem repeat, strain typing, microsatellite</desc>
+  <desc id="d-39_mlva_tandem_repeats">多位点可变数目串联重复分析(MLVA)。VNTR位点数目多态性用于菌株分型。</desc>
   <g id="layer-body" data-name="body">
     <line x1="6" y1="41" x2="53" y2="41" stroke="#93A0AC" data-pp="muted" stroke-width="0.8"/>
     <line x1="60" y1="41" x2="95" y2="41" stroke="#93A0AC" data-pp="muted" stroke-width="0.8"/>

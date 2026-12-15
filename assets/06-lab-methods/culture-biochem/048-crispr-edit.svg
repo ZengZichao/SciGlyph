@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-crispr_edit d-crispr_edit" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-crispr_edit d-crispr_edit" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="CRISPR编辑" data-name-en="CRISPR Editing" data-tags="crispr,cas9,grna,editing,crispr编辑,crispr editing,edit">
   <title id="t-crispr_edit">CRISPR编辑 / CRISPR Editing</title>
-  <desc id="d-crispr_edit">CRISPR-Cas9 gene editing with gRNA and DNA cut 关键词: CRISPR, Cas9, gRNA, editing</desc>
+  <desc id="d-crispr_edit">CRISPR编辑：实验方法与流程 · 培养与生化鉴定类示意图表素材，表现crispr编辑，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <line x1="12" y1="58" x2="47" y2="58" stroke="#6C3FA0" stroke-width="2.5" stroke-linecap="round" data-pp="gene"/>

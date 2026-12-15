@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-46 d-46" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-46 d-46" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="树缩略图" data-name-en="Tree Thumbnail" data-tags="phylogenetic tree,thumbnail tree,multi-panel figure,small tree,skeleton template,树缩略图,tree thumbnail,tree,thumbnail">
   <title id="t-46">树缩略图 / Tree Thumbnail</title>
-  <desc id="d-46">骨架，供多面板比对使用。小型缩略树，适合放在多面板图的一格中。 关键词: phylogenetic tree, thumbnail tree, multi-panel figure, small tree, skeleton template</desc>
+  <desc id="d-46">骨架，供多面板比对使用。小型缩略树，适合放在多面板图的一格中。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp46__clades" data-name="clade-shading"/>
   <g id="pp46__branches" data-name="branches">

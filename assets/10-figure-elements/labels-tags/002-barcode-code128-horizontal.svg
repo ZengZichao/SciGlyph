@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="lb-barcode-code128-horizontal" data-cat="lb" data-spec="160"
-     data-tags="barcode,code128,horizontal,scan,id" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lb-barcode-code128-horizontal" data-cat="10-figure-elements" data-spec="160"
+     data-tags="barcode,code128,horizontal,scan,id,条形码,barcode code128 horizontal" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="条形码" data-name-en="Barcode Code128 Horizontal">
   <title id="t">条形码 / Barcode Code128 Horizontal</title>
   <desc id="d">条形码，不等宽黑条组加数字位占位。</desc>
   <g id="body">

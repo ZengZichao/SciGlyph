@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="时标对齐树" data-name-en="Ultrametric tree" data-cat="04-phylo" data-tags="时标对齐,超度量,等距叶端,分化时间,ultrametric" aria-labelledby="t-04-ultrametric-tree d-04-ultrametric-tree" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="时标对齐树" data-name-en="Ultrametric tree" data-cat="04-phylogeny-evolution" data-tags="时标对齐,超度量,等距叶端,分化时间,ultrametric,时标对齐树,ultrametric tree,tree" aria-labelledby="t-04-ultrametric-tree d-04-ultrametric-tree" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-04-ultrametric-tree">时标对齐树 / Ultrametric tree</title>
   <desc id="d-04-ultrametric-tree">所有叶端对齐于同一时间面（超度量树），节点横坐标正比于自根起的分化时间，右侧虚线为时间轴与刻度</desc>
   <g stroke-linecap="round" stroke-linejoin="round">

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-labelledby="t-metabolic_capability_matrix d-metabolic_capability_matrix" class="pp-diagram pp-comparative" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-labelledby="t-metabolic_capability_matrix d-metabolic_capability_matrix" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="代谢能力比对矩阵" data-name-en="Metabolic capability comparison matrix" data-tags="metabolic,pathway,comparison,代谢能力比对矩阵,metabolic capability comparison matrix,capability,matrix">
   <title id="t-metabolic_capability_matrix">代谢能力比对矩阵 / Metabolic capability comparison matrix</title>
-  <desc id="d-metabolic_capability_matrix">物种间代谢通路存在/缺失。schematic, not to scale. 关键词: metabolic, pathway, comparison</desc>
+  <desc id="d-metabolic_capability_matrix">物种间代谢通路存在/缺失。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" /></g>
 <g data-name="matrix">

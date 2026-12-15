@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ls-stereo-microscope" data-cat="ls" data-spec="128"
-     data-tags="stereo,microscope,dissecting,binocular,zoom,illumination" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">体视显微镜 / Stereo Microscope</title>
+     data-id="ls-stereo-microscope" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="stereo,microscope,dissecting,binocular,zoom,illumination,体视显微镜,stereo microscope" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="体视显微镜（实验室流程与设备）" data-name-en="Stereo Microscope">
+  <title id="t">体视显微镜（实验室流程与设备） / Stereo Microscope</title>
   <desc id="d">体视显微镜：双光路、双目镜、变焦旋钮。</desc>
   <g id="body">
 <rect x="28" y="92" width="72" height="16" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

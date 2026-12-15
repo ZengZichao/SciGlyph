@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-lokiarchaeota d-lokiarchaeota" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-lokiarchaeota d-lokiarchaeota" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="洛基古菌" data-name-en="Lokiarchaeota" data-tags="lokiarchaeota,asgard,protrusions,actin,loki-actin,洛基古菌">
   <title id="t-lokiarchaeota">洛基古菌 / Lokiarchaeota</title>
-  <desc id="d-lokiarchaeota">Eukaryotic-like protrusions, actin homologs (Loki-actin). Asgard archaea. 关键词: Lokiarchaeota, Asgard, protrusions, actin, Loki-actin</desc>
+  <desc id="d-lokiarchaeota">洛基古菌：细胞与微生物形态结构 · 古菌类插画素材，表现洛基古菌，用于科研图版示意。</desc>
   
   <g id="layer-body-lokiarchaeota" data-name="body">
     <circle cx="50" cy="50" r="16" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

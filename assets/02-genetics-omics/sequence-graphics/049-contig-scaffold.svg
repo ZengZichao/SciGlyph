@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-contig_scaffold d-contig_scaffold" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-contig_scaffold d-contig_scaffold" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="Contig 与 Scaffold 层级" data-name-en="Contig &amp; Scaffold Hierarchy" data-tags="contig,scaffold,gap,n,assembly,contig 与 scaffold 层级,contig &amp; scaffold hierarchy,hierarchy">
 <title id="t-contig_scaffold">Contig 与 Scaffold 层级 / Contig &amp; Scaffold Hierarchy</title>
-<desc id="d-contig_scaffold">Contig 组装为 Scaffold，含 gap N 计数。contig 数、N50 等统计值为示例(示意, 非真实组装结果)。关键词: contig, scaffold, gap, N, assembly</desc>
+<desc id="d-contig_scaffold">Contig 组装为 Scaffold，含 gap N 计数。contig 数、N50 等统计值为示例(示意, 非真实组装结果)。</desc>
 <defs>
 <marker id="pp49__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink" />

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-okazaki_fragments d-okazaki_fragments" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-okazaki_fragments d-okazaki_fragments" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="冈崎片段方向" data-name-en="Okazaki Fragment Direction" data-tags="okazaki,lagging,fragment,ligase,primer,冈崎片段方向,okazaki fragment direction,direction,fragments">
 <title id="t-okazaki_fragments">冈崎片段方向 / Okazaki Fragment Direction</title>
-<desc id="d-okazaki_fragments">滞后链冈崎片段合成方向与连接。关键词: Okazaki, lagging, fragment, ligase, primer</desc>
+<desc id="d-okazaki_fragments">滞后链冈崎片段合成方向与连接。</desc>
 <g data-name="body"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
 <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Okazaki Fragments</text><line x1="50" y1="160" x2="550" y2="160" stroke="#2E86AB" data-pp="bacteria" stroke-width="3" stroke-linecap="round" />
 <text x="40" y="165" text-anchor="end" font-size="10" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">3′</text>

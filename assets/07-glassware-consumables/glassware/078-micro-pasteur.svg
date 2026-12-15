@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="gl-micro-pasteur" data-cat="gl" data-spec="128"
-     data-tags="micro,pasteur,pipette,fine tip,transfer" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="gl-micro-pasteur" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="micro,pasteur,pipette,fine tip,transfer,微量巴斯德吸管,micro pasteur pipette" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="微量巴斯德吸管" data-name-en="Micro Pasteur Pipette">
   <title id="t">微量巴斯德吸管 / Micro Pasteur Pipette</title>
   <desc id="d">微量巴斯德吸管，细长尖端，用于微量液体转移。</desc>
   <g id="body"><path d="M60 30 L60 106 L63 120 L65 120 L68 106 L68 30 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

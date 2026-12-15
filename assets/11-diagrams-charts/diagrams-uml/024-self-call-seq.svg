@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="自调用回环" data-name-en="Self Call Seq" data-cat="diagrams-sw-uml" aria-labelledby="t-24 d-24" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="自调用回环" data-name-en="Self Call Seq" data-cat="11-diagrams-charts" aria-labelledby="t-24 d-24" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="self-call,loop,sequence,自调用回环,self call seq,self,call,seq">
   <title id="t-24">自调用回环 / Self Call Seq</title>
   <desc id="d-24">生命线到自身的回环消息</desc>
   <g id="g-24-自调用回环">

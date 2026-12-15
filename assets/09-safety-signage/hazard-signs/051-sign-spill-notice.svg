@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-sign-spill-notice" data-cat="hz" data-spec="128"
-     data-tags="spill,notice,warning,溢漏,通知" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-sign-spill-notice" data-cat="09-safety-signage" data-spec="128"
+     data-tags="spill,notice,warning,溢漏,通知,溢漏通知标志,spill notice,sign" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="溢漏通知标志" data-name-en="Spill Notice">
   <title id="t">溢漏通知标志 / Spill Notice</title>
   <desc id="d">通知标志：溢漏处理警示。</desc>
   <g id="body"><path d="M64 12 L116 104 L12 104Z" fill="#F5A623" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="warn" data-ls-stroke="stroke"/>

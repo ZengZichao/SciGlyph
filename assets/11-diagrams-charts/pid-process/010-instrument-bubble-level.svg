@@ -1,6 +1,6 @@
-<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-cat="11-diagrams-charts" data-series="icon24" data-name-zh="液位检测位号圈" data-name-en="Instrument Bubble Level" data-tags="液位检测位号圈,instrument bubble level,instrument,bubble,level">
   <title id="t">液位检测位号圈 / Instrument Bubble Level</title>
-  <desc id="d">圆+容器壁相接引线</desc>
+  <desc id="d">圆+容器壁相接引线；图示语法·流程与图表 · 工艺流程与单元操作类24×24 线性图标素材，用于科研图版示意。</desc>
   <circle cx="12" cy="11" r="6"/>
   <line x1="12" y1="17" x2="12" y2="22"/>
   <path d="M8.5 11q1.75-2 3.5 0t3.5 0" stroke-width="1.0"/>

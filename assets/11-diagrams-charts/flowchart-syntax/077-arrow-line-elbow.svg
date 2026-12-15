@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="pf-arrow-line-elbow" data-cat="pf" data-spec="160"
-     data-tags="arrow,elbow,right-angle,connector,flowchart" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">折线箭头 / Elbow Arrow</title>
+     data-id="pf-arrow-line-elbow" data-cat="11-diagrams-charts" data-spec="160"
+     data-tags="arrow,elbow,right-angle,connector,flowchart,折线箭头,elbow arrow,line" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="折线箭头（实验室流程与设备）" data-name-en="Elbow Arrow">
+  <title id="t">折线箭头（实验室流程与设备） / Elbow Arrow</title>
   <desc id="d">流程图折线箭头连接线。</desc>
   <g id="body">
     <polyline points="46,30 106,30 106,70" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>

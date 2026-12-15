@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-microaerophilic d-microaerophilic" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-microaerophilic d-microaerophilic" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="微需氧培养" data-name-en="Microaerophilic" data-tags="microaerophilic,candle jar,gas pack,o2,co2,微需氧培养">
   <title id="t-microaerophilic">微需氧培养 / Microaerophilic</title>
-  <desc id="d-microaerophilic">蜡烛缸: 蜡烛耗氧使O2下降、CO2升至约3-10%(蜡烛在O2约16-17%即熄灭，达不到5% O2)；明确限定的微需氧条件(如5% O2/10% CO2)用气体发生袋。关键词: microaerophilic, candle jar, gas pack, O2, CO2</desc>
+  <desc id="d-microaerophilic">蜡烛缸: 蜡烛耗氧使O2下降、CO2升至约3-10%(蜡烛在O2约16-17%即熄灭，达不到5% O2)；明确限定的微需氧条件(如5% O2/10% CO2)用气体发生袋。</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="25" y="25" width="50" height="50" rx="3" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>

@@ -197,7 +197,7 @@
   {
    "file": "010-drying-oven.svg",
    "name_zh": "鼓风干燥箱",
-   "name_en": "Drying Oven",
+   "name_en": "Drying Oven (24x24 Icon)",
    "tags": [
     "鼓风干燥箱",
     "drying oven",
@@ -297,7 +297,7 @@
   {
    "file": "015-hotplate-stirrer.svg",
    "name_zh": "磁力搅拌加热台",
-   "name_en": "Hotplate Stirrer",
+   "name_en": "Hotplate Stirrer (24x24 Icon)",
    "tags": [
     "磁力搅拌加热台",
     "hotplate stirrer",
@@ -435,7 +435,7 @@
   },
   {
    "file": "022-lyophilizer.svg",
-   "name_zh": "冷冻干燥机",
+   "name_zh": "冷冻干燥机（24×24 线性图标）",
    "name_en": "Lyophilizer",
    "tags": [
     "冷冻干燥机",
@@ -454,8 +454,8 @@
   },
   {
    "file": "023-magnetic-stir-bar.svg",
-   "name_zh": "磁力搅拌子",
-   "name_en": "Magnetic Stir Bar",
+   "name_zh": "磁力搅拌子（24×24 线性图标）",
+   "name_en": "Magnetic Stir Bar (24x24 Icon)",
    "tags": [
     "磁力搅拌子",
     "magnetic stir bar",
@@ -476,7 +476,7 @@
   {
    "file": "024-microcentrifuge.svg",
    "name_zh": "微型离心机",
-   "name_en": "Microcentrifuge",
+   "name_en": "Microcentrifuge (24x24 Icon)",
    "tags": [
     "微型离心机",
     "microcentrifuge",
@@ -495,7 +495,7 @@
   {
    "file": "025-muffle-furnace.svg",
    "name_zh": "箱式马弗炉",
-   "name_en": "Muffle Furnace",
+   "name_en": "Muffle Furnace (24x24 Icon)",
    "tags": [
     "箱式马弗炉",
     "muffle furnace",
@@ -515,7 +515,7 @@
   {
    "file": "026-oil-bath.svg",
    "name_zh": "油浴锅",
-   "name_en": "Oil Bath",
+   "name_en": "Oil Bath (24x24 Icon)",
    "tags": [
     "油浴锅",
     "oil bath",
@@ -535,7 +535,7 @@
   {
    "file": "027-refrigerated-centrifuge.svg",
    "name_zh": "冷冻高速离心机",
-   "name_en": "Refrigerated Centrifuge",
+   "name_en": "Refrigerated Centrifuge (24x24 Icon)",
    "tags": [
     "冷冻高速离心机",
     "refrigerated centrifuge",
@@ -555,7 +555,7 @@
   {
    "file": "028-sand-bath.svg",
    "name_zh": "砂浴锅",
-   "name_en": "Sand Bath",
+   "name_en": "Sand Bath (24x24 Icon)",
    "tags": [
     "砂浴锅",
     "sand bath",
@@ -755,8 +755,8 @@
   },
   {
    "file": "038-vortex-mixer.svg",
-   "name_zh": "涡旋振荡器",
-   "name_en": "Vortex Mixer",
+   "name_zh": "涡旋振荡器（24×24 线性图标）",
+   "name_en": "Vortex Mixer (24x24 Icon)",
    "tags": [
     "涡旋振荡器",
     "vortex mixer",
@@ -797,7 +797,7 @@
   {
    "file": "040-water-bath.svg",
    "name_zh": "恒温水浴锅",
-   "name_en": "Water Bath",
+   "name_en": "Water Bath (24x24 Icon)",
    "tags": [
     "恒温水浴锅",
     "water bath",
@@ -816,8 +816,8 @@
   },
   {
    "file": "041-alcohol-lamp-3.svg",
-   "name_zh": "酒精灯",
-   "name_en": "Alcohol Lamp",
+   "name_zh": "酒精灯（实验室流程与设备）",
+   "name_en": "Alcohol Lamp (LabFlow)",
    "tags": [
     "alcohol",
     "lamp",
@@ -860,8 +860,8 @@
   },
   {
    "file": "043-bunsen-burner-3.svg",
-   "name_zh": "本生灯",
-   "name_en": "Bunsen Burner",
+   "name_zh": "本生灯（实验室流程与设备）",
+   "name_en": "Bunsen Burner (LabFlow)",
    "tags": [
     "bunsen",
     "burner",
@@ -901,7 +901,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "thermal-mechanical",
    "canvas": "0 0 128 128",
-   "desc": "泥三角+三脚架支撑",
+   "desc": "泥三角+三脚架支撑；仪器与装置 · 热学与机械类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1027,7 +1027,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "thermal-mechanical",
    "canvas": "0 0 128 128",
-   "desc": "三孔金属干浴块",
+   "desc": "三孔金属干浴块；仪器与装置 · 热学与机械类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1081,7 +1081,7 @@
   },
   {
    "file": "052-heating-mantle-2.svg",
-   "name_zh": "电热套",
+   "name_zh": "电热套（实验室流程与设备）",
    "name_en": "Electric Heating Mantle",
    "tags": [
     "heating",
@@ -1274,8 +1274,8 @@
   },
   {
    "file": "060-muffle-furnace-3.svg",
-   "name_zh": "马弗炉",
-   "name_en": "Muffle Furnace",
+   "name_zh": "马弗炉（实验室流程与设备）",
+   "name_en": "Muffle Furnace (LabFlow)",
    "tags": [
     "muffle",
     "furnace",
@@ -1297,8 +1297,8 @@
   },
   {
    "file": "061-oil-bath-3.svg",
-   "name_zh": "油浴",
-   "name_en": "Oil Bath",
+   "name_zh": "油浴（实验室流程与设备）",
+   "name_en": "Oil Bath (LabFlow)",
    "tags": [
     "oil-bath",
     "heating",
@@ -1368,8 +1368,8 @@
   },
   {
    "file": "064-sand-bath-3.svg",
-   "name_zh": "砂浴",
-   "name_en": "Sand Bath",
+   "name_zh": "砂浴（实验室流程与设备）",
+   "name_en": "Sand Bath (LabFlow)",
    "tags": [
     "sand-bath",
     "heating",
@@ -1385,7 +1385,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "thermal-mechanical",
    "canvas": "0 0 128 128",
-   "desc": "砂浴加热装置",
+   "desc": "砂浴加热装置；仪器与装置 · 热学与机械类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1439,7 +1439,7 @@
   },
   {
    "file": "067-test-tube-holder-wood.svg",
-   "name_zh": "木质试管夹",
+   "name_zh": "木质试管夹（实验室流程与设备）",
    "name_en": "Wooden Test Tube Holder",
    "tags": [
     "test-tube",
@@ -1457,7 +1457,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "thermal-mechanical",
    "canvas": "0 0 128 128",
-   "desc": "试管夹，木质材料",
+   "desc": "试管夹，木质材料；仪器与装置 · 热学与机械类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1508,7 +1508,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "thermal-mechanical",
    "canvas": "0 0 128 128",
-   "desc": "超低温储存箱",
+   "desc": "超低温储存箱；仪器与装置 · 热学与机械类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1516,7 +1516,7 @@
   {
    "file": "070-vacuum-oven-2.svg",
    "name_zh": "真空烘箱",
-   "name_en": "Vacuum Oven",
+   "name_en": "Vacuum Oven (LabFlow)",
    "tags": [
     "vacuum",
     "oven",
@@ -1530,14 +1530,14 @@
    "category": "08-instruments-apparatus",
    "subdir": "thermal-mechanical",
    "canvas": "0 0 128 128",
-   "desc": "真空烘箱+真空表",
+   "desc": "真空烘箱+真空表；仪器与装置 · 热学与机械类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "071-water-bath-3.svg",
-   "name_zh": "恒温水浴锅",
+   "name_zh": "恒温水浴锅（实验室流程与设备）",
    "name_en": "Constant Temperature Water Bath",
    "tags": [
     "water-bath",

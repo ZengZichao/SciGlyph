@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="反相放大" data-name-en="circuit-opamp-inverting" data-cat="physics-electronics" aria-labelledby="t-48 d-48" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="反相放大" data-name-en="Circuit-Opamp-Inverting" data-cat="11-diagrams-charts" aria-labelledby="t-48 d-48" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="反相放大,运放,负反馈,circuit-opamp-inverting,circuit,opamp,inverting">
   <title id="t-48">反相放大 / Circuit-Opamp-Inverting</title>
-  <desc id="d-48">运放反相放大电路</desc>
+  <desc id="d-48">运放反相放大电路；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-48-反相放大">
     <path d="M 140 80 L 140 160 L 220 120 Z" fill="none" stroke="#1B2733" stroke-width="2"/>
     <line x1="146" y1="100" x2="158" y2="100" stroke="#1B2733" stroke-width="1.5"/>

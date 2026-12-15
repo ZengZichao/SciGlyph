@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-44_mag_completeness d-44_mag_completeness" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-44_mag_completeness d-44_mag_completeness" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="MAG完整性" data-name-en="MAG Completeness/Contamination" data-tags="mag,checkm,completeness,contamination,single-copy genes,mag完整性,mag completeness/contamination">
   <title id="t-44_mag_completeness">MAG完整性 / MAG Completeness/Contamination</title>
-  <desc id="d-44_mag_completeness">宏基因组组装基因组(MAG)质量评估: CheckM单拷贝核心基因完整性(%)与污染度(%)。关键词: MAG, CheckM, completeness, contamination, single-copy genes</desc>
+  <desc id="d-44_mag_completeness">宏基因组组装基因组(MAG)质量评估: CheckM单拷贝核心基因完整性(%)与污染度(%)。</desc>
   <g id="layer-body" data-name="body">
     <rect x="10" y="25" width="80" height="12" rx="2" fill="#F4F1EA" data-pp="bg" stroke="#1B2733" stroke-width="1"/>
     <rect x="10" y="25" width="72" height="12" rx="2" fill="#00857A" data-pp="metabolism" fill-opacity="0.5"/>

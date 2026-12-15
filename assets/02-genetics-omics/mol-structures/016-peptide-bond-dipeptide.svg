@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="肽键" data-name-en="Peptide Bond Dipeptide" data-cat="natural-sciences" aria-labelledby="t-27 d-27" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="肽键" data-name-en="Peptide Bond Dipeptide" data-cat="02-genetics-omics" aria-labelledby="t-27 d-27" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="peptide bond,dipeptide,protein,肽键,peptide bond dipeptide,peptide,bond">
   <title id="t-27">肽键 / Peptide Bond Dipeptide</title>
-  <desc id="d-27">展示肽键及二肽结构</desc>
+  <desc id="d-27">展示肽键及二肽结构；遗传信息与组学 · 分子结构类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-27-肽键">
     <text x="25" y="100" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#1B2733" text-anchor="start">H2N</text>
     <line x1="55" y1="95" x2="80" y2="95" stroke="#1B2733" stroke-width="1.5"/>

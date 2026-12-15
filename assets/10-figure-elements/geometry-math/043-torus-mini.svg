@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="圆环体" data-name-en="Torus Mini" data-cat="geometry-math" aria-labelledby="t-43 d-43" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="圆环体" data-name-en="Torus Mini" data-cat="10-figure-elements" aria-labelledby="t-43 d-43" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="torus,ring,solid,圆环体,torus mini,mini">
   <title id="t-43">圆环体 / Torus Mini</title>
-  <desc id="d-43">标注长半径R与管半径r的圆环体。关键词: torus,ring,solid</desc>
+  <desc id="d-43">标注长半径R与管半径r的圆环体。</desc>
   <g id="g-43-圆环体">
     <ellipse cx="60" cy="65" rx="48" ry="28" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
     <ellipse cx="60" cy="65" rx="22" ry="12" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>

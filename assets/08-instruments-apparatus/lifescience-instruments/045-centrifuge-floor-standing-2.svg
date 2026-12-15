@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ls-centrifuge-floor-standing" data-cat="ls" data-spec="128"
-     data-tags="centrifuge,floor,standing,high,speed,refrigerated,large,capacity" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ls-centrifuge-floor-standing" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="centrifuge,floor,standing,high,speed,refrigerated,large,capacity,落地式高速离心机,floor-standing centrifuge" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="落地式高速离心机" data-name-en="Floor-standing Centrifuge">
   <title id="t">落地式高速离心机 / Floor-standing Centrifuge</title>
   <desc id="d">落地式大容量高速离心机：大型转子腔、冷冻系统。</desc>
   <g id="body">

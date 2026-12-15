@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-shake_flask d-shake_flask" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-shake_flask d-shake_flask" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="摇瓶培养" data-name-en="Shake Flask" data-tags="shake flask,erlenmeyer,aeration,摇瓶培养,shake,flask">
   <title id="t-shake_flask">Shake Flask</title>
   <desc id="d-shake_flask">Erlenmeyer shake flask with liquid culture and aeration bubbles</desc>
   

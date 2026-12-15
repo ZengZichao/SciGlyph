@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="或非门" data-name-en="gate-nor" data-cat="flowchart-logic" aria-labelledby="t-53 d-53" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="或非门" data-name-en="Gate-Nor" data-cat="11-diagrams-charts" aria-labelledby="t-53 d-53" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="gate,nor,logic,或非门,gate-nor">
   <title id="t-53">或非门 / Gate-Nor</title>
-  <desc id="d-53">逻辑或非门符号</desc>
+  <desc id="d-53">逻辑或非门符号；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-53-或非门">
     <path d="M20,15 Q45,40 20,65 Q55,65 78,40 Q55,15 20,15 Z" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <circle cx="84" cy="40" r="5" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>

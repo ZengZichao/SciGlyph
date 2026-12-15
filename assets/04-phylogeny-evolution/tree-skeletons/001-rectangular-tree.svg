@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="矩形树" data-name-en="Rectangular cladogram" data-cat="04-phylo" data-tags="矩形树,直角折线,系统发育,拓扑,cladogram" aria-labelledby="t-01-rectangular-tree d-01-rectangular-tree" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="矩形树" data-name-en="Rectangular cladogram" data-cat="04-phylogeny-evolution" data-tags="矩形树,直角折线,系统发育,拓扑,cladogram,rectangular cladogram,rectangular,tree" aria-labelledby="t-01-rectangular-tree d-01-rectangular-tree" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-01-rectangular-tree">矩形树 / Rectangular cladogram</title>
   <desc id="d-01-rectangular-tree">正交折线绘制的根生树，节点以直角折线连接 6 个叶端，内节点与叶端以圆点标示，适用于常规矩形（rectangular）排版</desc>
   <g stroke-linecap="round" stroke-linejoin="round">

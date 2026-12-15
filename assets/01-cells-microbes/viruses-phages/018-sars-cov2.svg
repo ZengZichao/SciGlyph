@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-sars_cov2 d-sars_cov2" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-sars_cov2 d-sars_cov2" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="SARS-CoV-2(冠刺突)" data-name-en="SARS-CoV-2 coronavirus spike" data-tags="sars-cov-2,coronavirus,spike trimer,m,e,nucleocapsid,sars-cov-2(冠刺突),sars-cov-2 coronavirus spike,sars,cov">
   <title id="t-sars_cov2">SARS-CoV-2(冠刺突) / SARS-CoV-2 coronavirus spike</title>
-  <desc id="d-sars_cov2">SARS-CoV-2(Coronaviridae科)。脂质包膜含S刺突三聚体(冠形)、M蛋白、E蛋白。内部螺旋核衣壳(N蛋白+ssRNA(+)约30kb)。关键词: SARS-CoV-2, coronavirus, spike trimer, M, E, nucleocapsid</desc>
+  <desc id="d-sars_cov2">SARS-CoV-2(Coronaviridae科)。脂质包膜含S刺突三聚体(冠形)、M蛋白、E蛋白。内部螺旋核衣壳(N蛋白+ssRNA(+)约30kb)。</desc>
   <g id="layer-body-sars_cov2" data-name="body">
     <!-- Envelope -->
     <circle cx="50" cy="50" r="30" fill="#F4F1EA" data-pp="bg" stroke="#8C6D3F" stroke-width="2"/>

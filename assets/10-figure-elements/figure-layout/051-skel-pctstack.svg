@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-figure-layout" role="img" aria-labelledby="t-51_skel_pctstack d-51_skel_pctstack" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-51_skel_pctstack d-51_skel_pctstack" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="10-figure-elements" data-series="atlas" data-name-zh="百分比堆积骨架" data-name-en="Pct stacked" data-tags="skeleton,percentage stacked,100%,百分比堆积骨架,pct stacked,pct,stacked,skel,pctstack">
   <title id="t-51_skel_pctstack">百分比堆积骨架 / Pct stacked</title>
-  <desc id="d-51_skel_pctstack">百分比堆积条形图骨架(空骨架)。骨架，配合百分比组分使用。关键词: skeleton, percentage stacked, 100%</desc>
+  <desc id="d-51_skel_pctstack">百分比堆积条形图骨架(空骨架)。骨架，配合百分比组分使用。</desc>
   <g id="layer-body" data-name="body">
     <line x1="15" y1="15" x2="15" y2="75" stroke="#1B2733" data-pp="ink" stroke-width="1.5" stroke-linecap="round" />
     <line x1="15" y1="75" x2="90" y2="75" stroke="#1B2733" data-pp="ink" stroke-width="1.5" stroke-linecap="round" />

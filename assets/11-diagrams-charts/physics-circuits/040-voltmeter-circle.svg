@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="电压表" data-name-en="voltmeter-circle" data-cat="physics-electronics" aria-labelledby="t-40 d-40" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="电压表" data-name-en="Voltmeter-Circle" data-cat="11-diagrams-charts" aria-labelledby="t-40 d-40" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="电压表,伏特表,测量,voltmeter-circle,voltmeter,circle">
   <title id="t-40">电压表 / Voltmeter-Circle</title>
-  <desc id="d-40">圆形电压表符号</desc>
+  <desc id="d-40">圆形电压表符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-40-电压表">
     <circle cx="60" cy="40" r="20" fill="none" stroke="#1B2733" stroke-width="2"/>
     <text x="60" y="47" font-size="14" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-weight="bold">V</text>

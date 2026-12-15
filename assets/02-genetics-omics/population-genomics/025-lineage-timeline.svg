@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-lineage_timeline d-lineage_timeline" class="pp-diagram pp-population-genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-lineage_timeline d-lineage_timeline" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="谱系时间轴" data-name-en="Lineage temporal timeline" data-tags="lineage,timeline,temporal,谱系时间轴,lineage temporal timeline">
   <title id="t-lineage_timeline">谱系时间轴 / Lineage temporal timeline</title>
-  <desc id="d-lineage_timeline">谱系出现的时间轴。schematic, not to scale. 关键词: lineage, timeline, temporal</desc>
+  <desc id="d-lineage_timeline">谱系出现的时间轴。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="timeline">

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     class="pp-diagram pp-tree-decor" role="img" aria-labelledby="t-15 d-15" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-15 d-15" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="支持值显示: 圆点大小" data-name-en="Support Values: dots" data-tags="support,dots,node,bootstrap,支持值显示: 圆点大小,support values: dots,values">
 <title id="t-15">支持值显示: 圆点大小 / Support Values: dots</title>
-<desc id="d-15">小树内部节点用点径表示支持值(12/10/8/6 四档), 右侧尺寸数值图例 关键词: support, dots, node, bootstrap</desc>
+<desc id="d-15">小树内部节点用点径表示支持值(12/10/8/6 四档), 右侧尺寸数值图例</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="400.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <line x1="40.0" y1="200.0" x2="90.0" y2="200.0" stroke="#1B2733" stroke-width="1.5" data-pp="ink" stroke-linecap="round"/>

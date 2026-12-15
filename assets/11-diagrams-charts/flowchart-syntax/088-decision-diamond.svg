@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="pf-decision-diamond" data-cat="pf" data-spec="160"
-     data-tags="decision,diamond,condition,branch,flowchart" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pf-decision-diamond" data-cat="11-diagrams-charts" data-spec="160"
+     data-tags="decision,diamond,condition,branch,flowchart,判断菱形,decision diamond" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="判定菱形（空白符号）" data-name-en="Decision Diamond">
   <title id="t">判定菱形（空白符号） / Decision Diamond</title>
   <desc id="d">判定菱形空白符号，无文字。</desc>
   <g id="body">

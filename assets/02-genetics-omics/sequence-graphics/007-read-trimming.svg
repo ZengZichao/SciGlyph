@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-read_trimming d-read_trimming" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-read_trimming d-read_trimming" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="Read 修剪前后对比" data-name-en="Read Trimming Before &amp; After" data-tags="trimming,quality,adapter,read,read 修剪前后对比,read trimming before &amp; after,before,after">
   <title id="t-read_trimming">Read 修剪前后对比 / Read Trimming Before &amp; After</title>
-  <desc id="d-read_trimming">低质量末端修剪前后 read 对比。读长、均值 Q 等标注为示例数值(示意, 非实测)。关键词: trimming, quality, adapter, read</desc>
+  <desc id="d-read_trimming">低质量末端修剪前后 read 对比。读长、均值 Q 等标注为示例数值(示意, 非实测)。</desc>
   <defs>
     <marker id="pp07__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink" />

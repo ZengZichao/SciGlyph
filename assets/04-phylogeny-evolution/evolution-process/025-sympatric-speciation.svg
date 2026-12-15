@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-sympatric_speciation d-sympatric_speciation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-sympatric_speciation d-sympatric_speciation" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="同域成种" data-name-en="Sympatric Speciation" data-tags="sympatric,speciation,host shift,disruptive,niche,同域成种,sympatric speciation">
 <title id="t-sympatric_speciation">同域成种 / Sympatric Speciation</title>
-<desc id="d-sympatric_speciation">无地理隔离,通过宿主转移或生态位分裂在同域形成新种 关键词: sympatric, speciation, host shift, disruptive, niche</desc>
+<desc id="d-sympatric_speciation">无地理隔离,通过宿主转移或生态位分裂在同域形成新种</desc>
 <defs>
 <marker id="pp25__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink"/>

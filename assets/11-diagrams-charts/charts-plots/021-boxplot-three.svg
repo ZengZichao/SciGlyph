@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" data-name-zh="三组箱线图" data-name-en="Boxplot Three" data-cat="charts-plots" aria-labelledby="t-21 d-21" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" data-name-zh="三组箱线图" data-name-en="Boxplot Three" data-cat="11-diagrams-charts" aria-labelledby="t-21 d-21" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="boxplot,three,compare,三组箱线图,boxplot three">
   <title id="t-21">三组箱线图 / Boxplot Three</title>
-  <desc id="d-21">三组箱线对比</desc>
+  <desc id="d-21">三组箱线对比；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-21-三组箱线图">
     <line x1="55" y1="30" x2="55" y2="280" stroke="#1B2733" stroke-width="1.5"/>
     <line x1="55" y1="280" x2="385" y2="280" stroke="#1B2733" stroke-width="1.5"/>

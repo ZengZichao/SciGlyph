@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-gc_content d-gc_content" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-gc_content d-gc_content" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="GC 含量窗口曲线" data-name-en="GC Content Window Curve" data-tags="gc content,sliding window,genome,gc 含量窗口曲线,gc content window curve,content,window,curve">
   <title id="t-gc_content">GC 含量窗口曲线 / GC Content Window Curve</title>
-  <desc id="d-gc_content">滑动窗口 GC 含量沿基因组位置曲线。关键词: GC content, sliding window, genome</desc>
+  <desc id="d-gc_content">滑动窗口 GC 含量沿基因组位置曲线。</desc>
   <g data-name="body">
     <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
     <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">GC Content (Sliding Window)</text>

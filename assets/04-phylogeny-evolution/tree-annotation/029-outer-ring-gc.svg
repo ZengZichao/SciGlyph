@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     role="img" aria-labelledby="t-29 d-29" class="pp-diagram pp-tree-decor" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-29 d-29" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="外环GC" data-name-en="Outer Ring: gc" data-tags="tree decoration,outer ring gc,gc%,circular layout,gradient ring,外环gc,outer ring: gc,outer,ring">
   <title id="t-29">外环GC / Outer Ring: gc</title>
-  <desc id="d-29">装饰零件，贴到树上用。外环GC。 关键词: tree decoration, outer ring GC, GC%, circular layout, gradient ring</desc>
+  <desc id="d-29">装饰零件，贴到树上用。外环GC。</desc>
   <rect x="0" y="0" width="400" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g data-name="outer-ring-gc">
     <circle cx="200" cy="200" r="150" fill="none" stroke="#1B2733" stroke-width="1.5" data-pp="ink"/>

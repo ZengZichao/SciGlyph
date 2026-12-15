@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-morphology" role="img" aria-labelledby="t-planktothrix d-planktothrix" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-planktothrix d-planktothrix" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="浮丝藻" data-name-en="Planktothrix" data-tags="planktothrix,planktonic,gas vesicles,浮丝藻">
   <title id="t-planktothrix">浮丝藻 / Planktothrix</title>
-  <desc id="d-planktothrix">浮游丝状蓝细菌，含气囊。关键词: Planktothrix, planktonic, gas vesicles</desc>
+  <desc id="d-planktothrix">浮游丝状蓝细菌，含气囊。</desc>
   
   <g id="layer-body-1" data-name="body">
     <rect x="10" y="38" width="80" height="24" rx="12" fill="#00857A" stroke="#1B2733" stroke-width="1.5" data-pp="metabolism"/><ellipse cx="30" cy="50" rx="6" ry="3" fill="#FFFFFF" stroke="#93A0AC" stroke-width="0.8" data-pp="white"/><ellipse cx="50" cy="50" rx="6" ry="3" fill="#FFFFFF" stroke="#93A0AC" stroke-width="0.8" data-pp="white"/><ellipse cx="70" cy="50" rx="6" ry="3" fill="#FFFFFF" stroke="#93A0AC" stroke-width="0.8" data-pp="white"/>

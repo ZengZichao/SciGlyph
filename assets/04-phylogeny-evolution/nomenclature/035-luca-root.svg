@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-nomenclature" role="img" aria-labelledby="t-35_luca_root d-35_luca_root" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-35_luca_root d-35_luca_root" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="LUCA根" data-name-en="LUCA root" data-tags="luca,root,ancestor,luca根,luca root">
   <title id="t-35_luca_root">LUCA根 / LUCA root</title>
-  <desc id="d-35_luca_root">LUCA (Last Universal Common Ancestor) 推测特征：厌氧/高温/遗传密码/膜争议。关键词: LUCA, root, ancestor</desc>
+  <desc id="d-35_luca_root">LUCA (Last Universal Common Ancestor) 推测特征：厌氧/高温/遗传密码/膜争议。</desc>
   <g id="layer-body" data-name="body">
     <circle cx="50" cy="36" r="22" fill="#F4F1EA" data-pp="bg" stroke="#1B2733" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="50" y="32" font-size="8" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">LUCA</text>

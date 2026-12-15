@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-hazard-high-temperature" data-cat="hz" data-spec="128"
-     data-tags="temperature,hot,burn,高温,烫伤" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-hazard-high-temperature" data-cat="09-safety-signage" data-spec="128"
+     data-tags="temperature,hot,burn,高温,烫伤,高温烫伤标志,high temperature hazard,high,hazard" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="高温烫伤标志" data-name-en="High Temperature Hazard">
   <title id="t">高温烫伤标志 / High Temperature Hazard</title>
   <desc id="d">高温表面警告：手悬于热面上方，热面上升3条热波纹。</desc>
   <g id="body"><rect x="14" y="14" width="100" height="100" rx="6" fill="#F5A623" stroke="#1B2733" stroke-width="2.5" data-ls="warn" data-ls-stroke="stroke"/>

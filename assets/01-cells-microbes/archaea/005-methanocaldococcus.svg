@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-methanocaldococcus d-methanocaldococcus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-methanocaldococcus d-methanocaldococcus" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="甲烷暖球菌" data-name-en="Methanocaldococcus" data-tags="methanocaldococcus,polar archaella,methanococci,甲烷暖球菌">
   <title id="t-methanocaldococcus">甲烷暖球菌 / Methanocaldococcus</title>
-  <desc id="d-methanocaldococcus">Coccus/ovoid with polar tuft of archaella. Class Methanococci (GTDB; 旧称 Euryarchaeota). 关键词: Methanocaldococcus, polar archaella, Methanococci</desc>
+  <desc id="d-methanocaldococcus">甲烷暖球菌：细胞与微生物形态结构 · 古菌类插画素材，表现甲烷暖球菌，用于科研图版示意。</desc>
   
   <g id="layer-body-methanocaldococcus" data-name="body">
     <circle cx="50" cy="50" r="16" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

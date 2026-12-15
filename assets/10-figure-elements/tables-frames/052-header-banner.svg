@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="160" viewBox="0 0 480 160" role="img" data-name-zh="标题横幅色块" data-name-en="header-banner" data-cat="tables-frames" aria-labelledby="t-52 d-52" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="160" viewBox="0 0 480 160" role="img" data-name-zh="标题横幅色块" data-name-en="Header-Banner" data-cat="10-figure-elements" aria-labelledby="t-52 d-52" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="横幅,标题,色块,标题横幅色块,header-banner,header,banner">
   <title id="t-52">标题横幅色块 / Header-Banner</title>
-  <desc id="d-52">标题横幅色块</desc>
+  <desc id="d-52">标题横幅色块；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-52-标题横幅色块">
     <rect x="20" y="40" width="440" height="60" fill="#0072B2" stroke="#1B2733" stroke-width="2" data-drole="series-1"/>
     <text x="240" y="78" font-size="14" fill="#FFFFFF" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-weight="bold">Title</text>

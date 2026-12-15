@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-06_is_element d-06_is_element" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-06_is_element d-06_is_element" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="IS元素" data-name-en="IS Element (Insertion Sequence)" data-tags="is element,irl,irr,transposase,tsd,is元素,is element (insertion sequence),element,insertion,sequence">
   <title id="t-06_is_element">IS元素 / IS Element (Insertion Sequence)</title>
-  <desc id="d-06_is_element">插入序列: 反向重复序列(IRL-IRR)+转座酶(transposase)+靶位点重复(TSD)。最简单转座子。关键词: IS element, IRL, IRR, transposase, TSD</desc>
+  <desc id="d-06_is_element">插入序列: 反向重复序列(IRL-IRR)+转座酶(transposase)+靶位点重复(TSD)。最简单转座子。</desc>
   <g id="layer-body" data-name="body">
         <rect x="15" y="40" width="8" height="12" rx="1" fill="#E8871E" data-pp="mge" stroke="#1B2733" stroke-width="1"/>
     <text x="19.0" y="47.5" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">IRL</text>

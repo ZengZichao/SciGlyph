@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="圆周率π" data-name-en="Symbol Pi" data-cat="geometry-math" aria-labelledby="t-48 d-48" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="圆周率π" data-name-en="Symbol Pi" data-cat="10-figure-elements" aria-labelledby="t-48 d-48" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="pi,symbol,math,圆周率π,symbol pi">
   <title id="t-48">圆周率π / Symbol Pi</title>
-  <desc id="d-48">圆内的π符号</desc>
+  <desc id="d-48">圆内的π符号；图版构件 · 几何与数学类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-48-圆周率π">
     <circle cx="60" cy="60" r="45" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
     <text x="60" y="68" font-family="Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#0072B2" text-anchor="middle" data-drole="series-1">π</text>

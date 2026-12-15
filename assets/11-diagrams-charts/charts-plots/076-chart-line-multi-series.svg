@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ch-chart-line-multi-series" data-cat="ch" data-spec="128"
-     data-tags="chart,line,multi-series,data-points,trend" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ch-chart-line-multi-series" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="chart,line,multi-series,data-points,trend,折线图多系列,chart line multi series,multi,series" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="折线图多系列" data-name-en="Chart Line Multi Series">
   <title id="t">折线图多系列 / Chart Line Multi Series</title>
   <desc id="d">折线图3条加数据点。</desc>
   <g id="body">

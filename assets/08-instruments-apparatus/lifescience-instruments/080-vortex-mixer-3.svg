@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ls-vortex-mixer" data-cat="ls" data-spec="128"
-     data-tags="vortex,mixer,mixing,eccentric,motor,cup,rpm" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">涡旋振荡器 / Vortex Mixer</title>
+     data-id="ls-vortex-mixer" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="vortex,mixer,mixing,eccentric,motor,cup,rpm,涡旋振荡器,vortex mixer" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="涡旋振荡器" data-name-en="Vortex Mixer (LabFlow)">
+  <title id="t">涡旋振荡器 / Vortex Mixer (LabFlow)</title>
   <desc id="d">涡旋混合器：偏心马达、橡胶杯座、调速旋钮。</desc>
   <g id="body">
 <rect x="28" y="68" width="72" height="36" rx="8" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

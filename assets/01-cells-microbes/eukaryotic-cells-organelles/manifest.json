@@ -90,7 +90,7 @@
    "category": "01-cells-microbes",
    "subdir": "eukaryotic-cells-organelles",
    "canvas": "0 0 160 120",
-   "desc": "展示线粒体嵴结构",
+   "desc": "展示线粒体嵴结构；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -110,7 +110,7 @@
    "category": "01-cells-microbes",
    "subdir": "eukaryotic-cells-organelles",
    "canvas": "0 0 160 120",
-   "desc": "展示叶绿体基粒结构",
+   "desc": "展示叶绿体基粒结构；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -160,7 +160,7 @@
   },
   {
    "file": "008-ribosome-subunits.svg",
-   "name_zh": "核糖体",
+   "name_zh": "核糖体（科研通用图元）",
    "name_en": "Ribosomal subunits",
    "tags": [
     "ribosome",
@@ -175,7 +175,7 @@
    "category": "01-cells-microbes",
    "subdir": "eukaryotic-cells-organelles",
    "canvas": "0 0 120 120",
-   "desc": "展示核糖体大小亚基",
+   "desc": "展示核糖体大小亚基；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -218,7 +218,7 @@
    "category": "01-cells-microbes",
    "subdir": "eukaryotic-cells-organelles",
    "canvas": "0 0 160 120",
-   "desc": "展示细胞骨架纤维",
+   "desc": "展示细胞骨架纤维；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -240,7 +240,7 @@
    "category": "01-cells-microbes",
    "subdir": "eukaryotic-cells-organelles",
    "canvas": "0 0 120 120",
-   "desc": "展示中心体及中心粒",
+   "desc": "展示中心体及中心粒；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -261,7 +261,7 @@
    "category": "01-cells-microbes",
    "subdir": "eukaryotic-cells-organelles",
    "canvas": "0 0 160 120",
-   "desc": "展示真菌菌丝与孢子",
+   "desc": "展示真菌菌丝与孢子；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -282,7 +282,7 @@
    "category": "01-cells-microbes",
    "subdir": "eukaryotic-cells-organelles",
    "canvas": "0 0 120 120",
-   "desc": "展示酵母出芽生殖",
+   "desc": "展示酵母出芽生殖；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -303,7 +303,7 @@
    "category": "01-cells-microbes",
    "subdir": "eukaryotic-cells-organelles",
    "canvas": "0 0 160 120",
-   "desc": "展示变形虫形态",
+   "desc": "展示变形虫形态；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -323,7 +323,7 @@
    "category": "01-cells-microbes",
    "subdir": "eukaryotic-cells-organelles",
    "canvas": "0 0 160 120",
-   "desc": "展示草履虫结构",
+   "desc": "展示草履虫结构；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -366,7 +366,7 @@
    "category": "01-cells-microbes",
    "subdir": "eukaryotic-cells-organelles",
    "canvas": "0 0 320 240",
-   "desc": "展示突触结构放大图",
+   "desc": "展示突触结构放大图；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -389,7 +389,7 @@
    "category": "01-cells-microbes",
    "subdir": "eukaryotic-cells-organelles",
    "canvas": "0 0 320 240",
-   "desc": "展示肌节及Z线结构",
+   "desc": "展示肌节及Z线结构；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -409,7 +409,7 @@
    "category": "01-cells-microbes",
    "subdir": "eukaryotic-cells-organelles",
    "canvas": "0 0 320 240",
-   "desc": "展示肾单位结构",
+   "desc": "展示肾单位结构；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -453,7 +453,7 @@
    "category": "01-cells-microbes",
    "subdir": "eukaryotic-cells-organelles",
    "canvas": "0 0 320 240",
-   "desc": "展示心脏四腔简图",
+   "desc": "展示心脏四腔简图；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -477,7 +477,7 @@
    "category": "01-cells-microbes",
    "subdir": "eukaryotic-cells-organelles",
    "canvas": "0 0 160 120",
-   "desc": "展示血管壁剖面结构",
+   "desc": "展示血管壁剖面结构；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -523,7 +523,7 @@
    "category": "01-cells-microbes",
    "subdir": "eukaryotic-cells-organelles",
    "canvas": "0 0 120 120",
-   "desc": "展示白细胞形态",
+   "desc": "展示白细胞形态；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -569,7 +569,7 @@
    "category": "01-cells-microbes",
    "subdir": "eukaryotic-cells-organelles",
    "canvas": "0 0 160 120",
-   "desc": "展示木质部导管结构",
+   "desc": "展示木质部导管结构；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-19 d-19" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-19 d-19" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="NJ树" data-name-en="Neighbor-Joining Tree" data-tags="phylogenetic tree,nj tree,neighbor-joining,mega,phylip,skeleton template,phylogenetics,nj树,neighbor-joining tree,neighbor">
   <title id="t-19">NJ树 / Neighbor-Joining Tree</title>
-  <desc id="d-19">骨架，配合MEGA/PHYLIP使用。邻接法(NJ)推断的系统发育树：基于距离矩阵，快速但拓扑为近似。 关键词: phylogenetic tree, nj tree, Neighbor-Joining, MEGA, PHYLIP, skeleton template, phylogenetics</desc>
+  <desc id="d-19">骨架，配合MEGA/PHYLIP使用。邻接法(NJ)推断的系统发育树：基于距离矩阵，快速但拓扑为近似。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp19__clades" data-name="clade-shading">
     <rect x="206" y="24.0" width="268" height="118.7" fill="#2E86AB" data-pp="bacteria" fill-opacity="0.12" data-name="clade-A"/>

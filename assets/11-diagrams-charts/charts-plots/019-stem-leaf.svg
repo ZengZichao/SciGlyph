@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" data-name-zh="茎叶图" data-name-en="Stem Leaf" data-cat="charts-plots" aria-labelledby="t-19 d-19" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" data-name-zh="茎叶图" data-name-en="Stem Leaf" data-cat="11-diagrams-charts" aria-labelledby="t-19 d-19" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="stem,leaf,distribution,茎叶图,stem leaf">
   <title id="t-19">茎叶图 / Stem Leaf</title>
-  <desc id="d-19">茎叶图展示分布</desc>
+  <desc id="d-19">茎叶图展示分布；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-19-茎叶图">
     <text x="180" y="35" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1B2733" text-anchor="middle">Stem | Leaf</text>
     <text x="216" y="265" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">Key: 1 | 2 = 12</text>

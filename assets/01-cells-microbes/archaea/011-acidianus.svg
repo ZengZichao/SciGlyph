@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-acidianus d-acidianus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-acidianus d-acidianus" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="酸菌" data-name-en="Acidianus" data-tags="acidianus,irregular,sulfur granule,thermoacidophile,酸菌">
   <title id="t-acidianus">酸菌 / Acidianus</title>
-  <desc id="d-acidianus">Irregular lobed coccus with peritrichous flagella and sulfur granules (schematic). Thermoproteota, thermoacidophile. 关键词: Acidianus, irregular, sulfur granule, thermoacidophile</desc>
+  <desc id="d-acidianus">酸菌：细胞与微生物形态结构 · 古菌类插画素材，表现酸菌，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <path d="M30,42 Q26,50 30,58 Q35,67 48,68 Q60,67 67,58 Q72,48 67,40 Q60,34 48,34 Q35,35 30,42 Z" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5"/>
     <circle cx="42" cy="48" r="3" fill="#00857A" data-pp="metabolism" stroke="#1B2733" stroke-width="0.5"/>

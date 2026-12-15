@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ch-chart-histogram-distribution" data-cat="ch" data-spec="128"
-     data-tags="chart,histogram,distribution,normal,curve,frequency" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ch-chart-histogram-distribution" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="chart,histogram,distribution,normal,curve,frequency,直方图钟形曲线,chart histogram distribution" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="直方图钟形曲线" data-name-en="Chart Histogram Distribution">
   <title id="t">直方图钟形曲线 / Chart Histogram Distribution</title>
   <desc id="d">直方图加拟合钟形曲线。</desc>
   <g id="body">

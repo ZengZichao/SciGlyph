@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="双向循环箭头" data-name-en="arrow cycle two" data-cat="arrows-connectors" aria-labelledby="t-24 d-24" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="双向循环箭头" data-name-en="Arrow Cycle Two" data-cat="10-figure-elements" aria-labelledby="t-24 d-24" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="arrow,cycle,two,recycle,双向循环箭头,arrow cycle two">
   <title id="t-24">双向循环箭头 / Arrow Cycle Two</title>
-  <desc id="d-24">双向循环流程箭头</desc>
+  <desc id="d-24">双向循环流程箭头；图版构件 · 箭头与连接件类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-24-双向循环箭头">
     <path d="M 40 30 Q 80 16 117.51 27.03" stroke="#1B2733" stroke-width="2" fill="none"/>
     <polygon points="126,30 115.5,32.77 119.51,21.29" fill="#1B2733"/>

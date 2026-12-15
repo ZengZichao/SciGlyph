@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="滴定管带活塞" data-name-en="volumetric burette" data-cat="lab-equipment" aria-labelledby="t-41 d-41" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="滴定管带活塞" data-name-en="Volumetric Burette" data-cat="07-glassware-consumables" aria-labelledby="t-41 d-41" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="滴定管,burette,滴定,分析,滴定管带活塞,volumetric_burette,volumetric">
   <title id="t-41">滴定管带活塞 / Volumetric Burette</title>
-  <desc id="d-41">精确滴定分析操作</desc>
+  <desc id="d-41">精确滴定分析操作；器皿·耗材与通用器材 · 通用器材类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-41-滴定管带活塞">
     <rect x="55" y="8" width="10" height="85" rx="1" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
     <path d="M 55 93 L 55 100 L 58 110 L 62 110 L 65 100 L 65 93 Z" fill="#FFFFFF" stroke="#1B2733" stroke-width="0.75"/>

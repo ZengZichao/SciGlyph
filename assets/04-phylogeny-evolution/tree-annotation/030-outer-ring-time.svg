@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     role="img" aria-labelledby="t-30 d-30" class="pp-diagram pp-tree-decor" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-30 d-30" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="外环时间" data-name-en="Outer Ring: time" data-tags="tree decoration,outer ring time,time scale ring,molecular clock,geologic time,ma ticks,circular layout,外环时间,outer ring: time,outer">
   <title id="t-30">外环时间 / Outer Ring: time</title>
-  <desc id="d-30">装饰零件，贴到树上用。圆形地质时间外环：半径 150 的刻度环，12 个主刻度沿顺时针从 0 Ma（顶部）到 1100 Ma，每 30° 一档、间隔 100 Ma（角度均匀，为示意刻度，不表示年代比例）。配合环形树使用，替换为实际起止年代与步长即可。 关键词: tree decoration, outer ring time, time scale ring, molecular clock, geologic time, Ma ticks, circular layout</desc>
+  <desc id="d-30">装饰零件，贴到树上用。圆形地质时间外环：半径 150 的刻度环，12 个主刻度沿顺时针从 0 Ma（顶部）到 1100 Ma，每 30° 一档、间隔 100 Ma（角度均匀，为示意刻度，不表示年代比例）。配合环形树使用，替换为实际起止年代与步长即可。</desc>
   <rect x="0" y="0" width="400" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g data-name="outer-ring-time">
     <circle cx="200" cy="200" r="150" fill="none" stroke="#1B2733" stroke-width="1.5" data-pp="ink"/>

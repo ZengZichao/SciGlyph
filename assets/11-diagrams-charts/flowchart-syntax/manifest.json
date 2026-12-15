@@ -24,7 +24,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "流程图起止端子",
+   "desc": "流程图起止端子；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -45,7 +45,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "流程图结束端子",
+   "desc": "流程图结束端子；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -66,7 +66,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "通用处理步骤",
+   "desc": "通用处理步骤；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -87,7 +87,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "预定义处理过程",
+   "desc": "预定义处理过程；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -109,7 +109,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "条件判定分支",
+   "desc": "条件判定分支；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -130,7 +130,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "数据输入输出",
+   "desc": "数据输入输出；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -151,7 +151,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "手动输入操作",
+   "desc": "手动输入操作；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -170,7 +170,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "准备或初始化步骤",
+   "desc": "准备或初始化步骤；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -191,7 +191,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "页内连接点",
+   "desc": "页内连接点；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -213,7 +213,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "断开连接标记",
+   "desc": "断开连接标记；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -232,7 +232,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "延迟等待操作",
+   "desc": "延迟等待操作；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -254,7 +254,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "数据存储符号",
+   "desc": "数据存储符号；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -273,7 +273,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "数据检索操作",
+   "desc": "数据检索操作；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -292,7 +292,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "文档输出符号",
+   "desc": "文档输出符号；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -313,7 +313,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "多文档输出",
+   "desc": "多文档输出；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -334,7 +334,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "终端显示输出",
+   "desc": "终端显示输出；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -355,7 +355,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "注释说明线",
+   "desc": "注释说明线；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -377,7 +377,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "虚线双向关联",
+   "desc": "虚线双向关联；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -398,7 +398,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "循环结构框架",
+   "desc": "循环结构框架；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -419,7 +419,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "子程序调用分支",
+   "desc": "子程序调用分支；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -440,7 +440,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 160 120",
-   "desc": "单一集合表示",
+   "desc": "单一集合表示；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -461,7 +461,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 240 160",
-   "desc": "两集合韦恩图",
+   "desc": "两集合韦恩图；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -482,7 +482,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 240 160",
-   "desc": "三集合韦恩图",
+   "desc": "三集合韦恩图；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -503,7 +503,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 160 120",
-   "desc": "子集包含关系",
+   "desc": "子集包含关系；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -524,7 +524,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 240 160",
-   "desc": "不相交集合",
+   "desc": "不相交集合；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -545,7 +545,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 160 120",
-   "desc": "全集与子集",
+   "desc": "全集与子集；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -566,7 +566,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 240 160",
-   "desc": "集合并集阴影",
+   "desc": "集合并集阴影；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -587,7 +587,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 240 160",
-   "desc": "集合交集阴影",
+   "desc": "集合交集阴影；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -609,7 +609,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 240 160",
-   "desc": "欧拉图三层嵌套",
+   "desc": "欧拉图三层嵌套；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -630,7 +630,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 240 160",
-   "desc": "三级层次金字塔",
+   "desc": "三级层次金字塔；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -651,7 +651,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 240 160",
-   "desc": "四级层次金字塔",
+   "desc": "四级层次金字塔；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -670,7 +670,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 160 120",
-   "desc": "漏斗筛选分层",
+   "desc": "漏斗筛选分层；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -690,7 +690,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 160 120",
-   "desc": "同心圆环结构",
+   "desc": "同心圆环结构；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -710,7 +710,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 160 120",
-   "desc": "靶心同心环",
+   "desc": "靶心同心环；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -730,7 +730,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 320 240",
-   "desc": "三层树形结构",
+   "desc": "三层树形结构；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -772,7 +772,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 320 240",
-   "desc": "双泳道流程图",
+   "desc": "双泳道流程图；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -792,7 +792,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 400 240",
-   "desc": "三泳道流程图",
+   "desc": "三泳道流程图；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -812,7 +812,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 320 240",
-   "desc": "纵向泳道框架",
+   "desc": "纵向泳道框架；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -832,7 +832,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 240 240",
-   "desc": "四象限分析矩阵",
+   "desc": "四象限分析矩阵；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -852,7 +852,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 320 240",
-   "desc": "优先级四象限矩阵",
+   "desc": "优先级四象限矩阵；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -873,7 +873,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 400 240",
-   "desc": "四任务简易甘特图",
+   "desc": "四任务简易甘特图；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -894,7 +894,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 320 240",
-   "desc": "三列看板面板",
+   "desc": "三列看板面板；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -915,7 +915,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 320 240",
-   "desc": "RACI责任分配表",
+   "desc": "RACI责任分配表；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -936,7 +936,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 320 240",
-   "desc": "泳道内流程节点",
+   "desc": "泳道内流程节点；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -956,7 +956,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 400 240",
-   "desc": "四节点横向时间轴",
+   "desc": "四节点横向时间轴；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -976,7 +976,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 240 320",
-   "desc": "四节点纵向时间轴",
+   "desc": "四节点纵向时间轴；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -996,7 +996,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 480 160",
-   "desc": "四季度里程碑路线",
+   "desc": "四季度里程碑路线；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1017,7 +1017,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "逻辑与门符号",
+   "desc": "逻辑与门符号；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1038,7 +1038,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "逻辑或门符号",
+   "desc": "逻辑或门符号；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1059,7 +1059,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "逻辑非门符号",
+   "desc": "逻辑非门符号；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1080,7 +1080,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "逻辑与非门符号",
+   "desc": "逻辑与非门符号；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1101,7 +1101,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "逻辑或非门符号",
+   "desc": "逻辑或非门符号；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1122,7 +1122,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "逻辑异或门符号",
+   "desc": "逻辑异或门符号；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1143,7 +1143,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "逻辑同或门符号",
+   "desc": "逻辑同或门符号；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1165,7 +1165,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "D触发器符号",
+   "desc": "D触发器符号；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1186,7 +1186,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "多路复用器梯形",
+   "desc": "多路复用器梯形；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1207,7 +1207,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "解复用器梯形",
+   "desc": "解复用器梯形；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1227,7 +1227,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "比较器三角符号",
+   "desc": "比较器三角符号；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1248,7 +1248,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 96 48",
-   "desc": "求和运算节点",
+   "desc": "求和运算节点；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1269,7 +1269,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "继电器触点符号",
+   "desc": "继电器触点符号；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1290,7 +1290,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 320 240",
-   "desc": "三态状态机示意",
+   "desc": "三态状态机示意；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1310,7 +1310,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "圆柱数据库符号",
+   "desc": "圆柱数据库符号；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1331,7 +1331,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "三层堆叠数据库",
+   "desc": "三层堆叠数据库；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1352,7 +1352,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "FIFO队列框",
+   "desc": "FIFO队列框；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1373,7 +1373,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "LIFO栈框",
+   "desc": "LIFO栈框；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1414,7 +1414,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "过滤漏斗标签",
+   "desc": "过滤漏斗标签；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1436,7 +1436,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "合并分流菱形节点",
+   "desc": "合并分流菱形节点；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1457,7 +1457,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "UML活动图分叉条",
+   "desc": "UML活动图分叉条；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1478,7 +1478,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 120 80",
-   "desc": "UML活动图汇合条",
+   "desc": "UML活动图汇合条；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1499,7 +1499,7 @@
    "category": "11-diagrams-charts",
    "subdir": "flowchart-syntax",
    "canvas": "0 0 160 120",
-   "desc": "循环迭代计数器示意",
+   "desc": "循环迭代计数器示意；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1553,7 +1553,7 @@
   },
   {
    "file": "075-arrow-dashed-line.svg",
-   "name_zh": "虚线箭头",
+   "name_zh": "虚线箭头（实验室流程与设备）",
    "name_en": "Dashed Arrow",
    "tags": [
     "arrow",
@@ -1601,7 +1601,7 @@
   },
   {
    "file": "077-arrow-line-elbow.svg",
-   "name_zh": "折线箭头",
+   "name_zh": "折线箭头（实验室流程与设备）",
    "name_en": "Elbow Arrow",
    "tags": [
     "arrow",
@@ -1839,7 +1839,7 @@
   },
   {
    "file": "087-database-cylinder-2.svg",
-   "name_zh": "数据库圆柱",
+   "name_zh": "数据库圆柱（实验室流程与设备）",
    "name_en": "Database Cylinder",
    "tags": [
     "database",

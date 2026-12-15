@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-freezer-minus20" data-cat="hc" data-spec="128"
-     data-tags="freezer,-20c,storage,lab" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hc-freezer-minus20" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="freezer,-20c,storage,lab,低温冰箱（-20°c）,laboratory freezer (-20°c),laboratory,minus20" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="低温冰箱（-20°C）" data-name-en="Laboratory Freezer (-20°C)">
   <title id="t">低温冰箱（-20°C） / Laboratory Freezer (-20°C)</title>
   <desc id="d">低温冰箱，-20°C储存</desc>
   <g id="body"><rect x="24" y="12" width="80" height="104" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

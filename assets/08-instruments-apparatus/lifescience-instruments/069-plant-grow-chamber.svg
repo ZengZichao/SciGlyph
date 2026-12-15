@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ls-plant-grow-chamber" data-cat="ls" data-spec="128"
-     data-tags="plant,growth,chamber,light,temperature,humidity,photoperiod" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ls-plant-grow-chamber" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="plant,growth,chamber,light,temperature,humidity,photoperiod,植物生长培养箱,plant growth chamber,grow" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="植物生长培养箱" data-name-en="Plant Growth Chamber">
   <title id="t">植物生长培养箱 / Plant Growth Chamber</title>
   <desc id="d">植物生长培养箱：光照控制、温湿度、CO₂、多层搁架。</desc>
   <g id="body">

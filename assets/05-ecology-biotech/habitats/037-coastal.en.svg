@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-coastal d-coastal" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-coastal d-coastal" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="近海水" data-name-en="Coastal water" data-tags="coastal,vibrio,diatom,sand,近海水,coastal water,water">
   <title id="t-coastal">Coastal water</title>
   <desc id="d-coastal">Coastal marine with sand bottom, Vibrio and diatom</desc>
   

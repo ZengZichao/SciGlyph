@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="一分为二节点" data-name-en="merge-split-node" data-cat="flowchart-logic" aria-labelledby="t-69 d-69" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="一分为二节点" data-name-en="Merge-Split-Node" data-cat="11-diagrams-charts" aria-labelledby="t-69 d-69" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="merge,split,diamond,一分为二节点,merge-split-node,node">
   <title id="t-69">一分为二节点 / Merge-Split-Node</title>
-  <desc id="d-69">合并分流菱形节点</desc>
+  <desc id="d-69">合并分流菱形节点；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-69-一分为二节点">
     <polygon points="60,10 100,40 60,70 20,40" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
     <line fill="none" x1="5" y1="40" x2="20" y2="40" stroke="#1B2733" stroke-width="1.5"/>

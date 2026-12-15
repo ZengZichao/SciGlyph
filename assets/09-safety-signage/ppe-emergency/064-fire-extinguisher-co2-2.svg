@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-fire-extinguisher-co2" data-cat="sf" data-spec="128"
-     data-tags="fire extinguisher,co2,horn,carbon dioxide" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-fire-extinguisher-co2" data-cat="09-safety-signage" data-spec="128"
+     data-tags="fire extinguisher,co2,horn,carbon dioxide,co2灭火器,fire extinguisher co2,fire,extinguisher" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="CO2灭火器" data-name-en="Fire Extinguisher CO2">
   <title id="t">CO2灭火器 / Fire Extinguisher CO2</title>
   <desc id="d">二氧化碳灭火器，喇叭喷口，瓶体较高。</desc>
   <g id="body"><rect x="44" y="36" width="40" height="76" rx="6" fill="#33414F" stroke="none" data-ls="dark"/>

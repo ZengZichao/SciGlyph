@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-48 d-48" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-48 d-48" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="共树(宿主-寄生虫)" data-name-en="Cophylogenetic Tree" data-tags="phylogenetic tree,cophylo tree,cophylogenetic,jane,core-pa,host,parasite,skeleton template,phylogenetics,共树(宿主-寄生虫)">
   <title id="t-48">共树(宿主-寄生虫) / Cophylogenetic Tree</title>
-  <desc id="d-48">骨架，配合Jane/CoRe-PA使用。宿主-寄生虫共系统发育双树配对图。 关键词: phylogenetic tree, cophylo tree, Cophylogenetic, Jane, CoRe-PA, Host, Parasite, skeleton template, phylogenetics</desc>
+  <desc id="d-48">骨架，配合Jane/CoRe-PA使用。宿主-寄生虫共系统发育双树配对图。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g data-name="host-tree">
     <text x="100" y="25" font-size="10" font-family="Inter,Helvetica,Arial,sans-serif" fill="#8C6D3F" data-pp="host" text-anchor="middle">Host</text>

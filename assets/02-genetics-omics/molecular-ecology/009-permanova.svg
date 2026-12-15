@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-permanova d-permanova" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-permanova d-permanova" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="PERMANOVA结果" data-name-en="PERMANOVA results" data-tags="permanova,pcoa,r²,permutation,permanova结果,permanova results,results">
 <title id="t-permanova">PERMANOVA结果 / PERMANOVA results</title>
-<desc id="d-permanova">PCoA散点分组, 各组质心与1/SD椭圆, 侧边结果表R²与p值, 置换检验示意 关键词: PERMANOVA, PCoA, R², permutation</desc>
+<desc id="d-permanova">PCoA散点分组, 各组质心与1/SD椭圆, 侧边结果表R²与p值, 置换检验示意</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="600.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="200.0" y="22.0" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">PERMANOVA</text>

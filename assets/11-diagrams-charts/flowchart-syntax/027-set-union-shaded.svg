@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" data-name-zh="并集阴影" data-name-en="set-union-shaded" data-cat="flowchart-logic" aria-labelledby="t-27 d-27" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" data-name-zh="并集阴影" data-name-en="Set-Union-Shaded" data-cat="11-diagrams-charts" aria-labelledby="t-27 d-27" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="set,union,并集阴影,set-union-shaded,shaded">
   <title id="t-27">并集阴影 / Set-Union-Shaded</title>
-  <desc id="d-27">集合并集阴影</desc>
+  <desc id="d-27">集合并集阴影；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-27-并集阴影">
     <circle cx="95" cy="80" r="50" fill="#0072B2" stroke="none" data-drole="series-1"/>
     <circle cx="145" cy="80" r="50" fill="#0072B2" stroke="none" data-drole="series-1"/>

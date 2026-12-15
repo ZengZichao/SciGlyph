@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-16 d-16" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-16 d-16" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="16S vs 多基因标记拓扑比较" data-name-en="16S vs MLS Tree" data-tags="phylogenetic tree,16s mltree compare,mls,phylophlan,gtdb-tk,skeleton template,16s vs 多基因标记拓扑比较,16s vs mls tree,16s,tree">
   <title id="t-16">16S vs 多基因标记拓扑比较 / 16S vs MLS Tree</title>
-  <desc id="d-16">骨架，配合PhyloPhlAn/GTDB-Tk使用。左：16S树把 A、B 聚为一支；右：多基因标记树把 A、C 聚为一支（拓扑冲突），D、E 两树一致。同色底=两树中发生挪动的并系。 关键词: phylogenetic tree, 16s mltree compare, MLS, PhyloPhlAn, GTDB-Tk, skeleton template</desc>
+  <desc id="d-16">骨架，配合PhyloPhlAn/GTDB-Tk使用。左：16S树把 A、B 聚为一支；右：多基因标记树把 A、C 聚为一支（拓扑冲突），D、E 两树一致。同色底=两树中发生挪动的并系。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp16__clades" data-name="clade-shading">
     <rect x="102.7" y="24.0" width="34.6" height="92.0" fill="#6C3FA0" data-pp="gene" fill-opacity="0.12" data-name="clade-A16S"/>

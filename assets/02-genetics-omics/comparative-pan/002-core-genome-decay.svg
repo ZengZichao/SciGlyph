@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-comparative" role="img" aria-labelledby="t-core_genome_decay d-core_genome_decay" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-core_genome_decay d-core_genome_decay" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="核心基因组下降曲线" data-name-en="Core genome decay curve" data-tags="core,genome,decay,pangenome,asymptote,核心基因组下降曲线,core genome decay curve,curve">
 <title id="t-core_genome_decay">核心基因组下降曲线 / Core genome decay curve</title>
-<desc id="d-core_genome_decay">x基因组数y核心基因数多物种下降曲线加渐近线 关键词: core, genome, decay, pangenome, asymptote</desc>
+<desc id="d-core_genome_decay">x基因组数y核心基因数多物种下降曲线加渐近线</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="600.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="300.0" y="22.0" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Core Genome Decay</text>

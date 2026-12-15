@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="pp-pipetting-with-glove" data-cat="pp" data-spec="128"
-     data-tags="pipetting,glove,nitrile,pipette,correct technique" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pp-pipetting-with-glove" data-cat="09-safety-signage" data-spec="128"
+     data-tags="pipetting,glove,nitrile,pipette,correct technique,戴手套移液,pipetting with glove,with" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="戴手套移液" data-name-en="Pipetting with Glove">
   <title id="t">戴手套移液 / Pipetting with Glove</title>
   <desc id="d">正确移液姿势：戴丁腈手套，手持移液器，垂直插入液面。</desc>
   

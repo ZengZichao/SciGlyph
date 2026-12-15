@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sp-soxhlet-assembly" data-cat="sp" data-spec="128"
-     data-tags="soxhlet,assembly,extraction,condenser,complete" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sp-soxhlet-assembly" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="soxhlet,assembly,extraction,condenser,complete,索氏提取全套装置,soxhlet assembly" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="索氏提取全套装置" data-name-en="Soxhlet Assembly">
   <title id="t">索氏提取全套装置 / Soxhlet Assembly</title>
   <desc id="d">索氏提取全套：烧瓶+索氏+冷凝管</desc>
   <g id="body"><path d="M40 90 L88 90 L88 116 L40 116 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

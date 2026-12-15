@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-18_statistical_power d-18_statistical_power" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-18_statistical_power d-18_statistical_power" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="实验设计统计功效流程" data-name-en="Statistical Power Design" data-tags="bioinformatics workflow,statistical power,pwr,hypothesis,effect,calc,replicates,skeleton template,实验设计统计功效流程,statistical power design">
   <title id="t-18_statistical_power">实验设计统计功效流程 / Statistical Power Design</title>
-  <desc id="d-18_statistical_power">骨架流程：假设→效应量估计→统计功效计算→样本量确定→重复数→随机化→数据采集。工具：G*Power, pwr R包。输入：先验效应量；输出：实验设计方案。 关键词: bioinformatics workflow, statistical power, pwr, Hypothesis, Effect, Calc, Replicates, skeleton template</desc>
+  <desc id="d-18_statistical_power">骨架流程：假设→效应量估计→统计功效计算→样本量确定→重复数→随机化→数据采集。工具：G*Power, pwr R包。输入：先验效应量；输出：实验设计方案。</desc>
 <defs>
   <marker id="pp18__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

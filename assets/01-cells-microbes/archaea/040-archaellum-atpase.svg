@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-archaellum_atpase d-archaellum_atpase" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-archaellum_atpase d-archaellum_atpase" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="古鞭毛ATP酶" data-name-en="Archaellum ATPase" data-tags="archaellum,atpase,motor,atp-driven,古鞭毛atp酶,archaellum atpase">
   <title id="t-archaellum_atpase">古鞭毛ATP酶 / Archaellum ATPase</title>
-  <desc id="d-archaellum_atpase">ATP-driven archaellum motor complex. 关键词: archaellum, ATPase, motor, ATP-driven</desc>
+  <desc id="d-archaellum_atpase">古鞭毛ATP酶：细胞与微生物形态结构 · 古菌类插画素材，表现古鞭毛atp酶，用于科研图版示意。</desc>
   
   <g id="layer-body-archaellum_atpase" data-name="body">
     <rect x="10" y="55" width="80" height="6" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="0.5" rx="2" fill-opacity="0.4"/>

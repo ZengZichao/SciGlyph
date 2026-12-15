@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     class="pp-diagram pp-tree-decor" role="img" aria-labelledby="t-43 d-43" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-43 d-43" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="树+条形图面板" data-name-en="Tree+Bar Panel Template" data-tags="tree,bar,panel,association,树+条形图面板,tree+bar panel template,template">
 <title id="t-43">树+条形图面板 / Tree+Bar Panel Template</title>
-<desc id="d-43">左侧迷你树右侧条形图每末端一根条共享y对齐线加轴 关键词: tree, bar, panel, association</desc>
+<desc id="d-43">左侧迷你树右侧条形图每末端一根条共享y对齐线加轴</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="400.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <line x1="30.0" y1="200.0" x2="70.0" y2="200.0" stroke="#1B2733" stroke-width="1.5" data-pp="ink" stroke-linecap="round"/>

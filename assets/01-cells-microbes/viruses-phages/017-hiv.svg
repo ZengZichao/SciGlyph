@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-hiv d-hiv" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-hiv d-hiv" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="HIV(锥形衣壳)" data-name-en="HIV conical capsid retrovirus" data-tags="hiv,retrovirus,conical capsid,gp120,gp41,hiv(锥形衣壳),hiv conical capsid retrovirus,conical,capsid">
   <title id="t-hiv">HIV(锥形衣壳) / HIV conical capsid retrovirus</title>
-  <desc id="d-hiv">HIV(逆转录病毒科Retroviridae)。脂质包膜含gp120/gp41刺突复合物。内部锥形衣壳(conical capsid)含两条ssRNA(+)。关键词: HIV, retrovirus, conical capsid, gp120, gp41</desc>
+  <desc id="d-hiv">HIV(逆转录病毒科Retroviridae)。脂质包膜含gp120/gp41刺突复合物。内部锥形衣壳(conical capsid)含两条ssRNA(+)。</desc>
   <g id="layer-body-hiv" data-name="body">
     <!-- Envelope -->
     <circle cx="50" cy="48" r="30" fill="#F4F1EA" data-pp="bg" stroke="#8C6D3F" stroke-width="2"/>

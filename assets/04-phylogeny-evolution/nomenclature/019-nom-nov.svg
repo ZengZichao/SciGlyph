@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-nomenclature" role="img" aria-labelledby="t-nom_nov d-nom_nov" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-nom_nov d-nom_nov" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="替换名" data-name-en="nom. nov. (nomen novum)" data-tags="nom. nov.,nomen novum,替换名,nom. nov. (nomen novum),nom,nov,nomen,novum">
   <title id="t-nom_nov">替换名 / nom. nov. (nomen novum)</title>
-  <desc id="d-nom_nov">Nomenclatural act: nom. nov. 关键词: nom. nov., nomen novum</desc>
+  <desc id="d-nom_nov">替换名：系统发育与进化 · 命名法规类示意图表素材，表现替换名，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <text x="35" y="40" text-anchor="middle" font-size="7" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" fill="#93A0AC" data-pp="muted">old</text>

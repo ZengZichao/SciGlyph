@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="RC低通" data-name-en="circuit-rc-lowpass" data-cat="physics-electronics" aria-labelledby="t-46 d-46" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="RC低通" data-name-en="Circuit-Rc-Lowpass" data-cat="11-diagrams-charts" aria-labelledby="t-46 d-46" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="rc,低通,滤波,rc低通,circuit-rc-lowpass,circuit,lowpass">
   <title id="t-46">RC低通 / Circuit-Rc-Lowpass</title>
-  <desc id="d-46">RC低通滤波电路</desc>
+  <desc id="d-46">RC低通滤波电路；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-46-RC低通">
     <line x1="40" y1="100" x2="120" y2="100" stroke="#1B2733" stroke-width="2" fill="none"/>
     <rect x="120" y="85" width="60" height="30" fill="none" stroke="#1B2733" stroke-width="2"/>

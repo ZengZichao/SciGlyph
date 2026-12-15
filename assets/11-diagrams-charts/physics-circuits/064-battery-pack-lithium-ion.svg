@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="el-battery-pack-lithium-ion" data-cat="el" data-spec="128"
-     data-tags="battery,lithium,ion,pack,bms,锂电池,电池组" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="el-battery-pack-lithium-ion" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="battery,lithium,ion,pack,bms,锂电池,电池组,锂电池组,lithium ion battery pack" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="锂电池组" data-name-en="Lithium Ion Battery Pack">
   <title id="t">锂电池组 / Lithium Ion Battery Pack</title>
   <desc id="d">锂电池组：单体并排+BMS+端子。</desc>
   <g id="body"><rect x="20" y="30" width="16" height="52" rx="3" fill="#2B7DE9" stroke="#1B2733" stroke-width="1.5" data-ls="accent" data-ls-stroke="stroke"/>

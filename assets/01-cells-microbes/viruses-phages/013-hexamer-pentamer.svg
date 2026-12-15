@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-hexamer_pentamer d-hexamer_pentamer" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-hexamer_pentamer d-hexamer_pentamer" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="衣壳亚基装配" data-name-en="Capsid hexamer pentamer assembly" data-tags="capsomere,pentamer,hexamer,capsid assembly,衣壳亚基装配,capsid hexamer pentamer assembly,capsid,assembly">
   <title id="t-hexamer_pentamer">衣壳亚基装配 / Capsid hexamer pentamer assembly</title>
-  <desc id="d-hexamer_pentamer">二十面体衣壳由pentamer(五聚体,5-fold顶点)和hexamer(六聚体,面心)两种capsomere装配而成。12个pentamer+可变数量hexamer。关键词: capsomere, pentamer, hexamer, capsid assembly</desc>
+  <desc id="d-hexamer_pentamer">二十面体衣壳由pentamer(五聚体,5-fold顶点)和hexamer(六聚体,面心)两种capsomere装配而成。12个pentamer+可变数量hexamer。</desc>
   <g id="layer-body-hexamer_pentamer" data-name="body">
     <polygon points="30,20 40,14 50,20 50,32 40,38 30,32" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1" stroke-linejoin="round"/>
     <polygon points="50,20 60,14 70,20 70,32 60,38 50,32" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1" stroke-linejoin="round"/>

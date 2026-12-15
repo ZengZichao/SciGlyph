@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-heat_shock d-heat_shock" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-heat_shock d-heat_shock" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="热激转化" data-name-en="Heat Shock" data-tags="heat shock,cacl2,competent,热激转化,heat,shock">
   <title id="t-heat_shock">热激转化 / Heat Shock</title>
-  <desc id="d-heat_shock">Heat shock transformation with 42°C and ice steps. 42°C/冰浴时长为 E. coli 化学转化常用参数示例(示意), 因菌株与方案而异。关键词: heat shock, CaCl2, competent</desc>
+  <desc id="d-heat_shock">Heat shock transformation with 42°C and ice steps. 42°C/冰浴时长为 E. coli 化学转化常用参数示例(示意), 因菌株与方案而异。</desc>
   
   <g id="layer-body" data-name="body">
     <path d="M40,25 L40,60 Q40,65 45,65 L55,65 Q60,65 60,60 L60,25 Z" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" data-pp="bg"/>

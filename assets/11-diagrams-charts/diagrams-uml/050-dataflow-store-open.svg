@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="数据存储开口框" data-name-en="Dataflow Store Open" data-cat="diagrams-sw-uml" aria-labelledby="t-50 d-50" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="数据存储开口框" data-name-en="Dataflow Store Open" data-cat="11-diagrams-charts" aria-labelledby="t-50 d-50" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="store,open,dfd,数据存储开口框,dataflow store open,dataflow">
   <title id="t-50">数据存储开口框 / Dataflow Store Open</title>
   <desc id="d-50">数据流图开口矩形存储</desc>
   <g id="g-50-数据存储开口框">

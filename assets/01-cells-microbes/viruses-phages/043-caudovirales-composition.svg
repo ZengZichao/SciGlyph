@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-caudovirales_composition d-caudovirales_composition" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-caudovirales_composition d-caudovirales_composition" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="有尾病毒组成比例" data-name-en="Tailed Virus (Caudoviricetes) Composition" data-tags="caudoviricetes,caudovirales obsolete,tailed virus,composition,proportion,myoviridae,siphoviridae,podoviridae,phage morphology,有尾病毒组成比例">
   <title id="t-caudovirales_composition">有尾病毒组成比例 / Tailed Virus (Caudoviricetes) Composition</title>
-  <desc id="d-caudovirales_composition">有尾病毒(class Caudoviricetes，旧称“目 Caudovirales”已被 ICTV 废止)三个形态群的对比与占比示意：Myoviridae 粗收缩尾、Siphoviridae 长细尾、Podoviridae 短尾。底部堆叠条按三档占比归一化绘制（35/45/15，合计 95%，余 5% 为其他/未定），数值为基于培养噬菌体与宏基因组数据的示意估计(schematic, not to scale)。三段均用 virus 绿的三档透明度区分，不表示宿主域。关键词: Caudoviricetes, Caudovirales obsolete, tailed virus, composition, proportion, Myoviridae, Siphoviridae, Podoviridae, phage morphology</desc>
+  <desc id="d-caudovirales_composition">有尾病毒(class Caudoviricetes，旧称“目 Caudovirales”已被 ICTV 废止)三个形态群的对比与占比示意：Myoviridae 粗收缩尾、Siphoviridae 长细尾、Podoviridae 短尾。底部堆叠条按三档占比归一化绘制（35/45/15，合计 95%，余 5% 为其他/未定），数值为基于培养噬菌体与宏基因组数据的示意估计(schematic, not to scale)。三段均用 virus 绿的三档透明度区分，不表示宿主域。</desc>
   <rect x="0" y="0" width="100" height="100" fill="#F4F1EA" data-pp="bg"/>
   <g id="layer-body-caudovirales_composition" data-name="body">
     <polygon points="18.0,10.0 24.9,14.0 24.9,22.0 18.0,26.0 11.1,22.0 11.1,14.0" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>

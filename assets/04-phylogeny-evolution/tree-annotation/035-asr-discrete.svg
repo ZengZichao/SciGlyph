@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     class="pp-diagram pp-tree-decor" role="img" aria-labelledby="t-35 d-35" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-35 d-35" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="祖先状态重建: 离散性状" data-name-en="ASR: discrete" data-tags="asr,discrete,ancestral,state,binary,祖先状态重建: 离散性状,asr: discrete">
 <title id="t-35">祖先状态重建: 离散性状 / ASR: discrete</title>
-<desc id="d-35">离散双色分支概率深浅, 节点pie三要素同图 关键词: ASR, discrete, ancestral, state, binary</desc>
+<desc id="d-35">离散双色分支概率深浅, 节点pie三要素同图</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="400.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <line x1="40.0" y1="200.0" x2="100.0" y2="200.0" stroke="#2E86AB" stroke-width="2" data-pp="bacteria" stroke-linecap="round"/>

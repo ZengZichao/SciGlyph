@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-multi_panel_layout d-multi_panel_layout" class="pp-diagram pp-comparative" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-multi_panel_layout d-multi_panel_layout" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="比较基因组学多面板布局" data-name-en="Comparative genomics multi-panel layout" data-tags="multi-panel,layout,figure,比较基因组学多面板布局,comparative genomics multi-panel layout,comparative,genomics,multi,panel">
   <title id="t-multi_panel_layout">比较基因组学多面板布局 / Comparative genomics multi-panel layout</title>
-  <desc id="d-multi_panel_layout">比较基因组学多面板布局骨架。schematic, not to scale. 关键词: multi-panel, layout, figure</desc>
+  <desc id="d-multi_panel_layout">比较基因组学多面板布局骨架。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="panel-frames">

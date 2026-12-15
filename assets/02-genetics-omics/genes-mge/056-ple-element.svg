@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-56_ple_element d-56_ple_element" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-56_ple_element d-56_ple_element" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="PLE/IMEX元件" data-name-en="PLE/IMEX Elements" data-tags="ple,imex,satellite element,phage-dependent,ple/imex元件,ple/imex elements,elements,element">
   <title id="t-56_ple_element">PLE/IMEX元件 / PLE/IMEX Elements</title>
-  <desc id="d-56_ple_element">寄生性染色体元件(PLE): 依赖噬菌体包装的卫星元件。IMEX: 整合性移动元件。关键词: PLE, IMEX, satellite element, phage-dependent</desc>
+  <desc id="d-56_ple_element">寄生性染色体元件(PLE): 依赖噬菌体包装的卫星元件。IMEX: 整合性移动元件。</desc>
   <g id="layer-body" data-name="body">
     <line x1="5" y1="45" x2="95" y2="45" stroke="#6C3FA0" data-pp="gene" stroke-width="2" />
         <rect x="30" y="38" width="20" height="14" rx="1" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1" />

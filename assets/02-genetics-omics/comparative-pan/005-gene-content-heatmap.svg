@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-gene_content_heatmap d-gene_content_heatmap" class="pp-diagram pp-comparative" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-gene_content_heatmap d-gene_content_heatmap" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="基因内容热图" data-name-en="Gene content presence/absence heatmap" data-tags="gene content,presence,absence,基因内容热图,gene content presence/absence heatmap,gene,content,heatmap">
   <title id="t-gene_content_heatmap">基因内容热图 / Gene content presence/absence heatmap</title>
-  <desc id="d-gene_content_heatmap">基因家族存在/缺失热图。schematic, not to scale. 关键词: gene content, presence, absence</desc>
+  <desc id="d-gene_content_heatmap">基因家族存在/缺失热图。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="heatmap">

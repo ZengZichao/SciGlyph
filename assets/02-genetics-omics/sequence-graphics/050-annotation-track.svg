@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-annotation_track d-annotation_track" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-annotation_track d-annotation_track" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="注释轨道" data-name-en="Annotation Track (Functional Categories)" data-tags="annotation,functional category,cog,color bar,genome browser,gene call,注释轨道,annotation track (functional categories),track,functional">
 <title id="t-annotation_track">注释轨道 / Annotation Track (Functional Categories)</title>
-<desc id="d-annotation_track">功能类别色条注释轨道(示意,基因长度与位置为示例数据,不按真实坐标缩放)。色条颜色表示注释的功能类别,遵循语义配色:metabolism=代谢、gene=信息加工与调控、mge=移动元件、alert=毒力与耐药、host=表面与分泌、muted=未知功能;此处不使用域色(bacteria/archaea/virus)。关键词: annotation, functional category, COG, color bar, genome browser, gene call</desc>
+<desc id="d-annotation_track">功能类别色条注释轨道(示意,基因长度与位置为示例数据,不按真实坐标缩放)。色条颜色表示注释的功能类别,遵循语义配色:metabolism=代谢、gene=信息加工与调控、mge=移动元件、alert=毒力与耐药、host=表面与分泌、muted=未知功能;此处不使用域色(bacteria/archaea/virus)。</desc>
 <g data-name="body"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
 <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Annotation Track (Functional Categories)</text>
 <line x1="40" y1="80" x2="560" y2="80" stroke="#1B2733" data-pp="ink" stroke-width="1.5" />

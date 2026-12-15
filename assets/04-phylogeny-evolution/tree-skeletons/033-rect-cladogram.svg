@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-01 d-01" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-01 d-01" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="矩形枝杈树" data-name-en="Rectangular Cladogram" data-tags="phylogenetic tree,rect cladogram,rectangular,fasttree,iq-tree,skeleton template,矩形枝杈树,rectangular cladogram,cladogram,rect">
   <title id="t-01">矩形枝杈树 / Rectangular Cladogram</title>
   <desc id="d-01">追加 "图内不画比例尺，仅以文字注明枝长未按比例。"（w302 已申请的比例尺描述需随</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>

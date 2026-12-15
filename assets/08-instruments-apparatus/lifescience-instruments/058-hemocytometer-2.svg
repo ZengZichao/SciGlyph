@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ls-hemocytometer" data-cat="ls" data-spec="128"
-     data-tags="hemocytometer,counting,chamber,grid,manual,cell,count" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">血球计数板 / Hemocytometer</title>
+     data-id="ls-hemocytometer" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="hemocytometer,counting,chamber,grid,manual,cell,count,血球计数板" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="血球计数板" data-name-en="Hemocytometer (LabFlow)">
+  <title id="t">血球计数板 / Hemocytometer (LabFlow)</title>
   <desc id="d">血球计数板：计数室、盖玻片、网格刻线、手动计数。</desc>
   <g id="body">
     <rect x="22" y="24" width="84" height="80" rx="5" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="gl-pear-flask" data-cat="gl" data-spec="128"
-     data-tags="pear,flask,round,rotavap,evaporation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="gl-pear-flask" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="pear,flask,round,rotavap,evaporation,梨形瓶,pear flask" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="梨形瓶" data-name-en="Pear Flask">
   <title id="t">梨形瓶 / Pear Flask</title>
   <desc id="d">梨形瓶，圆底渐窄至瓶口，用于旋转蒸发。</desc>
   <g id="body"><path d="M56 10 L56 32 Q26 40 30 62 L44 94 Q46 112 64 112 Q82 112 84 94 L98 62 Q102 40 72 32 L72 10 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

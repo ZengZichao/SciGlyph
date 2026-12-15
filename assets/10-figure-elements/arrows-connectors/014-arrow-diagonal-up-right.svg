@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="右上斜箭头" data-name-en="arrow diagonal up right" data-cat="arrows-connectors" aria-labelledby="t-14 d-14" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="右上斜箭头" data-name-en="Arrow Diagonal Up Right" data-cat="10-figure-elements" aria-labelledby="t-14 d-14" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="arrow,diagonal,up-right,slant,右上斜箭头,arrow diagonal up right,right">
   <title id="t-14">右上斜箭头 / Arrow Diagonal Up Right</title>
-  <desc id="d-14">右上对角线箭头</desc>
+  <desc id="d-14">右上对角线箭头；图版构件 · 箭头与连接件类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-14-右上斜箭头">
     <line x1="14" y1="38" x2="72" y2="14" stroke="#1B2733" stroke-width="2" fill="none"/>
     <polygon points="72,10 82,14 74,22" fill="#1B2733"/>

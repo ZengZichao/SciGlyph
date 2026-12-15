@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-aa_property_ribbon d-aa_property_ribbon" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-aa_property_ribbon d-aa_property_ribbon" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="氨基酸性质色带" data-name-en="Amino Acid Property Color Ribbon" data-tags="amino acid,hydrophobic,charge,polar,property,氨基酸性质色带,amino acid property color ribbon,amino,acid,color">
 <title id="t-aa_property_ribbon">氨基酸性质色带 / Amino Acid Property Color Ribbon</title>
-<desc id="d-aa_property_ribbon">氨基酸按疏水/电荷/极性分类色带。关键词: amino acid, hydrophobic, charge, polar, property</desc>
+<desc id="d-aa_property_ribbon">氨基酸按疏水/电荷/极性分类色带。</desc>
 <g data-name="body"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
 <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Amino Acid Property Ribbon</text>
 <text x="30" y="85" font-size="10" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">Hydrophobic</text><rect x="140" y="70" width="38" height="28" rx="3" fill="#00857A" data-pp="metabolism" fill-opacity="0.3" stroke="#00857A" stroke-width="1" />

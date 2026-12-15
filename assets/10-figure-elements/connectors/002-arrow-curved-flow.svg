@@ -1,4 +1,4 @@
-<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-cat="10-figure-elements" data-series="icon24" data-name-zh="弧线箭头" data-name-en="Arrow Curved Flow" data-tags="弧线箭头,arrow curved flow,arrow,curved,flow">
   <title id="t">弧线箭头 / Arrow Curved Flow</title>
   <desc id="d">弯曲路径+箭头+控制点</desc>
   <path d="M3 18 Q3 6 15 4 Q21 4 21 10"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="st-reagent-bottle-wide-mouth" data-cat="st" data-spec="128"
-     data-tags="reagent,bottle,wide mouth,western,storage,solid" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="st-reagent-bottle-wide-mouth" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="reagent,bottle,wide mouth,western,storage,solid,广口试剂瓶,wide mouth reagent bottle,wide,mouth" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="广口试剂瓶" data-name-en="Wide Mouth Reagent Bottle">
   <title id="t">广口试剂瓶 / Wide Mouth Reagent Bottle</title>
   <desc id="d">广口试剂瓶，宽口便于取用固体与配制缓冲液。</desc>
   <g id="body"><path d="M46 16 L46 30 L30 40 L30 108 Q30 114 36 114 L92 114 Q98 114 98 108 L98 40 L82 30 L82 16 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="gl-dean-stark-trap" data-cat="gl" data-spec="128"
-     data-tags="dean-stark,water-separator,azeotropic,蒸馏,除水" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="gl-dean-stark-trap" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="dean-stark,water-separator,azeotropic,蒸馏,除水,分水器（dean-stark）,dean-stark trap,dean,stark,trap" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="分水器（Dean-Stark）" data-name-en="Dean-Stark Trap">
   <title id="t">分水器（Dean-Stark） / Dean-Stark Trap</title>
   <desc id="d">Dean-Stark分水器：共沸蒸馏除水，冷凝液在收集管中分层，水相留存、有机相溢流回流。</desc>
   <g id="body"><path d="M44 14 L44 50 L38 56 L38 108 Q38 114 44 114 L84 114 Q90 114 90 108 L90 56 L84 50 L84 14 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/><path d="M84 70 L100 60 L100 54 L84 64 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

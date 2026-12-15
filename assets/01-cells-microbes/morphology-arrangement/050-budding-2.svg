@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-morphology" role="img" aria-labelledby="t-budding d-budding" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-budding">出芽菌 / Budding</title>
-  <desc id="d-budding">出芽繁殖的细菌。关键词: budding, reproduction, bud</desc>
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-budding d-budding" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="出芽菌" data-name-en="Budding (Atlas)" data-tags="budding,reproduction,bud,出芽菌">
+  <title id="t-budding">出芽菌 / Budding (Atlas)</title>
+  <desc id="d-budding">出芽繁殖的细菌；细胞与微生物形态结构 · 形态与排列类微生物图谱素材，用于科研图版示意。</desc>
   
   <g id="layer-body-1" data-name="body">
     <circle cx="45" cy="55" r="20" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/><circle cx="68" cy="38" r="10" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/>

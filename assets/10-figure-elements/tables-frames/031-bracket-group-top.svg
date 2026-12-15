@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="顶部大括号分组" data-name-en="bracket-group-top" data-cat="tables-frames" aria-labelledby="t-31 d-31" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="顶部大括号分组" data-name-en="Bracket-Group-Top" data-cat="10-figure-elements" aria-labelledby="t-31 d-31" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="大括号,分组,顶部标记,顶部大括号分组,bracket-group-top,bracket,group,top">
   <title id="t-31">顶部大括号分组 / Bracket-Group-Top</title>
-  <desc id="d-31">顶部大括号分组标记</desc>
+  <desc id="d-31">顶部大括号分组标记；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-31-顶部大括号分组" transform="translate(0,68)">
     <line x1="60" y1="50" x2="60" y2="40" stroke="#1B2733" stroke-width="1.5" fill="none"/>
     <line x1="60" y1="40" x2="160" y2="40" stroke="#1B2733" stroke-width="1.5" fill="none"/>

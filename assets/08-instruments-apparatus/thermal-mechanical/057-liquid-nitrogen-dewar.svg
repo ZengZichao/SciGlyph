@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-liquid-nitrogen-dewar" data-cat="hc" data-spec="128"
-     data-tags="liquid-nitrogen,dewar,cryogenic,ln2,cold" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hc-liquid-nitrogen-dewar" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="liquid-nitrogen,dewar,cryogenic,ln2,cold,杜瓦罐（液氮）,liquid nitrogen dewar,liquid,nitrogen" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="杜瓦罐（液氮）" data-name-en="Liquid Nitrogen Dewar">
   <title id="t">杜瓦罐（液氮） / Liquid Nitrogen Dewar</title>
   <desc id="d">杜瓦罐+颈+液位+蒸汽线</desc>
   <g id="body"><path d="M36 30 L92 30 L92 108 Q92 116 84 116 L44 116 Q36 116 36 108 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-10_ice_element d-10_ice_element" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-10_ice_element d-10_ice_element" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="ICE/IMEX" data-name-en="ICE (Integrative Conjugative Element)" data-tags="ice,imex,integrative,conjugative,ice/imex,ice (integrative conjugative element),element">
   <title id="t-10_ice_element">ICE/IMEX / ICE (Integrative Conjugative Element)</title>
-  <desc id="d-10_ice_element">整合性接合元件。染色体整合+接合转移能力。含int(整合酶)+T4SS+oriT。IMEX为整合性移动元件。关键词: ICE, IMEX, integrative, conjugative</desc>
+  <desc id="d-10_ice_element">整合性接合元件。染色体整合+接合转移能力。含int(整合酶)+T4SS+oriT。IMEX为整合性移动元件。</desc>
   <g id="layer-body" data-name="body">
     <line x1="5" y1="45" x2="95" y2="45" stroke="#6C3FA0" data-pp="gene" stroke-width="2"/>
         <rect x="20" y="38" width="25" height="14" rx="1" fill="#E8871E" data-pp="mge" stroke="#1B2733" stroke-width="1"/>

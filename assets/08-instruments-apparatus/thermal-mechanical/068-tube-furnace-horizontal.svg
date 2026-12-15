@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-tube-furnace-horizontal" data-cat="hc" data-spec="128"
-     data-tags="tube-furnace,horizontal,alumina,gas,heating" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hc-tube-furnace-horizontal" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="tube-furnace,horizontal,alumina,gas,heating,管式炉（水平）,horizontal tube furnace,tube,furnace" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="管式炉（水平）" data-name-en="Horizontal Tube Furnace">
   <title id="t">管式炉（水平） / Horizontal Tube Furnace</title>
   <desc id="d">管式炉+刚玉管+进气箭头</desc>
   <g id="body"><rect x="16" y="36" width="96" height="56" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

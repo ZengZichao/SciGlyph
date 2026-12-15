@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sp-tlc-chamber-development" data-cat="sp" data-spec="128"
-     data-tags="tlc,chamber,development,tank" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sp-tlc-chamber-development" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="tlc,chamber,development,tank,层析缸,tlc development chamber" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="层析缸（展开中）" data-name-en="TLC Development Chamber">
   <title id="t">层析缸（展开中） / TLC Development Chamber</title>
   <desc id="d">薄层色谱展开缸，展开剂沿薄层板毛细上升并分离混合物</desc>
   <g id="body"><path d="M24 20 L104 20 L104 108 Q104 116 96 116 L32 116 Q24 116 24 108 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

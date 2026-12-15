@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="防火墙砖块" data-name-en="Node Firewall" data-cat="diagrams-sw-uml" aria-labelledby="t-61 d-61" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="防火墙砖块" data-name-en="Node Firewall" data-cat="11-diagrams-charts" aria-labelledby="t-61 d-61" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="firewall,security,node,防火墙砖块,node firewall">
   <title id="t-61">防火墙砖块 / Node Firewall</title>
-  <desc id="d-61">防火墙砖块图标</desc>
+  <desc id="d-61">防火墙砖块图标；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-61-防火墙砖块">
     <rect x="20" y="15" width="80" height="50" fill="#D55E00" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
     <line fill="none" x1="20" y1="30" x2="100" y2="30" stroke="#1B2733" stroke-width="0.75"/>

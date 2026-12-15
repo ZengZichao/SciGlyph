@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="横杠端头" data-name-en="head bar" data-cat="arrows-connectors" aria-labelledby="t-31 d-31" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="横杠端头" data-name-en="Head Bar" data-cat="10-figure-elements" aria-labelledby="t-31 d-31" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="head,bar,stop,cap,横杠端头,head bar">
   <title id="t-31">横杠端头 / Head Bar</title>
-  <desc id="d-31">横杠形线端头</desc>
+  <desc id="d-31">横杠形线端头；图版构件 · 箭头与连接件类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-31-横杠端头">
     <line x1="10" y1="24" x2="78" y2="24" stroke="#1B2733" stroke-width="1.5" fill="none"/>
     <rect x="78" y="14" width="4" height="20" fill="#1B2733"/>

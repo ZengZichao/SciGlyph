@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-deep_sea d-deep_sea" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-deep_sea d-deep_sea" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="深海" data-name-en="Deep sea" data-tags="deep,sea,piezophile,marine snow,深海,deep sea">
   <title id="t-deep_sea">深海 / Deep sea</title>
-  <desc id="d-deep_sea">Deep sea with depth gradient, sinking marine snow particles and piezophiles 关键词: deep, sea, piezophile, marine snow</desc>
+  <desc id="d-deep_sea">深海：生态·生境与应用 · 生境类插画素材，表现深海，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="5" y="10" width="90" height="75" rx="2" fill="#1B2733" stroke="none" stroke-width="0" data-pp="ink" fill-opacity="0.12"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-admixture_bars d-admixture_bars" class="pp-diagram pp-population-genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-admixture_bars d-admixture_bars" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="祖先成分条形图" data-name-en="ADMIXTURE ancestry bars" data-tags="admixture,ancestry,structure,祖先成分条形图,admixture ancestry bars,bars">
   <title id="t-admixture_bars">祖先成分条形图 / ADMIXTURE ancestry bars</title>
-  <desc id="d-admixture_bars">ADMIXTURE式祖先成分堆叠条。schematic, not to scale. 关键词: ADMIXTURE, ancestry, structure</desc>
+  <desc id="d-admixture_bars">祖先成分条形图：遗传信息与组学 · 群体基因组类示意图表素材，表现祖先成分条形图，用于科研图版示意。</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="admixture">

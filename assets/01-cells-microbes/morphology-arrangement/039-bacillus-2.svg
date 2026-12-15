@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-morphology" role="img" aria-labelledby="t-bacillus d-bacillus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-bacillus">杆菌 / Bacillus</title>
-  <desc id="d-bacillus">单个杆状细菌细胞，长宽比约3:1。关键词: bacillus, rod-shaped</desc>
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-bacillus d-bacillus" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="杆菌（微生物图谱）" data-name-en="Bacillus (Atlas)" data-tags="bacillus,rod-shaped,杆菌">
+  <title id="t-bacillus">杆菌（微生物图谱） / Bacillus (Atlas)</title>
+  <desc id="d-bacillus">单个杆状细菌细胞，长宽比约3:1。</desc>
   
   <g id="layer-body-1" data-name="body">
     <rect x="20.0" y="41.0" width="60" height="18" rx="9.0" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/>

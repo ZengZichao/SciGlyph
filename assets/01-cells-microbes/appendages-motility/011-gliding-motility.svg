@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-gliding_motility d-gliding_motility" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-gliding_motility d-gliding_motility" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="滑行运动" data-name-en="Gliding Motility" data-tags="gliding,a-motility,agl,glt,sprb,滑行运动,gliding motility,motility">
   <title id="t-gliding_motility">滑行运动 / Gliding Motility</title>
-  <desc id="d-gliding_motility">Flagella-independent surface motility; mechanisms are lineage-specific: focal-adhesion A-motility (Agl/Glt, Myxococcus) or Gld/SprB adhesins (Flavobacterium). 关键词: gliding, A-motility, Agl, Glt, SprB</desc>
+  <desc id="d-gliding_motility">滑行运动：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现滑行运动，用于科研图版示意。</desc>
   
   <g id="layer-body-gliding_motility" data-name="body">
     <ellipse cx="50" cy="45" rx="18.0" ry="7.0" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="mt-rtd-pt100-probe" data-cat="mt" data-spec="128"
-     data-tags="rtd,pt100,probe,resistance,铂电阻,温度" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="mt-rtd-pt100-probe" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="rtd,pt100,probe,resistance,铂电阻,温度,铂电阻pt100探头,rtd pt100 probe" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="铂电阻PT100探头" data-name-en="RTD PT100 Probe">
   <title id="t">铂电阻PT100探头 / RTD PT100 Probe</title>
   <desc id="d">铂电阻探头+接线盒。</desc>
   <g id="body"><rect x="16" y="52" width="28" height="24" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-width="2" data-ls="body" data-ls-stroke="stroke"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ls-electrophoresis-vertical-page" data-cat="ls" data-spec="128"
-     data-tags="electrophoresis,sds-page,vertical,gel,protein,western blot,电泳,凝胶" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ls-electrophoresis-vertical-page" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="electrophoresis,sds-page,vertical,gel,protein,western blot,电泳,凝胶,垂直电泳槽（sds-page）,vertical electrophoresis cell" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="垂直电泳槽（SDS-PAGE）" data-name-en="Vertical Electrophoresis Cell">
   <title id="t">垂直电泳槽（SDS-PAGE） / Vertical Electrophoresis Cell</title>
   <desc id="d">垂直板电泳槽：上槽电极与制胶夹、加样梳与样品孔、浓缩胶与分离胶界面、蛋白 Marker 泳道与样品条带、迁移方向箭头，用于 SDS-PAGE 与蛋白胶鉴定。</desc>
   <g id="body">

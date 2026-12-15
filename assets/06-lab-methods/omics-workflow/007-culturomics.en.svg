@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="培养组学分离芯片" data-name-en="Culturomics" data-cat="05-eco-seq" data-tags="培养组学,分离芯片,微孔阵列,单菌落,菌种保藏" role="img" aria-labelledby="t-23-culturomics d-23-culturomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-23-culturomics">Culturomics</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="培养组学分离芯片" data-name-en="Culturomics (Classic)" data-cat="06-lab-methods" data-tags="培养组学,分离芯片,微孔阵列,单菌落,菌种保藏,培养组学分离芯片,culturomics" role="img" aria-labelledby="t-23-culturomics d-23-culturomics" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
+  <title id="t-23-culturomics">Culturomics (Classic)</title>
   <desc id="d-23-culturomics">A microwell array physically separates cells from an environmental sample using different media, so low-abundance bacteria are individually enriched into culturable single colonies for amplification and identification.</desc>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
   <!-- 流程轴 -->

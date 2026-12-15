@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="基因条带" data-name-en="Gene Bar" data-cat="natural-sciences" aria-labelledby="t-04 d-04" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="基因条带" data-name-en="Gene Bar" data-cat="02-genetics-omics" aria-labelledby="t-04 d-04" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="gene,exon,intron,structure,基因条带,gene bar,bar">
   <title id="t-04">基因条带 / Gene Bar</title>
   <desc id="d-04">展示基因结构（外显子内含子）</desc>
   <g id="g-04-基因条带">

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-37_gc_content d-37_gc_content" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-37_gc_content d-37_gc_content" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="GC含量梯度" data-name-en="GC Content Gradient" data-tags="gc content,gc3s,codon bias,genome composition,gc含量梯度,gc content gradient,content,gradient">
   <title id="t-37_gc_content">GC含量梯度 / GC Content Gradient</title>
-  <desc id="d-37_gc_content">GC含量从~25%(Mycoplasma)到~75%(Streptomyces)。GC3s(密码子第三位GC)反映密码子偏好。关键词: GC content, GC3s, codon bias, genome composition</desc>
+  <desc id="d-37_gc_content">GC含量从~25%(Mycoplasma)到~75%(Streptomyces)。GC3s(密码子第三位GC)反映密码子偏好。</desc>
   <g id="layer-body" data-name="body">
     <rect x="10" y="30" width="80" height="15" rx="2" fill="#F4F1EA" data-pp="bg" stroke="#1B2733" stroke-width="1"/>
     <rect x="10" y="30" width="20" height="15" rx="2" fill="#6C3FA0" data-pp="gene" fill-opacity="0.3"/>

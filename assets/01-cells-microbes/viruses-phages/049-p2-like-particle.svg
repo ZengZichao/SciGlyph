@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-p2_like_particle d-p2_like_particle" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-p2_like_particle d-p2_like_particle" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="P2样噬菌体颗粒" data-name-en="P2-like phage therapy particle" data-tags="p2-like,peduoviridae,phage therapy,contractile tail,p2样噬菌体颗粒,p2-like phage therapy particle,like,phage,therapy,particle">
   <title id="t-p2_like_particle">P2样噬菌体颗粒 / P2-like phage therapy particle</title>
-  <desc id="d-p2_like_particle">P2样噬菌体颗粒(Peduoviridae科)：二十面体头+可收缩尾+6尾丝，头内DNA。P2为收缩尾(myovirus形态群)噬菌体，与长尾形态群(siphovirus)不同。用于噬菌体治疗研究。关键词: P2-like, Peduoviridae, phage therapy, contractile tail</desc>
+  <desc id="d-p2_like_particle">P2样噬菌体颗粒(Peduoviridae科)：二十面体头+可收缩尾+6尾丝，头内DNA。P2为收缩尾(myovirus形态群)噬菌体，与长尾形态群(siphovirus)不同。用于噬菌体治疗研究。</desc>
   <g id="layer-body-p2_like_particle" data-name="body">
     <polygon points="50.0,8.0 62.1,15.0 62.1,29.0 50.0,36.0 37.9,29.0 37.9,15.0" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
     <path d="M44.0,17.0 Q50,19.5 56.0,17.0 Q50,24.5 44.0,27.0" fill="none" stroke="#6C3FA0" data-pp="gene" stroke-width="1"/>

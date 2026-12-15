@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-virology" role="img" aria-labelledby="t-specialized_transduction d-specialized_transduction" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-specialized_transduction d-specialized_transduction" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="特殊性转导" data-name-en="Specialized transduction imprecise excision" data-tags="specialized transduction,imprecise excision,lambda,gal,bio,特殊性转导,specialized transduction imprecise excision,specialized,transduction,imprecise">
   <title id="t-specialized_transduction">特殊性转导 / Specialized transduction imprecise excision</title>
-  <desc id="d-specialized_transduction">特殊性转导：温和噬菌体不精确切除(excision)时携带相邻宿主基因(如gal/bio)。只转移整合位点附近的基因。λ噬菌体经典模型。关键词: specialized transduction, imprecise excision, lambda, gal, bio</desc>
+  <desc id="d-specialized_transduction">特殊性转导：温和噬菌体不精确切除(excision)时携带相邻宿主基因(如gal/bio)。只转移整合位点附近的基因。λ噬菌体经典模型。</desc>
   <g id="layer-body-specialized_transduction" data-name="body">
     
     <path d="M5,30 Q20,25 35,30 Q50,35 65,30 Q80,25 95,30" fill="none" stroke="#2E86AB" data-pp="bacteria" stroke-width="2" />

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-mating_bridge d-mating_bridge" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-mating_bridge d-mating_bridge" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="接合桥" data-name-en="Mating Bridge" data-tags="mating bridge,conjugation,dna transfer,plasmid,接合桥,mating,bridge">
   <title id="t-mating_bridge">接合桥 / Mating Bridge</title>
-  <desc id="d-mating_bridge">Direct cell-cell bridge for plasmid DNA transfer during conjugation. 关键词: mating bridge, conjugation, DNA transfer, plasmid</desc>
+  <desc id="d-mating_bridge">接合桥：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现接合桥，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
 
     <circle cx="22" cy="50" r="14" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

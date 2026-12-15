@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="计算器" data-name-en="calculator" data-cat="basic-icons-ui" aria-labelledby="t-28 d-28" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="计算器" data-name-en="Calculator" data-cat="12-icons-ui" aria-labelledby="t-28 d-28" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-tags="计算器,计算,calculator">
   <title id="t-28">计算器 / Calculator</title>
-  <desc id="d-28">计算工具图标</desc>
+  <desc id="d-28">计算工具图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g transform="scale(0.5)">
   <g id="g-28-计算器">
     <rect x="10" y="6" width="28" height="36" rx="2" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>

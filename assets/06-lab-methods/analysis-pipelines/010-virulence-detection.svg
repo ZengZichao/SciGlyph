@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-10_virulence_detection d-10_virulence_detection" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-10_virulence_detection d-10_virulence_detection" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="毒力因子检测流程" data-name-en="Virulence Factor Detection" data-tags="bioinformatics workflow,virulence detection,factor,vfdb,blast,effectorp,toxinpred,fasta,skeleton template,typing">
   <title id="t-10_virulence_detection">毒力因子检测流程 / Virulence Factor Detection</title>
-  <desc id="d-10_virulence_detection">骨架流程：基因组→VFDB数据库搜索→Blast比对毒力基因→分泌系统分型→毒素查找→黏附素鉴定→报告。工具：VFDB, BLAST, EffectorP, ToxinPred。输入：基因组FASTA；输出：毒力因子列表。 关键词: bioinformatics workflow, virulence detection, Factor, VFDB, BLAST, EffectorP, ToxinPred, FASTA, skeleton template, typing</desc>
+  <desc id="d-10_virulence_detection">骨架流程：基因组→VFDB数据库搜索→Blast比对毒力基因→分泌系统分型→毒素查找→黏附素鉴定→报告。工具：VFDB, BLAST, EffectorP, ToxinPred。输入：基因组FASTA；输出：毒力因子列表。</desc>
 <defs>
   <marker id="pp10__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

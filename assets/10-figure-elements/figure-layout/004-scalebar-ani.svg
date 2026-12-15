@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-figure-layout" role="img" aria-labelledby="t-04_scalebar_ani d-04_scalebar_ani" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-04_scalebar_ani d-04_scalebar_ani" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="10-figure-elements" data-series="atlas" data-name-zh="ANI阈值尺" data-name-en="ANI threshold" data-tags="ani,threshold,species,ani阈值尺,ani threshold,scalebar">
   <title id="t-04_scalebar_ani">ANI阈值尺 / ANI threshold</title>
-  <desc id="d-04_scalebar_ani">ANI 95%/99% 阈值尺，蓝区=≥95% 同种判定区间。骨架，配合基因组比较使用。关键词: ANI, threshold, species</desc>
+  <desc id="d-04_scalebar_ani">ANI 95%/99% 阈值尺，蓝区=≥95% 同种判定区间。骨架，配合基因组比较使用。</desc>
   <g id="layer-body" data-name="body">
     <rect x="10" y="34" width="80" height="12" rx="2" fill="#93A0AC" data-pp="muted" fill-opacity="0.2" />
     <rect x="70" y="34" width="20" height="12" rx="2" fill="#2E86AB" data-pp="bacteria" fill-opacity="0.3" />

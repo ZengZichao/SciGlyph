@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-62_acetogenesis d-62_acetogenesis" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-62_acetogenesis d-62_acetogenesis" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="产乙酸" data-name-en="Acetogenesis (Wood-Ljungdahl)" data-tags="acetogenesis,wood-ljungdahl,homoacetogen,产乙酸,acetogenesis (wood-ljungdahl),wood,ljungdahl">
   <title id="t-62_acetogenesis">产乙酸 / Acetogenesis (Wood-Ljungdahl)</title>
-  <desc id="d-62_acetogenesis">产乙酸菌通过WL途径: 4H₂+2CO₂→CH₃COOH+2H₂O。同型产乙酸。Clostridium, Acetobacterium。关键词: acetogenesis, Wood-Ljungdahl, homoacetogen</desc>
+  <desc id="d-62_acetogenesis">产乙酸菌通过WL途径: 4H₂+2CO₂→CH₃COOH+2H₂O。同型产乙酸。Clostridium, Acetobacterium。</desc>
   <defs>
     <marker id="pp62__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

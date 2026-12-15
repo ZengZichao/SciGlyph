@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="lh-glass-pipette-pasteur-gm" data-cat="lh" data-spec="128"
-     data-tags="pipette,pasteur,glass,transfer" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lh-glass-pipette-pasteur-gm" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="pipette,pasteur,glass,transfer,玻璃巴氏吸管,glass pasteur pipette" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="玻璃巴氏吸管" data-name-en="Glass Pasteur Pipette">
   <title id="t">玻璃巴氏吸管 / Glass Pasteur Pipette</title>
   <desc id="d">玻璃巴斯德吸管，用于少量液体转移</desc>
   <g id="body"><path d="M58 20 L58 28 C48 32 42 40 42 50 C42 60 48 68 58 72 L60 104 L62 118 L66 118 L68 104 L70 72 C80 68 86 60 86 50 C86 40 80 32 70 28 L70 20 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

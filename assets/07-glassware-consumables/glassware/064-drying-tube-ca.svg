@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="gl-drying-tube-ca" data-cat="gl" data-spec="128"
-     data-tags="drying tube,calcium chloride,desiccant,moisture,guard" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="gl-drying-tube-ca" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="drying tube,calcium chloride,desiccant,moisture,guard,氯化钙干燥管,calcium chloride drying tube,calcium,chloride,drying" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="氯化钙干燥管" data-name-en="Calcium Chloride Drying Tube">
   <title id="t">氯化钙干燥管 / Calcium Chloride Drying Tube</title>
   <desc id="d">氯化钙干燥管(CaCl₂)，U形或直形，内填干燥剂，防止潮气进入。</desc>
   <g id="body"><path d="M54 10 L54 48 L44 58 L44 100 Q44 110 54 110 L74 110 Q84 110 84 100 L84 58 L74 48 L74 10 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ch-chart-boxplot-whisker" data-cat="ch" data-spec="128"
-     data-tags="chart,boxplot,whisker,q1,median,q3,outlier" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ch-chart-boxplot-whisker" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="chart,boxplot,whisker,q1,median,q3,outlier,箱线图,chart boxplot whisker" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="箱线图" data-name-en="Chart Boxplot Whisker">
   <title id="t">箱线图 / Chart Boxplot Whisker</title>
   <desc id="d">箱线图Q1中位Q3须加离群点。</desc>
   <g id="body">

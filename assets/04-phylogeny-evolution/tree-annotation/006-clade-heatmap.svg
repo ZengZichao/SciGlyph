@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     role="img" aria-labelledby="t-06 d-06" class="pp-diagram pp-tree-decor" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-06 d-06" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="进化枝热图轨道" data-name-en="Clade Heatmap Track" data-tags="tree decoration,clade heatmap,continuous value,expression,abundance,heat track,进化枝热图轨道,clade heatmap track,clade,heatmap">
   <title id="t-06">进化枝热图轨道 / Clade Heatmap Track</title>
-  <desc id="d-06">装饰零件，贴到树上用。热图轨道，显示连续数值(如表达量、丰度)。 关键词: tree decoration, clade heatmap, continuous value, expression, abundance, heat track</desc>
+  <desc id="d-06">装饰零件，贴到树上用。热图轨道，显示连续数值(如表达量、丰度)。</desc>
   <rect x="0" y="0" width="400" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g data-name="heatmap-track">
     <rect x="100" y="80" width="30" height="25" fill="#2E86AB" fill-opacity="0.30" stroke="#1B2733" stroke-width="0.5" data-pp="bacteria"/>

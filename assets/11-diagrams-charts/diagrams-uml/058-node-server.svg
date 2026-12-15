@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="塔式服务器" data-name-en="Node Server" data-cat="diagrams-sw-uml" aria-labelledby="t-58 d-58" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="塔式服务器" data-name-en="Node Server" data-cat="11-diagrams-charts" aria-labelledby="t-58 d-58" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="server,rack,node,塔式服务器,node server">
   <title id="t-58">塔式服务器 / Node Server</title>
-  <desc id="d-58">塔式服务器图标</desc>
+  <desc id="d-58">塔式服务器图标；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-58-塔式服务器">
     <rect x="30" y="10" width="60" height="60" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="38" y="18" width="44" height="10" fill="#FFFFFF" stroke="#1B2733" stroke-width="0.75"/>

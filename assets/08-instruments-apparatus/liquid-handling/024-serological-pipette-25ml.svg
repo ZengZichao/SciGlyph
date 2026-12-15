@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="lh-serological-pipette-25ml" data-cat="lh" data-spec="128"
-     data-tags="pipette,serological,25ml,glass,graduated" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lh-serological-pipette-25ml" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="pipette,serological,25ml,glass,graduated,25ml塑料刻度吸管,25ml serological pipette" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="25mL塑料刻度吸管" data-name-en="25mL Serological Pipette">
   <title id="t">25mL塑料刻度吸管 / 25mL Serological Pipette</title>
   <desc id="d">25mL塑料刻度吸管，带全刻度，吹出式</desc>
   <g id="body"><path d="M60 10 L68 10 L68 14 L66 14 L66 100 L68 106 L68 116 L64 120 L60 116 L60 106 L62 100 L62 14 L60 14 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

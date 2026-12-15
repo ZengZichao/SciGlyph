@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-viral_shunt d-viral_shunt" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-viral_shunt d-viral_shunt" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="病毒分流" data-name-en="Viral shunt DOM release bacterial production" data-tags="viral shunt,dom,microbial loop,carbon cycling,病毒分流,viral shunt dom release bacterial production,viral,shunt,release,bacterial">
   <title id="t-viral_shunt">病毒分流 / Viral shunt DOM release bacterial production</title>
-  <desc id="d-viral_shunt">病毒分流(viral shunt)：噬菌体裂解细菌→释放细胞内容物为溶解有机质(DOM)→被其他细菌再利用→促进细菌再生产。海洋碳循环关键过程，将碳从食物链转向微生物环。关键词: viral shunt, DOM, microbial loop, carbon cycling</desc>
+  <desc id="d-viral_shunt">病毒分流(viral shunt)：噬菌体裂解细菌→释放细胞内容物为溶解有机质(DOM)→被其他细菌再利用→促进细菌再生产。海洋碳循环关键过程，将碳从食物链转向微生物环。</desc>
   <g id="layer-body-viral_shunt" data-name="body">
     <!-- Bacterial cell being lysed -->
     <rect x="30" y="15" width="25" height="15" rx="7" ry="7" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" stroke-dasharray="2,1"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-heat-block-with-tubes" data-cat="hc" data-spec="128"
-     data-tags="heat-block,tubes,incubator,dry-bath" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hc-heat-block-with-tubes" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="heat-block,tubes,incubator,dry-bath,加热块（插管）,heat block with tubes,heat,block,with" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="加热块（插管）" data-name-en="Heat Block with Tubes">
   <title id="t">加热块（插管） / Heat Block with Tubes</title>
   <desc id="d">加热块插0.2/1.5/15mL管</desc>
   <g id="body"><path d="M24 60 L104 60 L104 108 Q104 116 96 116 L32 116 Q24 116 24 108 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

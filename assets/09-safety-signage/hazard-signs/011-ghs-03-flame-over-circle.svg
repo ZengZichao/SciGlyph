@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-ghs-03-flame-over-circle" data-cat="hz" data-spec="128"
-     data-tags="ghs,oxidizer,flame over circle,氧化剂" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-ghs-03-flame-over-circle" data-cat="09-safety-signage" data-spec="128"
+     data-tags="ghs,oxidizer,flame over circle,氧化剂,ghs03 圆圈上火焰,ghs03 flame over circle,ghs03,flame,over,circle" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="GHS03 圆圈上火焰" data-name-en="GHS03 Flame Over Circle">
   <title id="t">GHS03 圆圈上火焰 / GHS03 Flame Over Circle</title>
   <desc id="d">GHS象形图：圆圈上方火焰，表示氧化剂。</desc>
   <g id="body"><rect x="24" y="24" width="80" height="80" rx="4" transform="rotate(45 64 64)" fill="#FFFFFF" stroke="#D93025" stroke-linejoin="round" stroke-width="6" data-ls="fill" data-ls-stroke="ghs-border"/>

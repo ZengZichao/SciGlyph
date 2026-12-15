@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="虚线占位框" data-name-en="frame-dashed-placeholder" data-cat="tables-frames" aria-labelledby="t-41 d-41" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="虚线占位框" data-name-en="Frame-Dashed-Placeholder" data-cat="10-figure-elements" aria-labelledby="t-41 d-41" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="虚线,占位,待填充,虚线占位框,frame-dashed-placeholder,frame,dashed,placeholder">
   <title id="t-41">虚线占位框 / Frame-Dashed-Placeholder</title>
-  <desc id="d-41">虚线边框占位框</desc>
+  <desc id="d-41">虚线边框占位框；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-41-虚线占位框">
     <rect x="30" y="30" width="260" height="180" fill="none" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="6 4"/>
     <text x="160" y="125" font-size="14" fill="#6B7280" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif">TBD</text>

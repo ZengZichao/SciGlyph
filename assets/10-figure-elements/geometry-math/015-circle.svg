@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="圆与圆心半径" data-name-en="Circle" data-cat="geometry-math" aria-labelledby="t-15 d-15" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="圆与圆心半径" data-name-en="Circle" data-cat="10-figure-elements" aria-labelledby="t-15 d-15" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="circle,radius,geometry,圆与圆心半径">
   <title id="t-15">圆与圆心半径 / Circle</title>
-  <desc id="d-15">标注圆心O和半径r</desc>
+  <desc id="d-15">标注圆心O和半径r；图版构件 · 几何与数学类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-15-圆与圆心半径">
     <circle cx="58" cy="60" r="45" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
     <circle cx="58" cy="60" r="2" fill="#1B2733" stroke="none"/>

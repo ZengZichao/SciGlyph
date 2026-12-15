@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-04_plasmid d-04_plasmid" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-04_plasmid">质粒 / Plasmid</title>
-  <desc id="d-04_plasmid">Circular plasmid with ori and resistance genes 关键词: plasmid, ori, resistance</desc>
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-04_plasmid d-04_plasmid" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="质粒（微生物图谱）" data-name-en="Plasmid (Atlas)" data-tags="plasmid,ori,resistance,质粒">
+  <title id="t-04_plasmid">质粒（微生物图谱） / Plasmid (Atlas)</title>
+  <desc id="d-04_plasmid">质粒（微生物图谱）：遗传信息与组学 · 基因与移动遗传元件类示意图表素材，表现质粒，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <circle cx="50" cy="45" r="20" fill="none" stroke="#E8871E" stroke-width="2" data-pp="mge"/>

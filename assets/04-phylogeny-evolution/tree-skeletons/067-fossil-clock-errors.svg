@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-35 d-35" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-35 d-35" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="化石分子钟误差棒" data-name-en="Fossil Clock Error Bars" data-tags="phylogenetic tree,fossil clock errors,beast,mcmctree,skeleton template,time calibration,化石分子钟误差棒,fossil clock error bars,fossil,clock">
   <title id="t-35">化石分子钟误差棒 / Fossil Clock Error Bars</title>
-  <desc id="d-35">骨架，配合BEAST/MCMCTree使用。节点分歧时间带化石校准误差棒。 关键词: phylogenetic tree, fossil clock errors, BEAST, MCMCTree, skeleton template, time calibration</desc>
+  <desc id="d-35">骨架，配合BEAST/MCMCTree使用。节点分歧时间带化石校准误差棒。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g data-name="branches">
     <line x1="130" y1="90" x2="130" y2="250" stroke="#1B2733" stroke-width="1.5" data-pp="ink" stroke-linecap="round"/>

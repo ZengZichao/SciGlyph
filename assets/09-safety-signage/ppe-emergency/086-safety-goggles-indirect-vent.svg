@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-safety-goggles-indirect-vent" data-cat="sf" data-spec="128"
-     data-tags="goggles,indirect vent,sealed,anti-fog,tight seal" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-safety-goggles-indirect-vent" data-cat="09-safety-signage" data-spec="128"
+     data-tags="goggles,indirect vent,sealed,anti-fog,tight seal,密封防雾护目镜,safety goggles indirect vent,safety,indirect,vent" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="密封防雾护目镜" data-name-en="Safety Goggles Indirect Vent">
   <title id="t">密封防雾护目镜 / Safety Goggles Indirect Vent</title>
   <desc id="d">密封型间接通风防雾护目镜，弹性密封垫，间接通风孔设计。</desc>
   <g id="body"><ellipse cx="44" cy="56" rx="22" ry="20" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

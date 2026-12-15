@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="泳道流程示例" data-name-en="flow-swimlane-example" data-cat="flowchart-logic" aria-labelledby="t-45 d-45" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="泳道流程示例" data-name-en="Flow-Swimlane-Example" data-cat="11-diagrams-charts" aria-labelledby="t-45 d-45" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="swimlane,flow,example,泳道流程示例,flow-swimlane-example">
   <title id="t-45">泳道流程示例 / Flow-Swimlane-Example</title>
-  <desc id="d-45">泳道内流程节点</desc>
+  <desc id="d-45">泳道内流程节点；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-45-泳道流程示例">
     <rect x="10" y="10" width="300" height="100" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="10" y="110" width="300" height="100" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>

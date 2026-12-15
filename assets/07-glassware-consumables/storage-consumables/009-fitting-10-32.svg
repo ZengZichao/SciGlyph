@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="cs-fitting-10-32" data-cat="cs" data-spec="128"
-     data-tags="fitting,10-32,thread,connector,tubing" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="cs-fitting-10-32" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="fitting,10-32,thread,connector,tubing,10-32接头,10-32 fitting" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="10-32接头" data-name-en="10-32 Fitting">
   <title id="t">10-32接头 / 10-32 Fitting</title>
   <desc id="d">10-32螺纹管路接头。</desc>
   <g id="body"><path d="M44 34 L44 94 Q44 100 50 100 L78 100 Q84 100 84 94 L84 34 Q84 28 78 28 L50 28 Q44 28 44 34 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/></g>

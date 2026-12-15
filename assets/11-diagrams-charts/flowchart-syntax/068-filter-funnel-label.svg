@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="带FILTER标签" data-name-en="filter-funnel-label" data-cat="flowchart-logic" aria-labelledby="t-68 d-68" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="带FILTER标签" data-name-en="Filter-Funnel-Label" data-cat="11-diagrams-charts" aria-labelledby="t-68 d-68" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="filter,funnel,带filter标签,filter-funnel-label,label">
   <title id="t-68">带FILTER标签 / Filter-Funnel-Label</title>
-  <desc id="d-68">过滤漏斗标签</desc>
+  <desc id="d-68">过滤漏斗标签；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-68-带FILTER标签">
     <polygon points="20,12 100,12 75,40 45,40" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="48" y="40" width="24" height="25" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>

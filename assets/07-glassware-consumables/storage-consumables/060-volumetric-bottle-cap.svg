@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="st-volumetric-bottle-cap" data-cat="st" data-spec="128"
-     data-tags="volumetric,bottle,cap,standard,solution" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="st-volumetric-bottle-cap" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="volumetric,bottle,cap,standard,solution,容量瓶(带塞),volumetric bottle with cap,with" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="容量瓶(带塞)" data-name-en="`Volumetric Flask with Ground Stopper`">
   <title id="t">容量瓶(带塞) / `Volumetric Flask with Ground Stopper`</title>
   <desc id="d">带磨口塞容量瓶，储存标准溶液。</desc>
   <g id="body"><path d="M57 22 L57 54 C44 58 26 72 26 90 L26 96 Q26 112 44 112 L84 112 Q102 112 102 96 L102 90 C102 72 84 58 71 54 L71 22 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

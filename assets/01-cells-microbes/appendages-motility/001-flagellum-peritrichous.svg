@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-flagellum_peritrichous d-flagellum_peritrichous" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-flagellum_peritrichous d-flagellum_peritrichous" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="周生鞭毛" data-name-en="Peritrichous Flagellation" data-tags="peritrichous,flagella,motility,周生鞭毛,peritrichous flagellation,flagellation,flagellum">
   <title id="t-flagellum_peritrichous">周生鞭毛 / Peritrichous Flagellation</title>
-  <desc id="d-flagellum_peritrichous">Multiple flagella distributed over entire cell surface. 关键词: peritrichous, flagella, motility</desc>
+  <desc id="d-flagellum_peritrichous">周生鞭毛：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现周生鞭毛，用于科研图版示意。</desc>
   
   <g id="layer-body-flagellum_peritrichous" data-name="body">
     <ellipse cx="50" cy="50" rx="18.0" ry="9.0" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

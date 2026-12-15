@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-40_snp_site d-40_snp_site" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-40_snp_site d-40_snp_site" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="SNP位点" data-name-en="SNP" data-tags="snp,mismatch,polymorphism,snp位点,site">
   <title id="t-40_snp_site">SNP</title>
   <desc id="d-40_snp_site">SNP site with aligned reads showing mismatch</desc>
   

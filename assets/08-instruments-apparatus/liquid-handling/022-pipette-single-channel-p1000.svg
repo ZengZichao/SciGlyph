@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="lh-pipette-single-channel-p1000" data-cat="lh" data-spec="128"
-     data-tags="pipette,p1000,liquid handling,micropipette,单道移液器" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lh-pipette-single-channel-p1000" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="pipette,p1000,liquid handling,micropipette,单道移液器,机械式单道移液器 p1000,mechanical single-channel pipette p1000,mechanical,single,channel" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="机械式单道移液器 P1000" data-name-en="Mechanical Single-Channel Pipette P1000">
   <title id="t">机械式单道移液器 P1000 / Mechanical Single-Channel Pipette P1000</title>
   <desc id="d">机械式单道移液器，量程100-1000μL，带体积窗、按钮和推出器</desc>
   <g id="body"><path d="M52 10 L76 10 L76 18 L52 18 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

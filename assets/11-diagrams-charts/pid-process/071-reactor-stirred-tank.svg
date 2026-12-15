@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="uo-reactor-stirred-tank" data-cat="uo" data-spec="128"
-     data-tags="reactor,stirred,tank,jacketed,agitator,batch" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="uo-reactor-stirred-tank" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="reactor,stirred,tank,jacketed,agitator,batch,搅拌釜,stirred tank reactor" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="搅拌釜" data-name-en="Stirred Tank Reactor">
   <title id="t">搅拌釜 / Stirred Tank Reactor</title>
   <desc id="d">带搅拌桨、夹套、进出料口的反应釜。</desc>
   <g id="body">

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-rumen d-rumen" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-rumen d-rumen" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="瘤胃" data-name-en="Rumen" data-tags="rumen,ciliate,methanogen,cellulose,瘤胃">
   <title id="t-rumen">瘤胃 / Rumen</title>
-  <desc id="d-rumen">Rumen with epithelial papillae, ciliate protozoa, cellulolytic rods and methanogens 关键词: rumen, ciliate, methanogen, cellulose</desc>
+  <desc id="d-rumen">瘤胃：生态·生境与应用 · 生境类插画素材，表现瘤胃，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="5" y="50" width="90" height="30" rx="2" fill="#8C6D3F" stroke="#1B2733" stroke-width="1" data-pp="host" fill-opacity="0.5"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sp-filter-housing-cartridge" data-cat="sp" data-spec="128"
-     data-tags="filter,housing,cartridge,pp,melt-blown" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sp-filter-housing-cartridge" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="filter,housing,cartridge,pp,melt-blown,滤芯外壳+pp滤芯,filter housing with pp cartridge,with" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="滤芯外壳+PP滤芯" data-name-en="Filter Housing with PP Cartridge">
   <title id="t">滤芯外壳+PP滤芯 / Filter Housing with PP Cartridge</title>
   <desc id="d">滤芯外壳配PP熔喷滤芯剖面结构</desc>
   <g id="body"><path d="M36 20 L92 20 L92 108 Q92 116 84 116 L44 116 Q36 116 36 108 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

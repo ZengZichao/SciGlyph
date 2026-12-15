@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="160" viewBox="0 0 480 160" role="img" data-name-zh="12栅格示意" data-name-en="grid-12-columns" data-cat="tables-frames" aria-labelledby="t-57 d-57" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="160" viewBox="0 0 480 160" role="img" data-name-zh="12栅格示意" data-name-en="Grid-12-Columns" data-cat="10-figure-elements" aria-labelledby="t-57 d-57" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="栅格,12列,布局,12栅格示意,grid-12-columns,grid,columns">
   <title id="t-57">12栅格示意 / Grid-12-Columns</title>
-  <desc id="d-57">12列栅格系统示意</desc>
+  <desc id="d-57">12列栅格系统示意；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-57-12栅格示意">
     <line x1="20" y1="40" x2="20" y2="120" stroke="#6B7280" stroke-width="0.75" fill="none"/>
     <line x1="57" y1="40" x2="57" y2="120" stroke="#6B7280" stroke-width="0.75" fill="none"/>

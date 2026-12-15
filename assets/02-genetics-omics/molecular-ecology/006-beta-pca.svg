@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-beta_pca d-beta_pca" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-beta_pca d-beta_pca" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="PCA排序" data-name-en="PCA ordination" data-tags="microbial ecology,beta pca,ordination,biplot,clr-transformed,pc1,pc2,temp,moisture,pca排序">
 <title id="t-beta_pca">PCA排序 / PCA ordination</title>
-<desc id="d-beta_pca">PCA biplot with loading vectors for top variables. schematic. 关键词: microbial ecology, beta pca, ordination, biplot, CLR-transformed, PC1, PC2, Temp, Moisture</desc>
+<desc id="d-beta_pca">PCA排序：遗传信息与组学 · 分子生态类示意图表素材，表现pca排序，用于科研图版示意。</desc>
 <g id="l-beta_pca" data-name="pca">
 <rect x="0.0" y="0.0" width="600.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="200.0" y="28.0" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">PCA (CLR-transformed)</text>

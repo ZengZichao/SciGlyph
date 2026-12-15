@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="st-pcr-strip-tube-8" data-cat="st" data-spec="128"
-     data-tags="pcr,strip,tube,8,0.2mL,polymerase" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="st-pcr-strip-tube-8" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="pcr,strip,tube,8,0.2ml,polymerase,8连pcr管,pcr strip tube (8-tube)" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="8连PCR管" data-name-en="PCR Strip Tube (8-tube)">
   <title id="t">8连PCR管 / PCR Strip Tube (8-tube)</title>
   <desc id="d">8连管PCR管条，带盖，0.2mL每管。</desc>
   <g id="body"><path d="M16 30 L16 96 L18 110 L24 110 L26 96 L28 96 L30 110 L36 110 L38 96 L40 96 L42 110 L48 110 L50 96 L52 96 L54 110 L60 110 L62 96 L64 96 L66 110 L72 110 L74 96 L76 96 L78 110 L84 110 L86 96 L88 96 L90 110 L96 110 L98 96 L100 96 L102 110 L108 110 L110 96 L112 96 L112 30 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

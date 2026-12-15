@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="an-nmr-bench" data-cat="an" data-spec="128"
-     data-tags="nmr,nuclear,magnetic,resonance,benchtop,spectrometer" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="an-nmr-bench" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="nmr,nuclear,magnetic,resonance,benchtop,spectrometer,台式核磁共振波谱仪,benchtop nmr,bench" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="台式核磁共振波谱仪" data-name-en="Benchtop NMR">
   <title id="t">台式核磁共振波谱仪 / Benchtop NMR</title>
   <desc id="d">台式核磁共振波谱仪：永磁体、射频线圈、样品管。</desc>
   <g id="body">

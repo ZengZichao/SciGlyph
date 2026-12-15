@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="cs-spatula-blue-tip" data-cat="cs" data-spec="128"
-     data-tags="spatula,blue tip,plastic,solid,reagent" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="cs-spatula-blue-tip" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="spatula,blue tip,plastic,solid,reagent,蓝色尖头药匙,blue tip spatula,blue,tip" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="蓝色尖头药匙" data-name-en="Blue Tip Spatula">
   <title id="t">蓝色尖头药匙 / Blue Tip Spatula</title>
   <desc id="d">蓝色塑料尖头药匙，用于取用固体试剂。</desc>
   <g id="body"><path d="M60 10 L60 70 L54 78 L54 118 L74 118 L74 78 L68 70 L68 10 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

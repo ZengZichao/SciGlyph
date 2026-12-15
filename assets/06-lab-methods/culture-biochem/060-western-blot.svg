@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-western_blot d-western_blot" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-western_blot d-western_blot" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="Western blot" data-name-en="Western Blot" data-tags="western blot,protein,antibody,sds-page,membrane,band,western,blot">
   <title id="t-western_blot">Western blot / Western Blot</title>
-  <desc id="d-western_blot">Western blot蛋白质印迹: SDS-PAGE分离→转膜→抗体检测目标蛋白。关键词: Western blot, protein, antibody, SDS-PAGE, membrane, band</desc>
+  <desc id="d-western_blot">Western blot蛋白质印迹: SDS-PAGE分离→转膜→抗体检测目标蛋白。</desc>
   <g id="layer-body" data-name="body">
     <rect x="25" y="15" width="50" height="55" rx="3" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" data-pp="white"/>
     <rect x="35" y="25" width="8" height="4" rx="1" fill="#C42D2D" fill-opacity="0.8" data-pp="alert"/>

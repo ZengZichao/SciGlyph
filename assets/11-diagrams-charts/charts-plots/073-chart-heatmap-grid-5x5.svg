@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ch-chart-heatmap-grid-5x5" data-cat="ch" data-spec="128"
-     data-tags="chart,heatmap,grid,5x5,matrix,intensity" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ch-chart-heatmap-grid-5x5" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="chart,heatmap,grid,5x5,matrix,intensity,热力图5×5,chart heatmap grid 5x5" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="热力图5×5" data-name-en="Chart Heatmap Grid 5x5">
   <title id="t">热力图5×5 / Chart Heatmap Grid 5x5</title>
   <desc id="d">热力图5×5深浅用同色变量加opacity。</desc>
   <g id="body">

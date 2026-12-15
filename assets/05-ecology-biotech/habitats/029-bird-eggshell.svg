@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-bird_eggshell d-bird_eggshell" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-bird_eggshell d-bird_eggshell" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="鸟类卵壳" data-name-en="Bird eggshell" data-tags="bird,eggshell,salmonella,biofilm,鸟类卵壳,bird eggshell">
   <title id="t-bird_eggshell">鸟类卵壳 / Bird eggshell</title>
-  <desc id="d-bird_eggshell">Eggshell cross-section with pores and Salmonella biofilm on surface 关键词: bird, eggshell, Salmonella, biofilm</desc>
+  <desc id="d-bird_eggshell">鸟类卵壳：生态·生境与应用 · 生境类插画素材，表现鸟类卵壳，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="10" y="20" width="80" height="8" rx="1" fill="#F4F1EA" stroke="#1B2733" stroke-width="1" data-pp="bg"/>

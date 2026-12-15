@@ -27,7 +27,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "开放泛基因组堆叠条形图：基因家族总数随基因组数单调上升（Core 收缩、Dispensable 与 Private 增长）。schematic, not to scale. 关键词: pangenome, open pangenome, core, dispensable, private",
+   "desc": "开放泛基因组堆叠条形图：基因家族总数随基因组数单调上升（Core 收缩、Dispensable 与 Private 增长）。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -51,7 +51,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "x基因组数y核心基因数多物种下降曲线加渐近线 关键词: core, genome, decay, pangenome, asymptote",
+   "desc": "x基因组数y核心基因数多物种下降曲线加渐近线",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -75,7 +75,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "log-log线性加拟合线加残差带 关键词: Heaps, power law, pangenome, log-log",
+   "desc": "log-log线性加拟合线加残差带",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -98,7 +98,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "沿系统发育树的基因家族大小变化。schematic, not to scale. 关键词: expansion, contraction, CAFE",
+   "desc": "沿系统发育树的基因家族大小变化。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -122,7 +122,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "基因家族存在/缺失热图。schematic, not to scale. 关键词: gene content, presence, absence",
+   "desc": "基因家族存在/缺失热图。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -143,7 +143,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "两基因组间共线性对比。schematic, not to scale. 关键词: synteny, comparison, hourglass",
+   "desc": "两基因组间共线性对比。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -165,7 +165,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "基因组比对点阵图。schematic, not to scale. 关键词: dotplot, alignment, comparison",
+   "desc": "基因组比对点阵图。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -188,7 +188,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "基因家族随时间的获得与丢失。schematic, not to scale. 关键词: gain, loss, time",
+   "desc": "基因家族随时间的获得与丢失。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -211,7 +211,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "物种间代谢通路存在/缺失。schematic, not to scale. 关键词: metabolic, pathway, comparison",
+   "desc": "物种间代谢通路存在/缺失。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -233,7 +233,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "16S与全基因组分类分辨率对比。schematic, not to scale. 关键词: 16S, WGS, resolution",
+   "desc": "16S与全基因组分类分辨率对比。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -256,7 +256,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "内共生基因组减少梯度尺。schematic, not to scale. 关键词: reduction, endosymbiont, gene loss",
+   "desc": "内共生基因组减少梯度尺。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -278,7 +278,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "不同物种质粒数量比较。schematic, not to scale. 关键词: plasmid, content, MGE",
+   "desc": "不同物种质粒数量比较。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -300,7 +300,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "宿主间CRISPR spacer共享网络。schematic, not to scale. 关键词: CRISPR, spacer, network",
+   "desc": "CRISPR spacer 共享网络：遗传信息与组学 · 比较基因组与泛基因组类示意图表素材，表现crispr spacer 共享网络，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -323,7 +323,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "基因重复与丢失事件展示。schematic, not to scale. 关键词: duplication, loss, paralog",
+   "desc": "基因重复与丢失事件展示。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -344,7 +344,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "系统发育基因组学分析流程。schematic, not to scale. 关键词: workflow, phylogenomics, pipeline",
+   "desc": "系统发育基因组学分析流程。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -368,7 +368,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "同源基因家族的系统发育树。schematic, not to scale. 关键词: ortholog, gene family, tree",
+   "desc": "同源基因家族的系统发育树。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -393,7 +393,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "跨域水平基因转移弧线与供体受体。schematic, not to scale. 关键词: HGT, transfer, cross-domain",
+   "desc": "跨域水平基因转移弧线与供体受体。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -419,7 +419,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "共线性阻断与基因组岛。schematic, not to scale. 关键词: synteny break, genomic island, HGT",
+   "desc": "共线性阻断与基因组岛。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -443,7 +443,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "表型与基因型关联分析图。schematic, not to scale. 关键词: GWAS, association, Manhattan",
+   "desc": "表型与基因型关联分析图。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -467,7 +467,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "比对列每列保守度柱状100%全ink低变异muted, 上方蛋白motif框 关键词: conservation, alignment, motif, sequence",
+   "desc": "比对列每列保守度柱状100%全ink低变异muted, 上方蛋白motif框",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -492,7 +492,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "蛋白质二级结构比较与SCOP折叠分类: SCOP 编号 = 类.折叠.超家族.家族；c 类为 α/β。两蛋白同折叠(fold c.1)不同超家族(c.1.2 vs c.1.4)。schematic, not to scale. 关键词: protein, structure, SCOP, fold, superfamily",
+   "desc": "蛋白质二级结构比较与SCOP折叠分类: SCOP 编号 = 类.折叠.超家族.家族；c 类为 α/β。两蛋白同折叠(fold c.1)不同超家族(c.1.2 vs c.1.4)。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -515,7 +515,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "密码子使用偏性CAI比较。schematic, not to scale. 关键词: CAI, codon, bias",
+   "desc": "密码子使用偏性CAI比较。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -541,7 +541,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "Stacked bars showing coding/non-coding/intergenic proportions per group. schematic. 关键词: comparative genomics, noncoding rate comparison, Non-coding, DNA, intergenic, composition, Bacteria, Archaea",
+   "desc": "非编码率比较：遗传信息与组学 · 比较基因组与泛基因组类示意图表素材，表现非编码率比较，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -565,7 +565,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "tRNA和rRNA拷贝数比较。schematic, not to scale. 关键词: tRNA, rRNA, copy number",
+   "desc": "tRNA/rRNA 拷贝数比较：遗传信息与组学 · 比较基因组与泛基因组类示意图表素材，表现trna/rrna 拷贝数比较，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -590,7 +590,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "Multiple genome bars with island blocks and GC offset curves. schematic. 关键词: comparative genomics, genomic island distribution, blocks, offset, Backbone",
+   "desc": "基因组岛分布：遗传信息与组学 · 比较基因组与泛基因组类示意图表素材，表现基因组 island 分布，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -612,7 +612,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "物种间代谢通路完备性比较。schematic, not to scale. 关键词: pathway, completeness, metabolic",
+   "desc": "物种间代谢通路完备性比较。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -634,7 +634,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "物种间启动子和调控子结构比较。schematic, not to scale. 关键词: promoter, regulon, operon",
+   "desc": "物种间启动子和调控子结构比较。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -658,7 +658,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "操纵子基因顺序在物种间的保守性：SpA–SpC 共线性保守(✓)，SpD 的 gC/gE 与 SpE 的 gD/gE 发生重排(✗)。schematic, not to scale. 关键词: operon, conservation, gene order, rearrangement",
+   "desc": "操纵子基因顺序在物种间的保守性：SpA–SpC 共线性保守(✓)，SpD 的 gC/gE 与 SpE 的 gD/gE 发生重排(✗)。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -683,7 +683,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "比较基因组学多面板布局骨架。schematic, not to scale. 关键词: multi-panel, layout, figure",
+   "desc": "比较基因组学多面板布局骨架。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -709,7 +709,7 @@
    "category": "02-genetics-omics",
    "subdir": "comparative-pan",
    "canvas": "0 0 600 400",
-   "desc": "Contour landscape with multiple peaks, population trajectories, and fitness axis. schematic. 关键词: comparative genomics, adaptive landscape, Cross-species, Contour, peaks, population, trajectories, fitness",
+   "desc": "跨物种适应景观：遗传信息与组学 · 比较基因组与泛基因组类示意图表素材，表现跨物种适应景观，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

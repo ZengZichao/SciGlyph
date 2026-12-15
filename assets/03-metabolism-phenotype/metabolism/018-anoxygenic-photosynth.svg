@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-18_anoxygenic_photosynth d-18_anoxygenic_photosynth" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-18_anoxygenic_photosynth d-18_anoxygenic_photosynth" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="不产氧光合(紫细菌)" data-name-en="Anoxygenic Photosynthesis" data-tags="purple bacteria,cyclic photophosphorylation,bchl,不产氧光合(紫细菌),anoxygenic photosynthesis,anoxygenic,photosynthesis,photosynth">
   <title id="t-18_anoxygenic_photosynth">不产氧光合(紫细菌) / Anoxygenic Photosynthesis</title>
-  <desc id="d-18_anoxygenic_photosynth">紫细菌环式光合磷酸化。单光系统(RC-LH1)，H2S或有机物为电子供体，不放氧。关键词: purple bacteria, cyclic photophosphorylation, BChl</desc>
+  <desc id="d-18_anoxygenic_photosynth">紫细菌环式光合磷酸化。单光系统(RC-LH1)，H2S或有机物为电子供体，不放氧。</desc>
   <defs>
     <marker id="pp18__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

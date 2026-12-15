@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-size_100nm_omv d-size_100nm_omv" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-size_100nm_omv d-size_100nm_omv" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="10-figure-elements" data-series="atlas" data-name-zh="100nm外膜囊泡" data-name-en="100nm outer membrane vesicle" data-tags="size scale,100 nm,scale bar,100nm外膜囊泡,100nm outer membrane vesicle,100nm,outer,membrane,vesicle,size">
   <title id="t-size_100nm_omv">100nm外膜囊泡 / 100nm outer membrane vesicle</title>
-  <desc id="d-size_100nm_omv">尺度图标：100nm外膜囊泡，大小约100 nm。革兰阴性菌外膜囊泡(OMV)直径约100nm。 Scale bar=100 nm。假设放大倍率: ×10^4 (1cm = 1µm)。关键词: size scale, 100 nm, scale bar</desc>
+  <desc id="d-size_100nm_omv">尺度图标：100nm外膜囊泡，大小约100 nm。革兰阴性菌外膜囊泡(OMV)直径约100nm。 Scale bar=100 nm。假设放大倍率: ×10^4 (1cm = 1µm)。</desc>
   <g id="layer-body-size_100nm_omv" data-name="body">
     <!-- Outer membrane vesicle -->
     <circle cx="40" cy="40" r="15" fill="#F4F1EA" data-pp="bg" stroke="#2E86AB" stroke-width="2"/>

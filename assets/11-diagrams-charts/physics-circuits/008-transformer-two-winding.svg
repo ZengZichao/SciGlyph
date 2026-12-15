@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="变压器" data-name-en="transformer-two-winding" data-cat="physics-electronics" aria-labelledby="t-08 d-08" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="变压器" data-name-en="Transformer-Two-Winding" data-cat="11-diagrams-charts" aria-labelledby="t-08 d-08" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="变压器,双绕组,磁耦合,transformer-two-winding,transformer,two,winding">
   <title id="t-08">变压器 / Transformer-Two-Winding</title>
-  <desc id="d-08">双绕组变压器符号</desc>
+  <desc id="d-08">双绕组变压器符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-08-变压器" transform="translate(22.5 0)">
     <path d="M 30 20 Q 15 27 30 35" fill="none" stroke="#1B2733" stroke-width="2"/>
     <path d="M 30 35 Q 15 42 30 50" fill="none" stroke="#1B2733" stroke-width="2"/>

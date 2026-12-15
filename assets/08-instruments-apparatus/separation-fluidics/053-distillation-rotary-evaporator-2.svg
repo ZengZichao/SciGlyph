@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sp-distillation-rotary-evaporator" data-cat="sp" data-spec="128"
-     data-tags="rotary,evaporator,rotovap,distillation,vacuum" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">旋转蒸发仪 / Rotary Evaporator</title>
+     data-id="sp-distillation-rotary-evaporator" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="rotary,evaporator,rotovap,distillation,vacuum,旋转蒸发仪,rotary evaporator" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="旋转蒸发仪（实验室流程与设备）" data-name-en="Rotary Evaporator (LabFlow)">
+  <title id="t">旋转蒸发仪（实验室流程与设备） / Rotary Evaporator (LabFlow)</title>
   <desc id="d">旋转蒸发仪，旋转瓶在减压下蒸发溶剂并经冷凝管回收</desc>
   <g id="body"><path d="M20 80 L60 80 L60 110 Q60 116 54 116 L26 116 Q20 116 20 110 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
     <path d="M30 60 Q30 80 40 80 Q50 80 50 60 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

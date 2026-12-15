@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-eco-interactions" role="img" aria-labelledby="t-human_pathogen d-human_pathogen" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-human_pathogen d-human_pathogen" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="人类病原" data-name-en="Human Pathogen" data-tags="human,pathogen,intracellular,virulence,人类病原,human pathogen">
   <title id="t-human_pathogen">Human Pathogen</title>
   <desc id="d-human_pathogen">Intracellular pathogen with actin tail and virulence factors in human cell</desc>
   

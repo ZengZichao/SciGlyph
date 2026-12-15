@@ -12,8 +12,5 @@
 cairosvg>=2.5,<3
 # Pillow：接触表拼图
 Pillow>=9.0,<12
-# numpy / scipy：渲染统计类工具
-numpy>=1.23
-scipy>=1.9
 
 # Node 侧依赖（jsdom，供 tools/reorg/gallery.test.mjs 做画廊交互测试）见 package.json。

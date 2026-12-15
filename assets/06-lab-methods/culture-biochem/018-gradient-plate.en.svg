@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-gradient_plate d-gradient_plate" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-gradient_plate d-gradient_plate" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="梯度板" data-name-en="Gradient Plate" data-tags="gradient plate,antibiotic,resistance,梯度板,gradient,plate">
   <title id="t-gradient_plate">Gradient Plate</title>
   <desc id="d-gradient_plate">Antibiotic gradient plate with bacterial growth in low concentration zone</desc>
   

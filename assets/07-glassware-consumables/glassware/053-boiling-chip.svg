@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="gl-boiling-chip" data-cat="gl" data-spec="128"
-     data-tags="boiling chip,anti-bump,porous,zeolite,distillation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="gl-boiling-chip" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="boiling chip,anti-bump,porous,zeolite,distillation,沸石,boiling chips,boiling,chips,chip" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="沸石" data-name-en="Boiling Chips">
   <title id="t">沸石 / Boiling Chips</title>
   <desc id="d">多孔沸石(沸石片)，防止暴沸，加入蒸馏瓶中使用。</desc>
   <g id="body" transform="translate(-27,-53.6) scale(1.4)"><path d="M40 80 L48 68 L58 72 L54 84 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="1.8" data-ls="body" data-ls-stroke="stroke"/><path d="M56 76 L68 66 L76 74 L70 86 L58 84 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="1.8" data-ls="body" data-ls-stroke="stroke"/><path d="M72 78 L84 70 L90 80 L82 90 L74 86 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="1.8" data-ls="body" data-ls-stroke="stroke"/><path d="M46 88 L58 86 L62 96 L52 100 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="1.8" data-ls="body" data-ls-stroke="stroke"/><path d="M64 88 L78 88 L82 98 L70 102 L62 96 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="1.8" data-ls="body" data-ls-stroke="stroke"/></g>

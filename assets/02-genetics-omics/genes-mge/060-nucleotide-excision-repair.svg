@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-60_nucleotide_excision_repair d-60_nucleotide_excision_repair" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-60_nucleotide_excision_repair d-60_nucleotide_excision_repair" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="核苷酸切除修复" data-name-en="Nucleotide Excision Repair (UvrABC)" data-tags="ner,uvrabc,uvrd,nucleotide excision repair,bulky lesion,核苷酸切除修复,nucleotide excision repair (uvrabc),nucleotide,excision,repair">
   <title id="t-60_nucleotide_excision_repair">核苷酸切除修复 / Nucleotide Excision Repair (UvrABC)</title>
-  <desc id="d-60_nucleotide_excision_repair">UvrA/UvrB识别损伤→UvrC切割→UvrD解旋→DNA pol I填补→连接酶封闭。关键词: NER, UvrABC, UvrD, nucleotide excision repair, bulky lesion</desc>
+  <desc id="d-60_nucleotide_excision_repair">UvrA/UvrB识别损伤→UvrC切割→UvrD解旋→DNA pol I填补→连接酶封闭。</desc>
   <g id="layer-body" data-name="body">
         <rect x="5" y="25" width="15" height="10" rx="1" fill="#00857A" data-pp="metabolism" stroke="#1B2733" stroke-width="1" />
     <text x="12.5" y="31.5" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="ink">UvrA</text>

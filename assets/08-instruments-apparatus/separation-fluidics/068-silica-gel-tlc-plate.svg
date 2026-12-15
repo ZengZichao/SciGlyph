@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sp-silica-gel-tlc-plate" data-cat="sp" data-spec="128"
-     data-tags="tlc,plate,silica-gel,thin-layer,chromatography" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sp-silica-gel-tlc-plate" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="tlc,plate,silica-gel,thin-layer,chromatography,tlc硅胶板,silica gel tlc plate,silica,gel" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="TLC硅胶板" data-name-en="Silica Gel TLC Plate">
   <title id="t">TLC硅胶板 / Silica Gel TLC Plate</title>
   <desc id="d">硅胶薄层层析板，显示点样原点、溶剂前沿和斑点</desc>
   <g id="body"><rect x="24" y="16" width="80" height="96" rx="2" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

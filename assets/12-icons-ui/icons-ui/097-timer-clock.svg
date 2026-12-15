@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
      role="img" aria-labelledby="t d"
-     data-id="ic-timer-clock" data-cat="ic" data-spec="24"
-     data-tags="icon,timer,clock,time,schedule" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ic-timer-clock" data-cat="12-icons-ui" data-spec="24"
+     data-tags="icon,timer,clock,time,schedule,计时器图标,icon timer clock" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-name-zh="计时器图标" data-name-en="Icon Timer Clock">
   <title id="t">计时器图标 / Icon Timer Clock</title>
-  <desc id="d">计时器微型图标。</desc>
+  <desc id="d">计时器微型图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g id="body">
     <circle cx="12" cy="13" r="8" fill="#FFFFFF" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5" data-ls="fill" data-ls-stroke="stroke"/>
     <line x1="12" y1="13" x2="12" y2="8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" data-ls="stroke"/>

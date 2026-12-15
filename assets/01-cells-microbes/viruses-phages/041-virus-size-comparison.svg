@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-virology" role="img" aria-labelledby="t-virus_size_comparison d-virus_size_comparison" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-virus_size_comparison d-virus_size_comparison" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="病毒尺寸对照" data-name-en="Virus size comparison with bacteria ribosome protein" data-tags="virus size,comparison,scale bar,nanometer,病毒尺寸对照,virus size comparison with bacteria ribosome protein,virus,size,with,bacteria">
   <title id="t-virus_size_comparison">病毒尺寸对照 / Virus size comparison with bacteria ribosome protein</title>
-  <desc id="d-virus_size_comparison">病毒尺寸对照：蛋白(~5nm)、小病毒φX174(~25nm)、核糖体(~20nm)、流感(~100nm)、Mimivirus(衣壳~500nm，含纤维~600nm)、大肠杆菌(~2µm)。scale bar=100nm；前四者按比例绘制，Mimivirus与大肠杆菌超出画幅，按缩小示意并标注真实尺寸。关键词: virus size, comparison, scale bar, nanometer</desc>
+  <desc id="d-virus_size_comparison">病毒尺寸对照：蛋白(~5nm)、小病毒φX174(~25nm)、核糖体(~20nm)、流感(~100nm)、Mimivirus(衣壳~500nm，含纤维~600nm)、大肠杆菌(~2µm)。scale bar=100nm；前四者按比例绘制，Mimivirus与大肠杆菌超出画幅，按缩小示意并标注真实尺寸。</desc>
   <g id="layer-body-virus_size_comparison" data-name="body">
     
     <line x1="10" y1="85" x2="30" y2="85" stroke="#1B2733" stroke-width="1.5" />

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     class="pp-diagram pp-tree-decor" role="img" aria-labelledby="t-40 d-40" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-40 d-40" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="长枝吸引示意" data-name-en="Long-branch Attraction" data-tags="lba,long branch attraction,artifact,topology error,phylogenetic artifact,maximum likelihood,parsimony,长枝吸引示意,long-branch attraction,long">
 <title id="t-40">长枝吸引示意 / Long-branch Attraction</title>
-<desc id="d-40">同一组 4 个分类单元(A、B 枝长, C、D 枝短)的两种推断结果对照:左=长枝吸引造成的错误拓扑((A,B)聚在一起),右=正确拓扑((A,C)(B,D),每条长枝与一条短枝配对)。红枝=长枝,墨色枝=短枝;枝长按示意绘制,不代表真实替换数。 关键词: LBA, long branch attraction, artifact, topology error, phylogenetic artifact, maximum likelihood, parsimony</desc>
+<desc id="d-40">同一组 4 个分类单元(A、B 枝长, C、D 枝短)的两种推断结果对照:左=长枝吸引造成的错误拓扑((A,B)聚在一起),右=正确拓扑((A,C)(B,D),每条长枝与一条短枝配对)。红枝=长枝,墨色枝=短枝;枝长按示意绘制,不代表真实替换数。</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="400.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="110.0" y="35.0" font-size="10" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" fill="#C42D2D" data-pp="alert" text-anchor="middle" font-weight="bold">Wrong (LBA)</text>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-coverage_depth d-coverage_depth" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-coverage_depth d-coverage_depth" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="覆盖度深度图" data-name-en="Coverage Depth Plot" data-tags="coverage,depth,histogram,覆盖度深度图,coverage depth plot,plot">
   <title id="t-coverage_depth">覆盖度深度图 / Coverage Depth Plot</title>
-  <desc id="d-coverage_depth">测序覆盖度深度沿基因组位置分布。关键词: coverage, depth, histogram</desc>
+  <desc id="d-coverage_depth">测序覆盖度深度沿基因组位置分布。</desc>
   <g data-name="body">
     <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
     <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Coverage Depth</text>

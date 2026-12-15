@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-genome_size_gc d-genome_size_gc" class="pp-diagram pp-population-genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-genome_size_gc d-genome_size_gc" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="基因组大小 vs GC" data-name-en="Genome size vs GC content" data-tags="genome size,gc,scatter,基因组大小 vs gc,genome size vs gc content,genome,size,content">
   <title id="t-genome_size_gc">基因组大小 vs GC / Genome size vs GC content</title>
-  <desc id="d-genome_size_gc">基因组大小与GC含量散点图。schematic, not to scale. 关键词: genome size, GC, scatter</desc>
+  <desc id="d-genome_size_gc">基因组大小与GC含量散点图。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="axes">

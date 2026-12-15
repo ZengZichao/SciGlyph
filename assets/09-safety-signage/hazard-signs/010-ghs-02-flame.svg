@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-ghs-02-flame" data-cat="hz" data-spec="128"
-     data-tags="ghs,flame,flammable,fire,火焰,易燃" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-ghs-02-flame" data-cat="09-safety-signage" data-spec="128"
+     data-tags="ghs,flame,flammable,fire,火焰,易燃,ghs02 火焰,ghs02 flame,ghs02" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="GHS02 火焰" data-name-en="GHS02 Flame">
   <title id="t">GHS02 火焰 / GHS02 Flame</title>
   <desc id="d">GHS象形图：火焰，表示易燃物质。</desc>
   <g id="body"><rect x="24" y="24" width="80" height="80" rx="4" transform="rotate(45 64 64)" fill="#FFFFFF" stroke="#D93025" stroke-linejoin="round" stroke-width="6" data-ls="fill" data-ls-stroke="ghs-border"/>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="16S rRNA 扩增子区域" data-name-en="16S rRNA Amplicon Regions" data-cat="05-eco-seq" data-tags="16S,高变区,V1-V9,引物,扩增子,分类学" role="img" aria-labelledby="t-20-16s-amplicon d-20-16s-amplicon" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="16S rRNA 扩增子区域" data-name-en="16S rRNA Amplicon Regions" data-cat="06-lab-methods" data-tags="16s,高变区,v1-v9,引物,扩增子,分类学,16s rrna 扩增子区域,16s rrna amplicon regions,rrna,amplicon" role="img" aria-labelledby="t-20-16s-amplicon d-20-16s-amplicon" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-20-16s-amplicon">16S rRNA 扩增子区域 / 16S rRNA Amplicon Regions</title>
   <desc id="d-20-16s-amplicon">16S rRNA 基因含 V1–V9 九个高变区，通用引物 27F/1492R 可扩增全长或 V3–V4 等常用片段用于分类学鉴定</desc>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">

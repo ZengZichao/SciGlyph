@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="UML组合箭头" data-name-en="uml composition" data-cat="arrows-connectors" aria-labelledby="t-48 d-48" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="UML组合箭头" data-name-en="Uml Composition" data-cat="10-figure-elements" aria-labelledby="t-48 d-48" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="uml,composition,part-of,whole,uml组合箭头,uml composition">
   <title id="t-48">UML组合箭头 / Uml Composition</title>
   <desc id="d-48">UML组合关系实心菱形箭头</desc>
   <g id="g-48-UML组合箭头">

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-cell-envelope" role="img" aria-labelledby="t-aerial_hyphae d-aerial_hyphae" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-aerial_hyphae d-aerial_hyphae" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="气生菌丝隔间" data-name-en="Aerial hyphae" data-tags="aerial hyphae,spore,septation,气生菌丝隔间,aerial,hyphae">
   <title id="t-aerial_hyphae">气生菌丝隔间 / Aerial hyphae</title>
-  <desc id="d-aerial_hyphae">Aerial hypha with substrate mycelium and spore chain with septation 关键词: aerial hyphae, spore, septation</desc>
+  <desc id="d-aerial_hyphae">气生菌丝隔间：细胞与微生物形态结构 · 细胞包膜类插画素材，表现气生菌丝隔间，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <path d="M15,65 Q30,60 45,65 Q60,60 75,65" fill="#2E86AB" stroke="#2E86AB" stroke-width="2" stroke-linecap="round" data-pp="bacteria"/>

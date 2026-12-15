@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-methanosarcina d-methanosarcina" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-methanosarcina d-methanosarcina" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="甲烷八叠球菌" data-name-en="Methanosarcina" data-tags="methanosarcina,sarcina,packet,methanogen,methanomicrobia,甲烷八叠球菌">
   <title id="t-methanosarcina">甲烷八叠球菌 / Methanosarcina</title>
-  <desc id="d-methanosarcina">Cocci in cubical packets (sarcina). Class Methanomicrobia, order Methanosarcinales (GTDB; 旧称 Euryarchaeota 已拆分). 关键词: Methanosarcina, sarcina, packet, methanogen, Methanomicrobia</desc>
+  <desc id="d-methanosarcina">甲烷八叠球菌：细胞与微生物形态结构 · 古菌类插画素材，表现甲烷八叠球菌，用于科研图版示意。</desc>
   
   <g id="layer-body-methanosarcina" data-name="body">
     <circle cx="35" cy="35" r="8" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" data-name-zh="三泳道" data-name-en="swimlane-3" data-cat="flowchart-logic" aria-labelledby="t-38 d-38" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" data-name-zh="三泳道" data-name-en="Swimlane-3" data-cat="11-diagrams-charts" aria-labelledby="t-38 d-38" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="swimlane,three,三泳道,swimlane-3">
   <title id="t-38">三泳道 / Swimlane-3</title>
-  <desc id="d-38">三泳道流程图</desc>
+  <desc id="d-38">三泳道流程图；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-38-三泳道">
     <rect x="10" y="10" width="380" height="66" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="10" y="76" width="380" height="66" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>

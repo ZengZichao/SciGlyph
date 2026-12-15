@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ls-biosafety-cabinet-class2" data-cat="ls" data-spec="128"
-     data-tags="bsc,biosafety,cabinet,class2,hepa,laminar,airflow,sterile" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ls-biosafety-cabinet-class2" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="bsc,biosafety,cabinet,class2,hepa,laminar,airflow,sterile,二级生物安全柜,biosafety cabinet class ii" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="二级生物安全柜" data-name-en="Biosafety Cabinet Class II">
   <title id="t">二级生物安全柜 / Biosafety Cabinet Class II</title>
   <desc id="d">二级生物安全柜：HEPA送风/排风、前窗气流、操作面。</desc>
   <g id="body">

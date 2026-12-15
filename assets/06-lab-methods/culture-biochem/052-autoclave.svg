@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-autoclave d-autoclave" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-autoclave d-autoclave" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="高压灭菌" data-name-en="Autoclave" data-tags="autoclave,121c,15psi,steam,高压灭菌">
   <title id="t-autoclave">高压灭菌 / Autoclave</title>
-  <desc id="d-autoclave">Autoclave with pressure gauge, steam, and 121°C sterilization 关键词: autoclave, 121C, 15psi, steam</desc>
+  <desc id="d-autoclave">高压灭菌：实验方法与流程 · 培养与生化鉴定类示意图表素材，表现高压灭菌，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="25" y="25" width="50" height="45" rx="3" fill="#93A0AC" stroke="#1B2733" stroke-width="1.5" data-pp="muted"/>

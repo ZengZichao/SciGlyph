@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-16_substrate_level_p d-16_substrate_level_p" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-16_substrate_level_p d-16_substrate_level_p" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="底物水平磷酸化" data-name-en="Substrate-Level Phosphorylation" data-tags="slp,kinase,底物水平磷酸化,substrate-level phosphorylation,substrate,level,phosphorylation">
   <title id="t-16_substrate_level_p">底物水平磷酸化 / Substrate-Level Phosphorylation</title>
-  <desc id="d-16_substrate_level_p">直接由底物高能键驱动ADP→ATP，不依赖膜电位。发酵与糖酵解共有。关键词: SLP, kinase</desc>
+  <desc id="d-16_substrate_level_p">直接由底物高能键驱动ADP→ATP，不依赖膜电位。发酵与糖酵解共有。</desc>
   <defs>
     <marker id="pp16__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

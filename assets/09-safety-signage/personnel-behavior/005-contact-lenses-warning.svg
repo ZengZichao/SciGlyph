@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="pp-contact-lenses-warning" data-cat="pp" data-spec="128"
-     data-tags="contact lenses,warning,eye,chemical,caution" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pp-contact-lenses-warning" data-cat="09-safety-signage" data-spec="128"
+     data-tags="contact lenses,warning,eye,chemical,caution,隐形眼镜警示,contact lenses warning,contact,lenses" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="隐形眼镜警示" data-name-en="Contact Lenses Warning">
   <title id="t">隐形眼镜警示 / Contact Lenses Warning</title>
   <desc id="d">隐形眼镜警示：化学实验可能影响隐形眼镜。</desc>
   

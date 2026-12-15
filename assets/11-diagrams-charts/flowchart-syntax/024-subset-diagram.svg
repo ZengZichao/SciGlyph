@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="子集包含" data-name-en="subset-diagram" data-cat="flowchart-logic" aria-labelledby="t-24 d-24" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="子集包含" data-name-en="Subset-Diagram" data-cat="11-diagrams-charts" aria-labelledby="t-24 d-24" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="set,subset,子集包含,subset-diagram,diagram">
   <title id="t-24">子集包含 / Subset-Diagram</title>
-  <desc id="d-24">子集包含关系</desc>
+  <desc id="d-24">子集包含关系；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-24-子集包含">
     <circle cx="80" cy="60" r="50" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <circle cx="80" cy="60" r="25" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>

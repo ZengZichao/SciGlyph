@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="坩埚带盖" data-name-en="crucible" data-cat="lab-equipment" aria-labelledby="t-23 d-23" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="坩埚带盖" data-name-en="Crucible" data-cat="07-glassware-consumables" aria-labelledby="t-23 d-23" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="坩埚,crucible,灼烧,高温,坩埚带盖">
   <title id="t-23">坩埚带盖 / Crucible</title>
-  <desc id="d-23">高温灼烧和灰分测定</desc>
+  <desc id="d-23">高温灼烧和灰分测定；器皿·耗材与通用器材 · 通用器材类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-23-坩埚带盖">
     <path d="M 33 50 L 40 100 L 80 100 L 87 50 Z" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
     <path d="M 30 42 Q 30 35 60 33 Q 90 35 90 42 Q 90 48 60 50 Q 30 48 30 42 Z" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>

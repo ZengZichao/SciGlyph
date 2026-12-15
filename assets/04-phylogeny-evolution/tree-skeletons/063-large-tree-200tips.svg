@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-31 d-31" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-31 d-31" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="大型缩略树" data-name-en="Large Tree (200 tips)" data-tags="phylogenetic tree,large tree 200tips,gtdb,skeleton template,thumbnail,大型缩略树,large tree (200 tips),large,tree,200">
   <title id="t-31">大型缩略树 / Large Tree (200 tips)</title>
-  <desc id="d-31">骨架，配合GTDB大规模分类使用。200个tip的大型树缩略示意，极细线。 关键词: phylogenetic tree, large tree 200tips, GTDB, skeleton template, thumbnail</desc>
+  <desc id="d-31">骨架，配合GTDB大规模分类使用。200个tip的大型树缩略示意，极细线。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp31__clades" data-name="clade-shading">
     <rect x="108.0" y="24.0" width="424.0" height="52.9" fill="#2E86AB" data-pp="bacteria" fill-opacity="0.12" data-name="clade-A"/>

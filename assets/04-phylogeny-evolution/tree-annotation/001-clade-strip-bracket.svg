@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     role="img" aria-labelledby="t-01 d-01" class="pp-diagram pp-tree-decor" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-01 d-01" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="枝杈条带" data-name-en="Clade Strip Bracket" data-tags="tree decoration,clade strip,bracket,monophyly,itol,枝杈条带,clade strip bracket,clade,strip">
   <title id="t-01">枝杈条带 / Clade Strip Bracket</title>
-  <desc id="d-01">装饰零件，贴到树上用。枝杈条带(clade strip/bracket)，标记进化枝。 关键词: tree decoration, clade strip, bracket, monophyly, iTOL</desc>
+  <desc id="d-01">装饰零件，贴到树上用。枝杈条带(clade strip/bracket)，标记进化枝。</desc>
   <rect x="0" y="0" width="400" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g data-name="bracket">
     <path d="M 50 80 L 30 80 L 30 320 L 50 320" fill="none" stroke="#1B2733" stroke-width="2" data-pp="ink" stroke-linecap="round"/>

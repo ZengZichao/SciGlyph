@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="路由器" data-name-en="Node Router" data-cat="diagrams-sw-uml" aria-labelledby="t-59 d-59" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="路由器" data-name-en="Node Router" data-cat="11-diagrams-charts" aria-labelledby="t-59 d-59" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="router,network,node,路由器,node router">
   <title id="t-59">路由器 / Node Router</title>
-  <desc id="d-59">路由器图标</desc>
+  <desc id="d-59">路由器图标；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-59-路由器">
     <rect x="20" y="30" width="80" height="30" rx="6" ry="6" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <circle cx="40" cy="45" r="3" fill="#009E73" data-drole="series-1"/>

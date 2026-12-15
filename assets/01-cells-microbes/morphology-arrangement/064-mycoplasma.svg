@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-morphology" role="img" aria-labelledby="t-mycoplasma d-mycoplasma" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-mycoplasma d-mycoplasma" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="支原体" data-name-en="Mycoplasma" data-tags="mycoplasma,pleomorphic,no cell wall,membrane,支原体">
   <title id="t-mycoplasma">支原体 / Mycoplasma</title>
-  <desc id="d-mycoplasma">Pleomorphic bacterium lacking cell wall, only membrane boundary. 关键词: Mycoplasma, pleomorphic, no cell wall, membrane</desc>
+  <desc id="d-mycoplasma">支原体：细胞与微生物形态结构 · 形态与排列类插画素材，表现支原体，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <path d="M25,40 Q20,25 38,22 Q55,18 62,32 Q72,28 75,42 Q82,48 75,58 Q78,72 62,70 Q52,78 42,68 Q25,72 28,58 Q18,50 25,40 Z" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5"/>
     <path d="M25,40 Q20,25 38,22 Q55,18 62,32 Q72,28 75,42 Q82,48 75,58 Q78,72 62,70 Q52,78 42,68 Q25,72 28,58 Q18,50 25,40 Z" fill="none" stroke="#93A0AC" stroke-width="1" data-pp="muted" stroke-dasharray="3,2"/>

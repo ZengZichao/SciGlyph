@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ch-chart-kaplan-meier-steps" data-cat="ch" data-spec="128"
-     data-tags="chart,kaplan-meier,survival,steps,censored,clinical" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ch-chart-kaplan-meier-steps" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="chart,kaplan-meier,survival,steps,censored,clinical,生存曲线阶梯,chart kaplan meier steps,kaplan,meier" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="生存曲线阶梯" data-name-en="Chart Kaplan Meier Steps">
   <title id="t">生存曲线阶梯 / Chart Kaplan Meier Steps</title>
   <desc id="d">生存曲线阶梯加CENSORED标记。</desc>
   <g id="body">

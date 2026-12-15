@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-slime_fiber d-slime_fiber" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-slime_fiber d-slime_fiber" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="黏液纤维" data-name-en="Slime Fiber (EPS)" data-tags="slime layer,glycocalyx,extracellular polysaccharide,黏液纤维,slime fiber (eps),slime,fiber,eps">
   <title id="t-slime_fiber">黏液纤维 / Slime Fiber (EPS)</title>
-  <desc id="d-slime_fiber">Extracellular slimy glycan fibers. 关键词: slime layer, glycocalyx, extracellular polysaccharide</desc>
+  <desc id="d-slime_fiber">黏液纤维：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现黏液纤维，用于科研图版示意。</desc>
   
   <g id="layer-body-slime_fiber" data-name="body">
     <circle cx="35" cy="50" r="14" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

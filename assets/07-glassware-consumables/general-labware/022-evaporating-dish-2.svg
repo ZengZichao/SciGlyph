@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="蒸发皿" data-name-en="evaporating dish" data-cat="lab-equipment" aria-labelledby="t-22 d-22" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="蒸发皿" data-name-en="Evaporating Dish" data-cat="07-glassware-consumables" aria-labelledby="t-22 d-22" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="蒸发皿,dish,蒸发,浓缩,evaporating_dish,evaporating">
   <title id="t-22">蒸发皿 / Evaporating Dish</title>
-  <desc id="d-22">蒸发浓缩溶液</desc>
+  <desc id="d-22">蒸发浓缩溶液；器皿·耗材与通用器材 · 通用器材类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-22-蒸发皿">
     <path d="M 10 25 Q 10 60 60 65 Q 110 60 110 25 Z" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
     <path d="M 20 30 Q 20 55 60 58 Q 100 55 100 30 Z" fill="#0072B2" stroke="none" data-drole="series-1"/>

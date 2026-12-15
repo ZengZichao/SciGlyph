@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-histone_dna d-histone_dna" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-histone_dna d-histone_dna" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="组蛋白DNA核小体" data-name-en="Histone-DNA Nucleosome-like" data-tags="histone,nucleosome,dna wrapping,archaeasome,tetramer,组蛋白dna核小体,histone-dna nucleosome-like,dna,like">
   <title id="t-histone_dna">组蛋白DNA核小体 / Histone-DNA Nucleosome-like</title>
-  <desc id="d-histone_dna">Archaeal histone-DNA complex forming nucleosome-like particle with DNA wrapping ~1 turn (~60 bp) around a histone tetramer (archaeasome; cf. eukaryal nucleosome 1.65 turns/147 bp). 关键词: histone, nucleosome, DNA wrapping, archaeasome, tetramer</desc>
+  <desc id="d-histone_dna">组蛋白DNA核小体：细胞与微生物形态结构 · 古菌类插画素材，表现组蛋白dna核小体，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <!-- Histone core (tetramer, archaeasome) -->
     <ellipse cx="50" cy="50" rx="12" ry="10" fill="#6C3FA0" data-pp="gene" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

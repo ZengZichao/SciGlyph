@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-siphoviridae d-siphoviridae" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-siphoviridae d-siphoviridae" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="长尾噬菌体" data-name-en="Long non-contractile-tail phage (siphovirus)" data-tags="siphovirus,lambda-like,flexible tail,长尾噬菌体,long non-contractile-tail phage (siphovirus),long,non,contractile,tail,phage">
   <title id="t-siphoviridae">长尾噬菌体 / Long non-contractile-tail phage (siphovirus)</title>
-  <desc id="d-siphoviridae">有尾病毒纲 Caudoviricetes 长尾形态群，长而柔韧的非收缩尾。旧称：Siphoviridae 长尾噬菌体科、Caudovirales 目名均已废止。关键词: siphovirus, lambda-like, flexible tail</desc>
+  <desc id="d-siphoviridae">有尾病毒纲 Caudoviricetes 长尾形态群，长而柔韧的非收缩尾。旧称：Siphoviridae 长尾噬菌体科、Caudovirales 目名均已废止。</desc>
   <g id="layer-body-siphoviridae" data-name="body">
     <polygon points="50,6 62,13 62,27 50,34 38,27 38,13" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
     <rect x="46" y="34" width="8" height="3" fill="#93A0AC" data-pp="muted" stroke="#1B2733" stroke-width="1" rx="1"/>

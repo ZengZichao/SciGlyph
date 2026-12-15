@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="uo-storage-tank-atmospheric" data-cat="uo" data-spec="128"
-     data-tags="storage,tank,atmospheric,level-gauge,vertical" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="uo-storage-tank-atmospheric" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="storage,tank,atmospheric,level-gauge,vertical,立式储罐,atmospheric storage tank" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="立式储罐" data-name-en="Atmospheric Storage Tank">
   <title id="t">立式储罐 / Atmospheric Storage Tank</title>
   <desc id="d">立式常压储罐，带液位计。</desc>
   <g id="body">

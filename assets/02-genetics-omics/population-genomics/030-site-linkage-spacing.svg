@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-site_linkage_spacing d-site_linkage_spacing" class="pp-diagram pp-population-genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-site_linkage_spacing d-site_linkage_spacing" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="位点连锁与间隔" data-name-en="Site linkage and spacing" data-tags="linkage,spacing,sites,位点连锁与间隔,site linkage and spacing,site,and">
   <title id="t-site_linkage_spacing">位点连锁与间隔 / Site linkage and spacing</title>
-  <desc id="d-site_linkage_spacing">基因组位点连锁与间距展示。schematic, not to scale. 关键词: linkage, spacing, sites</desc>
+  <desc id="d-site_linkage_spacing">基因组位点连锁与间距展示。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="genome-track">

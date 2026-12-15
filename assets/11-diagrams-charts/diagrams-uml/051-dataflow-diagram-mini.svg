@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="DFD四元素小图" data-name-en="Dataflow Diagram Mini" data-cat="diagrams-sw-uml" aria-labelledby="t-51 d-51" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="DFD四元素小图" data-name-en="Dataflow Diagram Mini" data-cat="11-diagrams-charts" aria-labelledby="t-51 d-51" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="dfd,dataflow,diagram,dfd四元素小图,dataflow diagram mini,mini">
   <title id="t-51">DFD四元素小图 / Dataflow Diagram Mini</title>
   <desc id="d-51">数据流图四元素组合小图</desc>
   <g id="g-51-DFD四元素小图">

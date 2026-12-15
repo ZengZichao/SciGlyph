@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-distance_matrix d-distance_matrix" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-distance_matrix d-distance_matrix" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="距离矩阵热图骨架" data-name-en="Distance Matrix Heatmap" data-tags="distance matrix,heatmap,pairwise,phylogenetic,距离矩阵热图骨架,distance matrix heatmap,distance,matrix">
 <title id="t-distance_matrix">距离矩阵热图骨架 / Distance Matrix Heatmap</title>
-<desc id="d-distance_matrix">序列距离矩阵热图骨架。关键词: distance matrix, heatmap, pairwise, phylogenetic</desc>
+<desc id="d-distance_matrix">序列距离矩阵热图骨架。</desc>
 <g data-name="body"><rect x="0" y="0" width="400" height="400" fill="#F4F1EA" data-pp="bg" />
 <text x="200" y="22" text-anchor="middle" font-size="12" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Distance Matrix</text>
 <text x="107.5" y="40" text-anchor="middle" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">Sp_A</text>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" data-name-zh="透视表布局" data-name-en="pivot-table-layout" data-cat="tables-frames" aria-labelledby="t-49 d-49" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" data-name-zh="透视表布局" data-name-en="Pivot-Table-Layout" data-cat="10-figure-elements" aria-labelledby="t-49 d-49" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="透视表,布局,汇总,透视表布局,pivot-table-layout,pivot,table,layout">
   <title id="t-49">透视表布局 / Pivot-Table-Layout</title>
-  <desc id="d-49">透视表布局结构</desc>
+  <desc id="d-49">透视表布局结构；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-49-透视表布局">
     <line x1="40" y1="30" x2="360" y2="30" stroke="#1B2733" stroke-width="2" fill="none"/>
     <line x1="40" y1="60" x2="360" y2="60" stroke="#1B2733" stroke-width="1.5" fill="none"/>

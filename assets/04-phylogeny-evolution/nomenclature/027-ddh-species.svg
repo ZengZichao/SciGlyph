@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-nomenclature" role="img" aria-labelledby="t-ddh_species d-ddh_species" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-ddh_species d-ddh_species" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="DDH定种" data-name-en="DDH 70%" data-tags="ddh,hybridization,70%,ddh定种,ddh 70%,species">
   <title id="t-ddh_species">DDH定种 / DDH 70%</title>
-  <desc id="d-ddh_species">DNA-DNA hybridization with 70% species threshold 关键词: DDH, hybridization, 70%</desc>
+  <desc id="d-ddh_species">DDH定种：系统发育与进化 · 命名法规类示意图表素材，表现ddh定种，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <line x1="20" y1="40" x2="80" y2="40" stroke="#6C3FA0" stroke-width="2" stroke-linecap="round" data-pp="gene"/>

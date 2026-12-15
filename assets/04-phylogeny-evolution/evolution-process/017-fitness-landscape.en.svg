@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-fitness_landscape d-fitness_landscape" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-fitness_landscape d-fitness_landscape" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="适应性景观" data-name-en="Fitness Landscape" data-tags="fitness landscape,peak,valley,adaptation,wright,适应性景观,fitness,landscape">
 <title id="t-fitness_landscape">Fitness Landscape</title>
-<desc id="d-fitness_landscape">Bimodal fitness landscape: local and global peaks, with the population crossing a fitness valley. Keywords: fitness landscape, peak, valley, adaptation, Wright</desc>
+<desc id="d-fitness_landscape">Bimodal fitness landscape: local and global peaks, with the population crossing a fitness valley.</desc>
 <g data-name="body">
 <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
 <text x="300" y="24" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Fitness Landscape</text>

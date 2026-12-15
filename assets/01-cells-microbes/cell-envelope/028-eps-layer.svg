@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-cell-envelope" role="img" aria-labelledby="t-sps_layer d-sps_layer" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-sps_layer d-sps_layer" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="EPS胞外多糖层" data-name-en="EPS polysaccharide" data-tags="eps,polysaccharide,capsule,eps胞外多糖层,eps polysaccharide,layer">
   <title id="t-sps_layer">EPS胞外多糖层 / EPS polysaccharide</title>
-  <desc id="d-sps_layer">EPS (extracellular polymeric substances) 胞外多糖层包绕细菌细胞 关键词: EPS, polysaccharide, capsule</desc>
+  <desc id="d-sps_layer">EPS胞外多糖层：细胞与微生物形态结构 · 细胞包膜类插画素材，表现eps胞外多糖层，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <ellipse cx="50" cy="50" rx="18" ry="22" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria" fill-opacity="0.4"/>

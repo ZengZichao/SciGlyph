@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-operon d-operon" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-operon">操纵子 / Operon Structure</title>
-  <desc id="d-operon">原核操纵子结构：启动子、操纵基因、多基因共转录。关键词: operon, promoter, operator, polycistronic</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-operon d-operon" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="操纵子（微生物图谱）" data-name-en="Operon Structure" data-tags="operon,promoter,operator,polycistronic,操纵子,operon structure,structure">
+  <title id="t-operon">操纵子（微生物图谱） / Operon Structure</title>
+  <desc id="d-operon">原核操纵子结构：启动子、操纵基因、多基因共转录。</desc>
   <g data-name="body">
     <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
     <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Operon Structure (e.g. lac operon)</text>

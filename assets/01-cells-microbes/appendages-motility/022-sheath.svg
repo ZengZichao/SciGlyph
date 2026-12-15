@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-sheath d-sheath" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-sheath d-sheath" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="鞘结构" data-name-en="Sheath Structure" data-tags="sheath,membrane,filamentous,enclosing,鞘结构,sheath structure,structure">
   <title id="t-sheath">鞘结构 / Sheath Structure</title>
-  <desc id="d-sheath">Filamentous cell chain enclosed by outer membranous sheath (double contour). 关键词: sheath, membrane, filamentous, enclosing</desc>
+  <desc id="d-sheath">鞘结构：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现鞘结构，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <rect x="8" y="32" width="84" height="36" rx="8" fill="none" stroke="#93A0AC" stroke-width="2" data-pp="muted"/>
     <rect x="11" y="35" width="78" height="30" rx="6" fill="none" stroke="#93A0AC" stroke-width="1" data-pp="muted" stroke-dasharray="3,2"/>

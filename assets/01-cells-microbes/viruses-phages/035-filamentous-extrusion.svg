@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-filamentous_extrusion d-filamentous_extrusion" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-filamentous_extrusion d-filamentous_extrusion" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="丝状噬菌体非裂解释放" data-name-en="Filamentous phage non-lytic extrusion" data-tags="filamentous phage,non-lytic,extrusion,secretion,m13,chronic infection,丝状噬菌体非裂解释放,filamentous phage non-lytic extrusion,filamentous,phage">
   <title id="t-filamentous_extrusion">丝状噬菌体非裂解释放 / Filamentous phage non-lytic extrusion</title>
-  <desc id="d-filamentous_extrusion">丝状噬菌体(M13/fd)非裂解释放：pVIII在宿主内膜组装包裹ssDNA，颗粒经外膜通道挤出(extrusion)分泌，不杀死宿主细胞。宿主持续生长但速率降低。关键词: filamentous phage, non-lytic, extrusion, secretion, M13, chronic infection</desc>
+  <desc id="d-filamentous_extrusion">丝状噬菌体(M13/fd)非裂解释放：pVIII在宿主内膜组装包裹ssDNA，颗粒经外膜通道挤出(extrusion)分泌，不杀死宿主细胞。宿主持续生长但速率降低。</desc>
   <g id="layer-body-filamentous_extrusion" data-name="body">
     <rect x="5" y="30" width="50" height="35" rx="17" ry="17" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5"/>
     <line x1="5" y1="48" x2="55" y2="48" stroke="#00857A" data-pp="metabolism" stroke-width="1" stroke-dasharray="3,2"/>

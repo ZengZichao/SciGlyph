@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-29_calvin_cycle d-29_calvin_cycle" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-29_calvin_cycle d-29_calvin_cycle" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="卡尔文循环" data-name-en="Calvin Cycle" data-tags="calvin cycle,rubisco,carboxysome,cbb,卡尔文循环,calvin,cycle">
   <title id="t-29_calvin_cycle">卡尔文循环 / Calvin Cycle</title>
-  <desc id="d-29_calvin_cycle">RuBisCO固定CO₂，C3途径。羧酶体(carboxysome)包裹RuBisCO提高CO₂浓度。3轮→1G3P。关键词: Calvin cycle, RuBisCO, carboxysome, CBB</desc>
+  <desc id="d-29_calvin_cycle">RuBisCO固定CO₂，C3途径。羧酶体(carboxysome)包裹RuBisCO提高CO₂浓度。3轮→1G3P。</desc>
   <defs>
     <marker id="pp29__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

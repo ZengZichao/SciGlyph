@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-endosymbiosis d-endosymbiosis" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-endosymbiosis d-endosymbiosis" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="内共生基因组退化" data-name-en="Endosymbiosis Genome Reduction" data-tags="endosymbiosis,genome reduction,organelle,egt,mitochondrion,内共生基因组退化,endosymbiosis genome reduction,genome,reduction">
 <title id="t-endosymbiosis">内共生基因组退化 / Endosymbiosis Genome Reduction</title>
-<desc id="d-endosymbiosis">自由生活祖先(~4000基因)→早期内共生体(~1600)→现代细胞器(人线粒体~37基因)。基因向核转移(EGT, endosymbiotic gene transfer)。示意, 数值不按比例。关键词: endosymbiosis, genome reduction, organelle, EGT, mitochondrion</desc>
+<desc id="d-endosymbiosis">自由生活祖先(~4000基因)→早期内共生体(~1600)→现代细胞器(人线粒体~37基因)。基因向核转移(EGT, endosymbiotic gene transfer)。示意, 数值不按比例。</desc>
 <defs>
 <marker id="pp26__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink"/>

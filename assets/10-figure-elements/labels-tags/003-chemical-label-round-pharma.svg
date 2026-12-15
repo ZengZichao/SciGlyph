@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="lb-chemical-label-round-pharma" data-cat="lb" data-spec="160"
-     data-tags="pharma,label,round,rx,medicine,circular" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lb-chemical-label-round-pharma" data-cat="10-figure-elements" data-spec="160"
+     data-tags="pharma,label,round,rx,medicine,circular,圆形药品标签,round pharma label rx,chemical" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="圆形药品标签" data-name-en="Round Pharma Label Rx">
   <title id="t">圆形药品标签 / Round Pharma Label Rx</title>
   <desc id="d">圆形药品标签，Rx环。</desc>
   <g id="body">

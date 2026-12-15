@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-capsule_stain d-capsule_stain" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-capsule_stain d-capsule_stain" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="荚膜负染" data-name-en="Capsule Stain" data-tags="capsule,india ink,negative stain,halo,klebsiella,荚膜负染,capsule stain,stain">
   <title id="t-capsule_stain">荚膜负染 / Capsule Stain</title>
-  <desc id="d-capsule_stain">墨汁负染显示荚膜: 背景暗, 菌体着色, 荚膜呈透明晕圈。关键词: capsule, India ink, negative stain, halo, Klebsiella</desc>
+  <desc id="d-capsule_stain">墨汁负染显示荚膜: 背景暗, 菌体着色, 荚膜呈透明晕圈。</desc>
   <g id="layer-body" data-name="body">
     <rect x="15" y="20" width="70" height="55" rx="3" fill="#1B2733" data-pp="ink"/>
     <circle cx="40" cy="45" r="14" fill="#F4F1EA" data-pp="ink"/>

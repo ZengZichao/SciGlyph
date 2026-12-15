@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-promoter_regulon_comparison d-promoter_regulon_comparison" class="pp-diagram pp-comparative" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-promoter_regulon_comparison d-promoter_regulon_comparison" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="启动子/调控子比较" data-name-en="Promoter/regulon comparison" data-tags="promoter,regulon,operon,启动子/调控子比较,promoter/regulon comparison,comparison">
   <title id="t-promoter_regulon_comparison">启动子/调控子比较 / Promoter/regulon comparison</title>
-  <desc id="d-promoter_regulon_comparison">物种间启动子和调控子结构比较。schematic, not to scale. 关键词: promoter, regulon, operon</desc>
+  <desc id="d-promoter_regulon_comparison">物种间启动子和调控子结构比较。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="operon-a">

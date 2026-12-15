@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="超声清洗槽" data-name-en="ultrasonic bath" data-cat="lab-equipment" aria-labelledby="t-52 d-52" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="超声清洗槽" data-name-en="Ultrasonic Bath" data-cat="08-instruments-apparatus" aria-labelledby="t-52 d-52" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="超声,ultrasonic,清洗,脱气,超声清洗槽,ultrasonic_bath,bath">
   <title id="t-52">超声清洗槽 / Ultrasonic Bath</title>
-  <desc id="d-52">超声清洗和脱气处理</desc>
+  <desc id="d-52">超声清洗和脱气处理；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-52-超声清洗槽">
     <rect x="40" y="50" width="240" height="160" rx="8" fill="#E8EDF2" stroke="#1B2733" stroke-width="2"/>
     <rect x="60" y="60" width="180" height="100" rx="4" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>

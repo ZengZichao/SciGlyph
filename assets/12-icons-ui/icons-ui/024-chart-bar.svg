@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="柱状图" data-name-en="chart bar" data-cat="basic-icons-ui" aria-labelledby="t-24 d-24" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="柱状图" data-name-en="Chart Bar" data-cat="12-icons-ui" aria-labelledby="t-24 d-24" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-tags="柱状图,统计,chart,bar,chart_bar">
   <title id="t-24">柱状图 / Chart Bar</title>
-  <desc id="d-24">柱状统计图图标</desc>
+  <desc id="d-24">柱状统计图图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g transform="scale(0.5)">
   <g id="g-24-柱状图">
     <line x1="8" y1="40" x2="42" y2="40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>

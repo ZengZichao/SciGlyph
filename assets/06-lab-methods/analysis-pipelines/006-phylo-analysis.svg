@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-06_phylo_analysis d-06_phylo_analysis" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-06_phylo_analysis d-06_phylo_analysis" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="系统发育分析流程" data-name-en="Phylogenetic Analysis Pipeline" data-tags="bioinformatics workflow,phylo analysis,mafft,trimal,iq-tree,fasttree,bootstrap,skeleton template,phylogenetics,系统发育分析流程">
   <title id="t-06_phylo_analysis">系统发育分析流程 / Phylogenetic Analysis Pipeline</title>
-  <desc id="d-06_phylo_analysis">骨架流程：选择标记基因→MAFFT多序列比对→trimAl修剪→IQ-TREE/FastTree建树→Bootstrap支持度→FigTree/iTOL可视化。工具：MAFFT, trimAl, IQ-TREE, FastTree, FigTree, iTOL。输入：FASTA比对；输出：系统发育树。 关键词: bioinformatics workflow, phylo analysis, MAFFT, trimAl, IQ-TREE, FastTree, Bootstrap, skeleton template, phylogenetics</desc>
+  <desc id="d-06_phylo_analysis">骨架流程：选择标记基因→MAFFT多序列比对→trimAl修剪→IQ-TREE/FastTree建树→Bootstrap支持度→FigTree/iTOL可视化。工具：MAFFT, trimAl, IQ-TREE, FastTree, FigTree, iTOL。输入：FASTA比对；输出：系统发育树。</desc>
 <defs>
   <marker id="pp06__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="el-pushbutton-normally-open" data-cat="el" data-spec="128"
-     data-tags="pushbutton,normally,open,no,按钮,常开" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">常开按钮 / Push Button NO</title>
-  <desc id="d">常开按钮开关符号。</desc>
+     data-id="el-pushbutton-normally-open" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="pushbutton,normally,open,no,按钮,常开,常开按钮,push button no,push,button" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="常开按钮（实验室流程与设备）" data-name-en="Push Button NO">
+  <title id="t">常开按钮（实验室流程与设备） / Push Button NO</title>
+  <desc id="d">常开按钮开关符号；图示语法·流程与图表 · 物理光路与电路类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body"><line x1="10" y1="74" x2="44" y2="74" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
     <circle cx="48" cy="74" r="4" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <line x1="52" y1="74" x2="84" y2="74" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>

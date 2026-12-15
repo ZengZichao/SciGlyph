@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-eco-interactions" role="img" aria-labelledby="t-rhizosphere d-rhizosphere" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-rhizosphere d-rhizosphere" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="根际（微生物互作）" data-name-en="Rhizosphere (interactions)" data-tags="rhizosphere,root,pgpr,plant growth promotion,exudate,根际">
   <title id="t-rhizosphere">Rhizosphere (interactions)</title>
-  <desc id="d-rhizosphere">Rhizosphere: microbial enrichment zone around plant roots, with PGPR growth promotion. Keywords: rhizosphere, root, PGPR, plant growth promotion, exudate</desc>
+  <desc id="d-rhizosphere">Rhizosphere: microbial enrichment zone around plant roots, with PGPR growth promotion.</desc>
   <g id="layer-body" data-name="body">
     <path d="M50,20 L50,70" fill="none" stroke="#8C6D3F" stroke-width="3" stroke-linecap="round" data-pp="host"/>
     <path d="M50,30 Q40,25 35,30" fill="none" stroke="#8C6D3F" stroke-width="2" stroke-linecap="round" data-pp="host"/>

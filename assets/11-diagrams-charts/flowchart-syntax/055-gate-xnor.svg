@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="同或门" data-name-en="gate-xnor" data-cat="flowchart-logic" aria-labelledby="t-55 d-55" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="同或门" data-name-en="Gate-Xnor" data-cat="11-diagrams-charts" aria-labelledby="t-55 d-55" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="gate,xnor,logic,同或门,gate-xnor">
   <title id="t-55">同或门 / Gate-Xnor</title>
-  <desc id="d-55">逻辑同或门符号</desc>
+  <desc id="d-55">逻辑同或门符号；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-55-同或门">
     <path d="M20,15 Q45,40 20,65 Q55,65 75,40 Q55,15 20,15 Z" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <path d="M12,15 Q37,40 12,65" fill="none" stroke="#1B2733" stroke-width="1.5"/>

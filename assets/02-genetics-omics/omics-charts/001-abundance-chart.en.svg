@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="物种丰度堆叠图" data-name-en="Species Abundance Stack Plot" data-cat="05-eco-seq" data-tags="丰度,堆叠柱状图,物种组成,群落结构,相对丰度" role="img" aria-labelledby="t-27-abundance-chart d-27-abundance-chart" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="物种丰度堆叠图" data-name-en="Species Abundance Stack Plot" data-cat="02-genetics-omics" data-tags="丰度,堆叠柱状图,物种组成,群落结构,相对丰度,物种丰度堆叠图,species abundance stack plot,species,abundance,stack" role="img" aria-labelledby="t-27-abundance-chart d-27-abundance-chart" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-27-abundance-chart">Species Abundance Stack Plot</title>
   <desc id="d-27-abundance-chart">Stacked bar chart comparing the relative abundance of species across samples, visualizing differences in community structure and turnover of dominant taxa.</desc>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">

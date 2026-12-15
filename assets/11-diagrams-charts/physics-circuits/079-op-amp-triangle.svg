@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="el-op-amp-triangle" data-cat="el" data-spec="128"
-     data-tags="op-amp,operational,amplifier,triangle,运放" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="el-op-amp-triangle" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="op-amp,operational,amplifier,triangle,运放,运算放大器,op-amp triangle,amp" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="运算放大器" data-name-en="Op-Amp Triangle">
   <title id="t">运算放大器 / Op-Amp Triangle</title>
   <desc id="d">运放符号：三角+加减输入。</desc>
   <g id="body"><path d="M30 30 L30 98 L100 64Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

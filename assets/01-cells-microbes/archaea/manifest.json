@@ -26,7 +26,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Straight rod cells in chains with gas vesicles. Class Methanobacteria (GTDB phylum Methanobacteriota; 旧称 Euryarchaeota 已拆分). 关键词: Methanobacterium, rod, chain, methanogen, Methanobacteria, gas vesicle",
+   "desc": "产甲烷杆菌：细胞与微生物形态结构 · 古菌类插画素材，表现产甲烷杆菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -48,7 +48,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Cocci in cubical packets (sarcina). Class Methanomicrobia, order Methanosarcinales (GTDB; 旧称 Euryarchaeota 已拆分). 关键词: Methanosarcina, sarcina, packet, methanogen, Methanomicrobia",
+   "desc": "甲烷八叠球菌：细胞与微生物形态结构 · 古菌类插画素材，表现甲烷八叠球菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -71,7 +71,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "球形细胞，单端丛毛(archaellum)，仅蛋白质S层包被、无刚性细胞壁。纲 Methanococci（GTDB 门 Methanobacteriota；旧称 Euryarchaeota 已拆分）。关键词: Methanococcus, coccus, archaellum, S-layer, methanogen, Methanococci",
+   "desc": "球形细胞，单端丛毛(archaellum)，仅蛋白质S层包被、无刚性细胞壁。纲 Methanococci（GTDB 门 Methanobacteriota；旧称 Euryarchaeota 已拆分）。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -93,7 +93,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Slender rod with polar tuft of archaella. Class Methanopyri (GTDB phylum Methanobacteriota; 旧称 Euryarchaeota). 关键词: Methanopyrus, rod, polar tuft, hyperthermophile, Methanopyri",
+   "desc": "甲烷火菌：细胞与微生物形态结构 · 古菌类插画素材，表现甲烷火菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -113,7 +113,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Coccus/ovoid with polar tuft of archaella. Class Methanococci (GTDB; 旧称 Euryarchaeota). 关键词: Methanocaldococcus, polar archaella, Methanococci",
+   "desc": "甲烷暖球菌：细胞与微生物形态结构 · 古菌类插画素材，表现甲烷暖球菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -135,7 +135,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Rod-shaped extreme halophile with gas vesicles and purple bacteriorhodopsin membrane patches. 关键词: Halobacterium, gas vesicle, bacteriorhodopsin, purple membrane, halophile",
+   "desc": "盐杆菌：细胞与微生物形态结构 · 古菌类插画素材，表现盐杆菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -156,7 +156,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Flat square cells with gas vesicles. Halobacteriota, extreme halophile. 关键词: Haloquadratum, square, flat, gas vesicle",
+   "desc": "方形盐菌：细胞与微生物形态结构 · 古菌类插画素材，表现方形盐菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -178,7 +178,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Irregular triangular/discoid flat cells with gas vesicles and peritrichous flagella. Halobacteriota, halophile. 关键词: Haloarcula, irregular, discoid, gas vesicle, halophile",
+   "desc": "盐盒菌：细胞与微生物形态结构 · 古菌类插画素材，表现盐盒菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -200,7 +200,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Flat rod-shaped alkaliphilic halophile with gas vesicles and peritrichous flagella. Halobacteriota, soda lake. 关键词: Natronomonas, alkaliphile, halophile, gas vesicle, soda lake",
+   "desc": "碱盐菌：细胞与微生物形态结构 · 古菌类插画素材，表现碱盐菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -222,7 +222,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Irregular lobed coccus with pili, S-layer, cell adhesion. Thermoproteota, thermoacidophile. 关键词: Sulfolobus, irregular, pili, S-layer, quorum sensing",
+   "desc": "硫化叶菌：细胞与微生物形态结构 · 古菌类插画素材，表现硫化叶菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -243,7 +243,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Irregular lobed coccus with peritrichous flagella and sulfur granules (schematic). Thermoproteota, thermoacidophile. 关键词: Acidianus, irregular, sulfur granule, thermoacidophile",
+   "desc": "酸菌：细胞与微生物形态结构 · 古菌类插画素材，表现酸菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -264,7 +264,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Small irregular coccus, non-motile (no flagella observed); extreme acidophile, growth ~pH 0 (opt ~0.7) at 60°C. Class Thermoplasmata (GTDB phylum Thermoplasmatota; 旧称 Euryarchaeota). 关键词: Picrophilus, pH 0, extreme acidophile, Thermoplasmata",
+   "desc": "嗜酸菌：细胞与微生物形态结构 · 古菌类插画素材，表现嗜酸菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -286,7 +286,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Irregular lobed cocci, single cells, non-motile (no flagella); hyperthermophile, max growth ~113°C. Phylum Thermoproteota. 关键词: Pyrolobus, lobed cell, 113°C, hyperthermophile, Thermoproteota",
+   "desc": "火叶菌：细胞与微生物形态结构 · 古菌类插画素材，表现火叶菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -308,7 +308,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Coccus with polar tuft of archaella. Class Thermococci (GTDB phylum Methanobacteriota; 旧称 Euryarchaeota) hyperthermophile. 关键词: Pyrococcus, coccus, polar tuft, Thermococci, hyperthermophile",
+   "desc": "火球菌：细胞与微生物形态结构 · 古菌类插画素材，表现火球菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -330,7 +330,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Ovoid cell with polar archaellum tuft and S-layer grid surface. Class Thermococci (GTDB phylum Methanobacteriota; 旧称 Euryarchaeota), hyperthermophile. 关键词: Thermococcus, ovoid, polar tuft, S-layer, Thermococci",
+   "desc": "热球菌：细胞与微生物形态结构 · 古菌类插画素材，表现热球菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -351,7 +351,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Tiny symbiont attached to Ignicoccus hospitalis host cell surface. Nanoarchaeota, obligate symbiont. 关键词: Nanoarchaeum, symbiont, Ignicoccus hospitalis host, parasite",
+   "desc": "纳米古菌：细胞与微生物形态结构 · 古菌类插画素材，表现纳米古菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -374,7 +374,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Ultra-small archaeon attached to larger host cell. DPANN superphylum with reduced genome. 关键词: DPANN, Nanoarchaeota, symbiont, ultra-small, host",
+   "desc": "DPANN纳米古菌门：细胞与微生物形态结构 · 古菌类插画素材，表现dpann纳米古菌门，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -396,7 +396,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Ultra-small archaeon with reduced biosynthetic capacity, acquiring metabolites from neighbor. Estimated genome ~0.5 Mb (0.5-1.0 Mb range among MAGs). DPANN. 关键词: Woesearchaeota, ultra-small, reduced genome, DPANN, symbiont",
+   "desc": "伍斯古菌门：细胞与微生物形态结构 · 古菌类插画素材，表现伍斯古菌门，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -417,7 +417,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Ultra-small DPANN archaeon with sparse surface protrusions. Reduced genome. 关键词: Diaphorarchaeota, DPANN, ultra-small, protrusions",
+   "desc": "透明古菌门：细胞与微生物形态结构 · 古菌类插画素材，表现透明古菌门，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -439,7 +439,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Eukaryotic-like protrusions, actin homologs (Loki-actin). Asgard archaea. 关键词: Lokiarchaeota, Asgard, protrusions, actin, Loki-actin",
+   "desc": "洛基古菌：细胞与微生物形态结构 · 古菌类插画素材，表现洛基古菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -463,7 +463,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Overview of Asgard archaea with eukaryotic signature proteins. 关键词: Asgard, eukaryotic signature proteins, ESP",
+   "desc": "Asgard古菌概览：细胞与微生物形态结构 · 古菌类插画素材，表现asgard古菌概览，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -484,7 +484,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Asgard archaea with multiple long actin-like protrusions. Most ESP-rich Asgard lineage. 关键词: Heimdallarchaeota, Asgard, actin protrusions, ESP",
+   "desc": "海姆达尔古菌：细胞与微生物形态结构 · 古菌类插画素材，表现海姆达尔古菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -505,7 +505,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Asgard with histones and introns. 关键词: Odinarchaeota, Asgard, histone, intron",
+   "desc": "奥丁古菌：细胞与微生物形态结构 · 古菌类插画素材，表现奥丁古菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -517,7 +517,7 @@
    "tags": [
     "thorarchaeota",
     "asgard",
-    "protrusion. 关键词: thorarchaeota",
+    "protrusion",
     "long protrusion",
     "索尔古菌"
    ],
@@ -526,7 +526,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Asgard archaea with single long protrusion. 关键词: Thorarchaeota, Asgard, protrusion. 关键词: Thorarchaeota, Asgard, long protrusion",
+   "desc": "索尔古菌：细胞与微生物形态结构 · 古菌类插画素材，表现protrusion，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -547,7 +547,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Spherical archaeon with stalk/attachment end and sparse flagella. Ammonia-oxidizing archaeon (AOA). Phylum Nitrososphaerota（NCBI 旧称 Thaumarchaeota；GTDB 门 Nitrososphaerota、纲 Nitrososphaeria）. 关键词: Nitrososphaera, ammonia oxidation, stalk, Nitrososphaerota",
+   "desc": "氨氧化球形菌：细胞与微生物形态结构 · 古菌类插画素材，表现氨氧化球形菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -569,7 +569,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Marine ammonia-oxidizing archaeon, coccoid; sponge (Axinella) symbiont. Genome lacks flagellar/motility genes. Phylum Nitrososphaerota（旧称 Thaumarchaeota）. 关键词: Cenarchaeum, marine, ammonia oxidation, symbiont, Nitrososphaerota",
+   "desc": "海洋奇古菌：细胞与微生物形态结构 · 古菌类插画素材，表现海洋奇古菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -595,7 +595,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Transmembrane AMO enzyme complex with AmoA/B/C subunits in membrane bilayer. NH3 to NH2OH with copper site. 关键词: AMO, ammonia monooxygenase, AmoA, AmoB, AmoC, copper, membrane",
+   "desc": "氨单加氧酶：细胞与微生物形态结构 · 古菌类插画素材，表现氨单加氧酶，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -619,7 +619,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "CoM-S-S-CoB heterodisulfide intermediate in methanogenesis final step. 关键词: CoM, CoB, heterodisulfide, methanogenesis, S-S bond",
+   "desc": "辅酶M与辅酶B：细胞与微生物形态结构 · 古菌类插画素材，表现辅酶m与辅酶b，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -645,7 +645,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "MCR enzyme active site with nickel-tetrapyrrole cofactor F430. Methanogen autofluorescence comes from coenzyme F420, a different cofactor (F420-dependent enzymes). 关键词: MCR, methyl-coenzyme M reductase, F430, F420 autofluorescence, cofactor",
+   "desc": "甲基辅酶M还原酶F430：细胞与微生物形态结构 · 古菌类插画素材，表现甲基辅酶m还原酶f430，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -669,7 +669,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Three methanogenesis pathways converging to methane: hydrogenotrophic, methylotrophic, acetoclastic. 关键词: methanogenesis, hydrogenotrophic, methylotrophic, acetoclastic, CH4",
+   "desc": "产甲烷途径：细胞与微生物形态结构 · 古菌类插画素材，表现产甲烷途径，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -692,7 +692,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "ANME archaea in syntrophic aggregate with sulfate-reducing bacteria (SRB). Direct electron transfer. 关键词: ANME, anaerobic methanotroph, SRB, aggregate, DIET, electron transfer",
+   "desc": "厌氧甲烷氧化古菌：细胞与微生物形态结构 · 古菌类插画素材，表现厌氧甲烷氧化古菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -716,7 +716,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Bacteriorhodopsin crystalline array for light-driven proton pump. 关键词: purple membrane, bacteriorhodopsin, proton pump, light-driven",
+   "desc": "紫膜细菌视紫红质：细胞与微生物形态结构 · 古菌类插画素材，表现紫膜细菌视紫红质，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -738,7 +738,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Ultra-small halophilic archaea (DPANN-related); cell morphology largely unknown (MAG-based), S-layer dots shown. 关键词: Nanohaloarchaeota, ultra-small, halophile, S-layer, DPANN",
+   "desc": "纳米盐古菌：细胞与微生物形态结构 · 古菌类插画素材，表现纳米盐古菌，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -763,7 +763,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Archaeal histone-DNA complex forming nucleosome-like particle with DNA wrapping ~1 turn (~60 bp) around a histone tetramer (archaeasome; cf. eukaryal nucleosome 1.65 turns/147 bp). 关键词: histone, nucleosome, DNA wrapping, archaeasome, tetramer",
+   "desc": "组蛋白DNA核小体：细胞与微生物形态结构 · 古菌类插画素材，表现组蛋白dna核小体，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -786,7 +786,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "DNA topoisomerase introducing positive supercoils into circular DNA. Hyperthermophile-specific. 关键词: reverse gyrase, topoisomerase, positive supercoil, circular DNA",
+   "desc": "反向促旋酶：细胞与微生物形态结构 · 古菌类插画素材，表现反向促旋酶，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -812,7 +812,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Type III CRISPR-Cas Csm/Cmr effector complex with multiple subunits targeting RNA. crRNA-guided. 关键词: CRISPR-Cas, Csm, Cmr, type III, crRNA, multi-subunit",
+   "desc": "CRISPR-Cas Csm/Cmr：细胞与微生物形态结构 · 古菌类插画素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -833,7 +833,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Archaeal N-glycosylation pathway for S-layer glycoproteins. 关键词: N-glycosylation, glycoprotein, S-layer",
+   "desc": "N-糖基化：细胞与微生物形态结构 · 古菌类插画素材，表现n-糖基化，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -859,7 +859,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Archaeal ESCRT/Cdv cell division system. Two connected cells with CdvA/B contractile ring at neck. 关键词: ESCRT, Cdv, cell division, contractile ring, CdvA, CdvB",
+   "desc": "ESCRT/Cdv分裂机器：细胞与微生物形态结构 · 古菌类插画素材，表现escrt/cdv分裂机器，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -885,7 +885,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "Small chromatin protein Cren7 binding and bending short DNA double helix segment. Phylum Thermoproteota (旧称 Crenarchaeota)。关键词: Cren7, DNA binding, chromatin, bending, Thermoproteota",
+   "desc": "Cren7蛋白：细胞与微生物形态结构 · 古菌类插画素材，表现cren7蛋白，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -907,7 +907,7 @@
    "category": "01-cells-microbes",
    "subdir": "archaea",
    "canvas": "0 0 100 100",
-   "desc": "ATP-driven archaellum motor complex. 关键词: archaellum, ATPase, motor, ATP-driven",
+   "desc": "古鞭毛ATP酶：细胞与微生物形态结构 · 古菌类插画素材，表现古鞭毛atp酶，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

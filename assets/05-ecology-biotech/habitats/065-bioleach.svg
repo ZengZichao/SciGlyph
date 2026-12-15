@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-bioleach d-bioleach" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-bioleach d-bioleach" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="生物浸出" data-name-en="Bioleaching" data-tags="bioleach,heap,acidithiobacillus,生物浸出,bioleaching heap,bioleaching">
   <title id="t-bioleach">生物浸出 / Bioleaching</title>
-  <desc id="d-bioleach">Bioleaching heap with Acidithiobacillus, dripping acid and collection pool 关键词: bioleach, heap, Acidithiobacillus</desc>
+  <desc id="d-bioleach">生物浸出：生态·生境与应用 · 生境类插画素材，表现生物浸出，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <path d="M10,70 L30,30 L50,25 L70,30 L90,70 Z" fill="#8C6D3F" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" data-pp="host" fill-opacity="0.5"/>

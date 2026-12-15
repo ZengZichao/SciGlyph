@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-primer_binding d-primer_binding" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-primer_binding d-primer_binding" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="引物对结合示意" data-name-en="Primer Pair Binding" data-tags="primer,pcr,forward,reverse,amplification,引物对结合示意,primer pair binding,pair,binding">
 <title id="t-primer_binding">引物对结合示意 / Primer Pair Binding</title>
-<desc id="d-primer_binding">PCR 引物对结合到模板 DNA 示意。关键词: primer, PCR, forward, reverse, amplification</desc>
+<desc id="d-primer_binding">PCR 引物对结合到模板 DNA 示意。</desc>
 <g data-name="body"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
 <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Primer Pair Binding (PCR)</text><line x1="60" y1="140" x2="540" y2="140" stroke="#2E86AB" data-pp="bacteria" stroke-width="3" stroke-linecap="round" /><line x1="60" y1="180" x2="540" y2="180" stroke="#6C3FA0" data-pp="gene" stroke-width="3" stroke-linecap="round" />
 <text x="50" y="145" text-anchor="end" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">5′</text>

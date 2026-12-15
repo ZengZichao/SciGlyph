@@ -185,7 +185,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "双绕组变压器符号",
+   "desc": "双绕组变压器符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -207,7 +207,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "石英晶体振荡器符号",
+   "desc": "石英晶体振荡器符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -275,7 +275,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "常开按钮开关符号",
+   "desc": "常开按钮开关符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -338,7 +338,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "电路断路器保护符号",
+   "desc": "电路断路器保护符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -402,7 +402,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "齐纳稳压二极管符号",
+   "desc": "齐纳稳压二极管符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -445,7 +445,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "电压敏感电阻符号",
+   "desc": "电压敏感电阻符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -595,7 +595,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "三端集成稳压器符号",
+   "desc": "三端集成稳压器符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -685,7 +685,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "单节电池长短线符号",
+   "desc": "单节电池长短线符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -710,7 +710,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "多节串联电池组符号",
+   "desc": "多节串联电池组符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -732,7 +732,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "圆形交流电压源符号",
+   "desc": "圆形交流电压源符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -754,7 +754,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "圆形直流电压源符号",
+   "desc": "圆形直流电压源符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -776,7 +776,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "大地接地符号",
+   "desc": "大地接地符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -798,7 +798,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "机壳接地符号",
+   "desc": "机壳接地符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -820,7 +820,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "信号参考地符号",
+   "desc": "信号参考地符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -842,7 +842,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "示波器探头符号",
+   "desc": "示波器探头符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -864,7 +864,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "圆形电流表符号",
+   "desc": "圆形电流表符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -886,7 +886,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "圆形电压表符号",
+   "desc": "圆形电压表符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -908,7 +908,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 120 80",
-   "desc": "圆形电阻测量表符号",
+   "desc": "圆形电阻测量表符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -957,7 +957,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 320 240",
-   "desc": "两电阻串联分压电路",
+   "desc": "两电阻串联分压电路；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -981,7 +981,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 320 240",
-   "desc": "两电阻并联电路",
+   "desc": "两电阻并联电路；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1027,7 +1027,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 320 240",
-   "desc": "RC低通滤波电路",
+   "desc": "RC低通滤波电路；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1052,7 +1052,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 320 240",
-   "desc": "二极管半波整流电路",
+   "desc": "二极管半波整流电路；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1075,7 +1075,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 320 240",
-   "desc": "运放反相放大电路",
+   "desc": "运放反相放大电路；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1106,7 +1106,7 @@
   },
   {
    "file": "050-circuit-wheatstone-bridge.svg",
-   "name_zh": "惠斯通电桥",
+   "name_zh": "惠斯通电桥（科研通用图元）",
    "name_en": "Circuit-Wheatstone-Bridge",
    "tags": [
     "电桥",
@@ -1146,7 +1146,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 320 240",
-   "desc": "LC并联谐振回路",
+   "desc": "LC并联谐振回路；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1168,7 +1168,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 320 240",
-   "desc": "凸透镜光学符号",
+   "desc": "凸透镜光学符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1190,7 +1190,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 320 240",
-   "desc": "凹透镜光学符号",
+   "desc": "凹透镜光学符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1261,7 +1261,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 320 240",
-   "desc": "凹面镜反射光路图",
+   "desc": "凹面镜反射光路图；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1307,7 +1307,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 320 240",
-   "desc": "指南针小磁针符号",
+   "desc": "指南针小磁针符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1857,7 +1857,7 @@
   },
   {
    "file": "082-power-supply-lab-bench.svg",
-   "name_zh": "直流稳压电源",
+   "name_zh": "直流稳压电源（实验室流程与设备）",
    "name_en": "Lab Bench Power Supply",
    "tags": [
     "power",
@@ -1883,7 +1883,7 @@
   },
   {
    "file": "083-pushbutton-normally-open.svg",
-   "name_zh": "常开按钮",
+   "name_zh": "常开按钮（实验室流程与设备）",
    "name_en": "Push Button NO",
    "tags": [
     "pushbutton",
@@ -1902,7 +1902,7 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 128 128",
-   "desc": "常开按钮开关符号。",
+   "desc": "常开按钮开关符号；图示语法·流程与图表 · 物理光路与电路类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1991,14 +1991,14 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 128 128",
-   "desc": "三孔插座面板。",
+   "desc": "三孔插座面板；图示语法·流程与图表 · 物理光路与电路类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "088-switch-spdt.svg",
-   "name_zh": "单刀双掷开关",
+   "name_zh": "单刀双掷开关（实验室流程与设备）",
    "name_en": "SPDT Switch",
    "tags": [
     "switch",
@@ -2015,14 +2015,14 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 128 128",
-   "desc": "SPDT开关符号。",
+   "desc": "SPDT开关符号；图示语法·流程与图表 · 物理光路与电路类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "089-switch-spst.svg",
-   "name_zh": "单刀单掷开关",
+   "name_zh": "单刀单掷开关（实验室流程与设备）",
    "name_en": "SPST Switch",
    "tags": [
     "switch",
@@ -2068,7 +2068,7 @@
   },
   {
    "file": "091-transistor-npn-bjt.svg",
-   "name_zh": "NPN三极管",
+   "name_zh": "NPN三极管（实验室流程与设备）",
    "name_en": "NPN BJT Transistor",
    "tags": [
     "transistor",
@@ -2090,7 +2090,7 @@
   },
   {
    "file": "092-transistor-pnp-bjt.svg",
-   "name_zh": "PNP三极管",
+   "name_zh": "PNP三极管（实验室流程与设备）",
    "name_en": "PNP BJT Transistor",
    "tags": [
     "transistor",
@@ -2152,14 +2152,14 @@
    "category": "11-diagrams-charts",
    "subdir": "physics-circuits",
    "canvas": "0 0 128 128",
-   "desc": "充电宝+USB口。",
+   "desc": "充电宝+USB口；图示语法·流程与图表 · 物理光路与电路类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "095-zener-diode.svg",
-   "name_zh": "稳压二极管",
+   "name_zh": "稳压二极管（实验室流程与设备）",
    "name_en": "Zener Diode",
    "tags": [
     "zener",

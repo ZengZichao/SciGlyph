@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-cell-envelope" role="img" aria-labelledby="t-pbp d-pbp" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-pbp d-pbp" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="青霉素结合蛋白" data-name-en="PBP" data-tags="pbp,β-lactam,transpeptidase,青霉素结合蛋白">
   <title id="t-pbp">青霉素结合蛋白 / PBP</title>
-  <desc id="d-pbp">PBP transpeptidase with cross-bridge blocked by β-lactam ring 关键词: PBP, β-lactam, transpeptidase</desc>
+  <desc id="d-pbp">青霉素结合蛋白：细胞与微生物形态结构 · 细胞包膜类插画素材，表现青霉素结合蛋白，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <line x1="15" y1="60" x2="85" y2="60" stroke="#93A0AC" stroke-width="2" stroke-linecap="round" data-pp="muted"/>

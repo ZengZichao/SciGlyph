@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-woesearchaeota d-woesearchaeota" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-woesearchaeota d-woesearchaeota" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="伍斯古菌门" data-name-en="Woesearchaeota" data-tags="woesearchaeota,ultra-small,reduced genome,dpann,symbiont,伍斯古菌门">
   <title id="t-woesearchaeota">伍斯古菌门 / Woesearchaeota</title>
-  <desc id="d-woesearchaeota">Ultra-small archaeon with reduced biosynthetic capacity, acquiring metabolites from neighbor. Estimated genome ~0.5 Mb (0.5-1.0 Mb range among MAGs). DPANN. 关键词: Woesearchaeota, ultra-small, reduced genome, DPANN, symbiont</desc>
+  <desc id="d-woesearchaeota">伍斯古菌门：细胞与微生物形态结构 · 古菌类插画素材，表现伍斯古菌门，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <ellipse cx="65" cy="50" rx="18" ry="14" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="55" y="54" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">neighbor</text>

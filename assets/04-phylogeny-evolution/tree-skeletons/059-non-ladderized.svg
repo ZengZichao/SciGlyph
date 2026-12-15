@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-27 d-27" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-27 d-27" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="非阶梯树" data-name-en="Non-ladderized Tree" data-tags="phylogenetic tree,non ladderized,non-ladderized,iq-tree,skeleton template,phylogenetics,非阶梯树,non-ladderized tree,non,ladderized">
   <title id="t-27">非阶梯树 / Non-ladderized Tree</title>
-  <desc id="d-27">骨架，配合IQ-TREE使用。未阶梯化的系统发育树，分支顺序保持原始排列。 关键词: phylogenetic tree, non ladderized, Non-ladderized, IQ-TREE, skeleton template, phylogenetics</desc>
+  <desc id="d-27">骨架，配合IQ-TREE使用。未阶梯化的系统发育树，分支顺序保持原始排列。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp27__clades" data-name="clade-shading"/>
   <text x="60" y="16" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">non-ladderized: tip order kept as inferred, not sorted by clade size</text>

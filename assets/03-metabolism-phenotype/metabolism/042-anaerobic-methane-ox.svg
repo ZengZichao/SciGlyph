@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-42_anaerobic_methane_ox d-42_anaerobic_methane_ox" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-42_anaerobic_methane_ox d-42_anaerobic_methane_ox" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="厌氧甲烷氧化" data-name-en="Anaerobic Methane Oxidation (AOM)" data-tags="aom,anme,diet,syntrophy,厌氧甲烷氧化,anaerobic methane oxidation (aom),anaerobic,methane,oxidation">
   <title id="t-42_anaerobic_methane_ox">厌氧甲烷氧化 / Anaerobic Methane Oxidation (AOM)</title>
-  <desc id="d-42_anaerobic_methane_ox">ANME古菌+SRB互营。DIET(直接种间电子传递)通过多血红素细胞色素。CH₄+SO₄²⁻→HCO₃⁻+HS⁻+H₂O。关键词: AOM, ANME, DIET, syntrophy</desc>
+  <desc id="d-42_anaerobic_methane_ox">ANME古菌+SRB互营。DIET(直接种间电子传递)通过多血红素细胞色素。CH₄+SO₄²⁻→HCO₃⁻+HS⁻+H₂O。</desc>
   <g id="layer-body" data-name="body">
     <text x="50" y="20" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">AOM: CH₄ + SO₄²⁻</text>
         <circle cx="24" cy="42" r="11.5" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1"/>

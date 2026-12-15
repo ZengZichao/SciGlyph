@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-morphology" role="img" aria-labelledby="t-curved_rod d-curved_rod" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-curved_rod d-curved_rod" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="弯曲杆菌" data-name-en="Curved rod" data-tags="curved rod,comma,polar flagellum,弯曲杆菌,curved,rod">
   <title id="t-curved_rod">弯曲杆菌 / Curved rod</title>
-  <desc id="d-curved_rod">Curved/comma-shaped rod bacterium with polar flagellum. 关键词: curved rod, comma, polar flagellum</desc>
+  <desc id="d-curved_rod">弯曲杆菌：细胞与微生物形态结构 · 形态与排列类插画素材，表现弯曲杆菌，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <path d="M20,60 Q25,30 50,28 Q75,26 82,42" fill="none" stroke="#2E86AB" stroke-width="12" stroke-linecap="round" data-pp="bacteria" />
     <path d="M20,60 Q25,30 50,28 Q75,26 82,42" fill="none" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" data-pp="ink" />

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="lh-syringe-1ml-luer" data-cat="lh" data-spec="128"
-     data-tags="syringe,1ml,luer,liquid handling" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lh-syringe-1ml-luer" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="syringe,1ml,luer,liquid handling,1ml注射器（鲁尔接口）,1ml luer syringe" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="1mL注射器（鲁尔接口）" data-name-en="1mL Luer Syringe">
   <title id="t">1mL注射器（鲁尔接口） / 1mL Luer Syringe</title>
   <desc id="d">1mL鲁尔接口注射器，带刻度</desc>
   <g id="body" transform="translate(0 15)"><rect x="56" y="32" width="16" height="52" rx="1" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

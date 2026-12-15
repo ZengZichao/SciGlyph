@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-biohazard-bin-foot-pedal" data-cat="sf" data-spec="128"
-     data-tags="biohazard bin,foot pedal,waste,pedal,lid" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-biohazard-bin-foot-pedal" data-cat="09-safety-signage" data-spec="128"
+     data-tags="biohazard bin,foot pedal,waste,pedal,lid,脚踏式医废桶,biohazard bin foot pedal,biohazard,bin,foot" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="脚踏式医废桶" data-name-en="Biohazard Bin Foot Pedal">
   <title id="t">脚踏式医废桶 / Biohazard Bin Foot Pedal</title>
   <desc id="d">脚踏式生物危害废物桶，黄色桶身带生物危害标志、盖和脚踏板。</desc>
   <g id="body"><path d="M28 32 L28 100 Q28 108 36 108 L92 108 Q100 108 100 100 L100 32 Z" fill="#F5A623" opacity="0.3" stroke="none" data-ls="warn"/>

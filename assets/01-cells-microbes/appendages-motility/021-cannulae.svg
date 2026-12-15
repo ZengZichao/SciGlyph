@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-cannulae d-cannulae" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-cannulae d-cannulae" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="微管状附属体" data-name-en="Cannulae / Hollow Tube Appendages" data-tags="cannulae,hollow tubes,pyrodictium,微管状附属体,cannulae / hollow tube appendages,hollow,tube,appendages">
   <title id="t-cannulae">微管状附属体 / Cannulae / Hollow Tube Appendages</title>
-  <desc id="d-cannulae">Hollow tube-like surface structures found in some archaea. 关键词: cannulae, hollow tubes, Pyrodictium</desc>
+  <desc id="d-cannulae">微管状附属体：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现微管状附属体，用于科研图版示意。</desc>
   
   <g id="layer-body-cannulae" data-name="body">
     <circle cx="50" cy="50" r="14" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

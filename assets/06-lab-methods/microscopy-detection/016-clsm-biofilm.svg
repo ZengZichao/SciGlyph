@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-clsm_biofilm d-clsm_biofilm" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-clsm_biofilm d-clsm_biofilm" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="CLSM生物被膜死活染色" data-name-en="CLSM biofilm live dead staining" data-tags="clsm,biofilm,live dead stain,syto9,propidium iodide,3d structure,clsm生物被膜死活染色,clsm biofilm live dead staining,live,dead">
   <title id="t-clsm_biofilm">CLSM生物被膜死活染色 / CLSM biofilm live dead staining</title>
-  <desc id="d-clsm_biofilm">CLSM生物被膜：共聚焦显微镜观察生物被膜三维结构。活/死染色(SYTO9绿色+PI红色)显示活细胞和死细胞空间分布。蘑菇状结构含水通道。关键词: CLSM, biofilm, live dead stain, SYTO9, propidium iodide, 3D structure</desc>
+  <desc id="d-clsm_biofilm">CLSM生物被膜：共聚焦显微镜观察生物被膜三维结构。活/死染色(SYTO9绿色+PI红色)显示活细胞和死细胞空间分布。蘑菇状结构含水通道。</desc>
   <g id="layer-body-clsm_biofilm" data-name="body">
     <!-- Substratum -->
     <rect x="10" y="75" width="80" height="8" fill="#93A0AC" data-pp="muted" stroke="#1B2733" stroke-width="1"/>

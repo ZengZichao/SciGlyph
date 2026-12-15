@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sp-spe-manifold-vacuum" data-cat="sp" data-spec="128"
-     data-tags="spe,manifold,vacuum,solid-phase" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sp-spe-manifold-vacuum" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="spe,manifold,vacuum,solid-phase,固相萃取真空装置,spe vacuum manifold" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="固相萃取真空装置" data-name-en="SPE Vacuum Manifold">
   <title id="t">固相萃取真空装置 / SPE Vacuum Manifold</title>
   <desc id="d">固相萃取真空装置（多柱位，接真空泵）</desc>
   <g id="body"><path d="M20 40 L108 40 L108 100 Q108 108 100 108 L28 108 Q20 108 20 100 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

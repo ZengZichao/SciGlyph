@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="平行四边形输入输出" data-name-en="data-io" data-cat="flowchart-logic" aria-labelledby="t-06 d-06" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="平行四边形输入输出" data-name-en="Data-Io" data-cat="11-diagrams-charts" aria-labelledby="t-06 d-06" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="flowchart,data,io,平行四边形输入输出,data-io">
   <title id="t-06">平行四边形输入输出 / Data-Io</title>
-  <desc id="d-06">数据输入输出</desc>
+  <desc id="d-06">数据输入输出；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-06-平行四边形输入输出">
     <polygon points="25,15 112,15 95,65 8,65" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <text x="60" y="45" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#1B2733" text-anchor="middle">Data</text>

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="惠斯通电桥" data-name-en="circuit-wheatstone-bridge" data-cat="physics-electronics" aria-labelledby="t-50 d-50" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-50">惠斯通电桥 / Circuit-Wheatstone-Bridge</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="惠斯通电桥（科研通用图元）" data-name-en="Circuit-Wheatstone-Bridge" data-cat="11-diagrams-charts" aria-labelledby="t-50 d-50" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="电桥,惠斯通,测量,惠斯通电桥,circuit-wheatstone-bridge,circuit,wheatstone,bridge">
+  <title id="t-50">惠斯通电桥（科研通用图元） / Circuit-Wheatstone-Bridge</title>
   <desc id="d-50">四电阻惠斯通电桥电路</desc>
   <g id="g-50-惠斯通电桥">
     <line x1="160" y1="60" x2="140" y2="80" stroke="#1B2733" stroke-width="2" fill="none"/>

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ch-chart-error-bar-with-mean" data-cat="ch" data-spec="128"
-     data-tags="chart,error-bar,mean,std,deviation,confidence" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ch-chart-error-bar-with-mean" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="chart,error-bar,mean,std,deviation,confidence,均值误差棒图,chart error bar with mean,error,bar" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="均值误差棒图" data-name-en="Chart Error Bar With Mean">
   <title id="t">均值误差棒图 / Chart Error Bar With Mean</title>
-  <desc id="d">均值加减误差棒。</desc>
+  <desc id="d">均值加减误差棒；图示语法·流程与图表 · 图表与绘图类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body">
     <line x1="20" y1="108" x2="116" y2="108" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
     <line x1="20" y1="20" x2="20" y2="108" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>

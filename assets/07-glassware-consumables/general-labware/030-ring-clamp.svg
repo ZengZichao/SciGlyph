@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="铁圈" data-name-en="ring clamp" data-cat="lab-equipment" aria-labelledby="t-30 d-30" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="铁圈" data-name-en="Ring Clamp" data-cat="07-glassware-consumables" aria-labelledby="t-30 d-30" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="铁圈,ring,支撑,固定,ring_clamp,clamp">
   <title id="t-30">铁圈 / Ring Clamp</title>
-  <desc id="d-30">支撑漏斗和烧瓶等</desc>
+  <desc id="d-30">支撑漏斗和烧瓶等；器皿·耗材与通用器材 · 通用器材类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-30-铁圈">
     <rect x="15" y="100" width="45" height="8" rx="2" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="33" y="20" width="5" height="82" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>

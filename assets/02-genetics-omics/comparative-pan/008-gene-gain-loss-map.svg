@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-gene_gain_loss_map d-gene_gain_loss_map" class="pp-diagram pp-comparative" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-gene_gain_loss_map d-gene_gain_loss_map" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="基因获得/丢失时间地图" data-name-en="Gene gain/loss time map" data-tags="gain,loss,time,基因获得/丢失时间地图,gene gain/loss time map,gene,map">
   <title id="t-gene_gain_loss_map">基因获得/丢失时间地图 / Gene gain/loss time map</title>
-  <desc id="d-gene_gain_loss_map">基因家族随时间的获得与丢失。schematic, not to scale. 关键词: gain, loss, time</desc>
+  <desc id="d-gene_gain_loss_map">基因家族随时间的获得与丢失。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="timeline">

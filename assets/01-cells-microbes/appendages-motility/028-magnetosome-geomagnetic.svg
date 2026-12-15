@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-magnetosome_geomagnetic d-magnetosome_geomagnetic" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-magnetosome_geomagnetic d-magnetosome_geomagnetic" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="磁小体地磁定向" data-name-en="Magnetosome Geomagnetic Orientation" data-tags="magnetotaxis,geomagnetic,north-south alignment,磁小体地磁定向,magnetosome geomagnetic orientation,magnetosome,orientation">
   <title id="t-magnetosome_geomagnetic">磁小体地磁定向 / Magnetosome Geomagnetic Orientation</title>
-  <desc id="d-magnetosome_geomagnetic">Magnetosome chain aligns cell with Earth magnetic field lines. 关键词: magnetotaxis, geomagnetic, north-south alignment</desc>
+  <desc id="d-magnetosome_geomagnetic">磁小体地磁定向：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现磁小体地磁定向，用于科研图版示意。</desc>
   
   <g id="layer-body-magnetosome_geomagnetic" data-name="body">
     <line x1="5" y1="25" x2="95" y2="25" stroke="#93A0AC" stroke-width="0.5" data-pp="muted" stroke-dasharray="4,2"/>

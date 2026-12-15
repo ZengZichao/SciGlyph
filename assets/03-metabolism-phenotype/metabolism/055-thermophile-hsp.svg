@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-55_thermophile_hsp d-55_thermophile_hsp" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-55_thermophile_hsp d-55_thermophile_hsp" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="耐热(热激蛋白)" data-name-en="Thermophile (Heat Shock Proteins)" data-tags="thermophile,hsp,dnak,groel,reverse gyrase,耐热(热激蛋白),thermophile (heat shock proteins),heat,shock,proteins">
   <title id="t-55_thermophile_hsp">耐热(热激蛋白) / Thermophile (Heat Shock Proteins)</title>
-  <desc id="d-55_thermophile_hsp">热激蛋白: DnaK(HSP70)、GroEL/GroES(HSP60)分子伴侣。反向促旋酶(reverse gyrase)引入正超螺旋稳定DNA。图中标注的最适温度阈值因菌株而异, 为示意值。关键词: thermophile, HSP, DnaK, GroEL, reverse gyrase</desc>
+  <desc id="d-55_thermophile_hsp">热激蛋白: DnaK(HSP70)、GroEL/GroES(HSP60)分子伴侣。反向促旋酶(reverse gyrase)引入正超螺旋稳定DNA。图中标注的最适温度阈值因菌株而异, 为示意值。</desc>
   <g id="layer-body" data-name="body">
         <rect x="10" y="30" width="20" height="15" rx="1" fill="#00857A" data-pp="metabolism" stroke="#1B2733" stroke-width="1"/>
     <text x="20.0" y="39.0" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">DnaK</text>

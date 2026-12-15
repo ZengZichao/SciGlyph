@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="磁力搅拌器" data-name-en="hotplate stirrer" data-cat="lab-equipment" aria-labelledby="t-45 d-45" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="磁力搅拌器" data-name-en="Hotplate Stirrer" data-cat="08-instruments-apparatus" aria-labelledby="t-45 d-45" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="搅拌器,hotplate,加热,搅拌,磁力搅拌器,hotplate_stirrer,stirrer">
   <title id="t-45">磁力搅拌器 / Hotplate Stirrer</title>
-  <desc id="d-45">加热并搅拌溶液</desc>
+  <desc id="d-45">加热并搅拌溶液；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-45-磁力搅拌器">
     <rect x="40" y="100" width="240" height="110" rx="10" fill="#E8EDF2" stroke="#1B2733" stroke-width="2"/>
     <rect x="60" y="80" width="200" height="25" rx="5" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>

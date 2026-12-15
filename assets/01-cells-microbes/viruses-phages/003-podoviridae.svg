@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-podoviridae d-podoviridae" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-podoviridae d-podoviridae" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="短尾噬菌体" data-name-en="Short-tail phage (podovirus)" data-tags="podovirus,t7-like,short tail,短尾噬菌体,short-tail phage (podovirus),short,tail,phage,podoviridae">
   <title id="t-podoviridae">短尾噬菌体 / Short-tail phage (podovirus)</title>
-  <desc id="d-podoviridae">有尾病毒纲 Caudoviricetes 短尾形态群，短而不收缩的尾部，含短尾纤维和尖端蛋白。旧称：Podoviridae 短尾噬菌体科、Caudovirales 目名均已废止。关键词: podovirus, T7-like, short tail</desc>
+  <desc id="d-podoviridae">有尾病毒纲 Caudoviricetes 短尾形态群，短而不收缩的尾部，含短尾纤维和尖端蛋白。旧称：Podoviridae 短尾噬菌体科、Caudovirales 目名均已废止。</desc>
   <g id="layer-body-podoviridae" data-name="body">
     <!-- Head -->
     <polygon points="50,10 65,18 65,35 50,43 35,35 35,18" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>

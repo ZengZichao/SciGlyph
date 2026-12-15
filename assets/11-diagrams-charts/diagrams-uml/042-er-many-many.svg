@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="多对多" data-name-en="ER Many-Many" data-cat="diagrams-sw-uml" aria-labelledby="t-42 d-42" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="多对多" data-name-en="Er Many-Many" data-cat="11-diagrams-charts" aria-labelledby="t-42 d-42" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="many,crowfoot,er,多对多,er many-many">
   <title id="t-42">多对多 / Er Many-Many</title>
-  <desc id="d-42">多对多鸦爪记号</desc>
+  <desc id="d-42">多对多鸦爪记号；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-42-多对多">
     <rect x="10" y="35" width="50" height="30" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <text x="35" y="54" fill="#1B2733" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Stu</text>

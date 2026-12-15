@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-anaerobic_jar d-anaerobic_jar" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-anaerobic_jar d-anaerobic_jar" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="厌氧罐" data-name-en="Anaerobic Jar" data-tags="anaerobic jar,gaspak,catalyst,厌氧罐,anaerobic,jar">
   <title id="t-anaerobic_jar">Anaerobic Jar</title>
   <desc id="d-anaerobic_jar">Anaerobic jar with GasPak envelope and catalyst</desc>
   

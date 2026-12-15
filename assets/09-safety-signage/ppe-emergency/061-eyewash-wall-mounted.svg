@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-eyewash-wall-mounted" data-cat="sf" data-spec="128"
-     data-tags="eyewash,wall mounted,dual nozzle,push plate,emergency" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-eyewash-wall-mounted" data-cat="09-safety-signage" data-spec="128"
+     data-tags="eyewash,wall mounted,dual nozzle,push plate,emergency,壁挂洗眼器,eyewash wall mounted,wall,mounted" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="壁挂洗眼器" data-name-en="Eyewash Wall Mounted">
   <title id="t">壁挂洗眼器 / Eyewash Wall Mounted</title>
   <desc id="d">壁挂式洗眼器，双喷头、推板、水流线，紧急冲洗眼睛用。</desc>
   <g id="body"><rect x="32" y="20" width="64" height="48" rx="6" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

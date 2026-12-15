@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="lh-pipette-electronic" data-cat="lh" data-spec="128"
-     data-tags="pipette,electronic,digital,screen,liquid handling" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lh-pipette-electronic" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="pipette,electronic,digital,screen,liquid handling,电动移液器,electronic pipette" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="电动移液器" data-name-en="Electronic Pipette">
   <title id="t">电动移液器 / Electronic Pipette</title>
   <desc id="d">电动移液器，带LCD屏幕显示体积和模式</desc>
   <g id="body"><path d="M52 10 L76 10 L76 18 L52 18 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="uo-condenser-overhead" data-cat="uo" data-spec="128"
-     data-tags="condenser,overhead,cooling,vapor-liquid" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="uo-condenser-overhead" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="condenser,overhead,cooling,vapor-liquid,塔顶冷凝器,overhead condenser" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="塔顶冷凝器" data-name-en="Overhead Condenser">
   <title id="t">塔顶冷凝器 / Overhead Condenser</title>
   <desc id="d">塔顶冷凝器，竖直管壳式带冷却水进出。</desc>
   <g id="body">

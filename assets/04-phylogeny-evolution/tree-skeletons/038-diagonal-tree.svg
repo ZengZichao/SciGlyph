@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-06 d-06" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-06 d-06" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="对角斜生树" data-name-en="Diagonal Tree" data-tags="phylogenetic tree,diagonal tree,fasttree,skeleton template,phylogenetics,对角斜生树,diagonal,tree">
   <title id="t-06">对角斜生树 / Diagonal Tree</title>
-  <desc id="d-06">骨架，配合 FastTree 输出使用。斜生对角线系统发育树。 关键词: phylogenetic tree, diagonal tree, FastTree, skeleton template, phylogenetics</desc>
+  <desc id="d-06">骨架，配合 FastTree 输出使用。斜生对角线系统发育树。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp06__branches" data-name="branches">
     <line x1="60.0" y1="156.7" x2="160.0" y2="65.4" stroke="#1B2733" stroke-width="1.5" data-pp="ink" stroke-linecap="round"/>

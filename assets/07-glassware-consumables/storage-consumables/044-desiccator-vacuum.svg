@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="st-desiccator-vacuum" data-cat="st" data-spec="128"
-     data-tags="desiccator,vacuum,dry,storage,valve" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="st-desiccator-vacuum" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="desiccator,vacuum,dry,storage,valve,真空干燥器,vacuum desiccator" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="真空干燥器" data-name-en="Vacuum Desiccator">
   <title id="t">真空干燥器 / Vacuum Desiccator</title>
   <desc id="d">真空干燥器，带阀门，用于干燥保存样品。</desc>
   <g id="body"><path d="M22 40 L22 98 Q22 112 36 112 L92 112 Q106 112 106 98 L106 40 Q106 28 92 28 L36 28 Q22 28 22 40 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

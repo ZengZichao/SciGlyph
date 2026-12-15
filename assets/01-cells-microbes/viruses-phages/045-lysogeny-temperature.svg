@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-lysogeny_temperature d-lysogeny_temperature" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-lysogeny_temperature d-lysogeny_temperature" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="溶原性随温度变化" data-name-en="Lysogeny proportion vs temperature" data-tags="lysogeny,temperature,prophage ratio,environmental gradient,溶原性随温度变化,lysogeny proportion vs temperature,proportion">
   <title id="t-lysogeny_temperature">溶原性随温度变化 / Lysogeny proportion vs temperature</title>
-  <desc id="d-lysogeny_temperature">溶原性比例随温度变化：低温/寡营养环境中溶原性比例升高(温带噬菌体策略)，高温/富营养环境中裂解性比例升高。海洋和土壤中的观测趋势。图中温度刻度与比例为示意(非定量曲线, 数值为示例)。关键词: lysogeny, temperature, prophage ratio, environmental gradient</desc>
+  <desc id="d-lysogeny_temperature">溶原性比例随温度变化：低温/寡营养环境中溶原性比例升高(温带噬菌体策略)，高温/富营养环境中裂解性比例升高。海洋和土壤中的观测趋势。图中温度刻度与比例为示意(非定量曲线, 数值为示例)。</desc>
   <g id="layer-body-lysogeny_temperature" data-name="body">
     <!-- Axes -->
     <line x1="15" y1="75" x2="90" y2="75" stroke="#1B2733" stroke-width="1"/>

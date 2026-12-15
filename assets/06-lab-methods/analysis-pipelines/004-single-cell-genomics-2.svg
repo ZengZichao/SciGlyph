@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-04_single_cell_genomics d-04_single_cell_genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-04_single_cell_genomics d-04_single_cell_genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="单细胞基因组学流程" data-name-en="Single-Cell Genomics" data-tags="bioinformatics workflow,single cell genomics,single-cell,facs,wga,sag,mda,spades,prokka,skeleton template">
   <title id="t-04_single_cell_genomics">单细胞基因组学流程 / Single-Cell Genomics</title>
-  <desc id="d-04_single_cell_genomics">骨架流程：样本→FACS分选→WGA多重置换扩增→质控→组装→注释→SAG分析。工具：FACS, Phi29 MDA, SPAdes, Prokka。输入：单细胞；输出：SAG基因组。 关键词: bioinformatics workflow, single cell genomics, Single-Cell, FACS, WGA, SAG, MDA, SPAdes, Prokka, skeleton template</desc>
+  <desc id="d-04_single_cell_genomics">骨架流程：样本→FACS分选→WGA多重置换扩增→质控→组装→注释→SAG分析。工具：FACS, Phi29 MDA, SPAdes, Prokka。输入：单细胞；输出：SAG基因组。</desc>
 <defs>
   <marker id="pp04__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

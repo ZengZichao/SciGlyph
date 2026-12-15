@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-high_osmotic d-high_osmotic" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-high_osmotic d-high_osmotic" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="高渗" data-name-en="High osmolarity" data-tags="osmotic,plasmolysis,halotolerant,高渗,high osmotic,high">
   <title id="t-high_osmotic">High osmolarity</title>
   <desc id="d-high_osmotic">High-osmotic environment with plasmolyzed cell, water efflux and halotolerant yeast</desc>
   

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-15_mge_annotation d-15_mge_annotation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-15_mge_annotation d-15_mge_annotation" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="移动元件注释流程" data-name-en="MGE Annotation Pipeline" data-tags="bioinformatics workflow,mge annotation,isfinder,integronfinder,icefinder,fasta,skeleton template,移动元件注释流程,mge annotation pipeline,mge">
   <title id="t-15_mge_annotation">移动元件注释流程 / MGE Annotation Pipeline</title>
-  <desc id="d-15_mge_annotation">骨架流程：基因组→ISfinder插入序列搜索→IntegronFinder整合子检测→转座子鉴定→ICE检测→MGE报告。工具：ISfinder, IntegronFinder, ICEfinder。输入：基因组FASTA；输出：MGE注释列表。 关键词: bioinformatics workflow, mge annotation, ISfinder, IntegronFinder, ICEfinder, FASTA, skeleton template</desc>
+  <desc id="d-15_mge_annotation">骨架流程：基因组→ISfinder插入序列搜索→IntegronFinder整合子检测→转座子鉴定→ICE检测→MGE报告。工具：ISfinder, IntegronFinder, ICEfinder。输入：基因组FASTA；输出：MGE注释列表。</desc>
 <defs>
   <marker id="pp15__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

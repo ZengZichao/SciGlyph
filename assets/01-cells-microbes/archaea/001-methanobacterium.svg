@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-methanobacterium d-methanobacterium" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-methanobacterium d-methanobacterium" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="产甲烷杆菌" data-name-en="Methanobacterium" data-tags="methanobacterium,rod,chain,methanogen,methanobacteria,gas vesicle,产甲烷杆菌">
   <title id="t-methanobacterium">产甲烷杆菌 / Methanobacterium</title>
-  <desc id="d-methanobacterium">Straight rod cells in chains with gas vesicles. Class Methanobacteria (GTDB phylum Methanobacteriota; 旧称 Euryarchaeota 已拆分). 关键词: Methanobacterium, rod, chain, methanogen, Methanobacteria, gas vesicle</desc>
+  <desc id="d-methanobacterium">产甲烷杆菌：细胞与微生物形态结构 · 古菌类插画素材，表现产甲烷杆菌，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <ellipse cx="18" cy="48" rx="8" ry="6" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
     <ellipse cx="36" cy="48" rx="8" ry="6" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

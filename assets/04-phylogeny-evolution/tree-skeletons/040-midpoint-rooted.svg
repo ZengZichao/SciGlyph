@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-08 d-08" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-08 d-08" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="中点根树" data-name-en="Midpoint-rooted Tree" data-tags="phylogenetic tree,midpoint rooted,midpoint-rooted,fasttree,rooting,skeleton template,中点根树,midpoint-rooted tree,midpoint,rooted">
   <title id="t-08">中点根树 / Midpoint-rooted Tree</title>
   <desc id="d-08">…以最长tip-to-tip路径的中点确定树根位置。…</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>

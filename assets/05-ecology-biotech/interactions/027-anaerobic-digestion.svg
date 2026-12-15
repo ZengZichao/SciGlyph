@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-eco-interactions" role="img" aria-labelledby="t-anaerobic_digestion d-anaerobic_digestion" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-anaerobic_digestion d-anaerobic_digestion" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="厌氧消化（过程）" data-name-en="Anaerobic Digestion (process)" data-tags="anaerobic digestion,hydrolysis,acidogenesis,acetogenesis,methanogenesis,biogas,厌氧消化,anaerobic,digestion">
   <title id="t-anaerobic_digestion">厌氧消化（过程） / Anaerobic Digestion (process)</title>
-  <desc id="d-anaerobic_digestion">厌氧消化四阶段: 水解→酸化→产乙酸→产甲烷。关键词: anaerobic digestion, hydrolysis, acidogenesis, acetogenesis, methanogenesis, biogas</desc>
+  <desc id="d-anaerobic_digestion">厌氧消化四阶段: 水解→酸化→产乙酸→产甲烷。</desc>
   <g id="layer-body" data-name="body">
     <rect x="10" y="30" width="18" height="35" rx="3" fill="#2E86AB" fill-opacity="0.4" stroke="#1B2733" stroke-width="1" data-pp="bacteria"/>
     <rect x="30" y="30" width="18" height="35" rx="3" fill="#00857A" fill-opacity="0.4" stroke="#1B2733" stroke-width="1" data-pp="metabolism"/>

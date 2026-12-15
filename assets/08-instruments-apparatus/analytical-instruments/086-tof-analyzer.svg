@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="an-tof-analyzer" data-cat="an" data-spec="128"
-     data-tags="tof,mass,analyzer,flight,drift,time,pulsed" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="an-tof-analyzer" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="tof,mass,analyzer,flight,drift,time,pulsed,飞行时间质量分析器,tof analyzer" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="飞行时间质量分析器" data-name-en="TOF Analyzer">
   <title id="t">飞行时间质量分析器 / TOF Analyzer</title>
   <desc id="d">飞行时间分析器：脉冲离子源→漂移管→检测器。</desc>
   <g id="body">

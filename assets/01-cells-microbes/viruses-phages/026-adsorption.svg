@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-adsorption d-adsorption" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-adsorption d-adsorption" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="噬菌体吸附" data-name-en="Phage adsorption to host receptor" data-tags="adsorption,receptor binding,tail fiber,host recognition,噬菌体吸附,phage adsorption to host receptor,phage,host,receptor">
   <title id="t-adsorption">噬菌体吸附 / Phage adsorption to host receptor</title>
-  <desc id="d-adsorption">噬菌体生活史第一步：吸附(adsorption)。尾纤维尖端蛋白识别宿主表面特异性受体(LPS/鞭毛/菌毛/膜蛋白)。关键词: adsorption, receptor binding, tail fiber, host recognition</desc>
+  <desc id="d-adsorption">噬菌体生活史第一步：吸附(adsorption)。尾纤维尖端蛋白识别宿主表面特异性受体(LPS/鞭毛/菌毛/膜蛋白)。</desc>
   <g id="layer-body-adsorption" data-name="body">
     <rect x="15" y="60" width="70" height="25" rx="12" ry="12" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="38" y="56" width="8" height="6" rx="2" fill="#E8871E" data-pp="mge" stroke="#1B2733" stroke-width="1"/>

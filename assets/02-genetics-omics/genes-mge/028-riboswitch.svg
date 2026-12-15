@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-28_riboswitch d-28_riboswitch" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-28_riboswitch d-28_riboswitch" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="核糖开关" data-name-en="Riboswitch" data-tags="riboswitch,aptamer,expression platform,metabolite binding,5&#x27;utr,核糖开关">
   <title id="t-28_riboswitch">核糖开关 / Riboswitch</title>
-  <desc id="d-28_riboswitch">核糖开关: mRNA 5'UTR中代谢物结合域，结合后构象变化调控下游基因表达。关键词: riboswitch, aptamer, expression platform, metabolite binding, 5'UTR</desc>
+  <desc id="d-28_riboswitch">核糖开关: mRNA 5'UTR中代谢物结合域，结合后构象变化调控下游基因表达。</desc>
   <defs>
     <marker id="pp28__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

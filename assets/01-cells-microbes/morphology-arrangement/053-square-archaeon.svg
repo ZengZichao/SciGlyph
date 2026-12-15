@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-morphology" role="img" aria-labelledby="t-square_archaeon d-square_archaeon" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-square_archaeon d-square_archaeon" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="方形古菌" data-name-en="Square Archaeon" data-tags="square,haloquadratum,gas vesicle,s-layer,archaea,方形古菌,square archaeon,archaeon">
   <title id="t-square_archaeon">方形古菌 / Square Archaeon</title>
-  <desc id="d-square_archaeon">Square flat cell with gas vesicles at corners and S-layer grid. Haloquadratum-style. 关键词: square, Haloquadratum, gas vesicle, S-layer, archaea</desc>
+  <desc id="d-square_archaeon">方形古菌：细胞与微生物形态结构 · 形态与排列类插画素材，表现方形古菌，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <rect x="22" y="22" width="56" height="56" rx="1" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5"/>
     <circle cx="28" cy="28" r="1" fill="#93A0AC" data-pp="muted"/>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="实线链路" data-name-en="Net Link Solid" data-cat="diagrams-sw-uml" aria-labelledby="t-66 d-66" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="实线链路" data-name-en="Net Link Solid" data-cat="11-diagrams-charts" aria-labelledby="t-66 d-66" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="link,solid,network,实线链路,net link solid,net">
   <title id="t-66">实线链路 / Net Link Solid</title>
-  <desc id="d-66">有线网络连接实线</desc>
+  <desc id="d-66">有线网络连接实线；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-66-实线链路">
     <line fill="none" x1="10" y1="24" x2="86" y2="24" stroke="#1B2733" stroke-width="1.5"/>
   </g>

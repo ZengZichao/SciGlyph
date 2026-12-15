@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-filter_sterilize d-filter_sterilize" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-filter_sterilize d-filter_sterilize" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="滤膜除菌" data-name-en="Filter Sterilization" data-tags="filter sterilization,0.22 um,membrane,syringe filter,heat-labile,滤膜除菌,filter,sterilization,sterilize">
   <title id="t-filter_sterilize">Filter Sterilization</title>
-  <desc id="d-filter_sterilize">0.22 μm membrane sterilization: heat-sensitive liquids are passed through a microporous membrane to remove bacteria. 0.22 μm is the nominal pore size commonly used for sterilizing filtration (schematic; the actual choice depends on the membrane). Keywords: filter sterilization, 0.22 um, membrane, syringe filter, heat-labile</desc>
+  <desc id="d-filter_sterilize">0.22 μm membrane sterilization: heat-sensitive liquids are passed through a microporous membrane to remove bacteria. 0.22 μm is the nominal pore size commonly used for sterilizing filtration (schematic; the actual choice depends on the membrane).</desc>
   <g id="layer-body" data-name="body">
     <rect x="35" y="10" width="30" height="25" rx="3" fill="#F4F1EA" stroke="#1B2733" stroke-width="1" data-pp="bg"/>
     <rect x="37" y="15" width="26" height="18" rx="2" fill="#2E86AB" fill-opacity="0.2" data-pp="bacteria"/>

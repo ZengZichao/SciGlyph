@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-17_crispr_array d-17_crispr_array" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-17_crispr_array d-17_crispr_array" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="CRISPR阵列" data-name-en="CRISPR Array" data-tags="crispr,cas genes,leader,repeat,spacer,adaptation,crispr阵列,crispr array,array">
   <title id="t-17_crispr_array">CRISPR阵列 / CRISPR Array</title>
-  <desc id="d-17_crispr_array">CRISPR阵列: cas基因簇+leader序列+repeat-spacer重复单元。spacer来自入侵者DNA。关键词: CRISPR, cas genes, leader, repeat, spacer, adaptation</desc>
+  <desc id="d-17_crispr_array">CRISPR阵列: cas基因簇+leader序列+repeat-spacer重复单元。spacer来自入侵者DNA。</desc>
   <g id="layer-body" data-name="body">
         <rect x="5" y="30" width="20" height="12" rx="1" fill="#6C3FA0" data-pp="gene" stroke="#1B2733" stroke-width="1"/>
     <text x="15.0" y="37.5" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="ink">cas1-2</text>

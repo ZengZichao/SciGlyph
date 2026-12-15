@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="鱼骨箭头" data-name-en="head fishbone" data-cat="arrows-connectors" aria-labelledby="t-29 d-29" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="鱼骨箭头" data-name-en="Head Fishbone" data-cat="10-figure-elements" aria-labelledby="t-29 d-29" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="head,fishbone,chevron,鱼骨箭头,head fishbone">
   <title id="t-29">鱼骨箭头 / Head Fishbone</title>
-  <desc id="d-29">鱼骨形线端头</desc>
+  <desc id="d-29">鱼骨形线端头；图版构件 · 箭头与连接件类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-29-鱼骨箭头">
     <line x1="10" y1="24" x2="82" y2="24" stroke="#1B2733" stroke-width="1.5" fill="none"/>
     <polyline points="66,12 82,24 66,36" stroke="#1B2733" stroke-width="2" fill="none" stroke-linejoin="round"/>

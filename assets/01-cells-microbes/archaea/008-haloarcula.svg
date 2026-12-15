@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-haloarcula d-haloarcula" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-haloarcula d-haloarcula" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="盐盒菌" data-name-en="Haloarcula" data-tags="haloarcula,irregular,discoid,gas vesicle,halophile,盐盒菌">
   <title id="t-haloarcula">盐盒菌 / Haloarcula</title>
-  <desc id="d-haloarcula">Irregular triangular/discoid flat cells with gas vesicles and peritrichous flagella. Halobacteriota, halophile. 关键词: Haloarcula, irregular, discoid, gas vesicle, halophile</desc>
+  <desc id="d-haloarcula">盐盒菌：细胞与微生物形态结构 · 古菌类插画素材，表现盐盒菌，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <path d="M30,35 L65,30 L70,55 L55,70 L28,60 Z" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
     <ellipse cx="42" cy="45" rx="3" ry="1.5" fill="#FFFFFF" data-pp="white" stroke="#93A0AC" stroke-width="0.5" fill-opacity="0.7"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-haloquadratum d-haloquadratum" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-haloquadratum d-haloquadratum" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="方形盐菌" data-name-en="Haloquadratum" data-tags="haloquadratum,square,flat,gas vesicle,方形盐菌">
   <title id="t-haloquadratum">方形盐菌 / Haloquadratum</title>
-  <desc id="d-haloquadratum">Flat square cells with gas vesicles. Halobacteriota, extreme halophile. 关键词: Haloquadratum, square, flat, gas vesicle</desc>
+  <desc id="d-haloquadratum">方形盐菌：细胞与微生物形态结构 · 古菌类插画素材，表现方形盐菌，用于科研图版示意。</desc>
   
   <g id="layer-body-haloquadratum" data-name="body">
     <rect x="30" y="40" width="18" height="18" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5" rx="1"/>

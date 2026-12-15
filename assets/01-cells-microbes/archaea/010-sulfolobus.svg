@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-sulfolobus d-sulfolobus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-sulfolobus d-sulfolobus" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="硫化叶菌" data-name-en="Sulfolobus" data-tags="sulfolobus,irregular,pili,s-layer,quorum sensing,硫化叶菌">
   <title id="t-sulfolobus">硫化叶菌 / Sulfolobus</title>
-  <desc id="d-sulfolobus">Irregular lobed coccus with pili, S-layer, cell adhesion. Thermoproteota, thermoacidophile. 关键词: Sulfolobus, irregular, pili, S-layer, quorum sensing</desc>
+  <desc id="d-sulfolobus">硫化叶菌：细胞与微生物形态结构 · 古菌类插画素材，表现硫化叶菌，用于科研图版示意。</desc>
   
   <g id="layer-body-sulfolobus" data-name="body">
     <path d="M35,40 Q30,45 32,55 Q35,62 45,65 Q55,67 62,62 Q68,55 65,45 Q60,38 50,37 Q40,36 35,40 Z" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-fermented_food d-fermented_food" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-fermented_food d-fermented_food" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="发酵食品" data-name-en="Fermented food" data-tags="fermented,food,发酵食品,fermented food">
   <title id="t-fermented_food">发酵食品 / Fermented food</title>
-  <desc id="d-fermented_food">Cheese wheel and cut wedge with holes and LAB cocci/rods 关键词: fermented, food, cheese, LAB</desc>
+  <desc id="d-fermented_food">发酵食品：生态·生境与应用 · 生境类插画素材，表现发酵食品，用于科研图版示意。</desc>
   <g id="l-fermented_food-bg" data-name="habitat-bg">
     <path d="M10 28 Q10 35.5 32 35.5 Q54 35.5 54 28 L54 44 Q54 51.5 32 51.5 Q10 51.5 10 44 Z" fill="#E8B04B" stroke="#1B2733" stroke-width="1.5"/>
     <ellipse cx="32" cy="28" rx="22" ry="7.5" fill="#F4F1EA" data-pp="bg" stroke="#1B2733" stroke-width="1.5"/>

@@ -173,6 +173,7 @@ def main():
             bad[key] = issues
             for i in before:
                 kinds[i.split(":")[0]] += 1
+    (ROOT / "qa" / "review").mkdir(parents=True, exist_ok=True)
     (ROOT / "qa" / "review" / "structure.json").write_text(
         json.dumps({"n_files": len(files), "bad": bad, "kinds": dict(kinds),
                     "auto_fixed": dict(fixed)}, ensure_ascii=False, indent=1), encoding="utf-8")

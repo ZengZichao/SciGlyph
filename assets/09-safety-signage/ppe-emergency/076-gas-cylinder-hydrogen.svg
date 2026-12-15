@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-gas-cylinder-hydrogen" data-cat="sf" data-spec="128"
-     data-tags="gas cylinder,hydrogen,red,valve,flammable" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-gas-cylinder-hydrogen" data-cat="09-safety-signage" data-spec="128"
+     data-tags="gas cylinder,hydrogen,red,valve,flammable,氢气瓶,gas cylinder hydrogen,gas,cylinder" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="氢气瓶" data-name-en="Gas Cylinder Hydrogen">
   <title id="t">氢气瓶 / Gas Cylinder Hydrogen</title>
   <desc id="d">氢气瓶，含瓶帽手阀和固定链；国标瓶色淡绿、字样红色（GB/T 7144）。</desc>
   <g id="body"><rect x="40" y="28" width="48" height="84" rx="12" fill="#E02020" opacity="0.3" stroke="none" data-ls="danger"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sp-swing-out-bucket" data-cat="sp" data-spec="128"
-     data-tags="centrifuge,swing-bucket,rotor,swinging,separator,tube" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sp-swing-out-bucket" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="centrifuge,swing-bucket,rotor,swinging,separator,tube,甩平转头,swing-out bucket rotor,swing,out" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="甩平转头" data-name-en="Swing-Out Bucket Rotor">
   <title id="t">甩平转头 / Swing-Out Bucket Rotor</title>
   <desc id="d">甩平转头剖面，离心时吊篮水平展开</desc>
   <g id="body"><circle cx="64" cy="64" r="40" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

@@ -113,7 +113,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 120 80",
-   "desc": "简化单栏类框",
+   "desc": "简化单栏类框；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -177,7 +177,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 160 120",
-   "desc": "对象实例框及关联线",
+   "desc": "对象实例框及关联线；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -283,7 +283,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 160 120",
-   "desc": "两个子类泛化到父类",
+   "desc": "两个子类泛化到父类；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -305,7 +305,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 160 120",
-   "desc": "两条虚线依赖箭头",
+   "desc": "两条虚线依赖箭头；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -348,7 +348,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 160 120",
-   "desc": "生命线带蓝色激活条",
+   "desc": "生命线带蓝色激活条；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -414,7 +414,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 160 120",
-   "desc": "时序图循环片段",
+   "desc": "时序图循环片段；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -436,7 +436,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 160 120",
-   "desc": "时序图可选片段",
+   "desc": "时序图可选片段；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -458,7 +458,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 160 120",
-   "desc": "时序图并行片段",
+   "desc": "时序图并行片段；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -547,7 +547,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 120 80",
-   "desc": "生命线底部X标记",
+   "desc": "生命线底部X标记；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -591,7 +591,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 96 48",
-   "desc": "活动图牛眼终止节点",
+   "desc": "活动图牛眼终止节点；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -613,7 +613,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 120 80",
-   "desc": "圆角矩形动作节点",
+   "desc": "圆角矩形动作节点；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -635,7 +635,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 120 80",
-   "desc": "活动图菱形判断节点",
+   "desc": "活动图菱形判断节点；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -679,7 +679,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 120 80",
-   "desc": "活动图黑色分叉条",
+   "desc": "活动图黑色分叉条；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -701,7 +701,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 120 80",
-   "desc": "活动图黑色汇合条",
+   "desc": "活动图黑色汇合条；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -722,7 +722,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 320 240",
-   "desc": "三泳道活动图布局",
+   "desc": "三泳道活动图布局；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -745,7 +745,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 320 240",
-   "desc": "活动图含对象池",
+   "desc": "活动图含对象池；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -767,7 +767,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 120 80",
-   "desc": "UML状态圆角矩形",
+   "desc": "UML状态圆角矩形；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -789,7 +789,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 320 240",
-   "desc": "两个状态间双向转移",
+   "desc": "两个状态间双向转移；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -855,7 +855,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 160 120",
-   "desc": "ER实体框：实体名栏+属性栏，属性带 PK/FK 键标记（无方法栏，区别于一栏/三栏 UML 类框）。关键词: entity,er,attribute",
+   "desc": "ER实体框：实体名栏+属性栏，属性带 PK/FK 键标记（无方法栏，区别于一栏/三栏 UML 类框）。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -877,7 +877,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 160 120",
-   "desc": "ER菱形关系连线",
+   "desc": "ER菱形关系连线；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -899,7 +899,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 160 120",
-   "desc": "一对多鸦爪记号",
+   "desc": "一对多鸦爪记号；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -920,7 +920,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 160 120",
-   "desc": "多对多鸦爪记号",
+   "desc": "多对多鸦爪记号；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -942,7 +942,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 160 120",
-   "desc": "零或一基数标记",
+   "desc": "零或一基数标记；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -964,7 +964,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 120 80",
-   "desc": "双线框弱实体",
+   "desc": "双线框弱实体；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1010,7 +1010,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 320 240",
-   "desc": "星型数据仓库模型",
+   "desc": "星型数据仓库模型；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1032,7 +1032,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 320 240",
-   "desc": "雪花型数据仓库模型",
+   "desc": "雪花型数据仓库模型；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1142,7 +1142,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 320 240",
-   "desc": "星型网络拓扑",
+   "desc": "星型网络拓扑；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1163,7 +1163,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 320 240",
-   "desc": "总线型网络拓扑",
+   "desc": "总线型网络拓扑；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1184,7 +1184,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 320 240",
-   "desc": "环型网络拓扑",
+   "desc": "环型网络拓扑；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1205,7 +1205,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 320 240",
-   "desc": "全网状网络拓扑",
+   "desc": "全网状网络拓扑；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1226,7 +1226,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 320 240",
-   "desc": "树型网络拓扑",
+   "desc": "树型网络拓扑；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1247,7 +1247,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 320 240",
-   "desc": "混合网络拓扑",
+   "desc": "混合网络拓扑；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1268,7 +1268,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 120 80",
-   "desc": "塔式服务器图标",
+   "desc": "塔式服务器图标；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1289,7 +1289,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 120 80",
-   "desc": "路由器图标",
+   "desc": "路由器图标；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1310,7 +1310,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 120 80",
-   "desc": "网络交换机图标",
+   "desc": "网络交换机图标；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1331,7 +1331,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 120 80",
-   "desc": "防火墙砖块图标",
+   "desc": "防火墙砖块图标；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1353,7 +1353,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 120 80",
-   "desc": "台式电脑客户端图标",
+   "desc": "台式电脑客户端图标；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1374,7 +1374,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 120 80",
-   "desc": "笔记本电脑图标",
+   "desc": "笔记本电脑图标；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1395,7 +1395,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 120 80",
-   "desc": "云计算图标",
+   "desc": "云计算图标；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1417,7 +1417,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 120 80",
-   "desc": "圆柱体数据库图标",
+   "desc": "圆柱体数据库图标；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1439,7 +1439,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 96 48",
-   "desc": "有线网络连接实线",
+   "desc": "有线网络连接实线；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1463,7 +1463,7 @@
    "category": "11-diagrams-charts",
    "subdir": "diagrams-uml",
    "canvas": "0 0 96 48",
-   "desc": "无线网络弧形连接",
+   "desc": "无线网络弧形连接；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

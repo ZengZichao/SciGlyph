@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-13_hgt_three_ways d-13_hgt_three_ways" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-13_hgt_three_ways d-13_hgt_three_ways" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="基因水平转移" data-name-en="Horizontal Gene Transfer (3 ways)" data-tags="hgt,transformation,transduction,conjugation,基因水平转移,horizontal gene transfer (3 ways),horizontal,gene,transfer,ways">
   <title id="t-13_hgt_three_ways">基因水平转移 / Horizontal Gene Transfer (3 ways)</title>
-  <desc id="d-13_hgt_three_ways">三种HGT方式: 转化(transformation,摄取游离DNA)、转导(transduction,噬菌体介导)、接合(conjugation,质粒/接合元件)。关键词: HGT, transformation, transduction, conjugation</desc>
+  <desc id="d-13_hgt_three_ways">三种HGT方式: 转化(transformation,摄取游离DNA)、转导(transduction,噬菌体介导)、接合(conjugation,质粒/接合元件)。</desc>
   <defs>
     <marker id="pp13__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink" />

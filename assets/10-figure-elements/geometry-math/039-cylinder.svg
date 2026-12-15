@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="圆柱" data-name-en="Cylinder" data-cat="geometry-math" aria-labelledby="t-39 d-39" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="圆柱" data-name-en="Cylinder" data-cat="10-figure-elements" aria-labelledby="t-39 d-39" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="cylinder,solid,geometry,圆柱">
   <title id="t-39">圆柱 / Cylinder</title>
-  <desc id="d-39">标注半径r和高h</desc>
+  <desc id="d-39">标注半径r和高h；图版构件 · 几何与数学类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-39-圆柱">
     <ellipse cx="60" cy="25" rx="35" ry="12" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <line fill="none" x1="25" y1="25" x2="25" y2="95" stroke="#1B2733" stroke-width="1.5"/>

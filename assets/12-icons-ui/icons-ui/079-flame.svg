@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
      role="img" aria-labelledby="t d"
-     data-id="ic-flame" data-cat="ic" data-spec="24"
-     data-tags="icon,flame,fire,heat,hot" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ic-flame" data-cat="12-icons-ui" data-spec="24"
+     data-tags="icon,flame,fire,heat,hot,火焰图标,icon flame" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-name-zh="火焰图标" data-name-en="Icon Flame">
   <title id="t">火焰图标 / Icon Flame</title>
   <desc id="d">火焰微型图标，尖端偏右上、左侧带内凹肩的非对称轮廓（与液滴图标区分）。</desc>
   <g id="body">

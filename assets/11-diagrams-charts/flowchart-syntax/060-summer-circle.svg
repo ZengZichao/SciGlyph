@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="求和节点" data-name-en="summer-circle" data-cat="flowchart-logic" aria-labelledby="t-60 d-60" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="求和节点" data-name-en="Summer-Circle" data-cat="11-diagrams-charts" aria-labelledby="t-60 d-60" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="summer,circle,add,求和节点,summer-circle">
   <title id="t-60">求和节点 / Summer-Circle</title>
-  <desc id="d-60">求和运算节点</desc>
+  <desc id="d-60">求和运算节点；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-60-求和节点">
     <circle cx="48" cy="24" r="16" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
     <line fill="none" x1="40" y1="24" x2="56" y2="24" stroke="#1B2733" stroke-width="1.5"/>

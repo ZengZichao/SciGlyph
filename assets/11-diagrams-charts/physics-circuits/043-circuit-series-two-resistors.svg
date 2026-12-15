@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="串联分压" data-name-en="circuit-series-two-resistors" data-cat="physics-electronics" aria-labelledby="t-43 d-43" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="串联分压" data-name-en="Circuit-Series-Two-Resistors" data-cat="11-diagrams-charts" aria-labelledby="t-43 d-43" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="串联,分压,电阻,串联分压,circuit-series-two-resistors,circuit,series,two,resistors">
   <title id="t-43">串联分压 / Circuit-Series-Two-Resistors</title>
-  <desc id="d-43">两电阻串联分压电路</desc>
+  <desc id="d-43">两电阻串联分压电路；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-43-串联分压">
     <line x1="40" y1="120" x2="100" y2="120" stroke="#1B2733" stroke-width="2" fill="none"/>
     <line x1="160" y1="120" x2="220" y2="120" stroke="#1B2733" stroke-width="2" fill="none"/>

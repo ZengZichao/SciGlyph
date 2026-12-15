@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-tem d-tem" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-tem d-tem" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="透射电镜TEM" data-name-en="TEM transmission electron microscopy" data-tags="tem,transmission electron microscopy,electron gun,ultrathin section,lens,透射电镜tem,tem transmission electron microscopy,transmission,electron,microscopy">
   <title id="t-tem">透射电镜TEM / TEM transmission electron microscopy</title>
-  <desc id="d-tem">TEM截面示意：电子枪→聚光镜→超薄切片样品→物镜→投影镜→荧光屏/探测器。电子穿透样品成像，分辨率~0.1nm。关键词: TEM, transmission electron microscopy, electron gun, ultrathin section, lens</desc>
+  <desc id="d-tem">TEM截面示意：电子枪→聚光镜→超薄切片样品→物镜→投影镜→荧光屏/探测器。电子穿透样品成像，分辨率~0.1nm。</desc>
   <g id="layer-body-tem" data-name="body">
     <!-- Electron gun -->
     <polygon points="45,5 55,5 52,15 48,15" fill="#93A0AC" data-pp="muted" stroke="#1B2733" stroke-width="1"/>

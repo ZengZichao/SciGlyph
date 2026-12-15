@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="杆菌" data-name-en="Bacterium Rod" data-cat="natural-sciences" aria-labelledby="t-39 d-39" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-39">杆菌 / Bacterium Rod</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="杆菌（科研通用图元）" data-name-en="Bacterium Rod" data-cat="01-cells-microbes" aria-labelledby="t-39 d-39" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="bacterium,rod,flagella,plasmid,杆菌,bacterium rod">
+  <title id="t-39">杆菌（科研通用图元） / Bacterium Rod</title>
   <desc id="d-39">展示杆菌形态（鞭毛、质粒）</desc>
   <g id="g-39-杆菌">
     <rect x="40" y="35" width="80" height="50" rx="25" fill="#009E73" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>

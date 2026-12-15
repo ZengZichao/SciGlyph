@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-appendages" role="img" aria-labelledby="t-gas_vesicle d-gas_vesicle" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-gas_vesicle d-gas_vesicle" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="气泡气囊" data-name-en="Gas Vesicle / Gas Vacuole" data-tags="gas vesicle,gvpa,gvpc,buoyancy,float,气泡气囊,gas vesicle / gas vacuole,gas,vesicle,vacuole">
   <title id="t-gas_vesicle">气泡气囊 / Gas Vesicle / Gas Vacuole</title>
-  <desc id="d-gas_vesicle">GvpA/GvpC protein shell gas vesicles for buoyancy regulation. Spindle-shaped, gas-permeable protein nanostructures. 关键词: gas vesicle, GvpA, GvpC, buoyancy, float</desc>
+  <desc id="d-gas_vesicle">气泡气囊：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现气泡气囊，用于科研图版示意。</desc>
   
   <g id="layer-body-gas_vesicle" data-name="body">
     <ellipse cx="50" cy="50" rx="35" ry="22" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" fill-opacity="0.2" />

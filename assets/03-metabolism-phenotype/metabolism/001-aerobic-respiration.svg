@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-metabolism" role="img" aria-labelledby="t-01_aerobic_respiration d-01_aerobic_respiration" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-01_aerobic_respiration d-01_aerobic_respiration" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="有氧呼吸" data-name-en="Aerobic Respiration" data-tags="etc,atp synthase,oxidative phosphorylation,有氧呼吸,aerobic respiration,aerobic,respiration">
   <title id="t-01_aerobic_respiration">有氧呼吸 / Aerobic Respiration</title>
-  <desc id="d-01_aerobic_respiration">电子传递链+ATP合酶+氧化磷酸化。O2为末端电子受体。链组成因菌种而异(如大肠杆菌无 bc1 复合体)，图为简化示意。关键词: ETC, ATP synthase, oxidative phosphorylation</desc>
+  <desc id="d-01_aerobic_respiration">电子传递链+ATP合酶+氧化磷酸化。O2为末端电子受体。链组成因菌种而异(如大肠杆菌无 bc1 复合体)，图为简化示意。</desc>
   <defs>
     <marker id="pp01__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink" />

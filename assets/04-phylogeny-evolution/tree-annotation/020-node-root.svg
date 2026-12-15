@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     class="pp-diagram pp-tree-decor" role="img" aria-labelledby="t-20 d-20" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-20 d-20" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="节点标记: 根节点" data-name-en="Node Marker: root" data-tags="root,node,outgroup,rooted tree,节点标记: 根节点,node marker: root,marker">
 <title id="t-20">节点标记: 根节点 / Node Marker: root</title>
-<desc id="d-20">有根树拓扑示意(非按比例), 根节点用双环标记, 外群用括号标出 关键词: root, node, outgroup, rooted tree</desc>
+<desc id="d-20">有根树拓扑示意(非按比例), 根节点用双环标记, 外群用括号标出</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="400.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <circle cx="50.0" cy="200.0" r="14.0" fill="#C42D2D" data-pp="alert" fill-opacity="0.3" stroke="#C42D2D" stroke-width="2"/>

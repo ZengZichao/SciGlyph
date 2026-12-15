@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-beta_pcoa d-beta_pcoa" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-beta_pcoa d-beta_pcoa" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="PCoA排序" data-name-en="PCoA ordination" data-tags="microbial ecology,beta pcoa,ordination,principal,coordinates,variance,unifrac,pcoa1,pcoa排序,pcoa ordination">
 <title id="t-beta_pcoa">PCoA排序 / PCoA ordination</title>
-<desc id="d-beta_pcoa">Principal coordinates analysis with variance explained on axes. schematic. 关键词: microbial ecology, beta pcoa, ordination, Principal, coordinates, variance, UniFrac, PCoA1</desc>
+<desc id="d-beta_pcoa">PCoA排序：遗传信息与组学 · 分子生态类示意图表素材，表现pcoa排序，用于科研图版示意。</desc>
 <g id="l-beta_pcoa" data-name="pcoa">
 <rect x="0.0" y="0.0" width="600.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="200.0" y="28.0" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">PCoA (UniFrac)</text>

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="gl-condenser-liebig" data-cat="gl" data-spec="128"
-     data-tags="condenser,liebig,straight,cooling,jacket,water" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">直形冷凝管（卧式） / Liebig Condenser</title>
+     data-id="gl-condenser-liebig" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="condenser,liebig,straight,cooling,jacket,water,直形冷凝管（卧式）,liebig condenser" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="直形冷凝管（卧式）" data-name-en="Liebig Condenser (LabFlow)">
+  <title id="t">直形冷凝管（卧式） / Liebig Condenser (LabFlow)</title>
   <desc id="d">直形冷凝管(Liebig)卧放，内管直通+外层水夹套，冷却水下进上出，用于蒸馏回流冷凝。</desc>
   <g id="body">
     <rect x="26" y="53" width="76" height="22" rx="8" fill="#BFE0FF" stroke="none" data-ls="liquid"/>

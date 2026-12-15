@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-flagella_stain d-flagella_stain" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-flagella_stain d-flagella_stain" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="鞭毛染色（显微镜观察）" data-name-en="Flagella Stain (microscopy)" data-tags="flagella stain,mordant,peritrichous,polar,light microscopy,鞭毛染色,flagella stain mordant light microscopy,flagella,stain,light">
   <title id="t-flagella_stain">鞭毛染色（显微镜观察） / Flagella Stain (microscopy)</title>
-  <desc id="d-flagella_stain">鞭毛染色：媒染剂(单宁酸/钾明矾)增厚鞭毛→光学显微镜可见。显示鞭毛排列(周毛/极毛/侧毛)。关键词: flagella stain, mordant, peritrichous, polar, light microscopy</desc>
+  <desc id="d-flagella_stain">鞭毛染色：媒染剂(单宁酸/钾明矾)增厚鞭毛→光学显微镜可见。显示鞭毛排列(周毛/极毛/侧毛)。</desc>
   <g id="layer-body-flagella_stain" data-name="body">
     <!-- Cell body (stained dark) -->
     <rect x="38" y="30" width="18" height="10" rx="5" ry="5" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5"/>

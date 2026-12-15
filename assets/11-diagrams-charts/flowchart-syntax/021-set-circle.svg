@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="单圆集合" data-name-en="set-circle" data-cat="flowchart-logic" aria-labelledby="t-21 d-21" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="单圆集合" data-name-en="Set-Circle" data-cat="11-diagrams-charts" aria-labelledby="t-21 d-21" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="set,venn,circle,单圆集合,set-circle">
   <title id="t-21">单圆集合 / Set-Circle</title>
-  <desc id="d-21">单一集合表示</desc>
+  <desc id="d-21">单一集合表示；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-21-单圆集合">
     <circle cx="80" cy="60" r="45" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <text x="80" y="64" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#1B2733" text-anchor="middle">A</text>

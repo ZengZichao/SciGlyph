@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="en-rain-gauge-tipping-bucket" data-cat="en" data-spec="128"
-     data-tags="rain,gauge,tipping,bucket,precipitation,雨量筒,翻斗" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="en-rain-gauge-tipping-bucket" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="rain,gauge,tipping,bucket,precipitation,雨量筒,翻斗,翻斗式雨量筒,tipping bucket rain gauge" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="翻斗式雨量筒" data-name-en="Tipping Bucket Rain Gauge">
   <title id="t">翻斗式雨量筒 / Tipping Bucket Rain Gauge</title>
-  <desc id="d">雨量筒：翻斗式。</desc>
+  <desc id="d">雨量筒：翻斗式；仪器与装置 · 监测与传感类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body"><path d="M30 14 L38 114 L90 114 L98 14Z" fill="none" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
     <path d="M42 60 L64 68 L86 60" fill="none" stroke="#2B7DE9" stroke-linejoin="round" stroke-width="2" data-ls="accent"/>
     <path d="M64 68 L64 76" stroke="#2B7DE9" stroke-width="2" data-ls="accent"/>

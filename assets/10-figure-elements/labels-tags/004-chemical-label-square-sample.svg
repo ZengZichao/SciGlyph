@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="lb-chemical-label-square-sample" data-cat="lb" data-spec="160"
-     data-tags="chemical,label,reagent,cas,concentration,date,hazard" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lb-chemical-label-square-sample" data-cat="10-figure-elements" data-spec="160"
+     data-tags="chemical,label,reagent,cas,concentration,date,hazard,试剂标签,chemical label square sample,square" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="试剂标签" data-name-en="Chemical Label Square Sample">
   <title id="t">试剂标签 / Chemical Label Square Sample</title>
   <desc id="d">试剂标签，NAME/CAS/CONC/DATE四栏加危险菱形占位。</desc>
   <g id="body">

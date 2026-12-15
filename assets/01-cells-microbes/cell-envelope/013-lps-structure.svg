@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-cell-envelope" role="img" aria-labelledby="t-lps_structure d-lps_structure" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-lps_structure d-lps_structure" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="脂多糖结构" data-name-en="LPS structure" data-tags="lps,lipid a,core,o-antigen,endotoxin,脂多糖结构,lps structure,structure">
   <title id="t-lps_structure">脂多糖结构 / LPS structure</title>
-  <desc id="d-lps_structure">LPS结构放大：LipidA+核心链+O抗原。关键词: LPS, Lipid A, core, O-antigen, endotoxin</desc>
+  <desc id="d-lps_structure">LPS结构放大：LipidA+核心链+O抗原。</desc>
   
   <g id="layer-body-1" data-name="body">
     <rect x="35" y="75" width="30" height="15" rx="3" fill="#C42D2D" stroke="#1B2733" stroke-width="1" data-pp="alert"/><rect x="40" y="55" width="20" height="18" rx="2" fill="#E8871E" stroke="#1B2733" stroke-width="1" data-pp="mge"/><rect x="42" y="40" width="16" height="12" rx="2" fill="#2E86AB" stroke="#1B2733" stroke-width="1" data-pp="bacteria"/><rect x="42" y="26" width="16" height="12" rx="2" fill="#2E86AB" stroke="#1B2733" stroke-width="1" data-pp="bacteria"/><rect x="42" y="12" width="16" height="12" rx="2" fill="#2E86AB" stroke="#1B2733" stroke-width="1" data-pp="bacteria"/>

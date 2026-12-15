@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" data-name-zh="时间轴事件" data-name-en="Timeline Events" data-cat="charts-plots" aria-labelledby="t-62 d-62" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" data-name-zh="时间轴事件" data-name-en="Timeline Events" data-cat="11-diagrams-charts" aria-labelledby="t-62 d-62" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="timeline,events,markers,时间轴事件,timeline events">
   <title id="t-62">时间轴事件 / Timeline Events</title>
-  <desc id="d-62">时间轴标记事件点</desc>
+  <desc id="d-62">时间轴标记事件点；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-62-时间轴事件">
     <line x1="30" y1="120" x2="370" y2="120" stroke="#1B2733" stroke-width="2"/>
     <polygon points="364,116 372,120 364,124" fill="#1B2733"/>

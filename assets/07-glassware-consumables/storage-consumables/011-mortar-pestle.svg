@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="cs-mortar-pestle" data-cat="cs" data-spec="128"
-     data-tags="mortar,pestle,grind,crush,powder,sample prep" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="cs-mortar-pestle" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="mortar,pestle,grind,crush,powder,sample prep,研钵与研杵,mortar and pestle,and" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="研钵与研杵" data-name-en="Mortar and Pestle">
   <title id="t">研钵与研杵 / Mortar and Pestle</title>
   <desc id="d">研钵与研杵，用于研磨固体样品。</desc>
   <g id="body"><path d="M22 56 Q22 100 64 108 Q106 100 106 56 L106 48 Q106 42 100 42 L28 42 Q22 42 22 48 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="lh-microliter-syringe-gastight" data-cat="lh" data-spec="128"
-     data-tags="syringe,gas-tight,microliter,hamilton" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lh-microliter-syringe-gastight" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="syringe,gas-tight,microliter,hamilton,微量注射器（气密式）,gas-tight microliter syringe,gas,tight,gastight" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="微量注射器（气密式）" data-name-en="Gas-Tight Microliter Syringe">
   <title id="t">微量注射器（气密式） / Gas-Tight Microliter Syringe</title>
   <desc id="d">气密式微量注射器，带刻度筒和针头，用于精密进样</desc>
   <g id="body" transform="translate(0 15)"><rect x="58" y="30" width="12" height="60" rx="1" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="uo-rotary-vacuum-drum-filter" data-cat="uo" data-spec="128"
-     data-tags="filter,rotary,vacuum,drum,continuous" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="uo-rotary-vacuum-drum-filter" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="filter,rotary,vacuum,drum,continuous,转鼓真空过滤机,rotary vacuum drum filter" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="转鼓真空过滤机" data-name-en="Rotary Vacuum Drum Filter">
   <title id="t">转鼓真空过滤机 / Rotary Vacuum Drum Filter</title>
   <desc id="d">转鼓真空过滤机剖面：转鼓部分浸入料浆槽，鼓面滤饼由刮刀卸料，滤液经中心轴自顶部真空口排出。</desc>
   <g id="body">

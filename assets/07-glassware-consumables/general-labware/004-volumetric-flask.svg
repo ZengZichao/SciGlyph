@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="容量瓶" data-name-en="volumetric flask" data-cat="lab-equipment" aria-labelledby="t-04 d-04" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="容量瓶" data-name-en="Volumetric Flask" data-cat="07-glassware-consumables" aria-labelledby="t-04 d-04" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="容量瓶,flask,定容,标准溶液,volumetric_flask,volumetric">
   <title id="t-04">容量瓶 / Volumetric Flask</title>
-  <desc id="d-04">精确配制标准溶液</desc>
+  <desc id="d-04">精确配制标准溶液；器皿·耗材与通用器材 · 通用器材类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-04-容量瓶">
     <path d="M 55 12 L 55 35 Q 30 50 25 75 Q 22 95 40 105 L 80 105 Q 98 95 95 75 Q 90 50 65 35 L 65 12 Z" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
     <path d="M 30 75 Q 25 95 40 105 L 80 105 Q 95 95 90 75 Z" fill="#0072B2" stroke="none" data-drole="series-1"/>

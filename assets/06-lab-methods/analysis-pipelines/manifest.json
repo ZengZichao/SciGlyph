@@ -29,7 +29,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：样本→DNA提取→V4区扩增→Illumina双端测序→DADA2/QIIME2质控去噪→SILVA/GTDB分类注释→Alpha/Beta多样性→统计检验。工具：DADA2, QIIME2, SILVA, GTDB。输入：FASTQ；输出：ASV表、多样性指数、统计结果。 关键词: bioinformatics workflow, 16s amplicon pipeline, DNA, Illumina, DADA2, QIIME2, SILVA, skeleton template, diversity",
+   "desc": "骨架流程：样本→DNA提取→V4区扩增→Illumina双端测序→DADA2/QIIME2质控去噪→SILVA/GTDB分类注释→Alpha/Beta多样性→统计检验。工具：DADA2, QIIME2, SILVA, GTDB。输入：FASTQ；输出：ASV表、多样性指数、统计结果。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -55,7 +55,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：样本→DNA提取→建库→鸟枪法测序→MEGAHIT组装→MetaBAT2分箱→CheckM2质量评估→Prokka注释→Bin比较分析。工具：MEGAHIT, MetaBAT2, CheckM2, Prokka。输入：FASTQ；输出：MAGs、注释GFF。 关键词: bioinformatics workflow, shotgun metagenomics, DNA, MEGAHIT, MetaBAT2, CheckM2, Prokka, skeleton template",
+   "desc": "骨架流程：样本→DNA提取→建库→鸟枪法测序→MEGAHIT组装→MetaBAT2分箱→CheckM2质量评估→Prokka注释→Bin比较分析。工具：MEGAHIT, MetaBAT2, CheckM2, Prokka。输入：FASTQ；输出：MAGs、注释GFF。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -81,7 +81,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：宏基因组+宏转录组+宏蛋白组+代谢组四组学联用整合分析。工具：Trinity/Salmon(宏转录组), MaxQuant, MetaboAnalyst, mixOmics。输入：各组学数据矩阵；输出：整合通路图、关联网络。 关键词: bioinformatics workflow, multi omics integration, Multi-Omics, Trinity, Salmon, MaxQuant, MetaboAnalyst, mixOmics, Metagenomics, DNA, skeleton template",
+   "desc": "骨架流程：宏基因组+宏转录组+宏蛋白组+代谢组四组学联用整合分析。工具：Trinity/Salmon(宏转录组), MaxQuant, MetaboAnalyst, mixOmics。输入：各组学数据矩阵；输出：整合通路图、关联网络。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -107,7 +107,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：样本→FACS分选→WGA多重置换扩增→质控→组装→注释→SAG分析。工具：FACS, Phi29 MDA, SPAdes, Prokka。输入：单细胞；输出：SAG基因组。 关键词: bioinformatics workflow, single cell genomics, Single-Cell, FACS, WGA, SAG, MDA, SPAdes, Prokka, skeleton template",
+   "desc": "骨架流程：样本→FACS分选→WGA多重置换扩增→质控→组装→注释→SAG分析。工具：FACS, Phi29 MDA, SPAdes, Prokka。输入：单细胞；输出：SAG基因组。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -133,7 +133,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：培养→DNA提取→全基因组测序→质控修剪→组装→注释→系统发育分析→树可视化。工具：SPAdes, Prokka, IQ-TREE, FigTree。输入：纯培养物；输出：完整基因组、系统发育树。 关键词: bioinformatics workflow, wgs pipeline, DNA, SPAdes, Prokka, IQ-TREE, FigTree, Culture, skeleton template, phylogenetics",
+   "desc": "骨架流程：培养→DNA提取→全基因组测序→质控修剪→组装→注释→系统发育分析→树可视化。工具：SPAdes, Prokka, IQ-TREE, FigTree。输入：纯培养物；输出：完整基因组、系统发育树。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -159,7 +159,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：选择标记基因→MAFFT多序列比对→trimAl修剪→IQ-TREE/FastTree建树→Bootstrap支持度→FigTree/iTOL可视化。工具：MAFFT, trimAl, IQ-TREE, FastTree, FigTree, iTOL。输入：FASTA比对；输出：系统发育树。 关键词: bioinformatics workflow, phylo analysis, MAFFT, trimAl, IQ-TREE, FastTree, Bootstrap, skeleton template, phylogenetics",
+   "desc": "骨架流程：选择标记基因→MAFFT多序列比对→trimAl修剪→IQ-TREE/FastTree建树→Bootstrap支持度→FigTree/iTOL可视化。工具：MAFFT, trimAl, IQ-TREE, FastTree, FigTree, iTOL。输入：FASTA比对；输出：系统发育树。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -185,7 +185,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：基因组对→ANI计算→dDDH计算→阈值判定→GTDB-Tk归类→分类→是否新种判定。工具：FastANI, GTDB-Tk, dDDH。输入：基因组FASTA；输出：物种分类、ANI矩阵。 关键词: bioinformatics workflow, species delimitation, dDDH, GTDB-Tk, FastANI, skeleton template",
+   "desc": "骨架流程：基因组对→ANI计算→dDDH计算→阈值判定→GTDB-Tk归类→分类→是否新种判定。工具：FastANI, GTDB-Tk, dDDH。输入：基因组FASTA；输出：物种分类、ANI矩阵。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -211,7 +211,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：收集基因组→注释→Roary/Panaroo泛基因组分析→核心基因/附属基因→核心基因树→热图可视化。工具：Roary, Panaroo, Prokka。输入：GFF文件集；输出：泛基因组矩阵、核心基因树。 关键词: bioinformatics workflow, pangenome analysis, Roary, Panaroo, Prokka, GFF, skeleton template, heatmap",
+   "desc": "骨架流程：收集基因组→注释→Roary/Panaroo泛基因组分析→核心基因/附属基因→核心基因树→热图可视化。工具：Roary, Panaroo, Prokka。输入：GFF文件集；输出：泛基因组矩阵、核心基因树。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -237,7 +237,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：基因组→AMRFinderPlus/CARD数据库搜索→BLAST比对→抗性组分析→耐药谱。工具：AMRFinderPlus, CARD, BLAST。输入：基因组FASTA；输出：AMR基因列表、耐药谱。 关键词: bioinformatics workflow, amr detection, AMRFinderPlus, CARD, BLAST, FASTA, skeleton template, antimicrobial resistance",
+   "desc": "骨架流程：基因组→AMRFinderPlus/CARD数据库搜索→BLAST比对→抗性组分析→耐药谱。工具：AMRFinderPlus, CARD, BLAST。输入：基因组FASTA；输出：AMR基因列表、耐药谱。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -263,7 +263,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：基因组→VFDB数据库搜索→Blast比对毒力基因→分泌系统分型→毒素查找→黏附素鉴定→报告。工具：VFDB, BLAST, EffectorP, ToxinPred。输入：基因组FASTA；输出：毒力因子列表。 关键词: bioinformatics workflow, virulence detection, Factor, VFDB, BLAST, EffectorP, ToxinPred, FASTA, skeleton template, typing",
+   "desc": "骨架流程：基因组→VFDB数据库搜索→Blast比对毒力基因→分泌系统分型→毒素查找→黏附素鉴定→报告。工具：VFDB, BLAST, EffectorP, ToxinPred。输入：基因组FASTA；输出：毒力因子列表。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -289,7 +289,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：基因组→CRISPRDetect/CrisprCasFinder搜索阵列→间隔序列提取→数据库比对→类型判定→谱系分型。工具：CRISPRDetect, CrisprCasFinder, MinCED（CRISPRScan 为 sgRNA 设计工具，不用于基因组阵列识别）。输入：基因组FASTA；输出：CRISPR阵列、分型结果。 关键词: bioinformatics workflow, crispr typing, CRISPRDetect, CrisprCasFinder, MinCED, FASTA, Spacer, skeleton template",
+   "desc": "骨架流程：基因组→CRISPRDetect/CrisprCasFinder搜索阵列→间隔序列提取→数据库比对→类型判定→谱系分型。工具：CRISPRDetect, CrisprCasFinder, MinCED（CRISPRScan 为 sgRNA 设计工具，不用于基因组阵列识别）。输入：基因组FASTA；输出：CRISPR阵列、分型结果。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -315,7 +315,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：基因组→MLST扫描→等位基因调用→ST型别分配→cgMLST/wgMLST→聚类分析→暴发追踪。工具：mlst, chewBBACA, PubMLST。输入：基因组FASTA；输出：ST型、聚类树。 关键词: bioinformatics workflow, mlst typing, cgMLST, wgMLST, chewBBACA, PubMLST, FASTA, skeleton template",
+   "desc": "骨架流程：基因组→MLST扫描→等位基因调用→ST型别分配→cgMLST/wgMLST→聚类分析→暴发追踪。工具：mlst, chewBBACA, PubMLST。输入：基因组FASTA；输出：ST型、聚类树。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -341,7 +341,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：组装重叠群→VirSorter2/DeepVirFinder病毒鉴定→CheckV质量评估→噬菌体分类→宿主预测→报告。工具：VirSorter2, DeepVirFinder, CheckV, WIsH。输入：metagenomic contigs；输出：viral genomes、宿主预测。 关键词: bioinformatics workflow, phage identification, VirSorter2, DeepVirFinder, CheckV, WIsH, metagenomic, skeleton template",
+   "desc": "骨架流程：组装重叠群→VirSorter2/DeepVirFinder病毒鉴定→CheckV质量评估→噬菌体分类→宿主预测→报告。工具：VirSorter2, DeepVirFinder, CheckV, WIsH。输入：metagenomic contigs；输出：viral genomes、宿主预测。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -367,7 +367,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：测序reads→PlasmidSPAdes组装→MOB扫描→MOB分型→复制子分型→AMR检查→质粒报告。工具：PlasmidSPAdes, MOB-suite, PlasmidFinder。输入：测序reads；输出：质粒序列、分型结果。 关键词: bioinformatics workflow, plasmid typing, Assembly, reads, PlasmidSPAdes, AMR, MOB-suite, skeleton template",
+   "desc": "骨架流程：测序reads→PlasmidSPAdes组装→MOB扫描→MOB分型→复制子分型→AMR检查→质粒报告。工具：PlasmidSPAdes, MOB-suite, PlasmidFinder。输入：测序reads；输出：质粒序列、分型结果。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -393,7 +393,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：基因组→ISfinder插入序列搜索→IntegronFinder整合子检测→转座子鉴定→ICE检测→MGE报告。工具：ISfinder, IntegronFinder, ICEfinder。输入：基因组FASTA；输出：MGE注释列表。 关键词: bioinformatics workflow, mge annotation, ISfinder, IntegronFinder, ICEfinder, FASTA, skeleton template",
+   "desc": "骨架流程：基因组→ISfinder插入序列搜索→IntegronFinder整合子检测→转座子鉴定→ICE检测→MGE报告。工具：ISfinder, IntegronFinder, ICEfinder。输入：基因组FASTA；输出：MGE注释列表。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -419,7 +419,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：样本→多条件培养→培养物→MALDI-TOF鉴定→16S rRNA鉴定→分离株库。工具：MALDI-TOF MS, 16S测序。输入：临床/环境样本；输出：可培养分离株库。 关键词: bioinformatics workflow, culturomics, MALDI-TOF, rRNA, Multi, Condition, Culture, Isolate, Bank, skeleton template",
+   "desc": "骨架流程：样本→多条件培养→培养物→MALDI-TOF鉴定→16S rRNA鉴定→分离株库。工具：MALDI-TOF MS, 16S测序。输入：临床/环境样本；输出：可培养分离株库。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -445,7 +445,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：采样→阴性对照→提取→测序→decontam污染识别→过滤→干净数据。工具：decontam R包。输入：FASTQ + 对照元数据；输出：去污染ASV表。 关键词: bioinformatics workflow, decontamination, FASTQ, ASV, Sampling, Neg, Control, Extract, skeleton template",
+   "desc": "骨架流程：采样→阴性对照→提取→测序→decontam污染识别→过滤→干净数据。工具：decontam R包。输入：FASTQ + 对照元数据；输出：去污染ASV表。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -471,7 +471,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：假设→效应量估计→统计功效计算→样本量确定→重复数→随机化→数据采集。工具：G*Power, pwr R包。输入：先验效应量；输出：实验设计方案。 关键词: bioinformatics workflow, statistical power, pwr, Hypothesis, Effect, Calc, Replicates, skeleton template",
+   "desc": "骨架流程：假设→效应量估计→统计功效计算→样本量确定→重复数→随机化→数据采集。工具：G*Power, pwr R包。输入：先验效应量；输出：实验设计方案。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -497,7 +497,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：野外采样点→采集→保存处理→液氮速冻→冷链运输→-80°C保存→DNA提取。输入：环境样本；输出：高质量DNA。 关键词: bioinformatics workflow, sampling preservation, DNA, Field, Collect, Preserve, Liquid, skeleton template",
+   "desc": "骨架流程：野外采样点→采集→保存处理→液氮速冻→冷链运输→-80°C保存→DNA提取。输入：环境样本；输出：高质量DNA。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -523,7 +523,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：生物量→裂解→柱结合→洗涤→洗脱DNA→NanoDrop质控→建库→Bioanalyzer质控。输入：生物样本；输出：合格测序文库。 关键词: bioinformatics workflow, dna extraction, Library, Prep, NanoDrop, Bioanalyzer, Biomass, Lysis, skeleton template",
+   "desc": "骨架流程：生物量→裂解→柱结合→洗涤→洗脱DNA→NanoDrop质控→建库→Bioanalyzer质控。输入：生物样本；输出：合格测序文库。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -549,7 +549,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：细胞悬液→芯片加载→单细胞捕获→灌流培养→生长监测→裂解PCR→鉴定。工具：微流控芯片、显微镜。输入：混合细胞悬液；输出：单细胞培养+鉴定。 关键词: bioinformatics workflow, microfluidics, Single-Cell, Culture, PCR, Susp, Chip, Load, Trap, skeleton template",
+   "desc": "骨架流程：细胞悬液→芯片加载→单细胞捕获→灌流培养→生长监测→裂解PCR→鉴定。工具：微流控芯片、显微镜。输入：混合细胞悬液；输出：单细胞培养+鉴定。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -575,7 +575,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：样本→13C标记底物→incubation→DNA提取→超离心分离→收集重馏分→测序重DNA→NanoSIMS验证→活性类群鉴定。工具：DNA-SIP, NanoSIMS。输入：环境样本+13C底物；输出：活性微生物鉴定。 关键词: bioinformatics workflow, dna sip nanosims, Situ, Activity, DNA-SIP, incubation, Incubate, skeleton template",
+   "desc": "骨架流程：样本→13C标记底物→incubation→DNA提取→超离心分离→收集重馏分→测序重DNA→NanoSIMS验证→活性类群鉴定。工具：DNA-SIP, NanoSIMS。输入：环境样本+13C底物；输出：活性微生物鉴定。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -601,7 +601,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：野外采样→理化参数测定→实验室分析→数据矩阵→相关性分析→envfit环境拟合→可视化。工具：pH/EC meter, envfit (vegan R)。输入：环境样本；输出：理化-生物关联图。 关键词: bioinformatics workflow, env chemistry, Environmental, envfit, meter, vegan, Field, PhysChem, skeleton template",
+   "desc": "骨架流程：野外采样→理化参数测定→实验室分析→数据矩阵→相关性分析→envfit环境拟合→可视化。工具：pH/EC meter, envfit (vegan R)。输入：环境样本；输出：理化-生物关联图。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -627,7 +627,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：ASV表→Shannon指数→Simpson指数→丰富度→PCoA排序→PERMANOVA统计检验→报告。工具：vegan R, QIIME2。输入：ASV/OTU表；输出：多样性指数、排序图、统计结果。 关键词: bioinformatics workflow, diversity indices, Index, Statistics, ASV, Shannon, Simpson, PCoA, PERMANOVA, skeleton template",
+   "desc": "骨架流程：ASV表→Shannon指数→Simpson指数→丰富度→PCoA排序→PERMANOVA统计检验→报告。工具：vegan R, QIIME2。输入：ASV/OTU表；输出：多样性指数、排序图、统计结果。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -653,7 +653,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：ASV表→SparCC共现相关→共现网络构建→Hub节点检测→Keystone物种鉴定→可视化。工具：SparCC, igraph R, Cytoscape。输入：ASV表；输出：共现网络、keystone物种列表。 关键词: bioinformatics workflow, network inference, Keystone, ASV, SparCC, Hub, igraph, skeleton template",
+   "desc": "骨架流程：ASV表→SparCC共现相关→共现网络构建→Hub节点检测→Keystone物种鉴定→可视化。工具：SparCC, igraph R, Cytoscape。输入：ASV表；输出：共现网络、keystone物种列表。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -679,7 +679,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：源样本→汇样本→SourceTracker2/FEAST源追踪→扩散模型→通量估计→结果映射。工具：SourceTracker2, FEAST。输入：源/汇群落数据；输出：源贡献比例、扩散通量。 关键词: bioinformatics workflow, source tracking, Dispersal, Modeling, SourceTracker2, FEAST, Sink, skeleton template",
+   "desc": "骨架流程：源样本→汇样本→SourceTracker2/FEAST源追踪→扩散模型→通量估计→结果映射。工具：SourceTracker2, FEAST。输入：源/汇群落数据；输出：源贡献比例、扩散通量。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -705,7 +705,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：物种出现点→环境图层→BioClim/MaxEnt模型→生态位宽度→未来投影→适宜性地图。工具：MaxEnt, biomod2 R。输入：出现坐标+环境变量；输出：适宜性地图、生态位参数。 关键词: bioinformatics workflow, species distribution, Modeling, BioClim, MaxEnt, biomod2, Occurrence, Layers, skeleton template",
+   "desc": "骨架流程：物种出现点→环境图层→BioClim/MaxEnt模型→生态位宽度→未来投影→适宜性地图。工具：MaxEnt, biomod2 R。输入：出现坐标+环境变量；输出：适宜性地图、生态位参数。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -731,7 +731,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：序列比对→树拓扑→校准点设置→BEAST2/TreeTime分子钟分析→MCC树→HPD可信区间(95% CrI)→可视化。工具：BEAST2, TreeTime。输入：比对+校准信息；输出：时间校准树。 关键词: bioinformatics workflow, molecular clock, Dating, BEAST2, TreeTime, MCC, HPD, skeleton template, time calibration, confidence interval",
+   "desc": "骨架流程：序列比对→树拓扑→校准点设置→BEAST2/TreeTime分子钟分析→MCC树→HPD可信区间(95% CrI)→可视化。工具：BEAST2, TreeTime。输入：比对+校准信息；输出：时间校准树。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -757,7 +757,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：系统发育树+性状数据→Pagel's Lambda系统发育信号→PGLS回归→祖先状态重建→系统发育信号(Blomberg's K / Fritz-Purvis D)→可视化。工具：phytools R, caper R。输入：树+性状表；输出：PGLS结果、祖先状态。 关键词: bioinformatics workflow, phylo comparative, Methods, Pagel, Lambda, PGLS, Blomberg K, Fritz-Purvis D, phytools, skeleton template, ancestral state reconstruction, phylogenetics",
+   "desc": "骨架流程：系统发育树+性状数据→Pagel's Lambda系统发育信号→PGLS回归→祖先状态重建→系统发育信号(Blomberg's K / Fritz-Purvis D)→可视化。工具：phytools R, caper R。输入：树+性状表；输出：PGLS结果、祖先状态。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -783,7 +783,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：直系同源基因→CDS比对→dN/dS计算→PAML密码子模型→HyPhy选择检验→选择压力检验→报告。工具：PAML (codeml), HyPhy (MEME/FEL)。输入：CDS比对+树；输出：选择压力结果。 关键词: bioinformatics workflow, population genetics, CDS, PAML, HyPhy, codeml, MEME, skeleton template",
+   "desc": "骨架流程：直系同源基因→CDS比对→dN/dS计算→PAML密码子模型→HyPhy选择检验→选择压力检验→报告。工具：PAML (codeml), HyPhy (MEME/FEL)。输入：CDS比对+树；输出：选择压力结果。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -809,7 +809,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：草图组装→长reads→Racon长读长纠错→Illumina短reads→Pilon短读长抛光→BUSCO质控→最终组装（混合抛光顺序：先长读长再短读长）。工具：Racon, Pilon, BUSCO。输入：草图+长短reads；输出：高质量组装。 关键词: bioinformatics workflow, genome polishing, Assembly, reads, Racon, Pilon, BUSCO, Draft, hybrid, skeleton template",
+   "desc": "骨架流程：草图组装→长reads→Racon长读长纠错→Illumina短reads→Pilon短读长抛光→BUSCO质控→最终组装（混合抛光顺序：先长读长再短读长）。工具：Racon, Pilon, BUSCO。输入：草图+长短reads；输出：高质量组装。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -835,7 +835,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：原始bin→CheckM2质控→去污染→精细化→重新组装→最终质控→干净MAG。工具：CheckM2, DAS Tool, metaWRAP。输入：bins；输出：高质量MAG。 关键词: bioinformatics workflow, mag refinement, Decontamination, bin, CheckM2, DAS, Tool, metaWRAP, skeleton template",
+   "desc": "骨架流程：原始bin→CheckM2质控→去污染→精细化→重新组装→最终质控→干净MAG。工具：CheckM2, DAS Tool, metaWRAP。输入：bins；输出：高质量MAG。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -861,7 +861,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：原始结果→R/ggplot2绑图→iTOL树装饰→Cytoscape网络→热图→面板排版→最终出图。工具：ggplot2, iTOL, Cytoscape, Adobe Illustrator。输入：分析结果；输出：出版级图表。 关键词: bioinformatics workflow, visualization, ggplot2, iTOL, Cytoscape, Adobe, Illustrator, Raw, skeleton template, heatmap",
+   "desc": "骨架流程：原始结果→R/ggplot2绑图→iTOL树装饰→Cytoscape网络→热图→面板排版→最终出图。工具：ggplot2, iTOL, Cytoscape, Adobe Illustrator。输入：分析结果；输出：出版级图表。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -887,7 +887,7 @@
    "category": "06-lab-methods",
    "subdir": "analysis-pipelines",
    "canvas": "0 0 600 400",
-   "desc": "骨架流程：原始数据→Git初始化→Snakemake/Nextflow工作流→Docker/Singularity容器→运行流程→归档。工具：Git, Snakemake, Nextflow, Docker, Singularity。输入：数据+代码；输出：可复现分析。 关键词: bioinformatics workflow, reproducible analysis, Version, Control, Git, Snakemake, Nextflow, Docker, skeleton template",
+   "desc": "骨架流程：原始数据→Git初始化→Snakemake/Nextflow工作流→Docker/Singularity容器→运行流程→归档。工具：Git, Snakemake, Nextflow, Docker, Singularity。输入：数据+代码；输出：可复现分析。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-eco-interactions" role="img" aria-labelledby="t-diet d-diet" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-diet d-diet" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="直接电子传递" data-name-en="DIET" data-tags="diet,nanowire,electron transfer,直接电子传递">
   <title id="t-diet">DIET</title>
   <desc id="d-diet">Direct interspecies electron transfer via conductive nanowires with electron flow</desc>
   

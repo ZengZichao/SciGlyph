@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="平行线与截线" data-name-en="Parallel Lines Transversal" data-cat="geometry-math" aria-labelledby="t-34 d-34" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="平行线与截线" data-name-en="Parallel Lines Transversal" data-cat="10-figure-elements" aria-labelledby="t-34 d-34" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="parallel,transversal,geometry,平行线与截线,parallel lines transversal,lines">
   <title id="t-34">平行线与截线 / Parallel Lines Transversal</title>
-  <desc id="d-34">同位角相等标注</desc>
+  <desc id="d-34">同位角相等标注；图版构件 · 几何与数学类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-34-平行线与截线">
     <line fill="none" x1="10" y1="40" x2="110" y2="40" stroke="#1B2733" stroke-width="1.5"/>
     <line fill="none" x1="10" y1="80" x2="110" y2="80" stroke="#1B2733" stroke-width="1.5"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-sign-no-mobile-phone" data-cat="hz" data-spec="128"
-     data-tags="prohibition,no,phone,mobile,禁止,手机" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-sign-no-mobile-phone" data-cat="09-safety-signage" data-spec="128"
+     data-tags="prohibition,no,phone,mobile,禁止,手机,禁止手机标志,no mobile phone,sign" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="禁止手机标志" data-name-en="No Mobile Phone">
   <title id="t">禁止手机标志 / No Mobile Phone</title>
   <desc id="d">禁止使用手机：手机+红色圆圈斜杠。</desc>
   <g id="body"><circle cx="64" cy="64" r="48" fill="#FFFFFF" stroke="#E02020" stroke-width="6" data-ls="fill" data-ls-stroke="danger"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-sfs_spectrum d-sfs_spectrum" class="pp-diagram pp-population-genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-sfs_spectrum d-sfs_spectrum" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="位点频谱 SFS" data-name-en="Site frequency spectrum" data-tags="sfs,allele frequency,位点频谱 sfs,site frequency spectrum,site,frequency,spectrum">
   <title id="t-sfs_spectrum">位点频谱 SFS / Site frequency spectrum</title>
-  <desc id="d-sfs_spectrum">未折叠SFS条形图。schematic, not to scale. 关键词: SFS, allele frequency</desc>
+  <desc id="d-sfs_spectrum">位点频谱 SFS：遗传信息与组学 · 群体基因组类示意图表素材，表现位点频谱 sfs，用于科研图版示意。</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="axes">

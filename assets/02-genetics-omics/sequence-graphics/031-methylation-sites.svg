@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-methylation_sites d-methylation_sites" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-methylation_sites d-methylation_sites" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="甲基化位点标记" data-name-en="Methylation Site Marks (Dam/Dcm/GATC)" data-tags="methylation,dam,dcm,gatc,ccwgg,m6a,m5c,restriction-modification,甲基化位点标记,methylation site marks (dam/dcm/gatc)">
 <title id="t-methylation_sites">甲基化位点标记 / Methylation Site Marks (Dam/Dcm/GATC)</title>
-<desc id="d-methylation_sites">Dam: N6-腺嘌呤甲基化(m6A) at GATC；Dcm: C5-胞嘧啶甲基化(m5C) at CCWGG。关键词: methylation, Dam, Dcm, GATC, CCWGG, m6A, m5C, restriction-modification</desc>
+<desc id="d-methylation_sites">Dam: N6-腺嘌呤甲基化(m6A) at GATC；Dcm: C5-胞嘧啶甲基化(m5C) at CCWGG。</desc>
 <g data-name="body"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
 <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">DNA Methylation Sites</text><line x1="50" y1="130" x2="550" y2="130" stroke="#2E86AB" data-pp="bacteria" stroke-width="3" stroke-linecap="round" />
 <circle cx="100" cy="130" r="8" fill="#E8871E" data-pp="mge" stroke="#1B2733" stroke-width="1" />

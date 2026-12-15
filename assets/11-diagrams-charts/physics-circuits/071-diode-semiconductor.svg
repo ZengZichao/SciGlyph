@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="el-diode-semiconductor" data-cat="el" data-spec="128"
-     data-tags="diode,semiconductor,pn-junction,electronic,二极管" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="el-diode-semiconductor" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="diode,semiconductor,pn-junction,electronic,二极管,半导体二极管,semiconductor diode" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="半导体二极管" data-name-en="Semiconductor Diode">
   <title id="t">半导体二极管 / Semiconductor Diode</title>
   <desc id="d">二极管符号：三角形+竖线。</desc>
   <g id="body"><line x1="10" y1="64" x2="44" y2="64" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>

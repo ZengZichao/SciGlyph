@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-bsl-4" data-cat="hz" data-spec="128"
-     data-tags="bsl,biosafety,level 4,positive pressure,生物安全,四级,正压服" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-bsl-4" data-cat="09-safety-signage" data-spec="128"
+     data-tags="bsl,biosafety,level 4,positive pressure,生物安全,四级,正压服,bsl-4实验室标志,bsl-4 lab sign,lab" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="BSL-4实验室标志" data-name-en="BSL-4 Lab Sign">
   <title id="t">BSL-4实验室标志 / BSL-4 Lab Sign</title>
   <desc id="d">生物安全四级实验室标志：人穿正压服+四级标识。</desc>
   <g id="body"><rect x="14" y="14" width="100" height="100" rx="6" fill="#E02020" stroke="#FFFFFF" stroke-width="3" data-ls="danger" data-ls-stroke="fill"/>

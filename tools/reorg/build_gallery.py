@@ -11,6 +11,7 @@ CSS 由 tools/gallery_theme.css() 注入；页面与脚本全部内联，无 CDN
 
 用法：python3 tools/reorg/build_gallery.py
 """
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -162,7 +163,7 @@ I18N = {
 }
 
 HTML_TOP = """<!doctype html>
-<html lang="zh" data-theme="auto">
+<html lang="zh-CN" data-theme="auto">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -491,7 +492,7 @@ function updateThemeBtn() {
 }
 
 function applyI18n() {
-  document.documentElement.lang = lang;
+  document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
   document.querySelectorAll("[data-i18n]").forEach(el => { const v = t(el.dataset.i18n); if (v) el.textContent = v; });
   document.querySelectorAll("[data-i18n-ph]").forEach(el => { const v = t(el.dataset.i18nPh); if (v) el.placeholder = v; });
   document.querySelectorAll("[data-i18n-title]").forEach(el => { const v = t(el.dataset.i18nTitle); if (v) el.title = v; });
@@ -1181,7 +1182,8 @@ render();
 """
 
 
-def main():
+def render_html():
+    """按当前 manifest 渲染 index.html，返回 (html, 素材数)。"""
     items = collect()
     n_main = sum(1 for p in (ROOT / "assets").glob("*/*/*.svg")
                  if not p.name.endswith(".en.svg"))
@@ -1205,8 +1207,25 @@ def main():
         "__CATS__": cats_js, "__SERIES__": series_js, "__PAGE__": str(PAGE),
     }.items():
         html = html.replace(k, v)
-    (ROOT / "index.html").write_text(html, encoding="utf-8", newline="\n")
-    print(f"index.html 生成：{len(items)} 素材，{len(html)//1024} KB")
+    return html, len(items)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="生成或校验根 index.html")
+    ap.add_argument("--check", action="store_true", help="只校验 index.html 是否与 manifest 同步")
+    args = ap.parse_args(argv)
+    html, n = render_html()
+    target = ROOT / "index.html"
+    if args.check:
+        current = target.read_text(encoding="utf-8")
+        if current != html:
+            print("index.html 与 manifest 不同步，请运行 python3 tools/reorg/build_gallery.py")
+            return 1
+        print(f"index.html 与 manifest 同步：{n} 素材")
+        return 0
+    target.write_text(html, encoding="utf-8", newline="\n")
+    print(f"index.html 生成：{n} 素材，{len(html)//1024} KB")
+    return 0
 
 
 if __name__ == "__main__":

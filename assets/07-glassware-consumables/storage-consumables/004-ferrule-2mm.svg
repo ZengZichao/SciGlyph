@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="cs-ferrule-2mm" data-cat="cs" data-spec="128"
-     data-tags="ferrule,2mm,compression,fitting,union" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="cs-ferrule-2mm" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="ferrule,2mm,compression,fitting,union,2mm卡套接头,2mm ferrule" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="2mm卡套接头" data-name-en="2mm Ferrule">
   <title id="t">2mm卡套接头 / 2mm Ferrule</title>
   <desc id="d">2mm双通/三通用卡套(压环)。</desc>
   <g id="body"><path d="M48 30 L48 98 Q48 106 56 106 L72 106 Q80 106 80 98 L80 30 Q80 22 72 22 L56 22 Q48 22 48 30 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/></g>

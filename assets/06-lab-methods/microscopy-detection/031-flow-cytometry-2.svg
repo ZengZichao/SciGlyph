@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-flow_cytometry d-flow_cytometry" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-flow_cytometry d-flow_cytometry" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="流式细胞术散点图" data-name-en="Flow cytometry scatter plot quadrants" data-tags="flow cytometry,fsc,ssc,granularity,debris,fluorescence channel,流式细胞术散点图,flow cytometry scatter plot quadrants,flow,cytometry">
   <title id="t-flow_cytometry">流式细胞术散点图 / Flow cytometry scatter plot quadrants</title>
-  <desc id="d-flow_cytometry">流式细胞术散点图：FSC(前向散射≈细胞大小) vs SSC(侧向散射≈内部颗粒度/结构复杂度)。注意: 活/死判别需荧光通道(如 SYTO9/PI 膜通透性染色)，仅凭 FSC/SSC 不可靠；SSC 与 GC 含量无关。关键词: flow cytometry, FSC, SSC, granularity, debris, fluorescence channel</desc>
+  <desc id="d-flow_cytometry">流式细胞术散点图：FSC(前向散射≈细胞大小) vs SSC(侧向散射≈内部颗粒度/结构复杂度)。注意: 活/死判别需荧光通道(如 SYTO9/PI 膜通透性染色)，仅凭 FSC/SSC 不可靠；SSC 与 GC 含量无关。</desc>
   <g id="layer-body-flow_cytometry" data-name="body">
     <!-- Axes -->
     <line x1="15" y1="75" x2="85" y2="75" stroke="#1B2733" stroke-width="1"/>

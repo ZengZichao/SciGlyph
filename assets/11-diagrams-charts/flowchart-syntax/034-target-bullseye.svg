@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="靶环" data-name-en="target-bullseye" data-cat="flowchart-logic" aria-labelledby="t-34 d-34" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="靶环" data-name-en="Target-Bullseye" data-cat="11-diagrams-charts" aria-labelledby="t-34 d-34" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="target,bullseye,靶环,target-bullseye">
   <title id="t-34">靶环 / Target-Bullseye</title>
-  <desc id="d-34">靶心同心环</desc>
+  <desc id="d-34">靶心同心环；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-34-靶环">
     <circle cx="80" cy="60" r="50" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <circle cx="80" cy="60" r="35" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="an-hplc-system" data-cat="an" data-spec="128"
-     data-tags="hplc,chromatography,liquid,system,pump,detector,column" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="an-hplc-system" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="hplc,chromatography,liquid,system,pump,detector,column,高效液相色谱系统,hplc system" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="高效液相色谱系统" data-name-en="HPLC System">
   <title id="t">高效液相色谱系统 / HPLC System</title>
   <desc id="d">高效液相色谱完整系统：储液瓶→脱气机→泵→自动进样器→柱温箱→检测器→废液。</desc>
   <g id="body">

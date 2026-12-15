@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-microsensor_profile d-microsensor_profile" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-microsensor_profile d-microsensor_profile" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="微传感器剖面" data-name-en="Microsensor profile" data-tags="microbial ecology,microsensor profile,depth,sediment,layers,sampling,points,biofilm,微传感器剖面,microsensor">
 <title id="t-microsensor_profile">微传感器剖面 / Microsensor profile</title>
-<desc id="d-microsensor_profile">O2 and pH depth profile with sediment layers and sampling points. schematic. 关键词: microbial ecology, microsensor profile, depth, sediment, layers, sampling, points, Biofilm</desc>
+<desc id="d-microsensor_profile">微传感器剖面：遗传信息与组学 · 分子生态类示意图表素材，表现微传感器剖面，用于科研图版示意。</desc>
 <g id="l-microsensor_profile" data-name="microsensor">
 <rect x="0.0" y="0.0" width="600.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="300.0" y="28.0" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Biofilm Microsensor Profile</text>

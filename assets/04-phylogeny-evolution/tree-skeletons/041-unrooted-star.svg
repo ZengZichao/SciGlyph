@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-trees" role="img" aria-labelledby="t-09 d-09" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-09 d-09" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="无根星状树" data-name-en="Unrooted Star Tree" data-tags="phylogenetic tree,unrooted star,tips,branch,length,rings,non-overlapping,无根星状树,unrooted star tree,unrooted">
 <title id="t-09">无根星状树 / Unrooted Star Tree</title>
-<desc id="d-09">Unrooted star tree with 12 tips, branch length rings, and non-overlapping labels. 关键词: phylogenetic tree, unrooted star, tips, branch, length, rings, non-overlapping</desc>
+<desc id="d-09">无根星状树：系统发育与进化 · 树骨架类示意图表素材，表现无根星状树，用于科研图版示意。</desc>
 <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
 <g id="pp09__branches" data-name="branches">
 <line x1="280.0" y1="200.0" x2="280.0" y2="80.0" stroke="#1B2733" stroke-width="1.5" data-pp="ink" stroke-linecap="round"/>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-07 d-07" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-07 d-07" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="方框树" data-name-en="Box Tree with Bootstrap" data-tags="phylogenetic tree,boxtree bootstrap,iq-tree,raxml,skeleton template,方框树,box tree with bootstrap,box,tree,with">
   <title id="t-07">方框树 / Box Tree with Bootstrap</title>
   <desc id="d-07">…方框树：虚线框标出命名支(Clade A/B/B1)，节点旁给bootstrap自展值。…</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>

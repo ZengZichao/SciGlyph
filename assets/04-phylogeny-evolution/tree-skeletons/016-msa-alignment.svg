@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="多序列比对矩阵" data-name-en="MSA matrix" data-cat="04-phylo" data-tags="多序列比对,MSA,SNP,保守位点,矩阵" aria-labelledby="t-16-msa-alignment d-16-msa-alignment" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="多序列比对矩阵" data-name-en="MSA matrix" data-cat="04-phylogeny-evolution" data-tags="多序列比对,msa,snp,保守位点,矩阵,多序列比对矩阵,msa matrix,matrix,alignment" aria-labelledby="t-16-msa-alignment d-16-msa-alignment" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-16-msa-alignment">多序列比对矩阵 / MSA matrix</title>
   <desc id="d-16-msa-alignment">5 条序列 × 10 个位点的比对矩阵：保守位点浅绿、可变位点深紫、缺失以虚线格表示，红色虚线标出多态位点列，下方圆点为共识序列</desc>
   <g stroke-linecap="round" stroke-linejoin="round">

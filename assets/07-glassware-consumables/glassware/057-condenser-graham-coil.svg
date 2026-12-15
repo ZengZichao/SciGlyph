@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="gl-condenser-graham-coil" data-cat="gl" data-spec="128"
-     data-tags="condenser,graham,coil,spiral,cooling,jacket,water" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="gl-condenser-graham-coil" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="condenser,graham,coil,spiral,cooling,jacket,water,螺旋冷凝管（卧式）,graham coil condenser" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="螺旋冷凝管（卧式）" data-name-en="Graham Coil Condenser">
   <title id="t">螺旋冷凝管（卧式） / Graham Coil Condenser</title>
   <desc id="d">螺旋冷凝管(Graham)卧放，内管为螺旋形增大冷却面积，外层水夹套，冷却水下进上出，用于蒸馏回流。</desc>
   <g id="body">

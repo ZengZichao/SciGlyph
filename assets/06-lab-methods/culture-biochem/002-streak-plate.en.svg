@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-streak_plate d-streak_plate" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-streak_plate d-streak_plate" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="平板划线" data-name-en="Streak Plate" data-tags="streak plate,quadrant,isolation,平板划线,streak,plate">
   <title id="t-streak_plate">Streak Plate</title>
   <desc id="d-streak_plate">Quadrant streak plate with isolated colonies</desc>
   

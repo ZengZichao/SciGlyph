@@ -357,7 +357,7 @@ def redistribute_pass(p: Path):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--filter", default="")
-    ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--dry", "--check", "--dry-run", dest="dry", action="store_true")
     args = ap.parse_args(argv)
 
     total_moved = total_stuck = 0

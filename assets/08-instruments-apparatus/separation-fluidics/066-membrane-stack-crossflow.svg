@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sp-membrane-stack-crossflow" data-cat="sp" data-spec="128"
-     data-tags="membrane,stack,crossflow,filtration,tff" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sp-membrane-stack-crossflow" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="membrane,stack,crossflow,filtration,tff,错流过滤膜堆,crossflow membrane stack" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="错流过滤膜堆" data-name-en="Crossflow Membrane Stack">
   <title id="t">错流过滤膜堆 / Crossflow Membrane Stack</title>
   <desc id="d">错流过滤膜堆，显示进料、透过、浓缩三路流向</desc>
   <g id="body"><rect x="24" y="30" width="80" height="68" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

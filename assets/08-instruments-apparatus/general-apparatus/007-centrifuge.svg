@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="台式离心机" data-name-en="centrifuge" data-cat="lab-equipment" aria-labelledby="t-50 d-50" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="台式离心机" data-name-en="Centrifuge" data-cat="08-instruments-apparatus" aria-labelledby="t-50 d-50" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="离心机,centrifuge,分离,离心,台式离心机">
   <title id="t-50">台式离心机 / Centrifuge</title>
-  <desc id="d-50">离心分离固液混合</desc>
+  <desc id="d-50">离心分离固液混合；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-50-台式离心机">
     <rect x="50" y="50" width="220" height="160" rx="12" fill="#E8EDF2" stroke="#1B2733" stroke-width="2"/>
     <circle cx="160" cy="120" r="55" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>

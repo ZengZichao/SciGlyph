@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="两条生命线加消息" data-name-en="Lifeline Simple" data-cat="diagrams-sw-uml" aria-labelledby="t-15 d-15" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="两条生命线加消息" data-name-en="Lifeline Simple" data-cat="11-diagrams-charts" aria-labelledby="t-15 d-15" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="lifeline,message,sequence,两条生命线加消息,lifeline simple,simple">
   <title id="t-15">两条生命线加消息 / Lifeline Simple</title>
   <desc id="d-15">两条生命线及同步消息</desc>
   <g id="g-15-两条生命线加消息">

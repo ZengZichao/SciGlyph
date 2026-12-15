@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="cs-syringe-filter-13mm" data-cat="cs" data-spec="128"
-     data-tags="syringe filter,13mm,membrane,sterile,0.22μm" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="cs-syringe-filter-13mm" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="syringe filter,13mm,membrane,sterile,0.22μm,13mm针头式过滤器,13mm syringe filter,syringe,filter" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="13mm针头式过滤器" data-name-en="13mm Syringe Filter">
   <title id="t">13mm针头式过滤器 / 13mm Syringe Filter</title>
   <desc id="d">13mm针头式过滤器，含膜剖面，用于除菌过滤。</desc>
   <g id="body"><path d="M30 40 L30 88 Q30 96 38 96 L90 96 Q98 96 98 88 L98 40 Q98 32 90 32 L38 32 Q30 32 30 40 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/><path d="M98 56 L114 56 L114 50 L98 50 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

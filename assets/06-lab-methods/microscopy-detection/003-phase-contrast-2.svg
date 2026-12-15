@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-phase_contrast d-phase_contrast" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-phase_contrast d-phase_contrast" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="相差显微镜" data-name-en="Phase contrast microscopy phase ring" data-tags="phase contrast,phase ring,annular diaphragm,zernike,transparent specimen,相差显微镜,phase contrast microscopy phase ring,phase,contrast,microscopy">
   <title id="t-phase_contrast">相差显微镜 / Phase contrast microscopy phase ring</title>
-  <desc id="d-phase_contrast">相差显微镜：环形光阑+物镜内相位板。透明样品引起相位差(λ/4)→转换为振幅差→可见对比度。适合观察活细胞。关键词: phase contrast, phase ring, annular diaphragm, Zernike, transparent specimen</desc>
+  <desc id="d-phase_contrast">相差显微镜：环形光阑+物镜内相位板。透明样品引起相位差(λ/4)→转换为振幅差→可见对比度。适合观察活细胞。</desc>
   <g id="layer-body-phase_contrast" data-name="body">
     <!-- Objective with phase ring -->
     <rect x="38" y="10" width="24" height="14" rx="3" ry="3" fill="#93A0AC" data-pp="muted" stroke="#1B2733" stroke-width="1.5"/>

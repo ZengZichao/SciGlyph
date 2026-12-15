@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-lysogeny_integration d-lysogeny_integration" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-lysogeny_integration d-lysogeny_integration" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="溶原化(integration)" data-name-en="Lysogeny prophage integration attB" data-tags="lysogeny,integration,prophage,attp,attb,integrase,xis,溶原化(integration),lysogeny prophage integration attb">
   <title id="t-lysogeny_integration">溶原化(integration) / Lysogeny prophage integration attB</title>
-  <desc id="d-lysogeny_integration">溶原化：温和噬菌体DNA通过attP-attB位点重组(integrase/Int)整合到宿主染色体，成为前噬菌体(prophage)。xis参与切除。关键词: lysogeny, integration, prophage, attP, attB, integrase, xis</desc>
+  <desc id="d-lysogeny_integration">溶原化：温和噬菌体DNA通过attP-attB位点重组(integrase/Int)整合到宿主染色体，成为前噬菌体(prophage)。xis参与切除。</desc>
   <g id="layer-body-lysogeny_integration" data-name="body">
     <!-- Host chromosome -->
     <path d="M10,50 Q25,40 40,50 Q55,60 70,50 Q85,40 95,50" fill="none" stroke="#2E86AB" data-pp="bacteria" stroke-width="2"/>

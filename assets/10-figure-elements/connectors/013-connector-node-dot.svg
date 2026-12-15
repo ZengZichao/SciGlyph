@@ -1,6 +1,6 @@
-<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-cat="10-figure-elements" data-series="icon24" data-name-zh="连接节点" data-name-en="Connector Node Dot" data-tags="连接节点,connector node dot,connector,node,dot">
   <title id="t">连接节点 / Connector Node Dot</title>
-  <desc id="d">实心圆点+四向出线</desc>
+  <desc id="d">实心圆点+四向出线；图版构件 · 流程连接符类24×24 线性图标素材，用于科研图版示意。</desc>
   <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"/>
   <line x1="12" y1="2" x2="12" y2="10"/>
   <line x1="12" y1="14" x2="12" y2="22"/>

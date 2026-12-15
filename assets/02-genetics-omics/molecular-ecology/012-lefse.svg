@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-lefse d-lefse" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-lefse d-lefse" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="LEfSe进化分支" data-name-en="LEfSe cladogram" data-tags="microbial ecology,lefse,cladogram,differential,taxa,lda,evolutionary,bacteroidota,prevotella,bacillota">
 <title id="t-lefse">LEfSe进化分支 / LEfSe cladogram</title>
-<desc id="d-lefse">LEfSe cladogram with differential taxa highlighted and LDA score bar. Cladogram is nested by taxonomy rank (phylum contains its genera); each taxon keeps one colour in both panels. schematic. 关键词: microbial ecology, lefse, cladogram, differential, taxa, LDA, Evolutionary, Bacteroidota, Prevotella, Bacillota</desc>
+<desc id="d-lefse">LEfSe进化分支：遗传信息与组学 · 分子生态类示意图表素材，用于科研图版示意。</desc>
 <g id="l-lefse" data-name="lefse">
 <rect x="0.0" y="0.0" width="600.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="180.0" y="26.0" font-size="12" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">LEfSe Evolutionary Cladogram</text>

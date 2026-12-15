@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-43_multi_replicon d-43_multi_replicon" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-43_multi_replicon d-43_multi_replicon" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="多复制子" data-name-en="Multi-Replicon" data-tags="multi-replicon,chromosome,plasmid,多复制子,multi,replicon">
   <title id="t-43_multi_replicon">多复制子 / Multi-Replicon</title>
-  <desc id="d-43_multi_replicon">Multi-replicon genome with primary chromosome, secondary chromosome and plasmids 关键词: multi-replicon, chromosome, plasmid</desc>
+  <desc id="d-43_multi_replicon">多复制子：遗传信息与组学 · 基因与移动遗传元件类示意图表素材，表现多复制子，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <circle cx="40" cy="45" r="18" fill="none" stroke="#6C3FA0" stroke-width="2" data-pp="gene"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-03_metagenome_bins d-03_metagenome_bins" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-03_metagenome_bins d-03_metagenome_bins" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="宏基因组组装" data-name-en="Metagenome Assembly (contig/scaffold/bin)" data-tags="metagenome,contig,scaffold,bin,mag,coverage,宏基因组组装,metagenome assembly (contig/scaffold/bin),assembly,bins">
   <title id="t-03_metagenome_bins">宏基因组组装 / Metagenome Assembly (contig/scaffold/bin)</title>
-  <desc id="d-03_metagenome_bins">宏基因组分层: reads→contigs→scaffolds→MAGs(bins)。覆盖度(depth)区分不同基因组。关键词: metagenome, contig, scaffold, bin, MAG, coverage</desc>
+  <desc id="d-03_metagenome_bins">宏基因组分层: reads→contigs→scaffolds→MAGs(bins)。覆盖度(depth)区分不同基因组。</desc>
   <g id="layer-body" data-name="body">
         <rect x="5" y="15" width="25" height="8" rx="1" fill="#6C3FA0" data-pp="gene" stroke="#1B2733" stroke-width="1"/>
     <text x="17.5" y="20.5" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="ink">reads</text>

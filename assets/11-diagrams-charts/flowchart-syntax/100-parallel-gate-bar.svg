@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="pf-parallel-gate-bar" data-cat="pf" data-spec="160"
-     data-tags="parallel,gate,bar,synchronization,flowchart" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pf-parallel-gate-bar" data-cat="11-diagrams-charts" data-spec="160"
+     data-tags="parallel,gate,bar,synchronization,flowchart,并行杠,parallel gate bar" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="并行杠" data-name-en="Parallel Gate Bar">
   <title id="t">并行杠 / Parallel Gate Bar</title>
   <desc id="d">流程图并行执行符号，粗横杠。</desc>
   <g id="body">

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-09_amr_detection d-09_amr_detection" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-09_amr_detection d-09_amr_detection" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="抗药基因检测流程" data-name-en="AMR Detection Pipeline" data-tags="bioinformatics workflow,amr detection,amrfinderplus,card,blast,fasta,skeleton template,antimicrobial resistance,抗药基因检测流程,amr detection pipeline">
   <title id="t-09_amr_detection">抗药基因检测流程 / AMR Detection Pipeline</title>
-  <desc id="d-09_amr_detection">骨架流程：基因组→AMRFinderPlus/CARD数据库搜索→BLAST比对→抗性组分析→耐药谱。工具：AMRFinderPlus, CARD, BLAST。输入：基因组FASTA；输出：AMR基因列表、耐药谱。 关键词: bioinformatics workflow, amr detection, AMRFinderPlus, CARD, BLAST, FASTA, skeleton template, antimicrobial resistance</desc>
+  <desc id="d-09_amr_detection">骨架流程：基因组→AMRFinderPlus/CARD数据库搜索→BLAST比对→抗性组分析→耐药谱。工具：AMRFinderPlus, CARD, BLAST。输入：基因组FASTA；输出：AMR基因列表、耐药谱。</desc>
 <defs>
   <marker id="pp09__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

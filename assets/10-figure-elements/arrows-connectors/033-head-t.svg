@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="T形端头" data-name-en="head t" data-cat="arrows-connectors" aria-labelledby="t-33 d-33" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="T形端头" data-name-en="Head T" data-cat="10-figure-elements" aria-labelledby="t-33 d-33" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="head,t,cap,terminator,t形端头,head t">
   <title id="t-33">T形端头 / Head T</title>
-  <desc id="d-33">T形线端头</desc>
+  <desc id="d-33">T形线端头；图版构件 · 箭头与连接件类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-33-T形端头">
     <line x1="10" y1="24" x2="78" y2="24" stroke="#1B2733" stroke-width="1.5" fill="none"/>
     <rect x="78" y="12" width="4" height="24" fill="#1B2733"/>

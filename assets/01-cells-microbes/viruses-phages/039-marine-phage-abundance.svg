@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-marine_phage_abundance d-marine_phage_abundance" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-marine_phage_abundance d-marine_phage_abundance" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="海洋噬菌体丰度" data-name-en="Marine phage abundance 10^7 per mL" data-tags="marine phage,abundance,10^7/ml,phage-to-bacteria ratio,ocean virology,海洋噬菌体丰度,marine phage abundance 10^7 per ml,marine,phage,per">
   <title id="t-marine_phage_abundance">海洋噬菌体丰度 / Marine phage abundance 10^7 per mL</title>
-  <desc id="d-marine_phage_abundance">海洋中噬菌体丰度约10^7/mL，是细菌丰度(~10^6/mL)的约10倍。是海洋中数量最多的生物实体。每天裂解约20-40%海洋细菌。关键词: marine phage, abundance, 10^7/mL, phage-to-bacteria ratio, ocean virology</desc>
+  <desc id="d-marine_phage_abundance">海洋中噬菌体丰度约10^7/mL，是细菌丰度(~10^6/mL)的约10倍。是海洋中数量最多的生物实体。每天裂解约20-40%海洋细菌。</desc>
   <g id="layer-body-marine_phage_abundance" data-name="body">
     <!-- Ocean water volume -->
     <rect x="10" y="10" width="80" height="60" rx="3" ry="3" fill="#F4F1EA" data-pp="bg" stroke="#2E86AB" stroke-width="1"/>

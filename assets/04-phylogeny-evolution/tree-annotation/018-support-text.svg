@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     class="pp-diagram pp-tree-decor" role="img" aria-labelledby="t-18 d-18" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-18 d-18" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="支持值显示: 文字" data-name-en="Support Values: text" data-tags="support,text,bootstrap,highlight,支持值显示: 文字,support values: text,values">
 <title id="t-18">支持值显示: 文字 / Support Values: text</title>
-<desc id="d-18">迷你树节点旁数值标签, bootstrap样式含≥95高亮 关键词: support, text, bootstrap, highlight</desc>
+<desc id="d-18">迷你树节点旁数值标签, bootstrap样式含≥95高亮</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="400.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <line x1="40.0" y1="200.0" x2="100.0" y2="200.0" stroke="#1B2733" stroke-width="1.5" data-pp="ink" stroke-linecap="round"/>

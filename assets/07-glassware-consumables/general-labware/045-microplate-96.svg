@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="96孔板" data-name-en="microplate 96" data-cat="lab-equipment" aria-labelledby="t-62 d-62" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="96孔板" data-name-en="Microplate 96" data-cat="07-glassware-consumables" aria-labelledby="t-62 d-62" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="96孔板,microplate,高通量,检测,microplate_96">
   <title id="t-62">96孔板 / Microplate 96</title>
-  <desc id="d-62">高通量微量样品检测</desc>
+  <desc id="d-62">高通量微量样品检测；器皿·耗材与通用器材 · 通用器材类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-62-96孔板">
     <rect x="10" y="15" width="140" height="90" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <circle cx="22" cy="24" r="3.5" fill="#0072B2" stroke="#6B7280" stroke-width="0.75" data-drole="series-1"/>

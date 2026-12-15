@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="pf-multi-document-stack" data-cat="pf" data-spec="160"
-     data-tags="multi,document,stack,pages,flowchart" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pf-multi-document-stack" data-cat="11-diagrams-charts" data-spec="160"
+     data-tags="multi,document,stack,pages,flowchart,多文档,multi-document stack" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="多文档（空白符号）" data-name-en="Multi-Document Stack">
   <title id="t">多文档（空白符号） / Multi-Document Stack</title>
   <desc id="d">流程图多文档符号，多个文档堆叠。</desc>
   <g id="body">

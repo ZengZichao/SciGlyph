@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="st-weighing-boats" data-cat="st" data-spec="128"
-     data-tags="weighing,boat,plastic,solid,weigh" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="st-weighing-boats" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="weighing,boat,plastic,solid,weigh,称量船,weighing boats,boats" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="称量船" data-name-en="Weighing Boats">
   <title id="t">称量船 / Weighing Boats</title>
   <desc id="d">塑料称量船(称量纸船)，用于称量固体试剂。</desc>
   <g id="body"><path d="M20 60 L30 80 L98 80 L108 60 L90 50 L38 50 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

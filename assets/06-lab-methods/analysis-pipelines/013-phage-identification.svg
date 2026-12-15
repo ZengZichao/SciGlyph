@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-13_phage_identification d-13_phage_identification" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-13_phage_identification d-13_phage_identification" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="噬菌体鉴定流程" data-name-en="Phage Identification Pipeline" data-tags="bioinformatics workflow,phage identification,virsorter2,deepvirfinder,checkv,wish,metagenomic,skeleton template,噬菌体鉴定流程,phage identification pipeline">
   <title id="t-13_phage_identification">噬菌体鉴定流程 / Phage Identification Pipeline</title>
-  <desc id="d-13_phage_identification">骨架流程：组装重叠群→VirSorter2/DeepVirFinder病毒鉴定→CheckV质量评估→噬菌体分类→宿主预测→报告。工具：VirSorter2, DeepVirFinder, CheckV, WIsH。输入：metagenomic contigs；输出：viral genomes、宿主预测。 关键词: bioinformatics workflow, phage identification, VirSorter2, DeepVirFinder, CheckV, WIsH, metagenomic, skeleton template</desc>
+  <desc id="d-13_phage_identification">骨架流程：组装重叠群→VirSorter2/DeepVirFinder病毒鉴定→CheckV质量评估→噬菌体分类→宿主预测→报告。工具：VirSorter2, DeepVirFinder, CheckV, WIsH。输入：metagenomic contigs；输出：viral genomes、宿主预测。</desc>
 <defs>
   <marker id="pp13__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

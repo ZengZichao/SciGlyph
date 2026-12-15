@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-pandoravirus d-pandoravirus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-pandoravirus d-pandoravirus" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="潘多拉病毒(卵形)" data-name-en="Pandoravirus ovoid giant virus" data-tags="pandoravirus,giant virus,ovoid,apical pore,ncldv,潘多拉病毒(卵形),pandoravirus ovoid giant virus,giant,virus">
   <title id="t-pandoravirus">潘多拉病毒(卵形) / Pandoravirus ovoid giant virus</title>
-  <desc id="d-pandoravirus">Pandoravirus(Pandoraviridae科)。卵形巨病毒(~1µm长)，有包膜和顶端孔(apical pore)。dsDNA基因组~2.5Mb，>90% ORF无已知同源物。感染阿米巴。关键词: Pandoravirus, giant virus, ovoid, apical pore, NCLDV</desc>
+  <desc id="d-pandoravirus">Pandoravirus(Pandoraviridae科)。卵形巨病毒(~1µm长)，有包膜和顶端孔(apical pore)。dsDNA基因组~2.5Mb，&gt;90% ORF无已知同源物。感染阿米巴。</desc>
   <g id="layer-body-pandoravirus" data-name="body">
     <!-- Ovoid body -->
     <ellipse cx="50" cy="50" rx="28" ry="38" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1.5"/>

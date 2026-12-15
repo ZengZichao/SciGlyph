@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="周期表小片段" data-name-en="periodic-table-mini" data-cat="tables-frames" aria-labelledby="t-44 d-44" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="周期表小片段" data-name-en="Periodic-Table-Mini" data-cat="10-figure-elements" aria-labelledby="t-44 d-44" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="周期表,元素,化学,周期表小片段,periodic-table-mini,periodic,table,mini">
   <title id="t-44">周期表小片段 / Periodic-Table-Mini</title>
-  <desc id="d-44">元素周期表小片段</desc>
+  <desc id="d-44">元素周期表小片段；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-44-周期表小片段" transform="translate(0,25)">
     <rect x="40" y="40" width="50" height="50" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <text x="65" y="62" font-size="14" fill="#1B2733" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-weight="bold">H</text>

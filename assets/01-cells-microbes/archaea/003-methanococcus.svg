@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-methanococcus d-methanococcus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-methanococcus d-methanococcus" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="甲烷球菌" data-name-en="Methanococcus" data-tags="methanococcus,coccus,archaellum,s-layer,methanogen,methanococci,甲烷球菌">
   <title id="t-methanococcus">甲烷球菌 / Methanococcus</title>
-  <desc id="d-methanococcus">球形细胞，单端丛毛(archaellum)，仅蛋白质S层包被、无刚性细胞壁。纲 Methanococci（GTDB 门 Methanobacteriota；旧称 Euryarchaeota 已拆分）。关键词: Methanococcus, coccus, archaellum, S-layer, methanogen, Methanococci</desc>
+  <desc id="d-methanococcus">球形细胞，单端丛毛(archaellum)，仅蛋白质S层包被、无刚性细胞壁。纲 Methanococci（GTDB 门 Methanobacteriota；旧称 Euryarchaeota 已拆分）。</desc>
   <g id="layer-body" data-name="body">
     <ellipse cx="40" cy="50" rx="14" ry="12" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
     <circle cx="40" cy="50" r="11" fill="none" stroke="#93A0AC" stroke-width="0.8" data-pp="muted" stroke-dasharray="2,1"/>

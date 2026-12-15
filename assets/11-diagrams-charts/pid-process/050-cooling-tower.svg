@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="uo-cooling-tower" data-cat="uo" data-spec="128"
-     data-tags="cooling,tower,fill,fan,evaporative,water-cycle" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="uo-cooling-tower" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="cooling,tower,fill,fan,evaporative,water-cycle,冷却塔,cooling tower" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="冷却塔" data-name-en="Cooling Tower">
   <title id="t">冷却塔 / Cooling Tower</title>
   <desc id="d">冷却塔，带填料、风机和水循环。</desc>
   <g id="body">

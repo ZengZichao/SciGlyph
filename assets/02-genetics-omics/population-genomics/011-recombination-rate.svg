@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-population-genomics" role="img" aria-labelledby="t-recombination_rate d-recombination_rate" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-recombination_rate d-recombination_rate" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="重组率图谱" data-name-en="Recombination rate landscape" data-tags="recombination,rate,hotspot,landscape,重组率图谱,recombination rate landscape">
 <title id="t-recombination_rate">重组率图谱 / Recombination rate landscape</title>
-<desc id="d-recombination_rate">基因组坐标上速率山脉曲线, hotspot尖峰标注, 下方基因方块轴 关键词: recombination, rate, hotspot, landscape</desc>
+<desc id="d-recombination_rate">基因组坐标上速率山脉曲线, hotspot尖峰标注, 下方基因方块轴</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="600.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="300.0" y="22.0" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Recombination Rate Landscape</text>

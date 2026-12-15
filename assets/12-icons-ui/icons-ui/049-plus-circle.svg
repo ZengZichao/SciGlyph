@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="加号圆" data-name-en="plus circle" data-cat="basic-icons-ui" aria-labelledby="t-49 d-49" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="加号圆" data-name-en="Plus Circle" data-cat="12-icons-ui" aria-labelledby="t-49 d-49" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-tags="加号,添加,plus,add,加号圆,plus_circle,circle">
   <title id="t-49">加号圆 / Plus Circle</title>
-  <desc id="d-49">添加与新增图标</desc>
+  <desc id="d-49">添加与新增图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g transform="scale(0.5)">
   <g id="g-49-加号圆">
     <circle cx="24" cy="24" r="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>

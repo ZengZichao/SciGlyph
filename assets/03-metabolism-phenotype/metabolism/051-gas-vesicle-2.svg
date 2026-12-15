@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-51_gas_vesicle d-51_gas_vesicle" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-51_gas_vesicle">气泡 / Gas Vesicle</title>
-  <desc id="d-51_gas_vesicle">蛋白质外壳中空圆柱体，提供浮力。GvpA/GvpK蛋白。双锥形中空柱。见于蓝细菌、盐细菌。关键词: gas vesicle, buoyancy, GvpA, cyanobacteria, hollow</desc>
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-51_gas_vesicle d-51_gas_vesicle" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="气泡（微生物图谱）" data-name-en="Gas Vesicle" data-tags="gas vesicle,buoyancy,gvpa,cyanobacteria,hollow,气泡,gas,vesicle">
+  <title id="t-51_gas_vesicle">气泡（微生物图谱） / Gas Vesicle</title>
+  <desc id="d-51_gas_vesicle">蛋白质外壳中空圆柱体，提供浮力。GvpA/GvpK蛋白。双锥形中空柱。见于蓝细菌、盐细菌。</desc>
   <defs>
     <marker id="pp51__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

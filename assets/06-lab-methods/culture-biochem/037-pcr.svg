@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-pcr d-pcr" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-pcr d-pcr" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="PCR" data-name-en="Polymerase Chain Reaction" data-tags="pcr,denature,anneal,extend,thermocycling,taq,polymerase chain reaction,polymerase,chain,reaction">
   <title id="t-pcr">PCR / Polymerase Chain Reaction</title>
-  <desc id="d-pcr">PCR温度循环(单周期示意): 变性(95°C,最高平台)→退火(55°C,最低平台)→延伸(72°C,中间平台), 循环重复×N指数扩增DNA。关键词: PCR, denature, anneal, extend, thermocycling, Taq</desc>
+  <desc id="d-pcr">PCR温度循环(单周期示意): 变性(95°C,最高平台)→退火(55°C,最低平台)→延伸(72°C,中间平台), 循环重复×N指数扩增DNA。</desc>
   <g id="layer-body" data-name="body">
     <path d="M15,70 L15,25 L35,25 L35,55 L55,55 L55,40 L75,40 L75,70" fill="none" stroke="#6C3FA0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-pp="gene"/>
     <path d="M75,70 L85,70 L85,30" fill="none" stroke="#6C3FA0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3,2" data-pp="gene" stroke-opacity="0.55"/>

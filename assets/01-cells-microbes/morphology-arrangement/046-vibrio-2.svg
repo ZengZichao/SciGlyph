@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-morphology" role="img" aria-labelledby="t-vibrio d-vibrio" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-vibrio">弧菌 / Vibrio</title>
-  <desc id="d-vibrio">Comma-shaped bacterium with single polar flagellum. 关键词: Vibrio, comma-shaped, polar flagellum</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-vibrio d-vibrio" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="弧菌（微生物图谱）" data-name-en="Vibrio (Atlas)" data-tags="vibrio,comma-shaped,polar flagellum,弧菌">
+  <title id="t-vibrio">弧菌（微生物图谱） / Vibrio (Atlas)</title>
+  <desc id="d-vibrio">弧菌（微生物图谱）：细胞与微生物形态结构 · 形态与排列类插画素材，表现弧菌，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <path d="M28,65 Q28,30 55,25 Q75,22 78,38" fill="none" stroke="#2E86AB" stroke-width="12" stroke-linecap="round" data-pp="bacteria" />
     <path d="M28,65 Q28,30 55,25 Q75,22 78,38" fill="none" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" data-pp="ink" />

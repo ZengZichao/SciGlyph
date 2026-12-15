@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="mt-analytical-balance-four-digit" data-cat="mt" data-spec="128"
-     data-tags="balance,analytical,weighing,天平,称量" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="mt-analytical-balance-four-digit" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="balance,analytical,weighing,天平,称量,四位电子天平,analytical balance (0.1 mg),four,digit" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="四位电子天平" data-name-en="Analytical Balance (0.1 mg)">
   <title id="t">四位电子天平 / Analytical Balance (0.1 mg)</title>
   <desc id="d">电子天平：防风玻璃罩+称盘+水平泡+数显。</desc>
   <g id="body"><rect x="20" y="70" width="88" height="48" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="云端下载" data-name-en="download cloud" data-cat="basic-icons-ui" aria-labelledby="t-18 d-18" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="云端下载" data-name-en="Download Cloud" data-cat="12-icons-ui" aria-labelledby="t-18 d-18" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-tags="下载,云,download,cloud,云端下载,download_cloud">
   <title id="t-18">云端下载 / Download Cloud</title>
-  <desc id="d-18">从云端下载图标</desc>
+  <desc id="d-18">从云端下载图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g transform="scale(0.5)">
   <g id="g-18-云端下载">
     <path d="M12 30 Q6 30 6 24 Q6 18 12 18 Q12 10 22 10 Q32 10 34 18 Q42 18 42 26 Q42 32 36 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>

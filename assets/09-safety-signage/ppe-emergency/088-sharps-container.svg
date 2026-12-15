@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-sharps-container" data-cat="sf" data-spec="128"
-     data-tags="sharps container,biohazard,disposal,needle,sharp" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-sharps-container" data-cat="09-safety-signage" data-spec="128"
+     data-tags="sharps container,biohazard,disposal,needle,sharp,利器盒,sharps,container" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="利器盒" data-name-en="Sharps Container">
   <title id="t">利器盒 / Sharps Container</title>
   <desc id="d">利器盒，投放口、满刻度线、不可回收标识。</desc>
   <g id="body"><path d="M32 24 L32 108 Q32 116 40 116 L88 116 Q96 116 96 108 L96 24 Z" fill="#E02020" opacity="0.2" stroke="none" data-ls="danger"/>

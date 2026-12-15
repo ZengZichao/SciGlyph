@@ -121,7 +121,7 @@ def move_y(text: str) -> tuple[str, int]:
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="标签零重叠检查 / 保守修复")
-    ap.add_argument("--check", action="store_true", help="只报告不落盘")
+    ap.add_argument("--check", "--dry-run", dest="check", action="store_true", help="只报告不落盘")
     ap.add_argument("--filter", default="")
     args = ap.parse_args(argv)
 

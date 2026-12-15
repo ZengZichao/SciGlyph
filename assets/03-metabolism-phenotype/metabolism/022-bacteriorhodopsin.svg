@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-22_bacteriorhodopsin d-22_bacteriorhodopsin" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-22_bacteriorhodopsin d-22_bacteriorhodopsin" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="紫膜视紫红质" data-name-en="Bacteriorhodopsin" data-tags="bacteriorhodopsin,retinal,proton pump,halobacterium,紫膜视紫红质">
   <title id="t-22_bacteriorhodopsin">紫膜视紫红质 / Bacteriorhodopsin</title>
-  <desc id="d-22_bacteriorhodopsin">嗜盐古菌光驱动质子泵。视黄醛发色团吸收绿光→异构化→泵H⁺出胞→PMF→ATP。关键词: bacteriorhodopsin, retinal, proton pump, Halobacterium</desc>
+  <desc id="d-22_bacteriorhodopsin">嗜盐古菌光驱动质子泵。视黄醛发色团吸收绿光→异构化→泵H⁺出胞→PMF→ATP。</desc>
   <defs>
     <marker id="pp22__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

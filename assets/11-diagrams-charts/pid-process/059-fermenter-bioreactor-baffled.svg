@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="uo-fermenter-bioreactor-baffled" data-cat="uo" data-spec="128"
-     data-tags="fermenter,bioreactor,sparger,aeration,sampling" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">发酵罐 / Fermenter Bioreactor</title>
+     data-id="uo-fermenter-bioreactor-baffled" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="fermenter,bioreactor,sparger,aeration,sampling,发酵罐,fermenter bioreactor,baffled" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="发酵罐（实验室流程与设备）" data-name-en="Fermenter Bioreactor">
+  <title id="t">发酵罐（实验室流程与设备） / Fermenter Bioreactor</title>
   <desc id="d">发酵罐，搅拌+挡板+通气分布器+取样口+排气。</desc>
   <g id="body">
     <path d="M30,20 L30,90 Q30,108 64,108 Q98,108 98,90 L98,20 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

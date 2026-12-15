@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="en-noise-level-meter" data-cat="en" data-spec="128"
-     data-tags="noise,sound,level,meter,decibel,声级计,噪声" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="en-noise-level-meter" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="noise,sound,level,meter,decibel,声级计,噪声,noise level meter / sound level meter" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="声级计" data-name-en="Noise Level Meter / Sound Level Meter">
   <title id="t">声级计 / Noise Level Meter / Sound Level Meter</title>
   <desc id="d">声级计：传声器+刻度+慢快档。</desc>
   <g id="body"><rect x="30" y="24" width="68" height="84" rx="6" fill="#E8EDF2" stroke="#1B2733" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

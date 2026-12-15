@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="st-carboys" data-cat="st" data-spec="128"
-     data-tags="carboy,drum,reagent,solvent,large volume,spigot" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="st-carboys" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="carboy,drum,reagent,solvent,large volume,spigot,试剂桶,carboy (reagent drum),carboys" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="试剂桶" data-name-en="Carboy (Reagent Drum)">
   <title id="t">试剂桶 / Carboy (Reagent Drum)</title>
   <desc id="d">大容量试剂桶(试剂桶)，带龙头，用于储存大量溶剂。</desc>
   <g id="body"><path d="M30 20 L30 108 Q30 116 38 116 L90 116 Q98 116 98 108 L98 20 Q98 12 90 12 L38 12 Q30 12 30 20 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-signal_peptide d-signal_peptide" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-signal_peptide d-signal_peptide" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="信号肽切割位点" data-name-en="Signal Peptide Cleavage Site" data-tags="signal peptide,cleavage,sec,secretion,信号肽切割位点,signal peptide cleavage site,signal,peptide,site">
 <title id="t-signal_peptide">信号肽切割位点 / Signal Peptide Cleavage Site</title>
-<desc id="d-signal_peptide">信号肽 n-region, h-region, c-region 与切割位点。关键词: signal peptide, cleavage, Sec, secretion</desc>
+<desc id="d-signal_peptide">信号肽 n-region, h-region, c-region 与切割位点。</desc>
 <defs>
 <marker id="pp37__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink" />

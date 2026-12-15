@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-oil-bath" data-cat="hc" data-spec="128"
-     data-tags="oil-bath,heating,thermal,bath" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">油浴 / Oil Bath</title>
+     data-id="hc-oil-bath" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="oil-bath,heating,thermal,bath,油浴,oil bath,oil" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="油浴（实验室流程与设备）" data-name-en="Oil Bath (LabFlow)">
+  <title id="t">油浴（实验室流程与设备） / Oil Bath (LabFlow)</title>
   <desc id="d">油浴加热，热源+容器+油液面</desc>
   <g id="body"><path d="M30 50 L98 50 L98 100 Q98 108 90 108 L38 108 Q30 108 30 100 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <path d="M24 108 L104 108 L104 116 L24 116 Z" fill="#2B7DE9" opacity="0.5" stroke="none" data-ls="accent"/></g>

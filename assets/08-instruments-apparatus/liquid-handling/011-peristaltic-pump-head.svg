@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="lh-peristaltic-pump-head" data-cat="lh" data-spec="128"
-     data-tags="pump,peristaltic,roller,tube,liquid handling" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lh-peristaltic-pump-head" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="pump,peristaltic,roller,tube,liquid handling,滚轮泵头,peristaltic pump head,head" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="滚轮泵头" data-name-en="Peristaltic Pump Head">
   <title id="t">滚轮泵头 / Peristaltic Pump Head</title>
   <desc id="d">滚轮泵头剖面，显示滚轮和软管压扁结构</desc>
   <g id="body"><circle cx="64" cy="64" r="36" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

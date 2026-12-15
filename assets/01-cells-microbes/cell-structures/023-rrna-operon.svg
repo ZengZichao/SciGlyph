@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round" data-name-zh="rRNA 操纵子" data-name-en="rRNA operon" data-cat="02-structures" data-tags="rRNA操纵子,5S,16S,23S,tRNA基因,共同转录,核糖体RNA" role="img" aria-labelledby="t-23-rrna-operon d-23-rrna-operon" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round" data-name-zh="rRNA 操纵子" data-name-en="rRNA operon" data-cat="01-cells-microbes" data-tags="rrna操纵子,5s,16s,23s,trna基因,共同转录,核糖体rna,rrna 操纵子,rrna operon,rrna" role="img" aria-labelledby="t-23-rrna-operon d-23-rrna-operon" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-23-rrna-operon">rRNA 操纵子 / rRNA operon</title>
   <desc id="d-23-rrna-operon">典型 rRNA 操纵子按 5′→3′ 顺序排列 16S、23S、5S rRNA 基因，部分操纵子的间隔区夹有 tRNA 基因，全操纵子被 RNA 聚合酶共同转录为多顺反子 rRNA 前体</desc>
 <g stroke-linecap="round" stroke-linejoin="round">

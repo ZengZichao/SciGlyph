@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="cs-tubing-silicone-coil" data-cat="cs" data-spec="128"
-     data-tags="tubing,silicone,coil,peristaltic,pump" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="cs-tubing-silicone-coil" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="tubing,silicone,coil,peristaltic,pump,硅胶软管(盘绕),silicone tubing coil" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="硅胶软管(盘绕)" data-name-en="Silicone Tubing Coil">
   <title id="t">硅胶软管(盘绕) / Silicone Tubing Coil</title>
   <desc id="d">硅胶软管盘绕，用于蠕动泵管。</desc>
   <g id="body"><path d="M28 38 C28 17 100 25 100 46" fill="none" stroke="#1B2733" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" data-ls="stroke"/>

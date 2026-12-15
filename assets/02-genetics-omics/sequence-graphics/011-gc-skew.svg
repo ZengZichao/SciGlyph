@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-gc_skew d-gc_skew" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-gc_skew d-gc_skew" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="GC Skew 累积曲线" data-name-en="Cumulative GC Skew" data-tags="gc skew,leading,lagging,replication,gc skew 累积曲线,cumulative gc skew,cumulative,skew">
   <title id="t-gc_skew">GC Skew 累积曲线 / Cumulative GC Skew</title>
-  <desc id="d-gc_skew">Leading/Lagging 链 GC skew 累积曲线，单色曲线，Leading/Lagging 以文字标注。关键词: GC skew, leading, lagging, replication</desc>
+  <desc id="d-gc_skew">Leading/Lagging 链 GC skew 累积曲线，单色曲线，Leading/Lagging 以文字标注。</desc>
   <g data-name="body">
     <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
     <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Cumulative GC Skew</text>

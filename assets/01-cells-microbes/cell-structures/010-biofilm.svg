@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round" data-name-zh="生物膜" data-name-en="Biofilm" data-cat="02-structures" data-tags="生物膜,胞外聚合物,EPS,群落,抗药性,附着" role="img" aria-labelledby="t-10-biofilm d-10-biofilm" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round" data-name-zh="生物膜" data-name-en="Biofilm" data-cat="01-cells-microbes" data-tags="生物膜,胞外聚合物,eps,群落,抗药性,附着,biofilm" role="img" aria-labelledby="t-10-biofilm d-10-biofilm" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-10-biofilm">生物膜 / Biofilm</title>
   <desc id="d-10-biofilm">生物膜是细胞被胞外聚合物基质（EPS）包裹并黏附于固体表面形成的多细胞群落，对抗生素与消毒剂的耐受性显著升高</desc>
 <g stroke-linecap="round" stroke-linejoin="round">

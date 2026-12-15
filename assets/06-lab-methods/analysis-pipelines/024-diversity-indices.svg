@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-24_diversity_indices d-24_diversity_indices" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-24_diversity_indices d-24_diversity_indices" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="多样性指数计算与统计检验" data-name-en="Diversity Index and Statistics" data-tags="bioinformatics workflow,diversity indices,index,statistics,asv,shannon,simpson,pcoa,permanova,skeleton template">
   <title id="t-24_diversity_indices">多样性指数计算与统计检验 / Diversity Index and Statistics</title>
-  <desc id="d-24_diversity_indices">骨架流程：ASV表→Shannon指数→Simpson指数→丰富度→PCoA排序→PERMANOVA统计检验→报告。工具：vegan R, QIIME2。输入：ASV/OTU表；输出：多样性指数、排序图、统计结果。 关键词: bioinformatics workflow, diversity indices, Index, Statistics, ASV, Shannon, Simpson, PCoA, PERMANOVA, skeleton template</desc>
+  <desc id="d-24_diversity_indices">骨架流程：ASV表→Shannon指数→Simpson指数→丰富度→PCoA排序→PERMANOVA统计检验→报告。工具：vegan R, QIIME2。输入：ASV/OTU表；输出：多样性指数、排序图、统计结果。</desc>
 <defs>
   <marker id="pp24__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

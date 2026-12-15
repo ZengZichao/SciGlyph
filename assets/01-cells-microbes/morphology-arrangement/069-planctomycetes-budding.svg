@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-morphology" role="img" aria-labelledby="t-planctomycetes_budding d-planctomycetes_budding" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-planctomycetes_budding d-planctomycetes_budding" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="芽殖浮霉菌" data-name-en="Budding Planctomycetes" data-tags="planctomycetes,budding,stalk,芽殖浮霉菌,budding planctomycetes">
   <title id="t-planctomycetes_budding">芽殖浮霉菌 / Budding Planctomycetes</title>
-  <desc id="d-planctomycetes_budding">Planctomycetes出芽繁殖，有柄。关键词: Planctomycetes, budding, stalk</desc>
+  <desc id="d-planctomycetes_budding">Planctomycetes出芽繁殖，有柄。</desc>
   
   <g id="layer-body-1" data-name="body">
     <path d="M44 82C34 78 26 66 26 54C26 40 34 26 46 24C60 22 70 36 70 52C70 68 56 80 44 82Z" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/><line x1="44" y1="80" x2="44" y2="87" stroke="#2E86AB" stroke-width="3" stroke-linecap="round" data-pp="bacteria"/><ellipse cx="44" cy="90" rx="10" ry="4" fill="#E8871E" stroke="#1B2733" stroke-width="1" data-pp="mge"/><circle cx="60" cy="17" r="10" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/><path d="M51 25C55 28 65 28 69 25" fill="none" stroke="#1B2733" stroke-width="1.2" data-pp="ink"/><path d="M27 44C38 39 58 39 69 44" fill="none" stroke="#6C3FA0" stroke-width="1.5" data-pp="gene"/><circle cx="38" cy="62" r="1.5" fill="#6C3FA0" data-pp="gene"/><circle cx="48" cy="66" r="1.5" fill="#6C3FA0" data-pp="gene"/><circle cx="57" cy="60" r="1.5" fill="#6C3FA0" data-pp="gene"/>

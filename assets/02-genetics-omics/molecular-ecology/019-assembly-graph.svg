@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-assembly_graph d-assembly_graph" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-assembly_graph d-assembly_graph" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="组装图" data-name-en="Assembly graph" data-tags="de bruijn graph,assembly graph,k-mer,contig,tip,repeat collapse,组装图,assembly,graph">
   <title id="t-assembly_graph">组装图 / Assembly graph</title>
-  <desc id="d-assembly_graph">De Bruijn 图简化示意：节点为 k-mer(k=3)，边表示 k-1 重叠；ATG 重复位点坍缩为单一节点——CAT 的入边与 TGC/TGA/TGG 三条出边汇聚于同一 ATG 节点，形成分叉，虚线回边表示重复序列的二次经过。关键词: de Bruijn graph, assembly graph, k-mer, contig, tip, repeat collapse</desc>
+  <desc id="d-assembly_graph">De Bruijn 图简化示意：节点为 k-mer(k=3)，边表示 k-1 重叠；ATG 重复位点坍缩为单一节点——CAT 的入边与 TGC/TGA/TGG 三条出边汇聚于同一 ATG 节点，形成分叉，虚线回边表示重复序列的二次经过。</desc>
 <g id="l-assembly_graph" data-name="assembly">
   <text x="300" y="30" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">De Bruijn Assembly Graph</text>
   <line x1="200" y1="200" x2="330" y2="120" stroke="#1B2733" stroke-width="2" data-pp="ink"/>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-eco-interactions" role="img" aria-labelledby="t-syntrophy d-syntrophy" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-syntrophy d-syntrophy" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="互营" data-name-en="Syntrophy" data-tags="syntrophy,h2,methanogenesis,互营">
   <title id="t-syntrophy">Syntrophy</title>
   <desc id="d-syntrophy">Syntrophy: butyrate-oxidizing bacterium (C₄) transfers H₂/formate to methanogen (CH₄), keeping H₂ partial pressure low; mutual benefit</desc>
 

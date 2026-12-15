@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="t d" data-id="ls-sem-column" data-cat="ls" data-spec="128" data-tags="sem,electron,microscope,scanning,secondary,electron,detector" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">扫描电子显微镜 / Scanning Electron Microscope</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="t d" data-id="ls-sem-column" data-cat="08-instruments-apparatus" data-spec="128" data-tags="sem,electron,microscope,scanning,secondary,detector,扫描电子显微镜,scanning electron microscope,column" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="扫描电子显微镜（实验室流程与设备）" data-name-en="Scanning Electron Microscope">
+  <title id="t">扫描电子显微镜（实验室流程与设备） / Scanning Electron Microscope</title>
   <desc id="d">扫描电子显微镜：电子枪、扫描线圈、探测器、样品室。</desc>
   <g id="body">
 <rect x="26" y="8" width="76" height="108" rx="6" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-ghs-09-environmental-fish-tree" data-cat="hz" data-spec="128"
-     data-tags="ghs,environment,fish,tree,toxic aquatic,环境,死鱼,枯树" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-ghs-09-environmental-fish-tree" data-cat="09-safety-signage" data-spec="128"
+     data-tags="ghs,environment,fish,tree,toxic aquatic,环境,死鱼,枯树,ghs09 环境危害,ghs09 environmental hazard" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="GHS09 环境危害" data-name-en="GHS09 Environmental Hazard">
   <title id="t">GHS09 环境危害 / GHS09 Environmental Hazard</title>
   <desc id="d">GHS象形图：死鱼与枯树，表示对水环境有害。</desc>
   <g id="body"><rect x="24" y="24" width="80" height="80" rx="4" transform="rotate(45 64 64)" fill="#FFFFFF" stroke="#D93025" stroke-linejoin="round" stroke-width="6" data-ls="fill" data-ls-stroke="ghs-border"/>

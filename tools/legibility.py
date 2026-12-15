@@ -11,7 +11,7 @@
   python3 tools/legibility.py                     # 全库体检（有任何低于下限 → 退出码 1）
   python3 tools/legibility.py --fix               # 安全放大
   python3 tools/legibility.py --filter 09-safety  # 只处理路径含该串的文件
-  python3 tools/legibility.py --json tools/legibility-report.json
+  python3 tools/legibility.py --json /tmp/legibility-report.json
 """
 from __future__ import annotations
 

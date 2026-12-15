@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="交换机" data-name-en="Node Switch" data-cat="diagrams-sw-uml" aria-labelledby="t-60 d-60" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="交换机" data-name-en="Node Switch" data-cat="11-diagrams-charts" aria-labelledby="t-60 d-60" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="switch,network,node,交换机,node switch">
   <title id="t-60">交换机 / Node Switch</title>
-  <desc id="d-60">网络交换机图标</desc>
+  <desc id="d-60">网络交换机图标；图示语法·流程与图表 · 软件图与 UML类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-60-交换机">
     <rect x="15" y="30" width="90" height="25" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="22" y="36" width="8" height="12" fill="#FFFFFF" stroke="#1B2733" stroke-width="0.75"/>

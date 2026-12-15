@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-clonal_complex_clustering d-clonal_complex_clustering" class="pp-diagram pp-population-genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-clonal_complex_clustering d-clonal_complex_clustering" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="克隆复合体分群" data-name-en="Clonal complex CC clustering" data-tags="cc,clonal complex,eburst,克隆复合体分群,clonal complex cc clustering,clonal,complex,clustering">
   <title id="t-clonal_complex_clustering">克隆复合体分群 / Clonal complex CC clustering</title>
-  <desc id="d-clonal_complex_clustering">克隆复合体的聚类展示。schematic, not to scale. 关键词: CC, clonal complex, eBURST</desc>
+  <desc id="d-clonal_complex_clustering">克隆复合体的聚类展示。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="cc-groups">

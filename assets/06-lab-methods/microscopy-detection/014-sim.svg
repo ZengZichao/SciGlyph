@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-sim d-sim" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-sim d-sim" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="SIM结构光照明" data-name-en="SIM structured illumination microscopy" data-tags="sim,structured illumination,moiré,computational,2x resolution,sim结构光照明,sim structured illumination microscopy,structured,illumination,microscopy">
   <title id="t-sim">SIM结构光照明 / SIM structured illumination microscopy</title>
-  <desc id="d-sim">SIM结构光照明显微镜：用条纹图案光照射样品→高频信息折叠为可观测Moiré条纹→多方向/多相位采集→计算重建→分辨率提升2×(~100nm)。关键词: SIM, structured illumination, Moiré, computational, 2x resolution</desc>
+  <desc id="d-sim">SIM结构光照明显微镜：用条纹图案光照射样品→高频信息折叠为可观测Moiré条纹→多方向/多相位采集→计算重建→分辨率提升2×(~100nm)。</desc>
   <g id="layer-body-sim" data-name="body">
     <!-- Raw SIM frame: coarse Moiré fringes produced by the striped illumination -->
     <rect x="10" y="24" width="30" height="24" fill="#F4F1EA" data-pp="bg" stroke="#1B2733" stroke-width="1.5"/>

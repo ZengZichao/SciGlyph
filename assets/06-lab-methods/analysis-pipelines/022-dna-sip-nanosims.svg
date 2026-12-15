@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-22_dna_sip_nanosims d-22_dna_sip_nanosims" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-22_dna_sip_nanosims d-22_dna_sip_nanosims" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="稳定同位素活性检测流程" data-name-en="DNA-SIP / NanoSIMS Activity Detection" data-tags="bioinformatics workflow,dna sip nanosims,situ,activity,dna-sip,incubation,incubate,skeleton template,原位活性检测流程,in situ activity detection (dna-sip)">
   <title id="t-22_dna_sip_nanosims">稳定同位素活性检测流程 / DNA-SIP / NanoSIMS Activity Detection</title>
-  <desc id="d-22_dna_sip_nanosims">骨架流程：样本→13C标记底物→incubation→DNA提取→超离心分离→收集重馏分→测序重DNA→NanoSIMS验证→活性类群鉴定。工具：DNA-SIP, NanoSIMS。输入：环境样本+13C底物；输出：活性微生物鉴定。 关键词: bioinformatics workflow, dna sip nanosims, Situ, Activity, DNA-SIP, incubation, Incubate, skeleton template</desc>
+  <desc id="d-22_dna_sip_nanosims">骨架流程：样本→13C标记底物→incubation→DNA提取→超离心分离→收集重馏分→测序重DNA→NanoSIMS验证→活性类群鉴定。工具：DNA-SIP, NanoSIMS。输入：环境样本+13C底物；输出：活性微生物鉴定。</desc>
 <defs>
   <marker id="pp22__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

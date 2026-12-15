@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-nanowire d-nanowire" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-nanowire d-nanowire" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="胞外导电纳米线" data-name-en="Extracellular Nanowire / E-pili" data-tags="nanowire,e-pili,cytochrome,electron transfer,geobacter,胞外导电纳米线,extracellular nanowire / e-pili,extracellular,pili">
   <title id="t-nanowire">胞外导电纳米线 / Extracellular Nanowire / E-pili</title>
-  <desc id="d-nanowire">Conductive protein fibers (cytochrome/e-pili) for extracellular electron transfer. 关键词: nanowire, e-pili, cytochrome, electron transfer, Geobacter</desc>
+  <desc id="d-nanowire">胞外导电纳米线：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现胞外导电纳米线，用于科研图版示意。</desc>
   
   <g id="layer-body-nanowire" data-name="body">
     <circle cx="20" cy="50" r="12" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

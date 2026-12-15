@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -22 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-flagellum_structure_gram_pos d-flagellum_structure_gram_pos" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-flagellum_structure_gram_pos d-flagellum_structure_gram_pos" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="鞭毛基体结构G+" data-name-en="Flagellar Basal Body G-positive" data-tags="flic,hook,ms ring,c ring,thick peptidoglycan,鞭毛基体结构g+,flagellar basal body g-positive,flagellar,basal,body">
   <title id="t-flagellum_structure_gram_pos">鞭毛基体结构G+ / Flagellar Basal Body G-positive</title>
-  <desc id="d-flagellum_structure_gram_pos">FliC filament + hook + MS/C rings only (no L/P). Gram-positive thick PG. 关键词: FliC, hook, MS ring, C ring, thick peptidoglycan</desc>
+  <desc id="d-flagellum_structure_gram_pos">鞭毛基体结构G+：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现鞭毛基体结构g+，用于科研图版示意。</desc>
   
   <g id="layer-body-flagellum_structure_gram_pos" data-name="body">
     <rect x="5" y="25" width="90" height="14" fill="#00857A" data-pp="metabolism" stroke="#1B2733" stroke-width="0.5" rx="1" fill-opacity="0.3"/>

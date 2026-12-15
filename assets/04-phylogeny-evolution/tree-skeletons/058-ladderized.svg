@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-26 d-26" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-26 d-26" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="阶梯式树" data-name-en="Ladderized Tree" data-tags="phylogenetic tree,ladderized,tip ordering,small clade first,iq-tree,figtree,skeleton template,阶梯式树,ladderized tree,tree">
   <title id="t-26">阶梯式树 / Ladderized Tree</title>
-  <desc id="d-26">骨架，配合IQ-TREE使用。阶梯化(ladderized)排列，小分支优先排在一侧。 关键词: phylogenetic tree, ladderized, tip ordering, small clade first, IQ-TREE, FigTree, skeleton template</desc>
+  <desc id="d-26">骨架，配合IQ-TREE使用。阶梯化(ladderized)排列，小分支优先排在一侧。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp26__clades" data-name="clade-shading"/>
   <text x="60" y="16" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">ladderized: at every node the smaller clade is placed first</text>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="el-battery-single-cell" data-cat="el" data-spec="128"
-     data-tags="battery,cell,single,电池,单节" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="el-battery-single-cell" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="battery,cell,single,电池,单节,单节电池,single cell battery" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="单节电池" data-name-en="Single Cell Battery">
   <title id="t">单节电池 / Single Cell Battery</title>
   <desc id="d">电池符号：一长一短线。</desc>
   <g id="body"><line x1="10" y1="64" x2="52" y2="64" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="圆括号矩阵" data-name-en="matrix-round-brackets" data-cat="tables-frames" aria-labelledby="t-46 d-46" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="圆括号矩阵" data-name-en="Matrix-Round-Brackets" data-cat="10-figure-elements" aria-labelledby="t-46 d-46" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="矩阵,圆括号,2x2,圆括号矩阵,matrix-round-brackets,matrix,round,brackets">
   <title id="t-46">圆括号矩阵 / Matrix-Round-Brackets</title>
-  <desc id="d-46">圆括号包围的矩阵</desc>
+  <desc id="d-46">圆括号包围的矩阵；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-46-圆括号矩阵">
     <path d="M 80 50 Q 60 120 80 190" fill="none" stroke="#1B2733" stroke-width="2"/>
     <path d="M 240 50 Q 260 120 240 190" fill="none" stroke="#1B2733" stroke-width="2"/>

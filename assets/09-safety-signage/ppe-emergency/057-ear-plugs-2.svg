@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-ear-plugs" data-cat="sf" data-spec="128"
-     data-tags="ear plugs,hearing protection,noise,ppe" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">耳塞 / Ear Plugs</title>
+     data-id="sf-ear-plugs" data-cat="09-safety-signage" data-spec="128"
+     data-tags="ear plugs,hearing protection,noise,ppe,耳塞,ear,plugs" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="耳塞" data-name-en="Ear Plugs (LabFlow)">
+  <title id="t">耳塞 / Ear Plugs (LabFlow)</title>
   <desc id="d">防噪声耳塞一对，圆锥形设计。</desc>
   <g transform="translate(64 64) scale(1.5) translate(-61 -60)">
 <g id="body"><path d="M36 40 Q32 40 30 52 Q28 68 34 76 Q38 80 42 76 Q48 68 46 52 Q44 40 40 40 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

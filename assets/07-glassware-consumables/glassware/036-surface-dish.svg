@@ -1,6 +1,6 @@
-<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">表面皿 / Surface Dish</title>
-  <desc id="d">浅凹双弧椭圆</desc>
+<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-cat="07-glassware-consumables" data-series="icon24" data-name-zh="表面皿（24×24 线性图标）" data-name-en="Surface Dish" data-tags="表面皿,surface dish,surface,dish">
+  <title id="t">表面皿（24×24 线性图标） / Surface Dish</title>
+  <desc id="d">浅凹双弧椭圆；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。</desc>
   <path d="M3 14 Q12 8 21 14"/>
   <path d="M3.5 14.5 Q12 9.5 20.5 14.5"/>
   <ellipse cx="12" cy="14" rx="9" ry="2"/>

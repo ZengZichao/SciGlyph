@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="或门" data-name-en="gate-or" data-cat="flowchart-logic" aria-labelledby="t-50 d-50" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="或门" data-name-en="Gate-Or" data-cat="11-diagrams-charts" aria-labelledby="t-50 d-50" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="gate,or,logic,或门,gate-or">
   <title id="t-50">或门 / Gate-Or</title>
-  <desc id="d-50">逻辑或门符号</desc>
+  <desc id="d-50">逻辑或门符号；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-50-或门">
     <path d="M20,15 Q45,40 20,65 Q60,65 85,40 Q60,15 20,15 Z" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <line fill="none" x1="5" y1="30" x2="28" y2="30" stroke="#1B2733" stroke-width="1.5"/>

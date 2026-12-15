@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="pf-case-switch-branch" data-cat="pf" data-spec="160"
-     data-tags="case,switch,branch,multi-way,flowchart" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pf-case-switch-branch" data-cat="11-diagrams-charts" data-spec="160"
+     data-tags="case,switch,branch,multi-way,flowchart,多分支选择,case switch branch" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="多分支选择" data-name-en="Case Switch Branch">
   <title id="t">多分支选择 / Case Switch Branch</title>
   <desc id="d">流程图多分支选择符号，一个入口多个出口。</desc>
   <g id="body">

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="pf-hold-square-corners" data-cat="pf" data-spec="160"
-     data-tags="hold,wait,square,corner,pause,flowchart" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pf-hold-square-corners" data-cat="11-diagrams-charts" data-spec="160"
+     data-tags="hold,wait,square,corner,pause,flowchart,暂存方框,hold square corners,corners" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="暂存方框" data-name-en="Hold Square Corners">
   <title id="t">暂存方框 / Hold Square Corners</title>
   <desc id="d">流程图暂存/保持符号，方角矩形。</desc>
   <g id="body">

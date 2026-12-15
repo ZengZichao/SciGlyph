@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-cell-envelope" role="img" aria-labelledby="t-omv d-omv" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-omv d-omv" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="外膜囊泡" data-name-en="Outer membrane vesicle" data-tags="omv,budding,lps,外膜囊泡,outer membrane vesicle,outer,membrane,vesicle">
   <title id="t-omv">Outer membrane vesicle</title>
   <desc id="d-omv">Outer membrane vesicle budding with LPS and neck connection</desc>
   

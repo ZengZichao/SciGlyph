@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-19_green_sulfur_photo d-19_green_sulfur_photo" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-19_green_sulfur_photo d-19_green_sulfur_photo" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="绿硫细菌光合" data-name-en="Green Sulfur Photosynthesis" data-tags="green sulfur bacteria,non-cyclic,fes-type rc,绿硫细菌光合,green sulfur photosynthesis,green,sulfur,photosynthesis,photo">
   <title id="t-19_green_sulfur_photo">绿硫细菌光合 / Green Sulfur Photosynthesis</title>
-  <desc id="d-19_green_sulfur_photo">绿硫细菌以环式光磷酸化产能；非环式电子流(H2S→Fd→NAD⁺)供还原力。单光系统(PSI型/FeS型)。关键词: green sulfur bacteria, non-cyclic, FeS-type RC</desc>
+  <desc id="d-19_green_sulfur_photo">绿硫细菌以环式光磷酸化产能；非环式电子流(H2S→Fd→NAD⁺)供还原力。单光系统(PSI型/FeS型)。</desc>
   <defs>
     <marker id="pp19__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="pf-database-cylinder" data-cat="pf" data-spec="160"
-     data-tags="database,cylinder,storage,data,flowchart" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">数据库圆柱 / Database Cylinder</title>
+     data-id="pf-database-cylinder" data-cat="11-diagrams-charts" data-spec="160"
+     data-tags="database,cylinder,storage,data,flowchart,数据库圆柱,database cylinder" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="数据库圆柱（实验室流程与设备）" data-name-en="Database Cylinder">
+  <title id="t">数据库圆柱（实验室流程与设备） / Database Cylinder</title>
   <desc id="d">流程图数据库符号，圆柱体表示数据存储。</desc>
   <g id="body">
     <ellipse cx="80" cy="22" rx="50" ry="12" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

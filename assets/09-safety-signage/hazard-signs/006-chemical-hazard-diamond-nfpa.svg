@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-chemical-hazard-diamond-nfpa" data-cat="hz" data-spec="128"
-     data-tags="nfpa,704,diamond,fire,hazard,NFPA,菱形" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-chemical-hazard-diamond-nfpa" data-cat="09-safety-signage" data-spec="128"
+     data-tags="nfpa,704,diamond,fire,hazard,菱形,nfpa 704 四色菱形,nfpa 704 fire diamond,chemical" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="NFPA 704 四色菱形" data-name-en="NFPA 704 Fire Diamond">
   <title id="t">NFPA 704 四色菱形 / NFPA 704 Fire Diamond</title>
   <desc id="d">NFPA 704四色菱形：上红易燃、左蓝健康、右黄反应性、下白特殊危害。</desc>
   <g id="body">

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ls-shaker-incubator" data-cat="ls" data-spec="128"
-     data-tags="shaker,incubator,orbital,temperature,co2,culture,flask" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ls-shaker-incubator" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="shaker,incubator,orbital,temperature,co2,culture,flask,恒温摇床培养箱,shaker incubator" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="恒温摇床培养箱" data-name-en="Shaker Incubator">
   <title id="t">恒温摇床培养箱 / Shaker Incubator</title>
   <desc id="d">恒温振荡培养箱：腔体、偏心振荡平台、加热/CO₂控制。</desc>
   <g id="body">

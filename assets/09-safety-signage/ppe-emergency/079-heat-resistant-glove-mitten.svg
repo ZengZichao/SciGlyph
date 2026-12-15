@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-heat-resistant-glove-mitten" data-cat="sf" data-spec="128"
-     data-tags="heat resistant,glove,mitten,insulated,thermal" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-heat-resistant-glove-mitten" data-cat="09-safety-signage" data-spec="128"
+     data-tags="heat resistant,glove,mitten,insulated,thermal,隔热手套,heat resistant glove mitten,heat,resistant" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="隔热手套" data-name-en="Heat Resistant Glove Mitten">
   <title id="t">隔热手套 / Heat Resistant Glove Mitten</title>
   <desc id="d">隔热手套，连指型，长筒设计，耐高温材料。</desc>
   <g id="body"><path d="M36 108 L36 52 Q36 24 64 20 Q92 24 92 52 L92 108 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

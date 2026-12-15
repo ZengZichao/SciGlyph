@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="三向循环箭头" data-name-en="arrow cycle three" data-cat="arrows-connectors" aria-labelledby="t-25 d-25" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="三向循环箭头" data-name-en="Arrow Cycle Three" data-cat="10-figure-elements" aria-labelledby="t-25 d-25" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="arrow,cycle,three,recycle,三向循环箭头,arrow cycle three">
   <title id="t-25">三向循环箭头 / Arrow Cycle Three</title>
-  <desc id="d-25">三向循环流程箭头</desc>
+  <desc id="d-25">三向循环流程箭头；图版构件 · 箭头与连接件类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-25-三向循环箭头">
     <path d="M 90 20 Q 130 40 125.54 65.39" stroke="#1B2733" stroke-width="2" fill="none"/>
     <polygon points="122,76 119.76,63.47 131.31,67.32" fill="#1B2733"/>

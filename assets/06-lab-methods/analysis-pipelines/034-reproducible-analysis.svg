@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-34_reproducible_analysis d-34_reproducible_analysis" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-34_reproducible_analysis d-34_reproducible_analysis" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="可复现分析与版本管理" data-name-en="Reproducible Analysis and Version Control" data-tags="bioinformatics workflow,reproducible analysis,version,control,git,snakemake,nextflow,docker,skeleton template,可复现分析与版本管理">
   <title id="t-34_reproducible_analysis">可复现分析与版本管理 / Reproducible Analysis and Version Control</title>
-  <desc id="d-34_reproducible_analysis">骨架流程：原始数据→Git初始化→Snakemake/Nextflow工作流→Docker/Singularity容器→运行流程→归档。工具：Git, Snakemake, Nextflow, Docker, Singularity。输入：数据+代码；输出：可复现分析。 关键词: bioinformatics workflow, reproducible analysis, Version, Control, Git, Snakemake, Nextflow, Docker, skeleton template</desc>
+  <desc id="d-34_reproducible_analysis">骨架流程：原始数据→Git初始化→Snakemake/Nextflow工作流→Docker/Singularity容器→运行流程→归档。工具：Git, Snakemake, Nextflow, Docker, Singularity。输入：数据+代码；输出：可复现分析。</desc>
 <defs>
   <marker id="pp34__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-base_substitution d-base_substitution" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-base_substitution d-base_substitution" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="碱基替换" data-name-en="Base Substitution (Transition &amp; Transversion)" data-tags="transition,transversion,substitution,mutation,碱基替换,base substitution (transition &amp; transversion),base">
 <title id="t-base_substitution">碱基替换 / Base Substitution (Transition &amp; Transversion)</title>
-<desc id="d-base_substitution">转换与颠换示意。关键词: transition, transversion, substitution, mutation</desc>
+<desc id="d-base_substitution">转换与颠换示意；系统发育与进化 · 演化过程类微生物图谱素材，用于科研图版示意。</desc>
 <defs>
 <marker id="pp01__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink" />

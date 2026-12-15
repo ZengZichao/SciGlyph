@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
      role="img" aria-labelledby="t d"
-     data-id="ic-drop" data-cat="ic" data-spec="24"
-     data-tags="icon,drop,liquid,water,fluid" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ic-drop" data-cat="12-icons-ui" data-spec="24"
+     data-tags="icon,drop,liquid,water,fluid,液滴图标,icon drop" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-name-zh="液滴图标" data-name-en="Icon Drop">
   <title id="t">液滴图标 / Icon Drop</title>
-  <desc id="d">液滴微型图标。</desc>
+  <desc id="d">液滴微型图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g id="body">
     <path d="M12,4 Q8,10 8,14 Q8,20 12,20 Q16,20 16,14 Q16,10 12,4 Z" fill="#2B7DE9" fill-opacity="0.6" stroke="currentColor" stroke-width="1.5" data-ls="accent"/>
   </g>

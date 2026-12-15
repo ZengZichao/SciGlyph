@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-rbs_shine_dalgarno d-rbs_shine_dalgarno" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-rbs_shine_dalgarno d-rbs_shine_dalgarno" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="RBS" data-name-en="Ribosome Binding Site (Shine-Dalgarno)" data-tags="rbs,shine-dalgarno,sd,ribosome,translation,sd 序列 / ribosome binding site (shine-dalgarno),binding,site,shine,dalgarno">
   <title id="t-rbs_shine_dalgarno">RBS / Ribosome Binding Site (Shine-Dalgarno)</title>
-  <desc id="d-rbs_shine_dalgarno">Shine-Dalgarno 序列与起始密码子位置示意。关键词: RBS, Shine-Dalgarno, SD, ribosome, translation</desc>
+  <desc id="d-rbs_shine_dalgarno">Shine-Dalgarno 序列与起始密码子位置示意。</desc>
   <defs>
     <marker id="pp17__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink" />

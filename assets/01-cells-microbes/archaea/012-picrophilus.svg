@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-picrophilus d-picrophilus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-picrophilus d-picrophilus" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="嗜酸菌" data-name-en="Picrophilus" data-tags="picrophilus,ph 0,extreme acidophile,thermoplasmata,嗜酸菌">
   <title id="t-picrophilus">嗜酸菌 / Picrophilus</title>
-  <desc id="d-picrophilus">Small irregular coccus, non-motile (no flagella observed); extreme acidophile, growth ~pH 0 (opt ~0.7) at 60°C. Class Thermoplasmata (GTDB phylum Thermoplasmatota; 旧称 Euryarchaeota). 关键词: Picrophilus, pH 0, extreme acidophile, Thermoplasmata</desc>
+  <desc id="d-picrophilus">嗜酸菌：细胞与微生物形态结构 · 古菌类插画素材，表现嗜酸菌，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <path d="M38,42 Q34,48 36,55 Q40,62 50,62 Q58,60 62,54 Q64,46 60,40 Q54,36 46,37 Q40,38 38,42 Z" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5"/>
   </g>

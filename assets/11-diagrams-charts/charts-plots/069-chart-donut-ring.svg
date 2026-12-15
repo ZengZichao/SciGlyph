@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ch-chart-donut-ring" data-cat="ch" data-spec="128"
-     data-tags="chart,donut,ring,proportion,hole" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">环形图 / Chart Donut Ring</title>
+     data-id="ch-chart-donut-ring" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="chart,donut,ring,proportion,hole,环形图,chart donut ring" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="环形图（实验室流程与设备）" data-name-en="Chart Donut Ring">
+  <title id="t">环形图（实验室流程与设备） / Chart Donut Ring</title>
   <desc id="d">环形图，以圆环段长度表示各部分占比</desc>
   <g id="body">
     <path d="M64,20 A44,44 0 0,1 108,64 L90,64 A26,26 0 0,0 64,38 Z" fill="#2B7DE9" stroke="none" data-ls="accent"/>

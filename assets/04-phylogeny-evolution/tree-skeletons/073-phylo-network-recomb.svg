@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-41 d-41" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-41 d-41" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="系统发育网络(重组)" data-name-en="Phylogenetic Network" data-tags="phylogenetic tree,phylo network recomb,phylonet,splitstree,skeleton template,phylogenetics,系统发育网络(重组),phylogenetic network,phylogenetic,network">
   <title id="t-41">系统发育网络(重组) / Phylogenetic Network</title>
-  <desc id="d-41">骨架，配合PhyloNet/SplitsTree使用。显示重组/水平转移事件的系统发育网络。 关键词: phylogenetic tree, phylo network recomb, PhyloNet, SplitsTree, skeleton template, phylogenetics</desc>
+  <desc id="d-41">骨架，配合PhyloNet/SplitsTree使用。显示重组/水平转移事件的系统发育网络。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp41__tree-edges" data-name="tree-edges">
     <line x1="80" y1="200" x2="200" y2="100" stroke="#1B2733" stroke-width="1.5" data-pp="ink" stroke-linecap="round"/>

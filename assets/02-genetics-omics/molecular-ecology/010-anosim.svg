@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-anosim d-anosim" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-anosim d-anosim" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="ANOSIM分析" data-name-en="ANOSIM analysis" data-tags="anosim,r statistic,rank distance,anosim分析,anosim analysis,analysis">
 <title id="t-anosim">ANOSIM分析 / ANOSIM analysis</title>
-<desc id="d-anosim">排序空间两组分隔, 组间组内秩距离条形, R统计量仪表盘 关键词: ANOSIM, R statistic, rank distance</desc>
+<desc id="d-anosim">排序空间两组分隔, 组间组内秩距离条形, R统计量仪表盘</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="600.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="300.0" y="22.0" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">ANOSIM</text>

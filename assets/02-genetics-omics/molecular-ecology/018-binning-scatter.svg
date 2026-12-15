@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-binning_scatter d-binning_scatter" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-binning_scatter d-binning_scatter" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="宏基因组分箱" data-name-en="Metagenome binning" data-tags="microbial ecology,binning scatter,metagenome,coverage,coloring,completeness,宏基因组分箱,metagenome binning,binning,scatter">
 <title id="t-binning_scatter">宏基因组分箱 / Metagenome binning</title>
-<desc id="d-binning_scatter">GC vs coverage scatter with bin coloring and completeness annotation. schematic. 关键词: microbial ecology, binning scatter, Metagenome, coverage, coloring, completeness</desc>
+<desc id="d-binning_scatter">宏基因组分箱：遗传信息与组学 · 分子生态类示意图表素材，表现宏基因组分箱，用于科研图版示意。</desc>
 <g id="l-binning_scatter" data-name="binning">
 <rect x="0.0" y="0.0" width="600.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="300.0" y="28.0" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Bin Coverage vs GC</text>

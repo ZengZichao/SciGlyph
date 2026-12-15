@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-size_25nm_virus d-size_25nm_virus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-size_25nm_virus d-size_25nm_virus" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="10-figure-elements" data-series="atlas" data-name-zh="25nm小病毒" data-name-en="25nm small virus" data-tags="size scale,25 nm,scale bar,25nm小病毒,25nm small virus,25nm,small,virus,size">
   <title id="t-size_25nm_virus">25nm小病毒 / 25nm small virus</title>
-  <desc id="d-size_25nm_virus">尺度图标：25nm小病毒，大小约25 nm。小病毒如parvovirus/φX174约25nm。 Scale bar=25 nm。假设放大倍率: ×4×10^4 (1cm = 250nm)。关键词: size scale, 25 nm, scale bar</desc>
+  <desc id="d-size_25nm_virus">尺度图标：25nm小病毒，大小约25 nm。小病毒如parvovirus/φX174约25nm。 Scale bar=25 nm。假设放大倍率: ×4×10^4 (1cm = 250nm)。</desc>
   <g id="layer-body-size_25nm_virus" data-name="body">
     <!-- Small virus (parvovirus ~25nm) -->
     <polygon points="40,25 50,30 50,42 40,47 30,42 30,30" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>

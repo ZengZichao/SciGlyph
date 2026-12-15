@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-population-genomics" role="img" aria-labelledby="t-ne_bottleneck d-ne_bottleneck" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-ne_bottleneck d-ne_bottleneck" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="有效群体大小瓶颈与恢复" data-name-en="Ne bottleneck and recovery" data-tags="ne,bottleneck,heterozygosity,recovery,有效群体大小瓶颈与恢复,ne bottleneck and recovery,and">
 <title id="t-ne_bottleneck">有效群体大小瓶颈与恢复 / Ne bottleneck and recovery</title>
-<desc id="d-ne_bottleneck">Ne随时间阶跃下降加recovery双曲线；叠加杂合度(Het)下冲：瓶颈后仅部分恢复，终值低于瓶颈前水平（杂合度损失不可在短期内完全重建）。schematic, not to scale. 关键词: Ne, bottleneck, heterozygosity, recovery</desc>
+<desc id="d-ne_bottleneck">Ne随时间阶跃下降加recovery双曲线；叠加杂合度(Het)下冲：瓶颈后仅部分恢复，终值低于瓶颈前水平（杂合度损失不可在短期内完全重建）。schematic, not to scale.</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="600.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="300.0" y="22.0" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Ne Bottleneck &amp; Recovery</text>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="差分对" data-name-en="transistor-pair-diff" data-cat="physics-electronics" aria-labelledby="t-29 d-29" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="差分对" data-name-en="Transistor-Pair-Diff" data-cat="11-diagrams-charts" aria-labelledby="t-29 d-29" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="差分对,晶体管对,模拟电路,transistor-pair-diff,transistor,pair,diff">
   <title id="t-29">差分对 / Transistor-Pair-Diff</title>
   <desc id="d-29">差分对：两管独立基极输入、共发射极汇流条接尾电流源并接地，集电极为两个差分输出端</desc>
   <g id="g-29-差分对">

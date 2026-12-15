@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-cell-envelope" role="img" aria-labelledby="t-omv d-omv" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-omv d-omv" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="外膜囊泡" data-name-en="Outer membrane vesicle" data-tags="omv,budding,lps,外膜囊泡,outer membrane vesicle,outer,membrane,vesicle">
   <title id="t-omv">外膜囊泡 / Outer membrane vesicle</title>
-  <desc id="d-omv">Outer membrane vesicle budding with LPS and neck connection 关键词: OMV, budding, LPS</desc>
+  <desc id="d-omv">外膜囊泡：细胞与微生物形态结构 · 细胞包膜类插画素材，表现外膜囊泡，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <path d="M15,30 Q50,25 85,30" fill="#2E86AB" stroke="#2E86AB" stroke-width="2" stroke-linecap="round" data-pp="bacteria"/>

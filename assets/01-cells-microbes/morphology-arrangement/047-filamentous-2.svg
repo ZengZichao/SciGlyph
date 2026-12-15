@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-morphology" role="img" aria-labelledby="t-filamentous d-filamentous" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-filamentous">丝状菌 / Filamentous</title>
-  <desc id="d-filamentous">丝状生长的细菌。图中标注的长度为量级示例(示意, not to scale)。关键词: filamentous, long filament</desc>
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-filamentous d-filamentous" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="丝状菌（微生物图谱）" data-name-en="Filamentous (Atlas)" data-tags="filamentous,long filament,丝状菌">
+  <title id="t-filamentous">丝状菌（微生物图谱） / Filamentous (Atlas)</title>
+  <desc id="d-filamentous">丝状生长的细菌。图中标注的长度为量级示例(示意, not to scale)。</desc>
   
   <g id="layer-body-1" data-name="body">
     <rect x="10" y="44" width="80" height="12" rx="6" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/>

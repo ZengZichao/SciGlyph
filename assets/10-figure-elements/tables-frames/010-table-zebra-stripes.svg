@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="斑马纹隔行浅灰" data-name-en="table-zebra-stripes" data-cat="tables-frames" aria-labelledby="t-10 d-10" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="斑马纹隔行浅灰" data-name-en="Table-Zebra-Stripes" data-cat="10-figure-elements" aria-labelledby="t-10 d-10" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="斑马纹,隔行变色,表格样式,斑马纹隔行浅灰,table-zebra-stripes,table,zebra,stripes">
   <title id="t-10">斑马纹隔行浅灰 / Table-Zebra-Stripes</title>
-  <desc id="d-10">斑马纹隔行变色表格</desc>
+  <desc id="d-10">斑马纹隔行变色表格；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-10-斑马纹隔行浅灰">
     <line x1="40" y1="40" x2="280" y2="40" stroke="#1B2733" stroke-width="2" fill="none"/>
     <line x1="40" y1="65" x2="280" y2="65" stroke="#1B2733" stroke-width="1.5" fill="none"/>

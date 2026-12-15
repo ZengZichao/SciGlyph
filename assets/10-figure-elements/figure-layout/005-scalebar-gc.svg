@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-figure-layout" role="img" aria-labelledby="t-05_scalebar_gc d-05_scalebar_gc" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-05_scalebar_gc d-05_scalebar_gc" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="10-figure-elements" data-series="atlas" data-name-zh="GC%尺" data-name-en="GC% 30-70" data-tags="gc content,scalebar,gc%尺,gc% 30-70">
   <title id="t-05_scalebar_gc">GC%尺 / GC% 30-70</title>
-  <desc id="d-05_scalebar_gc">GC含量 30-70% 比例尺。骨架，配合基因组特征图使用。关键词: GC content, scalebar</desc>
+  <desc id="d-05_scalebar_gc">GC含量 30-70% 比例尺。骨架，配合基因组特征图使用。</desc>
   <g id="layer-body" data-name="body">
     <line x1="10" y1="40" x2="90" y2="40" stroke="#1B2733" data-pp="ink" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
     <line x1="10" y1="35" x2="10" y2="45" stroke="#1B2733" data-pp="ink" stroke-width="1" stroke-linecap="round"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-hot-plate-stirrer" data-cat="hc" data-spec="128"
-     data-tags="hot-plate,stirrer,heating,magnetic,lab" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hc-hot-plate-stirrer" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="hot-plate,stirrer,heating,magnetic,lab,加热搅拌台,hot plate stirrer,hot,plate" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="加热搅拌台" data-name-en="Hot Plate Stirrer">
   <title id="t">加热搅拌台 / Hot Plate Stirrer</title>
   <desc id="d">加热搅拌台：面板+旋钮+数字屏+搅拌子旋转箭头</desc>
   <g transform="translate(0,-25)" id="body"><path d="M20 70 L108 70 L108 108 Q108 116 100 116 L28 116 Q20 116 20 108 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     role="img" aria-labelledby="t-39 d-39" class="pp-diagram pp-tree-decor" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-39 d-39" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="缺失数据斜纹" data-name-en="Missing Data Hatching" data-tags="tree decoration,missing data hatch,observed vs missing,hatching,incomplete data,缺失数据斜纹,missing data hatching,missing,data,hatch">
   <title id="t-39">缺失数据斜纹 / Missing Data Hatching</title>
   <desc id="d-39">装饰零件，贴到树上用。树末端对齐性状矩阵，实心=已测、斜纹=缺失数据。</desc>
   <rect x="0" y="0" width="400" height="400" fill="#F4F1EA" data-pp="bg"/>

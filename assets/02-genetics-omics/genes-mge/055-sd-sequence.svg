@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-55_sd_sequence d-55_sd_sequence" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-55_sd_sequence d-55_sd_sequence" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="SD序列(RBS)" data-name-en="Shine-Dalgarno Sequence (RBS)" data-tags="shine-dalgarno,rbs,ribosome binding,16s rrna,translation initiation,sd序列(rbs),shine-dalgarno sequence (rbs),shine,dalgarno,sequence">
   <title id="t-55_sd_sequence">SD序列(RBS) / Shine-Dalgarno Sequence (RBS)</title>
-  <desc id="d-55_sd_sequence">核糖体结合位点: SD序列(AGGAGG)与16S rRNA 3'端互补。决定翻译起始效率。关键词: Shine-Dalgarno, RBS, ribosome binding, 16S rRNA, translation initiation</desc>
+  <desc id="d-55_sd_sequence">核糖体结合位点: SD序列(AGGAGG)与16S rRNA 3'端互补。决定翻译起始效率。</desc>
   <g id="layer-body" data-name="body">
     <line x1="5" y1="40" x2="95" y2="40" stroke="#6C3FA0" data-pp="gene" stroke-width="2"/>
     <rect x="30" y="35" width="20" height="10" fill="#00857A" data-pp="metabolism" fill-opacity="0.4"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-eco-interactions" role="img" aria-labelledby="t-cyanobacterial_bloom d-cyanobacterial_bloom" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-cyanobacterial_bloom d-cyanobacterial_bloom" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="蓝细菌水华" data-name-en="Cyanobacterial Bloom" data-tags="cyanobacterial bloom,microcystis,eutrophication,microcystin,toxin,harmful algal bloom,蓝细菌水华,cyanobacterial,bloom">
   <title id="t-cyanobacterial_bloom">蓝细菌水华 / Cyanobacterial Bloom</title>
-  <desc id="d-cyanobacterial_bloom">蓝细菌水华: 富营养化导致微囊藻等大量繁殖, 产生毒素。关键词: cyanobacterial bloom, Microcystis, eutrophication, microcystin, toxin, harmful algal bloom</desc>
+  <desc id="d-cyanobacterial_bloom">蓝细菌水华: 富营养化导致微囊藻等大量繁殖, 产生毒素。</desc>
   <g id="layer-body" data-name="body">
     <rect x="15" y="25" width="70" height="45" rx="3" fill="#00857A" fill-opacity="0.2" stroke="#1B2733" stroke-width="1.5" data-pp="metabolism"/>
     <circle cx="30" cy="40" r="5" fill="#00857A" data-pp="metabolism"/>

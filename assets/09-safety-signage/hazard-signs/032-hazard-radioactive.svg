@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-hazard-radioactive" data-cat="hz" data-spec="128"
-     data-tags="radioactive,radiation,trefoil,辐射,放射性" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-hazard-radioactive" data-cat="09-safety-signage" data-spec="128"
+     data-tags="radioactive,radiation,trefoil,辐射,放射性,电离辐射标志,radioactive trefoil,hazard" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="电离辐射标志" data-name-en="Radioactive Trefoil">
   <title id="t">电离辐射标志 / Radioactive Trefoil</title>
   <desc id="d">标准电离辐射三叶形标志：60°扇叶+中心圆。</desc>
   <g id="body"><circle cx="64" cy="64" r="48" fill="#F5A623" stroke="#1B2733" stroke-width="2.5" data-ls="warn" data-ls-stroke="stroke"/>

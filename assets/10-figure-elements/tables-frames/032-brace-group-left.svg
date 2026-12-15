@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="左侧大括号" data-name-en="brace-group-left" data-cat="tables-frames" aria-labelledby="t-32 d-32" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="左侧大括号" data-name-en="Brace-Group-Left" data-cat="10-figure-elements" aria-labelledby="t-32 d-32" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="大括号,左侧,分组标记,左侧大括号,brace-group-left,brace,group,left">
   <title id="t-32">左侧大括号 / Brace-Group-Left</title>
-  <desc id="d-32">左侧大括号分组</desc>
+  <desc id="d-32">左侧大括号分组；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-32-左侧大括号" transform="translate(104,20)">
     <line x1="50" y1="50" x2="40" y2="50" stroke="#1B2733" stroke-width="1.5" fill="none"/>
     <line x1="40" y1="50" x2="40" y2="100" stroke="#1B2733" stroke-width="1.5" fill="none"/>

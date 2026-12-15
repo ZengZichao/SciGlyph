@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ls-tem-column" data-cat="ls" data-spec="128"
-     data-tags="tem,electron,microscope,lens,vacuum,imaging" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ls-tem-column" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="tem,electron,microscope,lens,vacuum,imaging,透射电子显微镜,transmission electron microscope,transmission,column" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="透射电子显微镜" data-name-en="Transmission Electron Microscope">
   <title id="t">透射电子显微镜 / Transmission Electron Microscope</title>
   <desc id="d">透射电子显微镜：电子枪、电磁透镜、样品室、荧光屏。</desc>
   <g id="body">

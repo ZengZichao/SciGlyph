@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-mic_plate d-mic_plate" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-mic_plate d-mic_plate" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="MIC稀释板" data-name-en="MIC Broth Dilution" data-tags="mic,microdilution,broth,minimum inhibitory concentration,mic稀释板,mic broth dilution,dilution,plate">
   <title id="t-mic_plate">MIC稀释板 / MIC Broth Dilution</title>
-  <desc id="d-mic_plate">微量肉汤稀释法测MIC: 多孔板系列稀释抗生素(孔数为示意), 判定最低抑菌浓度。关键词: MIC, microdilution, broth, minimum inhibitory concentration</desc>
+  <desc id="d-mic_plate">微量肉汤稀释法测MIC: 多孔板系列稀释抗生素(孔数为示意), 判定最低抑菌浓度。</desc>
   <g id="layer-body" data-name="body">
     <rect x="12" y="20" width="76" height="50" rx="3" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>
     <circle cx="22" cy="32" r="4" fill="#C42D2D" fill-opacity="0.6" data-pp="alert"/>

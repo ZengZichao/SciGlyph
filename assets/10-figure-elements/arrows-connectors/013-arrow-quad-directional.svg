@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="四向箭头" data-name-en="arrow quad directional" data-cat="arrows-connectors" aria-labelledby="t-13 d-13" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="四向箭头" data-name-en="Arrow Quad Directional" data-cat="10-figure-elements" aria-labelledby="t-13 d-13" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="arrow,quad,directional,four-way,四向箭头,arrow quad directional">
   <title id="t-13">四向箭头 / Arrow Quad Directional</title>
-  <desc id="d-13">四方向指示箭头</desc>
+  <desc id="d-13">四方向指示箭头；图版构件 · 箭头与连接件类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-13-四向箭头">
     <rect x="57" y="20" width="6" height="80" fill="#1B2733"/>
     <rect x="20" y="57" width="80" height="6" fill="#1B2733"/>

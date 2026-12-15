@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="an-gc-system" data-cat="an" data-spec="128"
-     data-tags="gc,gas,chromatography,system,injector,detector,column" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="an-gc-system" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="gc,gas,chromatography,system,injector,detector,column,气相色谱系统,gc system" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="气相色谱系统" data-name-en="GC System">
   <title id="t">气相色谱系统 / GC System</title>
   <desc id="d">气相色谱完整系统：载气→进样口→色谱柱→检测器→数据系统。</desc>
   <g id="body">

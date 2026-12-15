@@ -123,6 +123,7 @@ def main():
             if tiles:
                 sheet(tiles, sheets / f"{cat.name}__{sub.name}__p{page:02d}.png",
                       f"{cat.name}/{sub.name}  page {page}")
+    (ROOT / "qa/render").mkdir(parents=True, exist_ok=True)
     (ROOT / "qa/render/render-failures.json").write_text(
         json.dumps(failures, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"渲染成功 {n_ok}，失败 {len(failures)}；接触表目录 {sheets.relative_to(ROOT)}")

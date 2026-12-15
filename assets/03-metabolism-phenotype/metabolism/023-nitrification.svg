@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-23_nitrification d-23_nitrification" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-23_nitrification d-23_nitrification" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="硝化作用" data-name-en="Nitrification" data-tags="amo,hao,nxr,nitrification,硝化作用">
   <title id="t-23_nitrification">硝化作用 / Nitrification</title>
-  <desc id="d-23_nitrification">两步硝化: 氨→羟胺→亚硝酸(Amo/Hao, 氨氧化菌AOB如Nitrosomonas); 亚硝酸→硝酸(Nxr, 亚硝酸氧化菌NOB如Nitrobacter/Nitrospira)。关键词: amo, hao, nxr, nitrification</desc>
+  <desc id="d-23_nitrification">两步硝化: 氨→羟胺→亚硝酸(Amo/Hao, 氨氧化菌AOB如Nitrosomonas); 亚硝酸→硝酸(Nxr, 亚硝酸氧化菌NOB如Nitrobacter/Nitrospira)。</desc>
   <defs>
     <marker id="pp23__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-generalized_transduction d-generalized_transduction" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-generalized_transduction d-generalized_transduction" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="普遍性转导" data-name-en="Generalized transduction packaging error" data-tags="generalized transduction,packaging error,transducing particle,p1,p22,普遍性转导,generalized transduction packaging error,generalized,transduction,packaging">
   <title id="t-generalized_transduction">普遍性转导 / Generalized transduction packaging error</title>
-  <desc id="d-generalized_transduction">普遍性转导：裂解期噬菌体错误包装宿主DNA片段(而非噬菌体DNA)形成转导颗粒。感染新宿主后可转移任意基因。关键词: generalized transduction, packaging error, transducing particle, P1, P22</desc>
+  <desc id="d-generalized_transduction">普遍性转导：裂解期噬菌体错误包装宿主DNA片段(而非噬菌体DNA)形成转导颗粒。感染新宿主后可转移任意基因。</desc>
   <g id="layer-body-generalized_transduction" data-name="body">
     <!-- Donor cell lysing -->
     <rect x="5" y="30" width="25" height="15" rx="7" ry="7" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1" stroke-dasharray="2,1"/>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="胶束" data-name-en="Lipid Micelle" data-cat="natural-sciences" aria-labelledby="t-22 d-22" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="胶束" data-name-en="Lipid Micelle" data-cat="02-genetics-omics" aria-labelledby="t-22 d-22" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="micelle,lipid,self-assembly,胶束,lipid micelle">
   <title id="t-22">胶束 / Lipid Micelle</title>
-  <desc id="d-22">展示磷脂胶束结构</desc>
+  <desc id="d-22">展示磷脂胶束结构；遗传信息与组学 · 分子结构类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-22-胶束">
     <circle cx="60" cy="60" r="35" fill="none" stroke="#E69F00" stroke-width="1.5" data-drole="series-1"/>
     <circle cx="60" cy="22" r="6" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" stroke-dasharray="6 3" data-drole="series-2"/>

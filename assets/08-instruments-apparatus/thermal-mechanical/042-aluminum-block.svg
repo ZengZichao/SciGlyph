@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-aluminum-block" data-cat="hc" data-spec="128"
-     data-tags="aluminum,block,heating,incubation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hc-aluminum-block" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="aluminum,block,heating,incubation,铝块加热器,aluminum heating block" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="铝块加热器" data-name-en="Aluminum Heating Block">
   <title id="t">铝块加热器 / Aluminum Heating Block</title>
   <desc id="d">四孔铝制加热块，用于恒温孵育</desc>
   <g transform="translate(0,-17)" id="body"><path d="M24 50 L104 50 L104 108 Q104 116 96 116 L32 116 Q24 116 24 108 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

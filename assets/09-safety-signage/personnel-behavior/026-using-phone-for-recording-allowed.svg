@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="pp-using-phone-for-recording-allowed" data-cat="pp" data-spec="128"
-     data-tags="phone,recording,photo,allowed,documentation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pp-using-phone-for-recording-allowed" data-cat="09-safety-signage" data-spec="128"
+     data-tags="phone,recording,photo,allowed,documentation,手机拍照记录允许,using phone for recording allowed,using,for" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="手机拍照记录允许" data-name-en="Using Phone for Recording Allowed">
   <title id="t">手机拍照记录允许 / Using Phone for Recording Allowed</title>
   <desc id="d">允许使用手机拍照记录实验结果。</desc>
   

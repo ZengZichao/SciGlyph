@@ -75,7 +75,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 120 120",
-   "desc": "8 个叶端按 45° 等角度均分绕圆心一整圈，根位于圆心，分支沿半径逐级向外辐射（16/32/48），虚线圆沿叶端圆标示环状排序。关键词: 放射树, 圆周, 扇形, 叶端角度均分, radial",
+   "desc": "8 个叶端按 45° 等角度均分绕圆心一整圈，根位于圆心，分支沿半径逐级向外辐射（16/32/48），虚线圆沿叶端圆标示环状排序。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -871,7 +871,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合 IQ-TREE/GTDB-Tk 输出使用。枝长正比于替换数/位点(subs/site)，比例尺 100 px = 0.1 subs/site。 关键词: phylogenetic tree, rect phylogram, Rectangular, IQ-TREE, GTDB-Tk, skeleton template",
+   "desc": "骨架，配合 IQ-TREE/GTDB-Tk 输出使用。枝长正比于替换数/位点(subs/site)，比例尺 100 px = 0.1 subs/site。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -922,7 +922,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合 iTOL/FastTree 输出使用。环形放射状系统发育树。 关键词: phylogenetic tree, circular tree, iTOL, FastTree, skeleton template, phylogenetics",
+   "desc": "骨架，配合 iTOL/FastTree 输出使用。环形放射状系统发育树。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -947,7 +947,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合 IQ-TREE 输出使用。扇形系统发育树(约240°扇区，非整圆)，环形布局的变体。 关键词: phylogenetic tree, fan tree, sector, IQ-TREE, skeleton template, phylogenetics",
+   "desc": "骨架，配合 IQ-TREE 输出使用。扇形系统发育树(约240°扇区，非整圆)，环形布局的变体。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -971,7 +971,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合 FastTree 输出使用。斜生对角线系统发育树。 关键词: phylogenetic tree, diagonal tree, FastTree, skeleton template, phylogenetics",
+   "desc": "骨架，配合 FastTree 输出使用。斜生对角线系统发育树。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1049,7 +1049,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "Unrooted star tree with 12 tips, branch length rings, and non-overlapping labels. 关键词: phylogenetic tree, unrooted star, tips, branch, length, rings, non-overlapping",
+   "desc": "无根星状树：系统发育与进化 · 树骨架类示意图表素材，表现无根星状树，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1075,7 +1075,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合 GTDB/NCBI 分类使用。三域树带LUCA根、Bacteria/Archaea/Eukaryote三色带(真核为独立域，色带互不重叠)。 关键词: phylogenetic tree, three domain tree, Three-domain, GTDB, NCBI, LUCA, Bacteria, Archaea, Eukaryote, skeleton template",
+   "desc": "骨架，配合 GTDB/NCBI 分类使用。三域树带LUCA根、Bacteria/Archaea/Eukaryote三色带(真核为独立域，色带互不重叠)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1101,7 +1101,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合Williams et al. 2013 (Nature 504:231-236)使用。两域假说：真核生物起源于古菌内部，与TACK(eocyte)支构成姐妹群。 关键词: phylogenetic tree, eocyte hypothesis, Williams, TACK, two-domain, skeleton template",
+   "desc": "骨架，配合Williams et al. 2013 (Nature 504:231-236)使用。两域假说：真核生物起源于古菌内部，与TACK(eocyte)支构成姐妹群。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1127,7 +1127,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合Woese 1990经典三域模型使用。细菌、古菌、真核三域并列。 关键词: phylogenetic tree, three domains classical, Three-domains, Woese, skeleton template",
+   "desc": "骨架，配合Woese 1990经典三域模型使用。细菌、古菌、真核三域并列。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1153,7 +1153,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合Zaremba-Niedzwiedzka et al. 2017使用。E3假说：Asgard古菌与真核生物构成姐妹群（E2模型则将真核嵌入Heimdallarchaeia内，假说之一）。 关键词: phylogenetic tree, asgard sister, Asgard-Eukaryote, Zaremba-Niedzwiedzka, AsgardA, skeleton template",
+   "desc": "骨架，配合Zaremba-Niedzwiedzka et al. 2017使用。E3假说：Asgard古菌与真核生物构成姐妹群（E2模型则将真核嵌入Heimdallarchaeia内，假说之一）。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1231,7 +1231,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合PhyloPhlAn/GTDB-Tk使用。左：16S树把 A、B 聚为一支；右：多基因标记树把 A、C 聚为一支（拓扑冲突），D、E 两树一致。同色底=两树中发生挪动的并系。 关键词: phylogenetic tree, 16s mltree compare, MLS, PhyloPhlAn, GTDB-Tk, skeleton template",
+   "desc": "骨架，配合PhyloPhlAn/GTDB-Tk使用。左：16S树把 A、B 聚为一支；右：多基因标记树把 A、C 聚为一支（拓扑冲突），D、E 两树一致。同色底=两树中发生挪动的并系。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1256,7 +1256,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合PhyloPhlAn/CheckM使用。标记基因串联(supermatrix/超级矩阵法)后建树；注意supermatrix(先串联后建树)不同于supertree(先分别建树再合成)。 关键词: phylogenetic tree, supermatrix, concatenated, PhyloPhlAn, CheckM, skeleton template",
+   "desc": "骨架，配合PhyloPhlAn/CheckM使用。标记基因串联(supermatrix/超级矩阵法)后建树；注意supermatrix(先串联后建树)不同于supertree(先分别建树再合成)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1282,7 +1282,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合IQ-TREE/RAxML使用。最大似然法推断的系统发育树。 关键词: phylogenetic tree, ml tree, Maximum, Likelihood, IQ-TREE, RAxML, skeleton template, phylogenetics",
+   "desc": "骨架，配合IQ-TREE/RAxML使用。最大似然法推断的系统发育树。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1308,7 +1308,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合MEGA/PHYLIP使用。邻接法(NJ)推断的系统发育树：基于距离矩阵，快速但拓扑为近似。 关键词: phylogenetic tree, nj tree, Neighbor-Joining, MEGA, PHYLIP, skeleton template, phylogenetics",
+   "desc": "骨架，配合MEGA/PHYLIP使用。邻接法(NJ)推断的系统发育树：基于距离矩阵，快速但拓扑为近似。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1334,7 +1334,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合MrBayes/BEAST使用。贝叶斯推断法推断的系统发育树。 关键词: phylogenetic tree, bayesian tree, Inference, MrBayes, BEAST, skeleton template, phylogenetics",
+   "desc": "骨架，配合MrBayes/BEAST使用。贝叶斯推断法推断的系统发育树。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1360,7 +1360,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合ASTRAL/Notung使用。左：基因树（每个物种两份拷贝）把 B、C 聚为一支；右：物种树把 A、B 聚为一支——拓扑冲突提示 ILS 或 HGT。紫色底=基因树中的冲突并系。 关键词: phylogenetic tree, gene species discord, Gene-Species, Discordance, ASTRAL, Notung, ILS, HGT, skeleton template",
+   "desc": "骨架，配合ASTRAL/Notung使用。左：基因树（每个物种两份拷贝）把 B、C 聚为一支；右：物种树把 A、B 聚为一支——拓扑冲突提示 ILS 或 HGT。紫色底=基因树中的冲突并系。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1386,7 +1386,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合Notung/TreeFix使用。显示物种形成事件的系统发育树。 关键词: phylogenetic tree, speciation tree, Event, Notung, TreeFix, skeleton template, phylogenetics",
+   "desc": "骨架，配合Notung/TreeFix使用。显示物种形成事件的系统发育树。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1410,7 +1410,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合GTDB-Tk/PhyloPhlAn使用。基于全基因组数据的系统基因组学树。 关键词: phylogenetic tree, phylogenomics tree, GTDB-Tk, PhyloPhlAn, skeleton template",
+   "desc": "骨架，配合GTDB-Tk/PhyloPhlAn使用。基于全基因组数据的系统基因组学树。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1436,7 +1436,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "低分辨/冗余的 clade(进化枝)被折叠为三角形，并标注该 clade 包含的 tip 数目(~5 tips)，右上角小窗是同一 clade 展开后的 5 个 tip，两者数目一致。schematic, not to scale. 关键词: phylogenetic tree, collapsed clade, triangle, clade collapse, tip count annotation, expanded inset, ggtree, iTOL",
+   "desc": "低分辨/冗余的 clade(进化枝)被折叠为三角形，并标注该 clade 包含的 tip 数目(~5 tips)，右上角小窗是同一 clade 展开后的 5 个 tip，两者数目一致。schematic, not to scale.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1444,7 +1444,7 @@
   {
    "file": "057-polytomy-2.svg",
    "name_zh": "多分叉树",
-   "name_en": "Polytomy",
+   "name_en": "Polytomy (Atlas)",
    "tags": [
     "phylogenetic tree",
     "polytomy",
@@ -1458,7 +1458,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "Hard vs soft polytomy 对照（同一批物种 SpA–SpE；soft 列短枝+低支持值，数值为示意）。schematic. 关键词: phylogenetic tree, polytomy, soft, hard, support",
+   "desc": "Hard vs soft polytomy 对照（同一批物种 SpA–SpE；soft 列短枝+低支持值，数值为示意）。schematic.",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1484,7 +1484,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合IQ-TREE使用。阶梯化(ladderized)排列，小分支优先排在一侧。 关键词: phylogenetic tree, ladderized, tip ordering, small clade first, IQ-TREE, FigTree, skeleton template",
+   "desc": "骨架，配合IQ-TREE使用。阶梯化(ladderized)排列，小分支优先排在一侧。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1510,7 +1510,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合IQ-TREE使用。未阶梯化的系统发育树，分支顺序保持原始排列。 关键词: phylogenetic tree, non ladderized, Non-ladderized, IQ-TREE, skeleton template, phylogenetics",
+   "desc": "骨架，配合IQ-TREE使用。未阶梯化的系统发育树，分支顺序保持原始排列。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1536,7 +1536,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合iTOL/ggtree使用。Tip标签按分类群着色。 关键词: phylogenetic tree, tip colored tree, Tip-colored, iTOL, ggtree, skeleton template",
+   "desc": "骨架，配合iTOL/ggtree使用。Tip标签按分类群着色。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1562,7 +1562,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合iTOL使用。Tip标签带方框包围。 关键词: phylogenetic tree, tip label box, label frame, iTOL, ggtree, skeleton template",
+   "desc": "骨架，配合iTOL使用。Tip标签带方框包围。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1588,7 +1588,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，供同行自填标签。无tip标签留白型，方便用户自定义。 关键词: phylogenetic tree, blank labels tree, Blank-label, tip, skeleton template",
+   "desc": "骨架，供同行自填标签。无tip标签留白型，方便用户自定义。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1614,7 +1614,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合GTDB大规模分类使用。200个tip的大型树缩略示意，极细线。 关键词: phylogenetic tree, large tree 200tips, GTDB, skeleton template, thumbnail",
+   "desc": "骨架，配合GTDB大规模分类使用。200个tip的大型树缩略示意，极细线。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1640,7 +1640,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合IQ-TREE/RAxML使用。外群 Out_A 最先分出、其枝以虚线标示，用于确定树根。 关键词: phylogenetic tree, outgroup tree, IQ-TREE, RAxML, Out_A, skeleton template",
+   "desc": "骨架，配合IQ-TREE/RAxML使用。外群 Out_A 最先分出、其枝以虚线标示，用于确定树根。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1666,7 +1666,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合TempEst/BEAST使用。根到tip距离对采样时间的回归线，用于分子钟检验。 关键词: phylogenetic tree, root to tip, Root-to-tip, Regression, TempEst, BEAST, Sampling, time, dist, skeleton template, molecular clock",
+   "desc": "骨架，配合TempEst/BEAST使用。根到tip距离对采样时间的回归线，用于分子钟检验。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1692,7 +1692,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合BEAST/MCMCTree使用。时间校准树带节点95%最高后验密度(HPD)可信区间带(credible interval；贝叶斯后验区间，非频率学派置信区间)。 关键词: phylogenetic tree, time tree, BEAST, MCMCTree, HPD, credible interval, Present, skeleton template, time calibration",
+   "desc": "骨架，配合BEAST/MCMCTree使用。时间校准树带节点95%最高后验密度(HPD)可信区间带(credible interval；贝叶斯后验区间，非频率学派置信区间)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1718,7 +1718,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合BEAST/MCMCTree使用。节点分歧时间带化石校准误差棒。 关键词: phylogenetic tree, fossil clock errors, BEAST, MCMCTree, skeleton template, time calibration",
+   "desc": "骨架，配合BEAST/MCMCTree使用。节点分歧时间带化石校准误差棒。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1743,7 +1743,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合popART/Network使用。星状系统地理单倍型网络，中心为常见单倍型。 关键词: phylogenetic tree, haplotype star, Network, popART, skeleton template",
+   "desc": "骨架，配合popART/Network使用。星状系统地理单倍型网络，中心为常见单倍型。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1768,7 +1768,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合popART使用。环状系统地理单倍型网络。 关键词: phylogenetic tree, haplotype ring, Network, popART, skeleton template",
+   "desc": "骨架，配合popART使用。环状系统地理单倍型网络。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1794,7 +1794,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合popART/TCS使用。分裂状系统地理单倍型网络，显示两个分化支系。 关键词: phylogenetic tree, haplotype split, Network, popART, TCS, skeleton template",
+   "desc": "骨架，配合popART/TCS使用。分裂状系统地理单倍型网络，显示两个分化支系。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1820,7 +1820,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合Network/PopART使用。中介连接法(MJ)构建的单倍型网络。 关键词: phylogenetic tree, median joining, Median-Joining, Network, PopART, MV1, MV2, MV3, skeleton template",
+   "desc": "骨架，配合Network/PopART使用。中介连接法(MJ)构建的单倍型网络。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1846,7 +1846,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "Splits graph network with box, alternative paths, and split support values. 关键词: phylogenetic tree, splits graph, network, alternative, paths, support, Conflicting",
+   "desc": "Splits分裂图：系统发育与进化 · 树骨架类示意图表素材，表现splits分裂图，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1872,7 +1872,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合PhyloNet/SplitsTree使用。显示重组/水平转移事件的系统发育网络。 关键词: phylogenetic tree, phylo network recomb, PhyloNet, SplitsTree, skeleton template, phylogenetics",
+   "desc": "骨架，配合PhyloNet/SplitsTree使用。显示重组/水平转移事件的系统发育网络。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1898,7 +1898,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合ICTV/PhaGCNS使用。有尾病毒(class Caudoviricetes)分类树，tip 按尾型分组：Myo=肌尾型、Siph=长尾型、Pod=短尾型、Auto=Autographiviridae。旧称“目 Caudovirales”已被 ICTV 废止，仅作历史名保留在本描述中。绿色带=形态群 A(肌尾/长尾)，紫色带=形态群 B(短尾/自转录型)，色带仅区分分支群，不表示宿主域。 关键词: tailed virus, Caudoviricetes, Caudovirales obsolete, ICTV, phage taxonomy, Myoviridae, Siphoviridae, Podoviridae, Autographiviridae, skeleton template",
+   "desc": "骨架，配合ICTV/PhaGCNS使用。有尾病毒(class Caudoviricetes)分类树，tip 按尾型分组：Myo=肌尾型、Siph=长尾型、Pod=短尾型、Auto=Autographiviridae。旧称“目 Caudovirales”已被 ICTV 废止，仅作历史名保留在本描述中。绿色带=形态群 A(肌尾/长尾)，紫色带=形态群 B(短尾/自转录型)，色带仅区分分支群，不表示宿主域。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1924,7 +1924,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合CRISPRCasFinder/CRISPRdb使用。基于CRISPR spacer相似度的谱系树。 关键词: phylogenetic tree, crispr lineage, CRISPRCasFinder, CRISPRdb, spacer, StrA1, StrA2, skeleton template",
+   "desc": "骨架，配合CRISPRCasFinder/CRISPRdb使用。基于CRISPR spacer相似度的谱系树。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1950,7 +1950,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合fastANI/GTDB-Tk使用。ANI阈值(95%)下的基因组种簇状树。 关键词: phylogenetic tree, ani species tree, Cluster, fastANI, GTDB-Tk, skeleton template",
+   "desc": "骨架，配合fastANI/GTDB-Tk使用。ANI阈值(95%)下的基因组种簇状树。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1976,7 +1976,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合GTDB-Tk/SILVA使用。16S rRNA与MAGs混合树，未培养分支用虚线表示。 关键词: phylogenetic tree, 16s mags mixed, 16S+MAGs, GTDB-Tk, SILVA, rRNA, skeleton template",
+   "desc": "骨架，配合GTDB-Tk/SILVA使用。16S rRNA与MAGs混合树，未培养分支用虚线表示。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -2001,7 +2001,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，供多面板比对使用。小型缩略树，适合放在多面板图的一格中。 关键词: phylogenetic tree, thumbnail tree, multi-panel figure, small tree, skeleton template",
+   "desc": "骨架，供多面板比对使用。小型缩略树，适合放在多面板图的一格中。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -2027,7 +2027,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合TreeFix/RAxML使用。同一无根树 ((A,B),C)：左图在 A 枝定根得 (A,(B,C))，右图在 B 枝定根得 (B,(A,C))——根位置改变有根拓扑的对照图。 关键词: phylogenetic tree, root position compare, TreeFix, RAxML, skeleton template",
+   "desc": "骨架，配合TreeFix/RAxML使用。同一无根树 ((A,B),C)：左图在 A 枝定根得 (A,(B,C))，右图在 B 枝定根得 (B,(A,C))——根位置改变有根拓扑的对照图。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -2053,7 +2053,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合Jane/CoRe-PA使用。宿主-寄生虫共系统发育双树配对图。 关键词: phylogenetic tree, cophylo tree, Cophylogenetic, Jane, CoRe-PA, Host, Parasite, skeleton template, phylogenetics",
+   "desc": "骨架，配合Jane/CoRe-PA使用。宿主-寄生虫共系统发育双树配对图。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -2079,7 +2079,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合iTOL使用。环形树tip按分类群着色。 关键词: phylogenetic tree, circular colored, iTOL, tip, skeleton template",
+   "desc": "骨架，配合iTOL使用。环形树tip按分类群着色。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -2105,7 +2105,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-skeletons",
    "canvas": "0 0 600 400",
-   "desc": "骨架，配合GTDB使用。三域扇形系统发育树(约240°扇区，非整圆)。 关键词: phylogenetic tree, fan three domain, sector, Three-domain, GTDB, skeleton template, phylogenetics",
+   "desc": "骨架，配合GTDB使用。三域扇形系统发育树(约240°扇区，非整圆)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

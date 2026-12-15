@@ -1,4 +1,4 @@
-<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-cat="11-diagrams-charts" data-series="icon24" data-name-zh="浮球液位开关" data-name-en="Sensor Level Float Switch" data-tags="浮球液位开关,sensor level float switch,sensor,level,float,switch">
   <title id="t">浮球液位开关 / Sensor Level Float Switch</title>
   <desc id="d">杆+枢轴+浮球+容器液面虚线</desc>
   <line x1="12" y1="3" x2="12" y2="18"/>

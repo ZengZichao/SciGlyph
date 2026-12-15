@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="el-zener-diode" data-cat="el" data-spec="128"
-     data-tags="zener,diode,voltage,regulator,稳压管" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">稳压二极管 / Zener Diode</title>
+     data-id="el-zener-diode" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="zener,diode,voltage,regulator,稳压管,稳压二极管,zener diode" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="稳压二极管（实验室流程与设备）" data-name-en="Zener Diode">
+  <title id="t">稳压二极管（实验室流程与设备） / Zener Diode</title>
   <desc id="d">稳压二极管符号：三角形+折弯线。</desc>
   <g id="body"><line x1="10" y1="64" x2="44" y2="64" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
     <path d="M44 44 L44 84 L80 64Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

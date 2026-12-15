@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-virology" role="img" aria-labelledby="t-anti_crispr d-anti_crispr" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-anti_crispr d-anti_crispr" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="抗CRISPR蛋白" data-name-en="Anti-CRISPR protein blocks Cas" data-tags="anti-crispr,acr,cas inhibition,phage defense evasion,抗crispr蛋白,anti-crispr protein blocks cas,anti,crispr,protein,blocks">
   <title id="t-anti_crispr">抗CRISPR蛋白 / Anti-CRISPR protein blocks Cas</title>
-  <desc id="d-anti_crispr">抗CRISPR(Acr)蛋白：噬菌体编码的小蛋白，通过模拟DNA底物、二聚化Cas、或阻断crRNA加载等方式抑制CRISPR-Cas系统。关键词: anti-CRISPR, Acr, Cas inhibition, phage defense evasion</desc>
+  <desc id="d-anti_crispr">抗CRISPR(Acr)蛋白：噬菌体编码的小蛋白，通过模拟DNA底物、二聚化Cas、或阻断crRNA加载等方式抑制CRISPR-Cas系统。</desc>
   <g id="layer-body-anti_crispr" data-name="body">
     
     <rect x="10" y="35" width="35" height="15" rx="3" ry="3" fill="#00857A" data-pp="metabolism" stroke="#1B2733" stroke-width="1.5" />

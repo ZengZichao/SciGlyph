@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="lb-flag-label-tent-desk" data-cat="lb" data-spec="160"
-     data-tags="flag,label,tent,desk,sign,name-plate" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lb-flag-label-tent-desk" data-cat="10-figure-elements" data-spec="160"
+     data-tags="flag,label,tent,desk,sign,name-plate,台式三角签牌,flag label tent desk" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="台式三角签牌" data-name-en="Flag Label Tent Desk">
   <title id="t">台式三角签牌 / Flag Label Tent Desk</title>
-  <desc id="d">台式三角签牌。</desc>
+  <desc id="d">台式三角签牌；图版构件 · 标签与标牌类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body">
     <path d="M40,70 L80,20 L120,70 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <path d="M40,70 L80,76 L120,70 L80,70 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

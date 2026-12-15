@@ -117,7 +117,7 @@
   },
   {
    "file": "005-metagenomics.svg",
-   "name_zh": "宏基因组",
+   "name_zh": "宏基因组（经典科研插画）",
    "name_en": "Metagenomics",
    "tags": [
     "宏基因组",
@@ -164,7 +164,7 @@
   {
    "file": "007-culturomics.svg",
    "name_zh": "培养组学分离芯片",
-   "name_en": "Culturomics",
+   "name_en": "Culturomics (Classic)",
    "tags": [
     "培养组学",
     "分离芯片",
@@ -188,7 +188,7 @@
   {
    "file": "008-single-cell-genomics.svg",
    "name_zh": "单细胞基因组",
-   "name_en": "Single-Cell Genomics",
+   "name_en": "Single-Cell Genomics (Classic)",
    "tags": [
     "单细胞基因组",
     "微液滴",

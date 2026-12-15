@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-founder_effect d-founder_effect" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-founder_effect d-founder_effect" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="奠基者效应" data-name-en="Founder Effect" data-tags="founder,effect,migration,allele,bottleneck,奠基者效应,founder effect">
 <title id="t-founder_effect">Founder Effect</title>
-<desc id="d-founder_effect">A few migrants establish a new population, shifting allele frequencies. Keywords: founder effect, migration, allele, bottleneck</desc>
+<desc id="d-founder_effect">A few migrants establish a new population, shifting allele frequencies.</desc>
 <defs>
 <marker id="pp22__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink"/>

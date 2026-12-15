@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-sanger_seq d-sanger_seq" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-sanger_seq d-sanger_seq" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="Sanger测序" data-name-en="Sanger Sequencing" data-tags="sanger,sequencing,chromatogram,ddntp,four colors,capillary,sanger测序,sanger sequencing,seq">
   <title id="t-sanger_seq">Sanger测序 / Sanger Sequencing</title>
-  <desc id="d-sanger_seq">Sanger双脱氧链终止法测序峰图: 四色荧光峰代表A/T/G/C碱基。关键词: Sanger, sequencing, chromatogram, ddNTP, four colors, capillary</desc>
+  <desc id="d-sanger_seq">Sanger双脱氧链终止法测序峰图: 四色荧光峰代表A/T/G/C碱基。</desc>
   <g id="layer-body" data-name="body">
     <rect x="10" y="20" width="80" height="50" rx="2" fill="#F4F1EA" stroke="#1B2733" stroke-width="1" data-pp="bg"/>
     <path d="M15,60 L15,45 L20,42 L22,38 L24,45 L28,60" fill="#00857A" fill-opacity="0.7" data-pp="metabolism"/>

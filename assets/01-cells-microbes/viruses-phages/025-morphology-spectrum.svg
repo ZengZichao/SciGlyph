@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-morphology_spectrum d-morphology_spectrum" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-morphology_spectrum d-morphology_spectrum" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="病毒形态谱" data-name-en="Virus morphology spectrum" data-tags="virus morphology,icosahedral,helical,enveloped,complex,病毒形态谱,virus morphology spectrum,virus,morphology,spectrum">
   <title id="t-morphology_spectrum">病毒形态谱 / Virus morphology spectrum</title>
-  <desc id="d-morphology_spectrum">病毒四种基本形态：二十面体对称(icosahedral)、螺旋对称(helical/filament)、包膜多形性(enveloped pleomorphic)、复杂头尾复合体(complex head-tail)。关键词: virus morphology, icosahedral, helical, enveloped, complex</desc>
+  <desc id="d-morphology_spectrum">病毒四种基本形态：二十面体对称(icosahedral)、螺旋对称(helical/filament)、包膜多形性(enveloped pleomorphic)、复杂头尾复合体(complex head-tail)。</desc>
   <g id="layer-body-morphology_spectrum" data-name="body">
     <!-- Icosahedral -->
     <polygon points="15,15 22,20 22,30 15,35 8,30 8,20" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1" stroke-linejoin="round"/>

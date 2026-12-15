@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-33_mutation_types d-33_mutation_types" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-33_mutation_types d-33_mutation_types" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="突变类型" data-name-en="Mutation Types" data-tags="mutation,point,insertion,deletion,inversion,duplication,synonymous,突变类型,mutation types,types">
   <title id="t-33_mutation_types">突变类型 / Mutation Types</title>
-  <desc id="d-33_mutation_types">点突变/插入/缺失/倒位/重复。同义/错义/无义突变。关键词: mutation, point, insertion, deletion, inversion, duplication, synonymous</desc>
+  <desc id="d-33_mutation_types">点突变/插入/缺失/倒位/重复。同义/错义/无义突变。</desc>
   <g id="layer-body" data-name="body">
         <rect x="5" y="15" width="18" height="10" rx="1" fill="#6C3FA0" data-pp="gene" stroke="#1B2733" stroke-width="1"/>
     <text x="14.0" y="21.5" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="ink">point</text>

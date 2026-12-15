@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sp-cartridge-filter-pleated" data-cat="sp" data-spec="128"
-     data-tags="filter,cartridge,pleated,membrane" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sp-cartridge-filter-pleated" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="filter,cartridge,pleated,membrane,折叠膜滤芯,pleated membrane cartridge filter" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="折叠膜滤芯" data-name-en="Pleated Membrane Cartridge Filter">
   <title id="t">折叠膜滤芯 / Pleated Membrane Cartridge Filter</title>
-  <desc id="d">折叠膜滤芯剖面结构</desc>
+  <desc id="d">折叠膜滤芯剖面结构；仪器与装置 · 分离与流控类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body"><path d="M48 20 L80 20 L80 108 Q80 116 72 116 L56 116 Q48 116 48 108 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <path d="M52 28 L76 28 L76 100 L52 100 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>
   <g id="detail"><path d="M56 32 L56 96 M60 32 L60 96 M64 32 L64 96 M68 32 L68 96 M72 32 L72 96" fill="#2B7DE9" opacity="0.5" stroke="none" data-ls="accent"/>

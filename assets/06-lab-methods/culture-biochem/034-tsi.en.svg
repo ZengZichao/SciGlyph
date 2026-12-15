@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-tsi d-tsi" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-tsi d-tsi" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="三糖铁" data-name-en="TSI" data-tags="tsi,slant,butt,k/a,h2s,三糖铁">
   <title id="t-tsi">TSI</title>
-  <desc id="d-tsi">TSI triple sugar iron agar (K/A type): alkaline slant K (red), acid butt A, black H2S precipitate. Note: in real TSI acid production turns phenol red yellow; colours here are schematic (the library palette has no yellow). Keywords: TSI, slant, butt, K/A, H2S</desc>
+  <desc id="d-tsi">TSI triple sugar iron agar (K/A type): alkaline slant K (red), acid butt A, black H2S precipitate. Note: in real TSI acid production turns phenol red yellow; colours here are schematic (the library palette has no yellow).</desc>
   
   <g id="layer-body" data-name="body">
     <path d="M35,25 L35,65 Q35,70 40,70 L60,70 Q65,70 65,65 L65,25 Z" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" data-pp="bg"/>

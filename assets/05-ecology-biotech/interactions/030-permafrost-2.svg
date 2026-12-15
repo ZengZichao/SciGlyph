@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-eco-interactions" role="img" aria-labelledby="t-permafrost d-permafrost" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-permafrost d-permafrost" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="冻土微生物" data-name-en="Permafrost Microbes" data-tags="permafrost,psychrophile,cryosphere,ancient dna,climate change,methane release,冻土微生物,permafrost microbes,microbes">
   <title id="t-permafrost">冻土微生物 / Permafrost Microbes</title>
-  <desc id="d-permafrost">冻土/冰内微生物: 低温环境中的微生物活动。关键词: permafrost, psychrophile, cryosphere, ancient DNA, climate change, methane release</desc>
+  <desc id="d-permafrost">冻土/冰内微生物: 低温环境中的微生物活动。</desc>
   <g id="layer-body" data-name="body">
     <rect x="15" y="20" width="70" height="55" rx="3" fill="#3F8FBF" fill-opacity="0.2" stroke="#1B2733" stroke-width="1.5" data-pp="eukaryote"/>
     <rect x="20" y="25" width="60" height="45" rx="2" fill="#FFFFFF" stroke="#93A0AC" stroke-width="0.5" data-pp="white"/>

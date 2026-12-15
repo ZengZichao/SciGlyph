@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-flammable-cabinet-nfpa-30" data-cat="sf" data-spec="128"
-     data-tags="flammable cabinet,nfpa 30,safety,storage,standard" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-flammable-cabinet-nfpa-30" data-cat="09-safety-signage" data-spec="128"
+     data-tags="flammable cabinet,nfpa 30,safety,storage,standard,nfpa30易燃品柜,flammable cabinet nfpa 30,flammable,cabinet,nfpa" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="NFPA30易燃品柜" data-name-en="Flammable Cabinet NFPA 30">
   <title id="t">NFPA30易燃品柜 / Flammable Cabinet NFPA 30</title>
   <desc id="d">符合NFPA 30标准的易燃液体安全储存柜。</desc>
   <g id="body"><rect x="20" y="12" width="88" height="104" rx="4" fill="#E02020" stroke="none" data-ls="danger"/>

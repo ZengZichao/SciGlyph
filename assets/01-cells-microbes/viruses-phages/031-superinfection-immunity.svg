@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-virology" role="img" aria-labelledby="t-superinfection_immunity d-superinfection_immunity" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-superinfection_immunity d-superinfection_immunity" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="超感染免疫" data-name-en="Superinfection immunity lysogen" data-tags="superinfection immunity,lysogen,ci repressor,immunity,超感染免疫,superinfection immunity lysogen,superinfection">
   <title id="t-superinfection_immunity">超感染免疫 / Superinfection immunity lysogen</title>
-  <desc id="d-superinfection_immunity">溶原菌超感染免疫：前噬菌体持续表达cI阻遏蛋白，抑制同源噬菌体基因表达，阻止二次感染建立裂解。关键词: superinfection immunity, lysogen, cI repressor, immunity</desc>
+  <desc id="d-superinfection_immunity">溶原菌超感染免疫：前噬菌体持续表达cI阻遏蛋白，抑制同源噬菌体基因表达，阻止二次感染建立裂解。</desc>
   <g id="layer-body-superinfection_immunity" data-name="body">
     
     <rect x="25" y="35" width="50" height="30" rx="15" ry="15" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" />

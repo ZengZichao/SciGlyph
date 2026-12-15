@@ -10,8 +10,8 @@
  "items": [
   {
    "file": "001-alcohol-lamp.svg",
-   "name_zh": "酒精灯",
-   "name_en": "Alcohol Lamp",
+   "name_zh": "酒精灯（24×24 线性图标）",
+   "name_en": "Alcohol Lamp (24x24 Icon)",
    "tags": [
     "酒精灯",
     "alcohol lamp",
@@ -31,7 +31,7 @@
   {
    "file": "002-anaerobic-jar-2.svg",
    "name_zh": "厌氧培养罐",
-   "name_en": "Anaerobic Jar",
+   "name_en": "Anaerobic Jar (24x24 Icon)",
    "tags": [
     "厌氧培养罐",
     "anaerobic jar",
@@ -91,8 +91,8 @@
   },
   {
    "file": "005-bunsen-burner.svg",
-   "name_zh": "本生灯",
-   "name_en": "Bunsen Burner",
+   "name_zh": "本生灯（24×24 线性图标）",
+   "name_en": "Bunsen Burner (24x24 Icon)",
    "tags": [
     "本生灯",
     "bunsen burner",
@@ -272,7 +272,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "lifescience-instruments",
    "canvas": "0 0 24 24",
-   "desc": "薄正方+边缘折光线",
+   "desc": "薄正方+边缘折光线；仪器与装置 · 生命科学仪器类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -395,7 +395,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "lifescience-instruments",
    "canvas": "0 0 24 24",
-   "desc": "圆珠+皿+涂布痕线",
+   "desc": "圆珠+皿+涂布痕线；仪器与装置 · 生命科学仪器类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -454,7 +454,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "lifescience-instruments",
    "canvas": "0 0 24 24",
-   "desc": "直细针+柄+防滑纹",
+   "desc": "直细针+柄+防滑纹；仪器与装置 · 生命科学仪器类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -517,7 +517,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "lifescience-instruments",
    "canvas": "0 0 24 24",
-   "desc": "矩形框+板+侧挡",
+   "desc": "矩形框+板+侧挡；仪器与装置 · 生命科学仪器类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -565,7 +565,7 @@
   {
    "file": "028-microscope-slide.svg",
    "name_zh": "载玻片",
-   "name_en": "Microscope Slide",
+   "name_en": "Microscope Slide (24x24 Icon)",
    "tags": [
     "载玻片",
     "microscope slide",
@@ -724,7 +724,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "lifescience-instruments",
    "canvas": "0 0 24 24",
-   "desc": "斜架+孔+倒置试管",
+   "desc": "斜架+孔+倒置试管；仪器与装置 · 生命科学仪器类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -765,7 +765,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "lifescience-instruments",
    "canvas": "0 0 24 24",
-   "desc": "锥底+螺旋盖+刻度",
+   "desc": "锥底+螺旋盖+刻度；仪器与装置 · 生命科学仪器类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -807,7 +807,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "lifescience-instruments",
    "canvas": "0 0 24 24",
-   "desc": "薄壁小管+平压盖",
+   "desc": "薄壁小管+平压盖；仪器与装置 · 生命科学仪器类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -886,7 +886,7 @@
   },
   {
    "file": "043-cell-counter-automated-2.svg",
-   "name_zh": "自动细胞计数仪",
+   "name_zh": "自动细胞计数仪（实验室流程与设备）",
    "name_en": "Automated Cell Counter",
    "tags": [
     "cell",
@@ -962,7 +962,7 @@
   },
   {
    "file": "046-centrifuge-tabletop.svg",
-   "name_zh": "台式离心机",
+   "name_zh": "台式离心机（实验室流程与设备）",
    "name_en": "Tabletop Centrifuge",
    "tags": [
     "centrifuge",
@@ -987,8 +987,8 @@
   },
   {
    "file": "047-colony-counter-2.svg",
-   "name_zh": "菌落计数器",
-   "name_en": "Colony Counter",
+   "name_zh": "菌落计数器（实验室流程与设备）",
+   "name_en": "Colony Counter (LabFlow)",
    "tags": [
     "colony",
     "counter",
@@ -1085,7 +1085,7 @@
   },
   {
    "file": "051-electrophoresis-tank.svg",
-   "name_zh": "水平电泳槽",
+   "name_zh": "水平电泳槽（实验室流程与设备）",
    "name_en": "Electrophoresis Tank",
    "tags": [
     "electrophoresis",
@@ -1137,7 +1137,7 @@
   },
   {
    "file": "053-electrospinning.svg",
-   "name_zh": "静电纺丝装置",
+   "name_zh": "静电纺丝装置（实验室流程与设备）",
    "name_en": "Electrospinning",
    "tags": [
     "electrospinning",
@@ -1160,8 +1160,8 @@
   },
   {
    "file": "054-flow-cytometer-2.svg",
-   "name_zh": "流式细胞仪",
-   "name_en": "Flow Cytometer",
+   "name_zh": "流式细胞仪（实验室流程与设备）",
+   "name_en": "Flow Cytometer (LabFlow)",
    "tags": [
     "flow",
     "cytometer",
@@ -1264,7 +1264,7 @@
   {
    "file": "058-hemocytometer-2.svg",
    "name_zh": "血球计数板",
-   "name_en": "Hemocytometer",
+   "name_en": "Hemocytometer (LabFlow)",
    "tags": [
     "hemocytometer",
     "counting",
@@ -1338,7 +1338,7 @@
   {
    "file": "061-laminar-flow-hood.svg",
    "name_zh": "超净工作台",
-   "name_en": "Laminar Flow Hood",
+   "name_en": "Laminar Flow Hood (LabFlow)",
    "tags": [
     "laminar",
     "flow",
@@ -1412,8 +1412,8 @@
   },
   {
    "file": "064-microplate-reader-2.svg",
-   "name_zh": "酶标仪",
-   "name_en": "Microplate Reader",
+   "name_zh": "酶标仪（实验室流程与设备）",
+   "name_en": "Microplate Reader (LabFlow)",
    "tags": [
     "microplate",
     "reader",
@@ -1462,8 +1462,8 @@
   },
   {
    "file": "066-microwave-digestion.svg",
-   "name_zh": "微波消解仪",
-   "name_en": "Microwave Digestion System",
+   "name_zh": "微波消解仪（实验室流程与设备）",
+   "name_en": "Microwave Digestion System (LabFlow)",
    "tags": [
     "microwave",
     "digestion",
@@ -1640,7 +1640,7 @@
   },
   {
    "file": "073-sem-column.svg",
-   "name_zh": "扫描电子显微镜",
+   "name_zh": "扫描电子显微镜（实验室流程与设备）",
    "name_en": "Scanning Electron Microscope",
    "tags": [
     "sem",
@@ -1714,7 +1714,7 @@
   },
   {
    "file": "076-stereo-microscope.svg",
-   "name_zh": "体视显微镜",
+   "name_zh": "体视显微镜（实验室流程与设备）",
    "name_en": "Stereo Microscope",
    "tags": [
     "stereo",
@@ -1816,7 +1816,7 @@
   {
    "file": "080-vortex-mixer-3.svg",
    "name_zh": "涡旋振荡器",
-   "name_en": "Vortex Mixer",
+   "name_en": "Vortex Mixer (LabFlow)",
    "tags": [
     "vortex",
     "mixer",

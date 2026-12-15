@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-58_quorum_density d-58_quorum_density" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-58_quorum_density d-58_quorum_density" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="密度依赖表达" data-name-en="Quorum Density-Dependent Expression" data-tags="quorum density,threshold,biofilm,virulence,bioluminescence,密度依赖表达,quorum density-dependent expression,quorum,density,dependent">
   <title id="t-58_quorum_density">密度依赖表达 / Quorum Density-Dependent Expression</title>
-  <desc id="d-58_quorum_density">群体密度达到阈值后群体感应激活靶基因。生物膜/毒力/发光。关键词: quorum density, threshold, biofilm, virulence, bioluminescence</desc>
+  <desc id="d-58_quorum_density">群体密度达到阈值后群体感应激活靶基因。生物膜/毒力/发光。</desc>
   <g id="layer-body" data-name="body">
         <circle cx="15" cy="40" r="5" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1"/>
         <circle cx="30" cy="40" r="5" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1"/>

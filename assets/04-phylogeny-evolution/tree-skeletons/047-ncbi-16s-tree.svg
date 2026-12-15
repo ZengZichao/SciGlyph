@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-15 d-15" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-15 d-15" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="NCBI 16S门级树" data-name-en="NCBI 16S Phylum Tree" data-tags="phylogenetic tree,ncbi 16s tree,phylum,rrna,skeleton template,ncbi 16s门级树,ncbi 16s phylum tree,ncbi,16s,tree">
   <title id="t-15">NCBI 16S门级树 / NCBI 16S Phylum Tree</title>
   <desc id="d-15">追加 "图内缩略码 Cy/Ba/Eu/Th 在右下角给出全称，Th 为 Thaumarchaeota。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>

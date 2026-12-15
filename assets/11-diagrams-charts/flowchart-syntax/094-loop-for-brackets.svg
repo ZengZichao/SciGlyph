@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="pf-loop-for-brackets" data-cat="pf" data-spec="160"
-     data-tags="loop,for,iteration,bracket,flowchart" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pf-loop-for-brackets" data-cat="11-diagrams-charts" data-spec="160"
+     data-tags="loop,for,iteration,bracket,flowchart,循环for方括号,loop for brackets,brackets" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="循环For方括号" data-name-en="Loop For Brackets">
   <title id="t">循环For方括号 / Loop For Brackets</title>
   <desc id="d">流程图循环结构符号，方括号形式。</desc>
   <g id="body">

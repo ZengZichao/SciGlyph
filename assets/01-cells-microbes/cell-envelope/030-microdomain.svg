@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-cell-envelope" role="img" aria-labelledby="t-microdomain d-microdomain" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-microdomain d-microdomain" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="微区域" data-name-en="Microdomain" data-tags="microdomain,carbohydrate polymer,lipid raft,微区域">
   <title id="t-microdomain">微区域 / Microdomain</title>
-  <desc id="d-microdomain">微区域与碳水化合物聚合物分布。关键词: microdomain, carbohydrate polymer, lipid raft</desc>
+  <desc id="d-microdomain">微区域与碳水化合物聚合物分布。</desc>
   
   <g id="layer-body-1" data-name="body">
     <rect x="10" y="40" width="80" height="20" rx="10" fill="#00857A" fill-opacity="0.3" stroke="#00857A" stroke-width="1.5" data-pp="metabolism"/><circle cx="30" cy="50" r="8" fill="#E8871E" fill-opacity="0.5" stroke="#E8871E" stroke-width="1" data-pp="mge"/><circle cx="65" cy="50" r="8" fill="#E8871E" fill-opacity="0.5" stroke="#E8871E" stroke-width="1" data-pp="mge"/><path d="M30,40 Q28,30 32,22" fill="none" stroke="#8C6D3F" stroke-width="1.5" data-pp="host"/><path d="M65,40 Q67,30 63,22" fill="none" stroke="#8C6D3F" stroke-width="1.5" data-pp="host"/>

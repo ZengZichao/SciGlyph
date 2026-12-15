@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-nanoarchaeum d-nanoarchaeum" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-nanoarchaeum d-nanoarchaeum" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="纳米古菌" data-name-en="Nanoarchaeum" data-tags="nanoarchaeum,symbiont,ignicoccus hospitalis host,parasite,纳米古菌">
   <title id="t-nanoarchaeum">纳米古菌 / Nanoarchaeum</title>
-  <desc id="d-nanoarchaeum">Tiny symbiont attached to Ignicoccus hospitalis host cell surface. Nanoarchaeota, obligate symbiont. 关键词: Nanoarchaeum, symbiont, Ignicoccus hospitalis host, parasite</desc>
+  <desc id="d-nanoarchaeum">纳米古菌：细胞与微生物形态结构 · 古菌类插画素材，表现纳米古菌，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <circle cx="42" cy="52" r="22" fill="#8C6D3F" data-pp="host" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="30" y="56" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">Ignicoccus</text>

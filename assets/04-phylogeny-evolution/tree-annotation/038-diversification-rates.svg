@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     role="img" aria-labelledby="t-38 d-38" class="pp-diagram pp-tree-decor" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-38 d-38" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="多样化率条" data-name-en="Diversification Rate Bars" data-tags="tree decoration,diversification rates,speciation,extinction,rate bars,多样化率条,diversification rate bars,diversification,rate,bars">
   <title id="t-38">多样化率条 / Diversification Rate Bars</title>
   <desc id="d-38">装饰零件，贴到树上用。按支系成对的 speciation/extinction 率条形图，纵轴 Rate (per My)，虚线为灭绝率均值。</desc>
   <rect x="0" y="0" width="400" height="400" fill="#F4F1EA" data-pp="bg"/>

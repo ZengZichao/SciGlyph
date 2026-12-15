@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-cell-envelope" role="img" aria-labelledby="t-leptospira_om d-leptospira_om" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-leptospira_om d-leptospira_om" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="钩端螺旋体外膜" data-name-en="Leptospira outer membrane" data-tags="leptospira,outer membrane,spirochete,钩端螺旋体外膜,leptospira outer membrane,outer,membrane">
   <title id="t-leptospira_om">Leptospira outer membrane</title>
   <desc id="d-leptospira_om">Leptospira spirochete with double outer membrane and periplasmic flagella</desc>
   

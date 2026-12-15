@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-virology" role="img" aria-labelledby="t-amg d-amg" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-amg d-amg" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="辅助代谢基因AMG" data-name-en="Auxiliary metabolic gene phage genome" data-tags="auxiliary metabolic gene,amg,psba,metabolism hijack,viral gene,辅助代谢基因amg,auxiliary metabolic gene phage genome,auxiliary,metabolic,gene">
   <title id="t-amg">辅助代谢基因AMG / Auxiliary metabolic gene phage genome</title>
-  <desc id="d-amg">辅助代谢基因(AMG)：噬菌体基因组中编码的宿主代谢基因(如psbA光合作用基因、糖代谢基因)。感染时表达以增强宿主代谢，促进噬菌体复制。关键词: auxiliary metabolic gene, AMG, psbA, metabolism hijack, viral gene</desc>
+  <desc id="d-amg">辅助代谢基因(AMG)：噬菌体基因组中编码的宿主代谢基因(如psbA光合作用基因、糖代谢基因)。感染时表达以增强宿主代谢，促进噬菌体复制。</desc>
   <g id="layer-body-amg" data-name="body">
     
     <rect x="10" y="35" width="80" height="10" rx="2" ry="2" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1.5" />

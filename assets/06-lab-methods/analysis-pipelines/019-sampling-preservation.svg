@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-19_sampling_preservation d-19_sampling_preservation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-19_sampling_preservation d-19_sampling_preservation" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="采样与保存流程" data-name-en="Sampling and Preservation Pipeline" data-tags="bioinformatics workflow,sampling preservation,dna,field,collect,preserve,liquid,skeleton template,采样与保存流程,sampling and preservation pipeline">
   <title id="t-19_sampling_preservation">采样与保存流程 / Sampling and Preservation Pipeline</title>
-  <desc id="d-19_sampling_preservation">骨架流程：野外采样点→采集→保存处理→液氮速冻→冷链运输→-80°C保存→DNA提取。输入：环境样本；输出：高质量DNA。 关键词: bioinformatics workflow, sampling preservation, DNA, Field, Collect, Preserve, Liquid, skeleton template</desc>
+  <desc id="d-19_sampling_preservation">骨架流程：野外采样点→采集→保存处理→液氮速冻→冷链运输→-80°C保存→DNA提取。输入：环境样本；输出：高质量DNA。</desc>
 <defs>
   <marker id="pp19__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

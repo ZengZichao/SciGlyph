@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-microbiome_workflow d-microbiome_workflow" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-microbiome_workflow d-microbiome_workflow" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="微生物组分析流程" data-name-en="Microbiome workflow" data-tags="microbial ecology,microbiome workflow,sampling,statistical,dna,微生物组分析流程,microbiome,workflow">
   <title id="t-microbiome_workflow">微生物组分析流程 / Microbiome workflow</title>
-  <desc id="d-microbiome_workflow">Sampling to statistical analysis pipeline。 关键词: microbial ecology, microbiome workflow, Sampling, statistical, DNA</desc>
+  <desc id="d-microbiome_workflow">微生物组分析流程：遗传信息与组学 · 分子生态类示意图表素材，表现微生物组分析流程，用于科研图版示意。</desc>
 <defs>
   <marker id="pp01__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="6" markerHeight="6" orient="auto">
     <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="汇合圈" data-name-en="Activity Merge Circle" data-cat="diagrams-sw-uml" aria-labelledby="t-30 d-30" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="汇合圈" data-name-en="Activity Merge Circle" data-cat="11-diagrams-charts" aria-labelledby="t-30 d-30" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="merge,join,activity,汇合圈,activity merge circle,circle">
   <title id="t-30">汇合圈 / Activity Merge Circle</title>
   <desc id="d-30">活动图汇合(实心圆)节点</desc>
   <g id="g-30-汇合圈">

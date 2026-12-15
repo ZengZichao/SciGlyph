@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-adapter_removal d-adapter_removal" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-adapter_removal d-adapter_removal" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="Adapter 去除示意" data-name-en="Adapter Removal" data-tags="adapter,trimming,sequencing,adapter 去除示意,adapter removal,removal">
   <title id="t-adapter_removal">Adapter 去除示意 / Adapter Removal</title>
-  <desc id="d-adapter_removal">测序 adapter 序列识别与去除示意。关键词: adapter, trimming, sequencing</desc>
+  <desc id="d-adapter_removal">测序 adapter 序列识别与去除示意。</desc>
   <defs>
     <marker id="pp08__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink" />

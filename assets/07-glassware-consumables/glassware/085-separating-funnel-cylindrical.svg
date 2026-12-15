@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="gl-separating-funnel-cylindrical" data-cat="gl" data-spec="128"
-     data-tags="separating,funnel,cylindrical,extraction,stopcock" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="gl-separating-funnel-cylindrical" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="separating,funnel,cylindrical,extraction,stopcock,圆筒分液漏斗,cylindrical separating funnel" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="圆筒分液漏斗" data-name-en="Cylindrical Separating Funnel">
   <title id="t">圆筒分液漏斗 / Cylindrical Separating Funnel</title>
   <desc id="d">圆筒形分液漏斗，带活塞与顶塞。</desc>
   <g id="body"><path d="M44 18 L44 104 Q44 114 54 114 L74 114 Q84 114 84 104 L84 18 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

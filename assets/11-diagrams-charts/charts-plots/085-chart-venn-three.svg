@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ch-chart-venn-three" data-cat="ch" data-spec="128"
-     data-tags="chart,venn,three,sets,overlap,intersection" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ch-chart-venn-three" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="chart,venn,three,sets,overlap,intersection,三集合韦恩图,chart venn three" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="三集合韦恩图" data-name-en="Chart Venn Three">
   <title id="t">三集合韦恩图 / Chart Venn Three</title>
-  <desc id="d">三集合韦恩图。</desc>
+  <desc id="d">三集合韦恩图；图示语法·流程与图表 · 图表与绘图类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body">
     <circle cx="50" cy="50" r="30" fill="#2B7DE9" opacity="0.3" stroke="none" data-ls="accent"/>
     <circle cx="78" cy="50" r="30" fill="#F5A623" opacity="0.3" stroke="none" data-ls="warn"/>

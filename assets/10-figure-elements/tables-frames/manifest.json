@@ -28,7 +28,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "标准三线表3行4列",
+   "desc": "标准三线表3行4列；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -54,7 +54,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "双行表头三线表",
+   "desc": "双行表头三线表；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -80,7 +80,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "三线表带脚注说明",
+   "desc": "三线表带脚注说明；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -106,7 +106,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "三线表分组列",
+   "desc": "三线表分组列；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -154,7 +154,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "数值右对齐表格",
+   "desc": "数值右对齐表格；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -177,7 +177,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "全居中对齐表格",
+   "desc": "全居中对齐表格；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -201,7 +201,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "带竖线的表格",
+   "desc": "带竖线的表格；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -225,7 +225,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "完整网格表格",
+   "desc": "完整网格表格；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -249,7 +249,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "斑马纹隔行变色表格",
+   "desc": "斑马纹隔行变色表格；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -272,7 +272,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "跨列合并的表头",
+   "desc": "跨列合并的表头；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -296,7 +296,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "首列跨行合并",
+   "desc": "首列跨行合并；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -320,7 +320,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "二级嵌套表头结构",
+   "desc": "二级嵌套表头结构；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -344,7 +344,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "缩进表示层级关系",
+   "desc": "缩进表示层级关系；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -367,7 +367,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "均值标准差三列表格",
+   "desc": "均值标准差三列表格；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -390,7 +390,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "4x4相关系数矩阵",
+   "desc": "4x4相关系数矩阵；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -460,7 +460,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "对照处理两列比较",
+   "desc": "对照处理两列比较；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -483,7 +483,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "带勾选标记的清单表",
+   "desc": "带勾选标记的清单表；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -507,7 +507,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "正负号与ns符号表",
+   "desc": "正负号与ns符号表；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -530,7 +530,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "单位换算对照表",
+   "desc": "单位换算对照表；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -554,7 +554,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "符号含义说明表",
+   "desc": "符号含义说明表；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -578,7 +578,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "术语对照双列表格",
+   "desc": "术语对照双列表格；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -649,7 +649,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 480 360",
-   "desc": "3x2六格面板",
+   "desc": "3x2六格面板；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -673,7 +673,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "图框带底部题注",
+   "desc": "图框带底部题注；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -696,7 +696,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 120 80",
-   "desc": "10微米比例尺",
+   "desc": "10微米比例尺；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -720,7 +720,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "右上角内嵌小面板",
+   "desc": "右上角内嵌小面板；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -744,7 +744,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "顶部大括号分组标记",
+   "desc": "顶部大括号分组标记；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -768,7 +768,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "左侧大括号分组",
+   "desc": "左侧大括号分组；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -815,7 +815,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "星号连接括号",
+   "desc": "星号连接括号；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -838,7 +838,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 120 80",
-   "desc": "竖直方向色标",
+   "desc": "竖直方向色标；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -861,7 +861,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "水平方向色标",
+   "desc": "水平方向色标；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -885,7 +885,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "带边框的图例盒",
+   "desc": "带边框的图例盒；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -909,7 +909,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "图例放置在右侧",
+   "desc": "图例放置在右侧；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -933,7 +933,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 480 160",
-   "desc": "X轴底部标签条",
+   "desc": "X轴底部标签条；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -957,7 +957,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "圆角矩形卡片框",
+   "desc": "圆角矩形卡片框；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -981,7 +981,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "虚线边框占位框",
+   "desc": "虚线边框占位框；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1005,7 +1005,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "四角裁切标记框",
+   "desc": "四角裁切标记框；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1028,7 +1028,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "4变量卡诺图",
+   "desc": "4变量卡诺图；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1052,7 +1052,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "元素周期表小片段",
+   "desc": "元素周期表小片段；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1076,7 +1076,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "3x3方阵方括号",
+   "desc": "3x3方阵方括号；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1100,7 +1100,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "圆括号包围的矩阵",
+   "desc": "圆括号包围的矩阵；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1123,7 +1123,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "竖线包围的行列式",
+   "desc": "竖线包围的行列式；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1146,7 +1146,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 480 360",
-   "desc": "4行5列简洁数据表",
+   "desc": "4行5列简洁数据表；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1170,7 +1170,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 400 320",
-   "desc": "透视表布局结构",
+   "desc": "透视表布局结构；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1194,7 +1194,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 480 160",
-   "desc": "统计结果内联显示",
+   "desc": "统计结果内联显示；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1217,7 +1217,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "脚注分隔线组合",
+   "desc": "脚注分隔线组合；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1240,7 +1240,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 480 160",
-   "desc": "标题横幅色块",
+   "desc": "标题横幅色块；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1264,7 +1264,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 480 160",
-   "desc": "章节标题色条",
+   "desc": "章节标题色条；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1288,7 +1288,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "双栏版面布局示意",
+   "desc": "双栏版面布局示意；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1313,7 +1313,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 480 360",
-   "desc": "多面板带箭头连接",
+   "desc": "多面板带箭头连接；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1338,7 +1338,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "带合计行的表格",
+   "desc": "带合计行的表格；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1361,7 +1361,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 480 160",
-   "desc": "12列栅格系统示意",
+   "desc": "12列栅格系统示意；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1386,7 +1386,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "左侧粗色条提示框",
+   "desc": "左侧粗色条提示框；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1410,7 +1410,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "缩进引用块",
+   "desc": "缩进引用块；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1434,7 +1434,7 @@
    "category": "10-figure-elements",
    "subdir": "tables-frames",
    "canvas": "0 0 320 240",
-   "desc": "小数点对齐的表格",
+   "desc": "小数点对齐的表格；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

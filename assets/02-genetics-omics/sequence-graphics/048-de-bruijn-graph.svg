@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-de_bruijn_graph d-de_bruijn_graph" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-de_bruijn_graph d-de_bruijn_graph" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="De Bruijn 拼接图" data-name-en="De Bruijn Graph Assembly" data-tags="de bruijn,graph,assembly,k-mer,contig,bubble,de bruijn 拼接图,de bruijn graph assembly,bruijn">
 <title id="t-de_bruijn_graph">De Bruijn 拼接图 / De Bruijn Graph Assembly</title>
-<desc id="d-de_bruijn_graph">De Bruijn 图简化示意：以 k=3 把读段切成 k-mer 节点，边表示 (k-1)-mer 重叠。图中 ATG→ATC 之间存在两条平行路径（ATG-TGC-GCA-CAT-ATC 与 ATG-TGG-GGA-GAT-ATC），对应一个杂合位点造成的 bubble；实线为唯一连接，虚线圆框标出泡状分支。所有边均满足 u[1:]==v[:-1]，同一 k-mer 只出现一个节点。schematic, not to scale。关键词: De Bruijn, graph, assembly, k-mer, contig, bubble</desc>
+<desc id="d-de_bruijn_graph">De Bruijn 图简化示意：以 k=3 把读段切成 k-mer 节点，边表示 (k-1)-mer 重叠。图中 ATG→ATC 之间存在两条平行路径（ATG-TGC-GCA-CAT-ATC 与 ATG-TGG-GGA-GAT-ATC），对应一个杂合位点造成的 bubble；实线为唯一连接，虚线圆框标出泡状分支。所有边均满足 u[1:]==v[:-1]，同一 k-mer 只出现一个节点。schematic, not to scale。</desc>
 <defs>
 <marker id="pp48__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink" />

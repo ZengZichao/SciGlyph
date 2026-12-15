@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="uo-silo-powder" data-cat="uo" data-spec="128"
-     data-tags="silo,powder,cone,bin,flow-aid" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="uo-silo-powder" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="silo,powder,cone,bin,flow-aid,粉料仓,powder silo" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="粉料仓" data-name-en="Powder Silo">
   <title id="t">粉料仓 / Powder Silo</title>
   <desc id="d">粉料仓，锥底带破拱装置。</desc>
   <g id="body">

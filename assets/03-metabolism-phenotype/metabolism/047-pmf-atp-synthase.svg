@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-47_pmf_atp_synthase d-47_pmf_atp_synthase" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-47_pmf_atp_synthase d-47_pmf_atp_synthase" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="质子动力势PMF" data-name-en="Proton Motive Force (PMF)" data-tags="pmf,proton motive force,δph,δψ,chemiosmosis,质子动力势pmf,proton motive force (pmf),proton,motive,force">
   <title id="t-47_pmf_atp_synthase">质子动力势PMF / Proton Motive Force (PMF)</title>
-  <desc id="d-47_pmf_atp_synthase">跨膜质子动力势Δp=Δψ-2.3RT/F·ΔpH。Δψ(膜电位)+ΔpH(化学梯度)。驱动ATP合酶、鞭毛、转运。关键词: PMF, proton motive force, ΔpH, Δψ, chemiosmosis</desc>
+  <desc id="d-47_pmf_atp_synthase">跨膜质子动力势Δp=Δψ-2.3RT/F·ΔpH。Δψ(膜电位)+ΔpH(化学梯度)。驱动ATP合酶、鞭毛、转运。</desc>
   <defs>
     <marker id="pp47__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

@@ -26,7 +26,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "电子传递链+ATP合酶+氧化磷酸化。O2为末端电子受体。链组成因菌种而异(如大肠杆菌无 bc1 复合体)，图为简化示意。关键词: ETC, ATP synthase, oxidative phosphorylation",
+   "desc": "电子传递链+ATP合酶+氧化磷酸化。O2为末端电子受体。链组成因菌种而异(如大肠杆菌无 bc1 复合体)，图为简化示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -48,7 +48,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "无氧呼吸，硝酸盐为末端电子受体。NO₃⁻为末端电子受体。Nar呼吸链。 典型菌: Paracoccus, E. coli 关键词: anaerobic respiration, nitrate",
+   "desc": "无氧呼吸，硝酸盐为末端电子受体。NO₃⁻为末端电子受体。Nar呼吸链。 典型菌: Paracoccus, E. coli",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)",
@@ -71,7 +71,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "无氧呼吸，亚硝酸盐为末端电子受体。NO₂⁻为末端电子受体。Nrf或Nir。 典型菌: Shewanella 关键词: anaerobic respiration, nitrite",
+   "desc": "无氧呼吸，亚硝酸盐为末端电子受体。NO₂⁻为末端电子受体。Nrf或Nir。 典型菌: Shewanella",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)",
@@ -95,7 +95,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "无氧呼吸，Fe³⁺为末端电子受体。MtrC/OmcA为Shewanella的外膜色素系统；Geobacter为Pcc/Omc系统。典型菌: Shewanella, Geobacter 关键词: anaerobic respiration, iron",
+   "desc": "无氧呼吸，Fe³⁺为末端电子受体。MtrC/OmcA为Shewanella的外膜色素系统；Geobacter为Pcc/Omc系统。典型菌: Shewanella, Geobacter",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)",
@@ -118,7 +118,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "无氧呼吸，锰(IV)为末端电子受体。Mn⁴⁺为末端电子受体。 典型菌: Shewanella 关键词: anaerobic respiration, manganese",
+   "desc": "无氧呼吸，锰(IV)为末端电子受体。Mn⁴⁺为末端电子受体。 典型菌: Shewanella",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)",
@@ -141,7 +141,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "无氧呼吸，硫酸盐为末端电子受体。SO₄²⁻为末端电子受体→H₂S。DsrAB。 典型菌: Desulfovibrio 关键词: anaerobic respiration, sulfate",
+   "desc": "无氧呼吸，硫酸盐为末端电子受体。SO₄²⁻为末端电子受体→H₂S。DsrAB。 典型菌: Desulfovibrio",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)",
@@ -164,7 +164,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "无氧呼吸，硫(S⁰)为末端电子受体。S⁰为末端电子受体→H₂S。 典型菌: Desulfuromonas 关键词: anaerobic respiration, sulfur",
+   "desc": "无氧呼吸，硫(S⁰)为末端电子受体。S⁰为末端电子受体→H₂S。 典型菌: Desulfuromonas",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)",
@@ -187,7 +187,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "无氧呼吸，碳酸盐为末端电子受体。CO₂为末端电子受体→CH₄。 典型菌: Methanobacterium 关键词: anaerobic respiration, carbonate",
+   "desc": "无氧呼吸，碳酸盐为末端电子受体。CO₂为末端电子受体→CH₄。 典型菌: Methanobacterium",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)",
@@ -210,7 +210,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "无氧呼吸，延胡索酸为末端电子受体。延胡索酸为末端电子受体→琥珀酸。Frd。 典型菌: Wolinella, E. coli 关键词: anaerobic respiration, fumarate",
+   "desc": "无氧呼吸，延胡索酸为末端电子受体。延胡索酸为末端电子受体→琥珀酸。Frd。 典型菌: Wolinella, E. coli",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)",
@@ -233,7 +233,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "乳酸发酵。乳酸脱氢酶。Lactobacillus 产物: Lactate。关键词: fermentation, substrate-level phosphorylation",
+   "desc": "乳酸发酵。乳酸脱氢酶。Lactobacillus 产物: Lactate。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -255,7 +255,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "乙醇发酵。丙酮酸→乙醛→乙醇。Pdc/Adh。 产物: Ethanol + CO₂。关键词: fermentation, substrate-level phosphorylation",
+   "desc": "乙醇发酵。丙酮酸→乙醛→乙醇。Pdc/Adh。 产物: Ethanol + CO₂。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -278,7 +278,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "混合酸发酵。乳酸+乙酸+甲酸+乙醇混合。 产物: Lac/Ace/Form/EtOH。关键词: fermentation, substrate-level phosphorylation",
+   "desc": "混合酸发酵。乳酸+乙酸+甲酸+乙醇混合。 产物: Lac/Ace/Form/EtOH。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -300,7 +300,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "丁酸发酵。丁酸梭菌。乙酰-CoA→丁酰-CoA→丁酸。 产物: Butyrate + CO₂ + H₂。关键词: fermentation, substrate-level phosphorylation",
+   "desc": "丁酸发酵。丁酸梭菌。乙酰-CoA→丁酰-CoA→丁酸。 产物: Butyrate + CO₂ + H₂。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -322,7 +322,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "丙酸发酵。丙酸杆菌。Wood-Werkman循环。 产物: Propionate + acetate。关键词: fermentation, substrate-level phosphorylation",
+   "desc": "丙酸发酵。丙酸杆菌。Wood-Werkman循环。 产物: Propionate + acetate。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -344,7 +344,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "2,3-丁二醇发酵。Enterobacter。2,3-BD+乙醇+H₂+CO₂。 产物: 2,3-BD + mixed。关键词: fermentation, substrate-level phosphorylation",
+   "desc": "2,3-丁二醇发酵。Enterobacter。2,3-BD+乙醇+H₂+CO₂。 产物: 2,3-BD + mixed。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -367,7 +367,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "直接由底物高能键驱动ADP→ATP，不依赖膜电位。发酵与糖酵解共有。关键词: SLP, kinase",
+   "desc": "直接由底物高能键驱动ADP→ATP，不依赖膜电位。发酵与糖酵解共有。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -392,7 +392,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "蓝细菌PSI/PSII双光系统+放氧复合体。H2O为电子供体，产生O2。关键词: PSII, PSI, cyanobacteria, oxygen evolution",
+   "desc": "蓝细菌PSI/PSII双光系统+放氧复合体。H2O为电子供体，产生O2。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -416,7 +416,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "紫细菌环式光合磷酸化。单光系统(RC-LH1)，H2S或有机物为电子供体，不放氧。关键词: purple bacteria, cyclic photophosphorylation, BChl",
+   "desc": "紫细菌环式光合磷酸化。单光系统(RC-LH1)，H2S或有机物为电子供体，不放氧。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -441,7 +441,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "绿硫细菌以环式光磷酸化产能；非环式电子流(H2S→Fd→NAD⁺)供还原力。单光系统(PSI型/FeS型)。关键词: green sulfur bacteria, non-cyclic, FeS-type RC",
+   "desc": "绿硫细菌以环式光磷酸化产能；非环式电子流(H2S→Fd→NAD⁺)供还原力。单光系统(PSI型/FeS型)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -463,7 +463,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "蓝细菌集光天线。能量沿 PE(远端,红)→PC(蓝)→APC(近膜核心,青绿)传递至光系统 II。关键词: phycobilisome, PE, PC, APC, antenna",
+   "desc": "蓝细菌集光天线。能量沿 PE(远端,红)→PC(蓝)→APC(近膜核心,青绿)传递至光系统 II。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -485,7 +485,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "细菌叶绿素(BChl a/b/g)吸收近红外光。四吡咯大环+Mg中心。与真核叶绿素吸收光谱不同，使光合细菌占据不同生态位。图中标注的吸收峰位置因色素类型与菌株而异, 为示意值。关键词: BChl, near-infrared, light harvesting, 800-900nm",
+   "desc": "细菌叶绿素(BChl a/b/g)吸收近红外光。四吡咯大环+Mg中心。与真核叶绿素吸收光谱不同，使光合细菌占据不同生态位。图中标注的吸收峰位置因色素类型与菌株而异, 为示意值。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -506,7 +506,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "嗜盐古菌光驱动质子泵。视黄醛发色团吸收绿光→异构化→泵H⁺出胞→PMF→ATP。关键词: bacteriorhodopsin, retinal, proton pump, Halobacterium",
+   "desc": "嗜盐古菌光驱动质子泵。视黄醛发色团吸收绿光→异构化→泵H⁺出胞→PMF→ATP。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -527,7 +527,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "两步硝化: 氨→羟胺→亚硝酸(Amo/Hao, 氨氧化菌AOB如Nitrosomonas); 亚硝酸→硝酸(Nxr, 亚硝酸氧化菌NOB如Nitrobacter/Nitrospira)。关键词: amo, hao, nxr, nitrification",
+   "desc": "两步硝化: 氨→羟胺→亚硝酸(Amo/Hao, 氨氧化菌AOB如Nitrosomonas); 亚硝酸→硝酸(Nxr, 亚硝酸氧化菌NOB如Nitrobacter/Nitrospira)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -549,7 +549,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "还原态硫→S⁰→SO₃²⁻→SO₄²⁻。Sox系统(直接氧化)与逆向APS途径(SO₃²⁻+AMP→APS→SO₄²⁻+ATP)。典型菌: Thiobacillus, Beggiatoa。关键词: sox, aps, sulfur oxidation",
+   "desc": "还原态硫→S⁰→SO₃²⁻→SO₄²⁻。Sox系统(直接氧化)与逆向APS途径(SO₃²⁻+AMP→APS→SO₄²⁻+ATP)。典型菌: Thiobacillus, Beggiatoa。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -570,7 +570,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "[NiFe]/[FeFe]氢化酶。 uptake H₂→2H⁺+2e⁻供呼吸; 或产H₂(发酵排氢)。关键词: hydrogenase, H₂ uptake, H₂ production, [NiFe]",
+   "desc": "[NiFe]/[FeFe]氢化酶。 uptake H₂→2H⁺+2e⁻供呼吸; 或产H₂(发酵排氢)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -594,7 +594,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "酸性矿山排水中Acidithiobacillus ferrooxidans氧化Fe²⁺→Fe³⁺获能。Rusticyanin+细胞色素c氧化酶。关键词: iron oxidation, AMD, Acidithiobacillus, Fe2+",
+   "desc": "酸性矿山排水中Acidithiobacillus ferrooxidans氧化Fe²⁺→Fe³⁺获能。Rusticyanin+细胞色素c氧化酶。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -616,7 +616,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "Mn²⁺→Mn³⁺/Mn⁴⁺氧化物。典型菌: Pseudomonas, Bacillus, Leptothrix。多铜氧化酶MnxG。关键词: manganese oxidation, Mn2+, MnxG",
+   "desc": "锰氧化：代谢与生理表型 · 代谢类插画素材，表现锰氧化，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -640,7 +640,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "呼吸型As(V)还原(arrA，产能)或As(III)氧化(aio/aro)；arsC/arsA为脱毒模块(不产能)。厌氧呼吸以As(V)为电子受体。关键词: arsenic, arrA, aio, arsC, arsenate respiration",
+   "desc": "呼吸型As(V)还原(arrA，产能)或As(III)氧化(aio/aro)；arsC/arsA为脱毒模块(不产能)。厌氧呼吸以As(V)为电子受体。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -663,7 +663,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "RuBisCO固定CO₂，C3途径。羧酶体(carboxysome)包裹RuBisCO提高CO₂浓度。3轮→1G3P。关键词: Calvin cycle, RuBisCO, carboxysome, CBB",
+   "desc": "RuBisCO固定CO₂，C3途径。羧酶体(carboxysome)包裹RuBisCO提高CO₂浓度。3轮→1G3P。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -688,7 +688,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "与好氧TCA方向相反，固定CO₂。ATP-柠檬酸裂解酶驱动。见于绿硫细菌、Campylobacterota（旧称 ε-变形菌/Epsilonproteobacteria）等。关键词: rTCA, reverse TCA, CO2 fixation, ATP-citrate lyase",
+   "desc": "与好氧TCA方向相反，固定CO₂。ATP-柠檬酸裂解酶驱动。见于绿硫细菌、Campylobacterota（旧称 ε-变形菌/Epsilonproteobacteria）等。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -714,7 +714,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "乙酰-CoA/Wood-Ljungdahl途径。产甲烷与产乙酸共用。东部=甲基支路(CO₂→CH₃)，西部=羰基支路(CO₂→CO)，合并为乙酰-CoA。关键词: Wood-Ljungdahl, acetyl-CoA, CODH, ACS",
+   "desc": "乙酰-CoA/Wood-Ljungdahl途径。产甲烷与产乙酸共用。东部=甲基支路(CO₂→CH₃)，西部=羰基支路(CO₂→CO)，合并为乙酰-CoA。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -737,7 +737,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "产甲烷氢营养途径。底物: H₂/CO₂。4H₂+CO₂→CH₄+2H₂O 关键词: methanogenesis, archaea, methanogen",
+   "desc": "产甲烷氢营养途径。底物: H₂/CO₂。4H₂+CO₂→CH₄+2H₂O",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -760,7 +760,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "产甲烷乙酸裂解途径。底物: AcOH。CH₃COOH→CH₄+CO₂ 关键词: methanogenesis, archaea, methanogen",
+   "desc": "产甲烷乙酸裂解途径。底物: AcOH。CH₃COOH→CH₄+CO₂",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -783,7 +783,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "产甲烷甲基营养途径。底物: MeOH。甲基化合物→CH₄ 关键词: methanogenesis, archaea, methanogen",
+   "desc": "产甲烷甲基营养途径。底物: MeOH。甲基化合物→CH₄",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)",
@@ -807,7 +807,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "Desulfovibrio硫酸盐还原。APS途径: SO₄²⁻→APS→SO₃²⁻→H₂S。Dissimilatory亚硫酸盐还原酶DsrAB。关键词: sulfate reduction, Desulfovibrio, APS, DsrAB",
+   "desc": "硫酸盐还原：代谢与生理表型 · 代谢类插画素材，表现硫酸盐还原，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -828,7 +828,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "NH₄⁺+NO₂⁻→N₂+2H₂O。肼(hydrazine)中间体。厌氧氨氧化体膜含梯烷脂(ladderane)。Planctomycetes。关键词: anammox, hydrazine, ladderane, anammoxosome",
+   "desc": "NH₄⁺+NO₂⁻→N₂+2H₂O。肼(hydrazine)中间体。厌氧氨氧化体膜含梯烷脂(ladderane)。Planctomycetes。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -851,7 +851,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "NO₃⁻→NO₂⁻→NO→N₂O→N₂。Nar-Nir-Nor-Nos四步还原。Pseudomonas, Paracoccus。关键词: denitrification, Nar, Nir, Nor, Nos, N2O",
+   "desc": "反硝化：代谢与生理表型 · 代谢类插画素材，表现反硝化，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -876,7 +876,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "异化硝酸盐还原为铵。NO₃⁻→NO₂⁻→NH₄⁺。NrfA五血红素(pentaheme)细胞色素c552。与反硝化竞争。关键词: DNRA, NrfA, ammonification, NO3 to NH4",
+   "desc": "异化硝酸盐还原为铵。NO₃⁻→NO₂⁻→NH₄⁺。NrfA五血红素(pentaheme)细胞色素c552。与反硝化竞争。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -900,7 +900,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "固氮酶(NifHDK)。FeMo-co辅因子。N₂+8H⁺+8e⁻+16ATP→2NH₃+H₂。O₂敏感。图中 ATP 数为最低化学计量, 体内实际更高, 属示意值。关键词: nitrogenase, FeMo-co, nif, N2 fixation",
+   "desc": "固氮酶(NifHDK)。FeMo-co辅因子。N₂+8H⁺+8e⁻+16ATP→2NH₃+H₂。O₂敏感。图中 ATP 数为最低化学计量, 体内实际更高, 属示意值。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -924,7 +924,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "三种策略: 异形胞(物理分隔)、时间分隔(夜间固氮)、呼吸保护(高呼吸速率耗氧)。关键词: heterocyst, temporal separation, respiratory protection",
+   "desc": "三种策略: 异形胞(物理分隔)、时间分隔(夜间固氮)、呼吸保护(高呼吸速率耗氧)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -948,7 +948,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "CH₄→CH₃OH→HCHO→甲酸→CO₂。pMMO(颗粒性,含铜)或sMMO(可溶性,双铁)甲烷单加氧酶。RuMP循环或丝氨酸途径同化。关键词: methanotrophy, pMMO, sMMO, RuMP",
+   "desc": "CH₄→CH₃OH→HCHO→甲酸→CO₂。pMMO(颗粒性,含铜)或sMMO(可溶性,双铁)甲烷单加氧酶。RuMP循环或丝氨酸途径同化。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -973,7 +973,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "ANME古菌+SRB互营。DIET(直接种间电子传递)通过多血红素细胞色素。CH₄+SO₄²⁻→HCO₃⁻+HS⁻+H₂O。关键词: AOM, ANME, DIET, syntrophy",
+   "desc": "ANME古菌+SRB互营。DIET(直接种间电子传递)通过多血红素细胞色素。CH₄+SO₄²⁻→HCO₃⁻+HS⁻+H₂O。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -997,7 +997,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "互营营养: H₂/甲酸/直接电子传递。产酸菌+产甲烷菌共生。ΔG>0的反应需伙伴消耗H₂驱动。关键词: syntrophy, interspecies H2 transfer, formate, DIET",
+   "desc": "互营营养: H₂/甲酸/直接电子传递。产酸菌+产甲烷菌共生。ΔG>0的反应需伙伴消耗H₂驱动。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1022,7 +1022,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "铁载体(肠杆菌素enterobactin/ferrioxamine)螯合Fe³⁺。外膜经TonB依赖性受体TBDT(如FepA/FhuA)，内膜经ABC转运体。关键词: siderophore, enterobactin, TonB, TBDT, ABC transporter, iron",
+   "desc": "铁载体(肠杆菌素enterobactin/ferrioxamine)螯合Fe³⁺。外膜经TonB依赖性受体TBDT(如FepA/FhuA)，内膜经ABC转运体。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1044,7 +1044,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "ATP结合盒(ABC)转运体。底物结合蛋白+跨膜结构域+ATP酶结构域。主动转运。关键词: ABC transporter, ATP-binding cassette, active transport",
+   "desc": "ATP结合盒(ABC)转运体。底物结合蛋白+跨膜结构域+ATP酶结构域。主动转运。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1070,7 +1070,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "磷酸转移酶系统(PTS)。PEP→EnzI→HPr→EII→糖-P。糖摄取同时磷酸化。关键词: PTS, phosphotransferase, PEP, EnzI, HPr, EII, sugar uptake",
+   "desc": "磷酸转移酶系统(PTS)。PEP→EnzI→HPr→EII→糖-P。糖摄取同时磷酸化。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1096,7 +1096,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "跨膜质子动力势Δp=Δψ-2.3RT/F·ΔpH。Δψ(膜电位)+ΔpH(化学梯度)。驱动ATP合酶、鞭毛、转运。关键词: PMF, proton motive force, ΔpH, Δψ, chemiosmosis",
+   "desc": "跨膜质子动力势Δp=Δψ-2.3RT/F·ΔpH。Δψ(膜电位)+ΔpH(化学梯度)。驱动ATP合酶、鞭毛、转运。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1117,15 +1117,15 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "蛋白质外壳包裹的CO₂固定微区室。内部富含RuBisCO+碳酸酐酶。提高局部CO₂浓度。α/β两种类型。关键词: carboxysome, RuBisCO, BMC, CO2 concentrating",
+   "desc": "蛋白质外壳包裹的CO₂固定微区室。内部富含RuBisCO+碳酸酐酶。提高局部CO₂浓度。α/β两种类型。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "049-magnetosome-2.svg",
-   "name_zh": "磁小体",
-   "name_en": "Magnetosome",
+   "name_zh": "磁小体（微生物图谱）",
+   "name_en": "Magnetosome (Atlas)",
    "tags": [
     "magnetosome",
     "magnetotaxis",
@@ -1138,7 +1138,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "趋磁细菌膜包被Fe₃O₄/Fe₃S₄纳米晶体链。用于地磁导航(magnetotaxis)。Mam基因簇调控。关键词: magnetosome, magnetotaxis, Fe3O4, Mam",
+   "desc": "趋磁细菌膜包被Fe₃O₄/Fe₃S₄纳米晶体链。用于地磁导航(magnetotaxis)。Mam基因簇调控。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1163,14 +1163,14 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "聚-β-羟基丁酸(PHB)碳源/能源储存颗粒。磷脂单层膜包裹。PhaC(合酶；PhaA/PhaB为上游合成步骤)/PhaZ(降解)。关键词: PHB, polyhydroxybutyrate, carbon storage, granule, inclusion",
+   "desc": "聚-β-羟基丁酸(PHB)碳源/能源储存颗粒。磷脂单层膜包裹。PhaC(合酶；PhaA/PhaB为上游合成步骤)/PhaZ(降解)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "051-gas-vesicle-2.svg",
-   "name_zh": "气泡",
+   "name_zh": "气泡（微生物图谱）",
    "name_en": "Gas Vesicle",
    "tags": [
     "gas vesicle",
@@ -1187,7 +1187,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "蛋白质外壳中空圆柱体，提供浮力。GvpA/GvpK蛋白。双锥形中空柱。见于蓝细菌、盐细菌。关键词: gas vesicle, buoyancy, GvpA, cyanobacteria, hollow",
+   "desc": "蛋白质外壳中空圆柱体，提供浮力。GvpA/GvpK蛋白。双锥形中空柱。见于蓝细菌、盐细菌。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1210,7 +1210,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "耐酸机制: 质子泵出(F₀F₁反向)、G⁻反转膜电位、AR系统(谷氨酸脱羧GadAB)、膜环丙烷脂肪酸。关键词: acid resistance, proton pump, GadAB, membrane modification",
+   "desc": "耐酸机制: 质子泵出(F₀F₁反向)、G⁻反转膜电位、AR系统(谷氨酸脱羧GadAB)、膜环丙烷脂肪酸。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1233,7 +1233,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "Na⁺/H⁺反向转运体维持胞内pH约8(较外环境低约1.5-2.5单位)。胞外pH 10-11。Na⁺循环代替H⁺循环。关键词: alkaliphile, Na+/H+ antiporter, sodium cycle, pH homeostasis",
+   "desc": "Na⁺/H⁺反向转运体维持胞内pH约8(较外环境低约1.5-2.5单位)。胞外pH 10-11。Na⁺循环代替H⁺循环。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1258,7 +1258,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "两条策略: 盐进(K⁺/KCl 积累, Halobacteriota)或相容性溶质(甜菜碱 glycine betaine、ectoine)。防止渗透脱水。关键词: halophile, compatible solutes, glycine betaine, ectoine, osmoprotection",
+   "desc": "两条策略: 盐进(K⁺/KCl 积累, Halobacteriota)或相容性溶质(甜菜碱 glycine betaine、ectoine)。防止渗透脱水。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1284,7 +1284,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "热激蛋白: DnaK(HSP70)、GroEL/GroES(HSP60)分子伴侣。反向促旋酶(reverse gyrase)引入正超螺旋稳定DNA。图中标注的最适温度阈值因菌株而异, 为示意值。关键词: thermophile, HSP, DnaK, GroEL, reverse gyrase",
+   "desc": "热激蛋白: DnaK(HSP70)、GroEL/GroES(HSP60)分子伴侣。反向促旋酶(reverse gyrase)引入正超螺旋稳定DNA。图中标注的最适温度阈值因菌株而异, 为示意值。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1308,7 +1308,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "冷适应: 抗冻蛋白(AFP)、冷激蛋白(Csp)、不饱和脂肪酸增加膜流动性、冷活性酶(柔性结构)。图中标注的温度界限因生境与菌株而异, 为示意值。关键词: psychrophile, antifreeze, cold shock protein, unsaturated FA",
+   "desc": "冷适应: 抗冻蛋白(AFP)、冷激蛋白(Csp)、不饱和脂肪酸增加膜流动性、冷活性酶(柔性结构)。图中标注的温度界限因生境与菌株而异, 为示意值。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1334,7 +1334,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "产甲烷菌特征性辅酶: F420(电子载体；亦见于放线菌等)、MPT(甲烷蝶呤)、CoM(辅酶M)、CoB(辅酶B)。关键词: F420, MPT, CoM, CoB, methanopterin, signature cofactors",
+   "desc": "产甲烷菌特征性辅酶: F420(电子载体；亦见于放线菌等)、MPT(甲烷蝶呤)、CoM(辅酶M)、CoB(辅酶B)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1357,7 +1357,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "无机聚磷酸盐(PolyP)储存颗粒。异染颗粒(metachromatic granules/volutin)。美蓝染色呈红紫色。串珠状P链。关键词: polyphosphate, metachromatic, volutin, PolyP",
+   "desc": "无机聚磷酸盐(PolyP)储存颗粒。异染颗粒(metachromatic granules/volutin)。美蓝染色呈红紫色。串珠状P链。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1381,7 +1381,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "3-羟基丙酸双循环(3-HP bicycle)。绿非硫细菌(C Chloroflexus)CO₂固定途径。乙酰-CoA→丙二酰-CoA→3-HP→丙酰-CoA。关键词: 3-hydroxypropionate, Chloroflexus, CO2 fixation",
+   "desc": "3-羟基丙酸双循环(3-HP bicycle)。绿非硫细菌(C Chloroflexus)CO₂固定途径。乙酰-CoA→丙二酰-CoA→3-HP→丙酰-CoA。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1406,7 +1406,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "二羧酸/4-羟基丁酸(DC/4-HB)循环。见于 Thermoproteales 与 Desulfurococcales(Thermoproteota, 旧称 Crenarchaeota)；Sulfolobales 走 3-HP/4-HB 循环。注: Caldicellulosiruptor 为异养菌，其 CO₂ 同化经 PFOR 等羧化反应(非自养循环)。乙酰-CoA+2CO₂→4-HB。关键词: DC/4-HB cycle, Thermoproteota, 4-hydroxybutyrate, Thermoproteales",
+   "desc": "二羧酸/4-羟基丁酸(DC/4-HB)循环。见于 Thermoproteales 与 Desulfurococcales(Thermoproteota, 旧称 Crenarchaeota)；Sulfolobales 走 3-HP/4-HB 循环。注: Caldicellulosiruptor 为异养菌，其 CO₂ 同化经 PFOR 等羧化反应(非自养循环)。乙酰-CoA+2CO₂→4-HB。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1430,7 +1430,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "好氧TCA(顺时针,氧化,产NADH) vs 还原性rTCA(逆时针,固定CO₂)。关键酶方向不同。关键词: TCA, rTCA, direction, oxidative vs reductive",
+   "desc": "好氧TCA(顺时针,氧化,产NADH) vs 还原性rTCA(逆时针,固定CO₂)。关键酶方向不同。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1453,7 +1453,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "产乙酸菌通过WL途径: 4H₂+2CO₂→CH₃COOH+2H₂O。同型产乙酸。Clostridium, Acetobacterium。关键词: acetogenesis, Wood-Ljungdahl, homoacetogen",
+   "desc": "产乙酸菌通过WL途径: 4H₂+2CO₂→CH₃COOH+2H₂O。同型产乙酸。Clostridium, Acetobacterium。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1479,7 +1479,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "常见生化鉴定反应: 脲酶(尿素水解)、触媒(H₂O₂→O₂)、氧化酶(O₂还原)、硝酸还原酶(NO₃⁻→NO₂⁻)。关键词: urease, catalase, oxidase, nitrate reductase, biochemical ID",
+   "desc": "常见生化鉴定反应: 脲酶(尿素水解)、触媒(H₂O₂→O₂)、氧化酶(O₂还原)、硝酸还原酶(NO₃⁻→NO₂⁻)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1502,7 +1502,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "Se(VI)/Se(IV)还原为Se⁰(纳米硒)。Sb(V)→Sb(III)还原多归为脱毒，产能呼吸证据有限。Thauera selenatis。关键词: selenium, selenate, antimony, respiration, Se nanoparticles",
+   "desc": "Se(VI)/Se(IV)还原为Se⁰(纳米硒)。Sb(V)→Sb(III)还原多归为脱毒，产能呼吸证据有限。Thauera selenatis。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1528,7 +1528,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 100 100",
-   "desc": "Na⁺泵代替H⁺泵建立钠动力势(SMF)。驱动鞭毛马达、ATP合酶(Na⁺-ATPase)、转运。见于嗜碱菌、海洋细菌。关键词: sodium pump, Na+-motive force, Na+-ATPase, Na+ efflux, ATP",
+   "desc": "Na⁺泵代替H⁺泵建立钠动力势(SMF)。驱动鞭毛马达、ATP合酶(Na⁺-ATPase)、转运。见于嗜碱菌、海洋细菌。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1549,7 +1549,7 @@
    "category": "03-metabolism-phenotype",
    "subdir": "metabolism",
    "canvas": "0 0 320 240",
-   "desc": "展示叶片蒸腾及气孔",
+   "desc": "展示叶片蒸腾及气孔；代谢与生理表型 · 代谢类科研通用图元素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

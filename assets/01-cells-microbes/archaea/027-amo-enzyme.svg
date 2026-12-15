@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-amo_enzyme d-amo_enzyme" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-amo_enzyme d-amo_enzyme" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="氨单加氧酶" data-name-en="Ammonia Monooxygenase AMO" data-tags="amo,ammonia monooxygenase,amoa,amob,amoc,copper,membrane,氨单加氧酶,ammonia monooxygenase amo,ammonia">
   <title id="t-amo_enzyme">氨单加氧酶 / Ammonia Monooxygenase AMO</title>
-  <desc id="d-amo_enzyme">Transmembrane AMO enzyme complex with AmoA/B/C subunits in membrane bilayer. NH3 to NH2OH with copper site. 关键词: AMO, ammonia monooxygenase, AmoA, AmoB, AmoC, copper, membrane</desc>
+  <desc id="d-amo_enzyme">氨单加氧酶：细胞与微生物形态结构 · 古菌类插画素材，表现氨单加氧酶，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <rect x="10" y="42" width="80" height="3" fill="#00857A" data-pp="metabolism" stroke="#1B2733" stroke-width="0.5"/>
     <rect x="10" y="55" width="80" height="3" fill="#00857A" data-pp="metabolism" stroke="#1B2733" stroke-width="0.5"/>

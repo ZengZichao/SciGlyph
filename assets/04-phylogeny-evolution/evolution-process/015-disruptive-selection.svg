@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-disruptive_selection d-disruptive_selection" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-disruptive_selection d-disruptive_selection" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="分裂选择" data-name-en="Disruptive Selection" data-tags="disruptive,selection,bimodal,valley,polymorphism,分裂选择,disruptive selection">
 <title id="t-disruptive_selection">分裂选择 / Disruptive Selection</title>
-<desc id="d-disruptive_selection">两端表型适合度高于中间,单峰分裂为双峰 关键词: disruptive, selection, bimodal, valley, polymorphism</desc>
+<desc id="d-disruptive_selection">两端表型适合度高于中间,单峰分裂为双峰</desc>
 <g data-name="body">
 <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
 <text x="300" y="24" font-size="13" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Disruptive Selection</text>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-sted d-sted" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-sted d-sted" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="STED超分辨" data-name-en="STED stimulated emission depletion" data-tags="sted,super-resolution,depletion donut,stimulated emission,sub-diffraction,sted超分辨,sted stimulated emission depletion,stimulated,emission,depletion">
   <title id="t-sted">STED超分辨 / STED stimulated emission depletion</title>
-  <desc id="d-sted">STED超分辨显微镜：激发光(Gaussian)+损耗光(donut形)共聚焦→损耗光通过受激发射抑制外围荧光→有效PSF远小于衍射极限。~20-50nm分辨率。关键词: STED, super-resolution, depletion donut, stimulated emission, sub-diffraction</desc>
+  <desc id="d-sted">STED超分辨显微镜：激发光(Gaussian)+损耗光(donut形)共聚焦→损耗光通过受激发射抑制外围荧光→有效PSF远小于衍射极限。~20-50nm分辨率。</desc>
   <g id="layer-body-sted" data-name="body">
     
     <circle cx="35" cy="40" r="12" fill="#00857A" data-pp="metabolism" stroke="#1B2733" stroke-width="1" fill-opacity="0.3" />

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-mpn d-mpn" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-mpn d-mpn" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="MPN富集" data-name-en="MPN Enrichment" data-tags="mpn,most probable number,enrichment,dilution series,mpn富集,mpn enrichment">
   <title id="t-mpn">MPN富集 / MPN Enrichment</title>
-  <desc id="d-mpn">最可能数法: 系列稀释接种多管液体培养基, 统计阳性管数估算菌浓度。关键词: MPN, most probable number, enrichment, dilution series</desc>
+  <desc id="d-mpn">最可能数法: 系列稀释接种多管液体培养基, 统计阳性管数估算菌浓度。</desc>
   <g id="layer-body" data-name="body">
     <rect x="15" y="25" width="10" height="45" rx="5" fill="#F4F1EA" stroke="#1B2733" stroke-width="1" data-pp="bg"/>
     <rect x="15" y="50" width="10" height="18" rx="3" fill="#00857A" fill-opacity="0.4" stroke="#00857A" stroke-width="0.5" data-pp="metabolism"/>

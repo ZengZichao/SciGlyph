@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-contamination-level-label" data-cat="hz" data-spec="128"
-     data-tags="contamination,level,label,污染,等级" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-contamination-level-label" data-cat="09-safety-signage" data-spec="128"
+     data-tags="contamination,level,label,污染,等级,污染等级标签,contamination level label" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="污染等级标签" data-name-en="Contamination Level Label">
   <title id="t">污染等级标签 / Contamination Level Label</title>
-  <desc id="d">污染等级标识标签。</desc>
+  <desc id="d">污染等级标识标签；安全·防护与标识 · 危害警示标志类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body"><rect x="10" y="24" width="108" height="80" rx="4" fill="#FFFFFF" stroke="#1B2733" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <rect x="14" y="28" width="100" height="16" rx="2" fill="#E02020" data-ls="danger"/>
     <text x="64" y="38.5" fill="#FFFFFF" font-family="Inter,Helvetica,Arial,sans-serif" font-size="7.5" font-weight="600" text-anchor="middle" data-ls="fill">CONTAMINATION LEVEL</text>

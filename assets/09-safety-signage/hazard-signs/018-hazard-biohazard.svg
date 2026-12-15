@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-hazard-biohazard" data-cat="hz" data-spec="128"
-     data-tags="biohazard,biological,biosafety,infectious,sign,生物危害" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-hazard-biohazard" data-cat="09-safety-signage" data-spec="128"
+     data-tags="biohazard,biological,biosafety,infectious,sign,生物危害,生物危害标志,biohazard symbol,symbol,hazard" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="生物危害标志" data-name-en="Biohazard Symbol">
   <title id="t">生物危害标志 / Biohazard Symbol</title>
   <desc id="d">标准生物危害三弧标志。</desc>
   <g id="body"><circle cx="64" cy="64" r="48" fill="#F5A623" stroke="#1B2733" stroke-width="2.5" data-ls="warn" data-ls-stroke="stroke"/>

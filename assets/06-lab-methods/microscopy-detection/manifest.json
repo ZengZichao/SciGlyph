@@ -29,7 +29,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "明场显微镜光路简图：光源→聚光镜→样品→物镜→目镜。样品吸收光产生暗色影像。关键词: brightfield, light microscopy, condenser, objective, transmitted light",
+   "desc": "明场显微镜光路简图：光源→聚光镜→样品→物镜→目镜。样品吸收光产生暗色影像。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -54,7 +54,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "暗场显微镜：聚光镜中央遮光，只有斜射光到达样品。未散射光不进入物镜，只有样品散射的光成像→暗背景上的亮样品。关键词: darkfield, oblique illumination, scattered light, condenser stop",
+   "desc": "暗场显微镜：聚光镜中央遮光，只有斜射光到达样品。未散射光不进入物镜，只有样品散射的光成像→暗背景上的亮样品。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -80,7 +80,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "相差显微镜：环形光阑+物镜内相位板。透明样品引起相位差(λ/4)→转换为振幅差→可见对比度。适合观察活细胞。关键词: phase contrast, phase ring, annular diaphragm, Zernike, transparent specimen",
+   "desc": "相差显微镜：环形光阑+物镜内相位板。透明样品引起相位差(λ/4)→转换为振幅差→可见对比度。适合观察活细胞。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -106,7 +106,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "DIC(微分干涉差)显微镜(透射式，光路自下而上)：偏振光(polarizer)经Wollaston棱镜分为两束剪切光→穿过样品→物镜后复合→检偏器(analyzer)把相位差转为强度差→伪3D浮雕像。关键词: DIC, differential interference contrast, Wollaston prism, Nomarski, analyzer, polarizer, pseudo-3D, shear",
+   "desc": "DIC(微分干涉差)显微镜(透射式，光路自下而上)：偏振光(polarizer)经Wollaston棱镜分为两束剪切光→穿过样品→物镜后复合→检偏器(analyzer)把相位差转为强度差→伪3D浮雕像。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -132,7 +132,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "荧光显微镜(落射荧光)光路：光源→激发滤片→二色镜(45°,反射激发光)→物镜→样品；荧光发射反向经物镜→透过二色镜→发射滤片→目镜/检测器。发射波长长于激发波长(Stokes位移)。关键词: fluorescence, epifluorescence, dichroic mirror, excitation, emission, emission filter, Stokes shift",
+   "desc": "荧光显微镜(落射荧光)光路：光源→激发滤片→二色镜(45°,反射激发光)→物镜→样品；荧光发射反向经物镜→透过二色镜→发射滤片→目镜/检测器。发射波长长于激发波长(Stokes位移)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -158,7 +158,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "共聚焦显微镜(CLSM)：激光→激发针孔→二色镜(45°)→物镜→样品；荧光沿原路返回，透过二色镜→检测针孔→PMT。检测侧针孔排除焦外光→光学切片→z-stack三维重建。关键词: confocal, CLSM, pinhole, detection pinhole, dichroic, optical sectioning, z-stack, laser scanning",
+   "desc": "共聚焦显微镜(CLSM)：激光→激发针孔→二色镜(45°)→物镜→样品；荧光沿原路返回，透过二色镜→检测针孔→PMT。检测侧针孔排除焦外光→光学切片→z-stack三维重建。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -184,7 +184,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "全内反射荧光(TIRF)显微镜：激发光以超过临界角入射玻璃-水界面→全反射→产生衰减波(evanescent field)仅激发~100nm深度内荧光。单分子成像。关键词: TIRF, total internal reflection, evanescent wave, single molecule, surface",
+   "desc": "全内反射荧光(TIRF)显微镜：激发光以超过临界角入射玻璃-水界面→全反射→产生衰减波(evanescent field)仅激发~100nm深度内荧光。单分子成像。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -210,7 +210,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "TEM截面示意：电子枪→聚光镜→超薄切片样品→物镜→投影镜→荧光屏/探测器。电子穿透样品成像，分辨率~0.1nm。关键词: TEM, transmission electron microscopy, electron gun, ultrathin section, lens",
+   "desc": "TEM截面示意：电子枪→聚光镜→超薄切片样品→物镜→投影镜→荧光屏/探测器。电子穿透样品成像，分辨率~0.1nm。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -236,7 +236,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "SEM表面形貌：聚焦电子束扫描样品表面→激发二次电子(SE)/背散射电子(BSE)→探测器收集→构建表面三维形貌图。关键词: SEM, scanning electron microscopy, secondary electron, surface topography, BSE",
+   "desc": "SEM表面形貌：聚焦电子束扫描样品表面→激发二次电子(SE)/背散射电子(BSE)→探测器收集→构建表面三维形貌图。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -262,7 +262,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "冷冻电镜(cryo-EM)流程：样品快速冷冻(液态乙烷浴约-183°C，由-196°C液氮冷却)→玻璃态冰保持天然构象→TEM采集数千张投影→对齐平均→三维重构。近原子分辨率。关键词: cryo-EM, vitrification, single particle, 3D reconstruction, glass ice",
+   "desc": "冷冻电镜(cryo-EM)流程：样品快速冷冻(液态乙烷浴约-183°C，由-196°C液氮冷却)→玻璃态冰保持天然构象→TEM采集数千张投影→对齐平均→三维重构。近原子分辨率。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -288,7 +288,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "AFM原子力显微镜：悬臂梁+纳米尖端→扫描样品表面→检测偏转(激光反射)→构建表面形貌。无需导电涂层，可液相操作。分辨率~0.1nm(垂直)。关键词: AFM, atomic force microscopy, cantilever, tip scanning, surface topology",
+   "desc": "AFM原子力显微镜：悬臂梁+纳米尖端→扫描样品表面→检测偏转(激光反射)→构建表面形貌。无需导电涂层，可液相操作。分辨率~0.1nm(垂直)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -314,7 +314,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "STED超分辨显微镜：激发光(Gaussian)+损耗光(donut形)共聚焦→损耗光通过受激发射抑制外围荧光→有效PSF远小于衍射极限。~20-50nm分辨率。关键词: STED, super-resolution, depletion donut, stimulated emission, sub-diffraction",
+   "desc": "STED超分辨显微镜：激发光(Gaussian)+损耗光(donut形)共聚焦→损耗光通过受激发射抑制外围荧光→有效PSF远小于衍射极限。~20-50nm分辨率。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -340,7 +340,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "PALM/STORM超分辨：随机激活稀疏子集单分子→精确定位(高斯拟合,~10nm)→漂白→重复万帧→叠加重建。突破衍射极限。关键词: PALM, STORM, single molecule localization, photoactivation, super-resolution",
+   "desc": "PALM/STORM超分辨：随机激活稀疏子集单分子→精确定位(高斯拟合,~10nm)→漂白→重复万帧→叠加重建。突破衍射极限。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -366,7 +366,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "SIM结构光照明显微镜：用条纹图案光照射样品→高频信息折叠为可观测Moiré条纹→多方向/多相位采集→计算重建→分辨率提升2×(~100nm)。关键词: SIM, structured illumination, Moiré, computational, 2x resolution",
+   "desc": "SIM结构光照明显微镜：用条纹图案光照射样品→高频信息折叠为可观测Moiré条纹→多方向/多相位采集→计算重建→分辨率提升2×(~100nm)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -392,7 +392,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "FISH荧光原位杂交：荧光标记寡核苷酸探针与细胞内rRNA互补杂交→荧光显微镜下鉴定微生物种类。CARD-FISH用酪胺信号放大。关键词: FISH, fluorescence in situ hybridization, rRNA probe, CARD-FISH, identification",
+   "desc": "FISH荧光原位杂交：荧光标记寡核苷酸探针与细胞内rRNA互补杂交→荧光显微镜下鉴定微生物种类。CARD-FISH用酪胺信号放大。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -418,7 +418,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "CLSM生物被膜：共聚焦显微镜观察生物被膜三维结构。活/死染色(SYTO9绿色+PI红色)显示活细胞和死细胞空间分布。蘑菇状结构含水通道。关键词: CLSM, biofilm, live dead stain, SYTO9, propidium iodide, 3D structure",
+   "desc": "CLSM生物被膜：共聚焦显微镜观察生物被膜三维结构。活/死染色(SYTO9绿色+PI红色)显示活细胞和死细胞空间分布。蘑菇状结构含水通道。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -444,7 +444,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "Mother Machine微流控芯片：死端通道中细菌生长，母细胞始终在通道底部被追踪。连续培养基流动冲走子细胞。长期单细胞谱系追踪。关键词: Mother Machine, microfluidic, single cell, lineage tracking, dead-end channel",
+   "desc": "Mother Machine微流控芯片：死端通道中细菌生长，母细胞始终在通道底部被追踪。连续培养基流动冲走子细胞。长期单细胞谱系追踪。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -470,7 +470,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "革兰染色结果对照：G+(紫色/蓝紫,厚肽聚糖保留结晶紫) vs G-(粉红/红,薄肽聚糖+外膜,脱色后复染品红)。关键词: Gram stain, Gram-positive, Gram-negative, crystal violet, safranin, peptidoglycan",
+   "desc": "革兰染色结果对照：G+(紫色/蓝紫,厚肽聚糖保留结晶紫) vs G-(粉红/红,薄肽聚糖+外膜,脱色后复染品红)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -496,7 +496,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "抗酸染色(Ziehl-Neelsen法)：分枝杆菌(含分枝菌酸)保留石炭酸复红→红色杆状。非抗酸菌/背景被亚甲蓝复染→蓝色。关键词: acid-fast, AFB, Ziehl-Neelsen, mycobacteria, mycolic acid, carbol fuchsin",
+   "desc": "抗酸染色(Ziehl-Neelsen法)：分枝杆菌(含分枝菌酸)保留石炭酸复红→红色杆状。非抗酸菌/背景被亚甲蓝复染→蓝色。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -522,7 +522,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "结晶紫生物被膜定量：96孔板培养→染色→溶解→OD测量。评估生物被膜形成能力。关键词: crystal violet, biofilm assay, microtiter plate, quantification, OD",
+   "desc": "结晶紫生物被膜定量：96孔板培养→染色→溶解→OD测量。评估生物被膜形成能力。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -548,7 +548,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "菌落形态类型：光滑(S型)、粗糙(R型)、黏液型(mucoid,荚膜)、假根型(rhizoid)、扩展型(spreading/swarming)、色素型(pigmented)。关键词: colony morphology, smooth, rough, mucoid, rhizoid, swarming, pigmented",
+   "desc": "菌落形态类型：光滑(S型)、粗糙(R型)、黏液型(mucoid,荚膜)、假根型(rhizoid)、扩展型(spreading/swarming)、色素型(pigmented)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -574,7 +574,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "血平板溶血类型：α-部分溶血(绿色)、β-完全溶血(透明圈)、γ-不溶血。用于链球菌等鉴定。关键词: hemolysis, alpha, beta, gamma, blood agar, Streptococcus",
+   "desc": "血平板溶血类型：α-部分溶血(绿色)、β-完全溶血(透明圈)、γ-不溶血。用于链球菌等鉴定。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -600,7 +600,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "常用生化试验显色结果：氧化酶(紫色+)、触酶(气泡+)、吲哚(红色环+)、尿素酶(粉红+)、甲基红MR(红色+)、V-P(红色+)。关键词: biochemical test, oxidase, catalase, indole, urease, MR, VP",
+   "desc": "常用生化试验显色结果：氧化酶(紫色+)、触酶(气泡+)、吲哚(红色环+)、尿素酶(粉红+)、甲基红MR(红色+)、V-P(红色+)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -626,7 +626,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "革兰染色显微镜视野：紫色球菌(G+)和粉红色杆菌(G-)混合视野。100×油镜。关键词: Gram stain, microscopy, cocci, bacilli, oil immersion, 100x",
+   "desc": "革兰染色显微镜视野：紫色球菌(G+)和粉红色杆菌(G-)混合视野。100×油镜。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -652,7 +652,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "墨汁荚膜染色(负染)：背景黑色(墨汁)，荚膜透明(不着色 halo)，菌体可复染。用于Cryptococcus等鉴定。关键词: capsule stain, India ink, negative stain, halo, Cryptococcus",
+   "desc": "墨汁荚膜染色(负染)：背景黑色(墨汁)，荚膜透明(不着色 halo)，菌体可复染。用于Cryptococcus等鉴定。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -678,7 +678,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "鞭毛染色：媒染剂(单宁酸/钾明矾)增厚鞭毛→光学显微镜可见。显示鞭毛排列(周毛/极毛/侧毛)。关键词: flagella stain, mordant, peritrichous, polar, light microscopy",
+   "desc": "鞭毛染色：媒染剂(单宁酸/钾明矾)增厚鞭毛→光学显微镜可见。显示鞭毛排列(周毛/极毛/侧毛)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -704,7 +704,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "芽孢染色(Schaeffer-Fulton法)：孔雀绿加热染色→水冲洗(芽孢保留绿色)→番红(沙黄)复染(营养体粉红)。绿色圆形芽孢在粉红营养体内/外。关键词: spore stain, malachite green, safranin, Schaeffer-Fulton, endospore, Bacillus, Clostridium",
+   "desc": "芽孢染色(Schaeffer-Fulton法)：孔雀绿加热染色→水冲洗(芽孢保留绿色)→番红(沙黄)复染(营养体粉红)。绿色圆形芽孢在粉红营养体内/外。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -730,7 +730,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "负染噬菌体TEM：磷钨酸/醋酸铀负染→背景暗，噬菌体颗粒亮。快速鉴定噬菌体形态(头尾结构)。关键词: negative stain, TEM, uranyl acetate, phosphotungstic acid, phage morphology",
+   "desc": "负染噬菌体TEM：磷钨酸/醋酸铀负染→背景暗，噬菌体颗粒亮。快速鉴定噬菌体形态(头尾结构)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -756,7 +756,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "扫描电镜下噬菌体附着于细菌细胞表面。可见噬菌体头部和尾部与细胞表面接触。关键词: SEM, phage attachment, cell surface, adsorption, scanning electron microscopy",
+   "desc": "扫描电镜下噬菌体附着于细菌细胞表面。可见噬菌体头部和尾部与细胞表面接触。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -782,7 +782,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "纳米孔测序(Oxford Nanopore)：DNA单链通过蛋白纳米孔→不同碱基引起不同离子电流变化→实时basecalling。长读长(>100kb)。关键词: nanopore, sequencing, Oxford Nanopore, ionic current, long read, protein pore",
+   "desc": "纳米孔测序(Oxford Nanopore)：DNA单链通过蛋白纳米孔→不同碱基引起不同离子电流变化→实时basecalling。长读长(>100kb)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -808,7 +808,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "流式细胞术散点图：FSC(前向散射≈细胞大小) vs SSC(侧向散射≈内部颗粒度/结构复杂度)。注意: 活/死判别需荧光通道(如 SYTO9/PI 膜通透性染色)，仅凭 FSC/SSC 不可靠；SSC 与 GC 含量无关。关键词: flow cytometry, FSC, SSC, granularity, debris, fluorescence channel",
+   "desc": "流式细胞术散点图：FSC(前向散射≈细胞大小) vs SSC(侧向散射≈内部颗粒度/结构复杂度)。注意: 活/死判别需荧光通道(如 SYTO9/PI 膜通透性染色)，仅凭 FSC/SSC 不可靠；SSC 与 GC 含量无关。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -833,7 +833,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "MIC(最低抑菌浓度)微量肉汤稀释法：抗生素浓度从左到右递增。MIC=完全抑制肉眼可见生长的最低浓度。关键词: MIC, minimum inhibitory concentration, broth microdilution, antibiotic susceptibility",
+   "desc": "MIC(最低抑菌浓度)微量肉汤稀释法：抗生素浓度从左到右递增。MIC=完全抑制肉眼可见生长的最低浓度。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -859,7 +859,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "Kirby-Bauer纸片扩散法(K-B法)：含药纸片贴于接种平板→药物扩散形成浓度梯度→抑菌圈直径与敏感性相关。R/I/S三级判读。关键词: disk diffusion, Kirby-Bauer, zone of inhibition, antibiotic susceptibility, agar",
+   "desc": "Kirby-Bauer纸片扩散法(K-B法)：含药纸片贴于接种平板→药物扩散形成浓度梯度→抑菌圈直径与敏感性相关。R/I/S三级判读。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -885,7 +885,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "时间-杀菌曲线(time-kill curve)：log CFU/mL vs 时间。生长对照(上升)、杀菌剂(下降≥3log)、抑菌剂(持平)。评估抗生素杀菌动力学。关键词: time-kill curve, bactericidal, bacteriostatic, log CFU, PK/PD",
+   "desc": "时间-杀菌曲线(time-kill curve)：log CFU/mL vs 时间。生长对照(上升)、杀菌剂(下降≥3log)、抑菌剂(持平)。评估抗生素杀菌动力学。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -911,7 +911,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "乳酸酚棉蓝(LPCB)染色：真菌标本常用封片染色。棉蓝染几丁质→蓝色菌丝和孢子。酚杀菌、乳酸保持形态。关键词: lactophenol cotton blue, LPCB, fungal stain, hyphae, conidia, mount",
+   "desc": "乳酸酚棉蓝(LPCB)染色：真菌标本常用封片染色。棉蓝染几丁质→蓝色菌丝和孢子。酚杀菌、乳酸保持形态。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -937,7 +937,7 @@
    "category": "06-lab-methods",
    "subdir": "microscopy-detection",
    "canvas": "0 0 100 100",
-   "desc": "微滴数字PCR(ddPCR)：样品分成~20000个纳升级微滴→PCR扩增→荧光检测阳性/阴性微滴→Poisson统计绝对定量。无需标准曲线。关键词: ddPCR, droplet digital PCR, partitioning, Poisson, absolute quantification",
+   "desc": "微滴数字PCR(ddPCR)：样品分成~20000个纳升级微滴→PCR扩增→荧光检测阳性/阴性微滴→Poisson统计绝对定量。无需标准曲线。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

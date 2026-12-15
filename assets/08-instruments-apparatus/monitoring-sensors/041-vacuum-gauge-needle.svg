@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="mt-vacuum-gauge-needle" data-cat="mt" data-spec="128"
-     data-tags="vacuum,gauge,negative,pressure,真空表,负压" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="mt-vacuum-gauge-needle" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="vacuum,gauge,negative,pressure,真空表,负压,vacuum gauge,needle" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="真空表" data-name-en="Vacuum Gauge">
   <title id="t">真空表 / Vacuum Gauge</title>
   <desc id="d">真空表：负压刻度+指针。</desc>
   <g id="body"><circle cx="64" cy="56" r="44" fill="#FFFFFF" stroke="#1B2733" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

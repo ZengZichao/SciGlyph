@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-anaerobic_digester d-anaerobic_digester" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-anaerobic_digester d-anaerobic_digester" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="厌氧消化（反应器）" data-name-en="Anaerobic Digestion (digester)" data-tags="anaerobic,digester,methanogen,biogas,厌氧消化,anaerobic digester">
   <title id="t-anaerobic_digester">厌氧消化（反应器） / Anaerobic Digestion (digester)</title>
-  <desc id="d-anaerobic_digester">Anaerobic digester tank with Methanosarcina cubes and rising gas bubbles 关键词: anaerobic, digester, methanogen, biogas</desc>
+  <desc id="d-anaerobic_digester">厌氧消化（反应器）：生态·生境与应用 · 生境类插画素材，表现厌氧消化，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="15" y="15" width="70" height="60" rx="3" fill="#93A0AC" stroke="#1B2733" stroke-width="1.5" data-pp="muted"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-54_halophile d-54_halophile" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-54_halophile d-54_halophile" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="耐盐适应" data-name-en="Halophile (Compatible Solutes)" data-tags="halophile,compatible solutes,glycine betaine,ectoine,osmoprotection,耐盐适应,halophile (compatible solutes),compatible,solutes">
   <title id="t-54_halophile">耐盐适应 / Halophile (Compatible Solutes)</title>
-  <desc id="d-54_halophile">两条策略: 盐进(K⁺/KCl 积累, Halobacteriota)或相容性溶质(甜菜碱 glycine betaine、ectoine)。防止渗透脱水。关键词: halophile, compatible solutes, glycine betaine, ectoine, osmoprotection</desc>
+  <desc id="d-54_halophile">两条策略: 盐进(K⁺/KCl 积累, Halobacteriota)或相容性溶质(甜菜碱 glycine betaine、ectoine)。防止渗透脱水。</desc>
   <g id="layer-body" data-name="body">
     <ellipse cx="50" cy="50" rx="30" ry="20" fill="#F4F1EA" data-pp="bg" stroke="#A2305B" stroke-width="1.5"/>
         <circle cx="35" cy="45" r="5" fill="#00857A" data-pp="metabolism" stroke="#1B2733" stroke-width="1"/>

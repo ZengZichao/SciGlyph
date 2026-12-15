@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-32_homologous_recombination d-32_homologous_recombination" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-32_homologous_recombination d-32_homologous_recombination" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="同源重组" data-name-en="Homologous Recombination" data-tags="recombination,reca,holliday,同源重组,homologous recombination,homologous">
   <title id="t-32_homologous_recombination">Homologous Recombination</title>
   <desc id="d-32_homologous_recombination">Homologous recombination with Holliday junction and RecA</desc>
   

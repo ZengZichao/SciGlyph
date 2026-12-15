@@ -17,7 +17,7 @@
 ## 一、环境
 
 - **Python 3**：全部质检闸门只用标准库，无第三方依赖。
-- **可选渲染依赖**：`pip install -r requirements-dev.txt`（cairosvg / Pillow / numpy / scipy），仅渲染类工具需要。
+- **可选渲染依赖**：`pip install -r requirements-dev.txt`（cairosvg / Pillow），仅渲染类工具需要。
 - **可选 Node**：Node ≥ 18 与 `npm i -D jsdom`，仅画廊交互测试（`tools/reorg/gallery.test.mjs`）需要。
 
 ## 二、新增或修改素材

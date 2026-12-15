@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-laminar_flow d-laminar_flow" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-laminar_flow d-laminar_flow" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="超净台" data-name-en="Laminar Flow Hood" data-tags="laminar flow hood,biosafety cabinet,hepa,aseptic technique,超净台,laminar,flow,hood">
   <title id="t-laminar_flow">超净台 / Laminar Flow Hood</title>
-  <desc id="d-laminar_flow">超净工作台: HEPA过滤层流提供无菌操作环境。关键词: laminar flow hood, biosafety cabinet, HEPA, aseptic technique</desc>
+  <desc id="d-laminar_flow">超净工作台: HEPA过滤层流提供无菌操作环境。</desc>
   <g id="layer-body" data-name="body">
     <rect x="15" y="15" width="70" height="55" rx="3" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>
     <rect x="15" y="15" width="70" height="10" rx="2" fill="#93A0AC" stroke="#1B2733" stroke-width="1" data-pp="muted"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-sem_phage_cell d-sem_phage_cell" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-sem_phage_cell d-sem_phage_cell" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="SEM噬菌体附着细胞" data-name-en="SEM phage attached to bacterial cell surface" data-tags="sem,phage attachment,cell surface,adsorption,scanning electron microscopy,sem噬菌体附着细胞,sem phage attached to bacterial cell surface,phage,attached,bacterial">
   <title id="t-sem_phage_cell">SEM噬菌体附着细胞 / SEM phage attached to bacterial cell surface</title>
-  <desc id="d-sem_phage_cell">扫描电镜下噬菌体附着于细菌细胞表面。可见噬菌体头部和尾部与细胞表面接触。关键词: SEM, phage attachment, cell surface, adsorption, scanning electron microscopy</desc>
+  <desc id="d-sem_phage_cell">扫描电镜下噬菌体附着于细菌细胞表面。可见噬菌体头部和尾部与细胞表面接触。</desc>
   <g id="layer-body-sem_phage_cell" data-name="body">
     <!-- Cell surface (3D topography) -->
     <path d="M10,50 Q20,40 35,45 Q50,38 65,42 Q80,38 90,50" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5"/>

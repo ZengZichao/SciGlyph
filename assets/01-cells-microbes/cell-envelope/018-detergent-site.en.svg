@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-cell-envelope" role="img" aria-labelledby="t-detergent_site d-detergent_site" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-detergent_site d-detergent_site" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="去污剂敏感位点" data-name-en="Detergent sensitive site" data-tags="sds,detergent,sensitive,去污剂敏感位点,detergent sensitive site,site">
   <title id="t-detergent_site">Detergent sensitive site</title>
   <desc id="d-detergent_site">SDS detergent disrupting membrane at sensitive site</desc>
   

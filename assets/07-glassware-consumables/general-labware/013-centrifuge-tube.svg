@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="离心管" data-name-en="centrifuge tube" data-cat="lab-equipment" aria-labelledby="t-13 d-13" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="离心管" data-name-en="Centrifuge Tube" data-cat="07-glassware-consumables" aria-labelledby="t-13 d-13" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="离心管,centrifuge,分离,沉淀,centrifuge_tube,tube">
   <title id="t-13">离心管 / Centrifuge Tube</title>
-  <desc id="d-13">离心分离固液混合物</desc>
+  <desc id="d-13">离心分离固液混合物；器皿·耗材与通用器材 · 通用器材类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-13-离心管">
     <path d="M 42 12 L 42 85 L 55 110 L 65 110 L 78 85 L 78 12 Z" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
     <rect x="40" y="8" width="40" height="8" rx="2" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>

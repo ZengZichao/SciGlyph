@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" data-name-zh="四级金字塔" data-name-en="pyramid-4level" data-cat="flowchart-logic" aria-labelledby="t-31 d-31" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" data-name-zh="四级金字塔" data-name-en="Pyramid-4Level" data-cat="11-diagrams-charts" aria-labelledby="t-31 d-31" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="hierarchy,pyramid,四级金字塔,pyramid-4level,4level">
   <title id="t-31">四级金字塔 / Pyramid-4Level</title>
-  <desc id="d-31">四级层次金字塔</desc>
+  <desc id="d-31">四级层次金字塔；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-31-四级金字塔">
     <polygon points="120,10 210,145 30,145" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <polygon points="120,10 142.5,43.8 97.5,43.8" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>

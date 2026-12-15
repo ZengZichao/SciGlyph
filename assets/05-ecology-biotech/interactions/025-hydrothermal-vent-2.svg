@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-eco-interactions" role="img" aria-labelledby="t-hydrothermal_vent d-hydrothermal_vent" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-hydrothermal_vent">热液烟囱 / Hydrothermal Vent</title>
-  <desc id="d-hydrothermal_vent">深海热液烟囱: 化能自养微生物支持极端生态系统。关键词: hydrothermal vent, chemolithoautotroph, extreme, black smoker, tubeworm, archaea</desc>
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-hydrothermal_vent d-hydrothermal_vent" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="热液烟囱" data-name-en="Hydrothermal Vent (Atlas)" data-tags="hydrothermal vent,chemolithoautotroph,extreme,black smoker,tubeworm,archaea,热液烟囱,hydrothermal,vent">
+  <title id="t-hydrothermal_vent">热液烟囱 / Hydrothermal Vent (Atlas)</title>
+  <desc id="d-hydrothermal_vent">深海热液烟囱: 化能自养微生物支持极端生态系统。</desc>
   <g id="layer-body" data-name="body">
     <rect x="35" y="40" width="30" height="35" rx="3" fill="#8C6D3F" fill-opacity="0.5" stroke="#1B2733" stroke-width="1.5" data-pp="host"/>
     <path d="M40,40 Q45,30 50,25 Q55,20 60,25" fill="none" stroke="#93A0AC" stroke-width="2" stroke-linecap="round" data-pp="muted"/>

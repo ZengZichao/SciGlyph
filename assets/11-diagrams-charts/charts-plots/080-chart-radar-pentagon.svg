@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ch-chart-radar-pentagon" data-cat="ch" data-spec="128"
-     data-tags="chart,radar,pentagon,5-axis,spider,multi-dimensional" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ch-chart-radar-pentagon" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="chart,radar,pentagon,5-axis,spider,multi-dimensional,雷达图五轴,chart radar pentagon" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="雷达图五轴" data-name-en="Chart Radar Pentagon">
   <title id="t">雷达图五轴 / Chart Radar Pentagon</title>
   <desc id="d">雷达图5轴加多边形。</desc>
   <g id="body">

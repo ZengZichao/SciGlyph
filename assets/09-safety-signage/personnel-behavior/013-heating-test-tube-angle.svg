@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="pp-heating-test-tube-angle" data-cat="pp" data-spec="128"
-     data-tags="heating,test tube,angle,flame,correct,45 degree" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pp-heating-test-tube-angle" data-cat="09-safety-signage" data-spec="128"
+     data-tags="heating,test tube,angle,flame,correct,45 degree,试管加热45度,heating test tube angle,test,tube" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="试管加热45度" data-name-en="Heating Test Tube Angle">
   <title id="t">试管加热45度 / Heating Test Tube Angle</title>
   <desc id="d">试管加热正确姿势：45°角，管口不对人，火焰加热。</desc>
   

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-morphology" role="img" aria-labelledby="t-staphylococcus d-staphylococcus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-staphylococcus">葡萄球菌 / Staphylococcus</title>
-  <desc id="d-staphylococcus">球菌不规则聚集如葡萄串。关键词: staphylococcus, grape-like cluster</desc>
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-staphylococcus d-staphylococcus" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="葡萄球菌（微生物图谱）" data-name-en="Staphylococcus (Atlas)" data-tags="staphylococcus,grape-like cluster,葡萄球菌">
+  <title id="t-staphylococcus">葡萄球菌（微生物图谱） / Staphylococcus (Atlas)</title>
+  <desc id="d-staphylococcus">球菌不规则聚集如葡萄串。</desc>
   
   <g id="layer-body-1" data-name="body">
     <circle cx="50" cy="40" r="11" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/><circle cx="35" cy="52" r="11" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/><circle cx="65" cy="52" r="11" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/><circle cx="42" cy="65" r="11" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/><circle cx="58" cy="65" r="11" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/><circle cx="50" cy="55" r="10" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/><circle cx="30" cy="38" r="9" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/><circle cx="70" cy="38" r="9" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" data-name-zh="简洁数据表" data-name-en="data-table-4x5" data-cat="tables-frames" aria-labelledby="t-48 d-48" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" data-name-zh="简洁数据表" data-name-en="Data-Table-4X5" data-cat="10-figure-elements" aria-labelledby="t-48 d-48" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="数据表,4x5,表格,简洁数据表,data-table-4x5,data,table">
   <title id="t-48">简洁数据表 / Data-Table-4X5</title>
-  <desc id="d-48">4行5列简洁数据表</desc>
+  <desc id="d-48">4行5列简洁数据表；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-48-简洁数据表" transform="translate(0,65)">
     <rect x="40" y="40" width="400" height="150" fill="none" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="40" y="40" width="400" height="30" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>

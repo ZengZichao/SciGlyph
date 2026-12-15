@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-filter_sterilize d-filter_sterilize" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-filter_sterilize d-filter_sterilize" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="滤膜除菌" data-name-en="Filter Sterilization" data-tags="filter sterilization,0.22 um,membrane,syringe filter,heat-labile,滤膜除菌,filter,sterilization,sterilize">
   <title id="t-filter_sterilize">滤膜除菌 / Filter Sterilization</title>
-  <desc id="d-filter_sterilize">0.22μm滤膜除菌: 热敏感液体通过微孔滤膜除去细菌。0.22μm 为除菌过滤常用标称孔径(示意, 实际取决于滤膜规格)。关键词: filter sterilization, 0.22 um, membrane, syringe filter, heat-labile</desc>
+  <desc id="d-filter_sterilize">0.22μm滤膜除菌: 热敏感液体通过微孔滤膜除去细菌。0.22μm 为除菌过滤常用标称孔径(示意, 实际取决于滤膜规格)。</desc>
   <g id="layer-body" data-name="body">
     <rect x="35" y="10" width="30" height="25" rx="3" fill="#F4F1EA" stroke="#1B2733" stroke-width="1" data-pp="bg"/>
     <rect x="37" y="15" width="26" height="18" rx="2" fill="#2E86AB" fill-opacity="0.2" data-pp="bacteria"/>

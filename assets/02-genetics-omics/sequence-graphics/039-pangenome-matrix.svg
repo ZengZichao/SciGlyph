@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-pangenome_matrix d-pangenome_matrix" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-pangenome_matrix d-pangenome_matrix" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="泛基因组二进制矩阵骨架" data-name-en="Pangenome Binary Matrix" data-tags="pangenome,binary matrix,core,accessory,gene presence,泛基因组二进制矩阵骨架,pangenome binary matrix,binary,matrix">
 <title id="t-pangenome_matrix">泛基因组二进制矩阵骨架 / Pangenome Binary Matrix</title>
-<desc id="d-pangenome_matrix">泛基因组基因存在/缺失二进制矩阵。关键词: pangenome, binary matrix, core, accessory, gene presence</desc>
+<desc id="d-pangenome_matrix">泛基因组基因存在/缺失二进制矩阵。</desc>
 <g data-name="body"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
 <text x="300" y="22" text-anchor="middle" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Pangenome Binary Matrix</text>
 <text x="102.0" y="42" text-anchor="middle" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted">G1</text>

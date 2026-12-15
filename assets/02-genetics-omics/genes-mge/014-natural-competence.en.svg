@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-14_natural_competence d-14_natural_competence" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-14_natural_competence d-14_natural_competence" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="自然感受态" data-name-en="Natural Competence" data-tags="competence,dna uptake,com,自然感受态,natural competence,natural">
   <title id="t-14_natural_competence">Natural Competence</title>
   <desc id="d-14_natural_competence">Natural competence with DNA uptake via Com system</desc>
   

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="an-gc-headspace" data-cat="an" data-spec="128"
-     data-tags="gc,headspace,sampler,vial,static,volatiles" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="an-gc-headspace" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="gc,headspace,sampler,vial,static,volatiles,顶空进样器,gc headspace sampler" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="顶空进样器" data-name-en="GC Headspace Sampler">
   <title id="t">顶空进样器 / GC Headspace Sampler</title>
   <desc id="d">顶空进样器，加热样品瓶、平衡气相、加压转移。</desc>
   <g id="body">

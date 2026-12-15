@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="lh-burette-micro" data-cat="lh" data-spec="128"
-     data-tags="burette,micro,titration,precision" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lh-burette-micro" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="burette,micro,titration,precision,微量滴定管,micro burette" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="微量滴定管" data-name-en="Micro Burette">
   <title id="t">微量滴定管 / Micro Burette</title>
   <desc id="d">微量滴定管，用于微量滴定分析</desc>
   <g id="body"><path d="M61 10 L67 10 L67 14 L65 14 L65 100 L67 104 L67 112 L64 116 L61 112 L61 104 L63 100 L63 14 L61 14 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

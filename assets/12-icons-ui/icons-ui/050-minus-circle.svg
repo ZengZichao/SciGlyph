@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="减号圆" data-name-en="minus circle" data-cat="basic-icons-ui" aria-labelledby="t-50 d-50" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="减号圆" data-name-en="Minus Circle" data-cat="12-icons-ui" aria-labelledby="t-50 d-50" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-tags="减号,减少,minus,remove,减号圆,minus_circle,circle">
   <title id="t-50">减号圆 / Minus Circle</title>
-  <desc id="d-50">减少与删除图标</desc>
+  <desc id="d-50">减少与删除图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g transform="scale(0.5)">
   <g id="g-50-减号圆">
     <circle cx="24" cy="24" r="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>

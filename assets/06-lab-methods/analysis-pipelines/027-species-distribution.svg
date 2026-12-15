@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-27_species_distribution d-27_species_distribution" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-27_species_distribution d-27_species_distribution" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="物种分布/生态位模型" data-name-en="Species Distribution Modeling" data-tags="bioinformatics workflow,species distribution,modeling,bioclim,maxent,biomod2,occurrence,layers,skeleton template,物种分布/生态位模型">
   <title id="t-27_species_distribution">物种分布/生态位模型 / Species Distribution Modeling</title>
-  <desc id="d-27_species_distribution">骨架流程：物种出现点→环境图层→BioClim/MaxEnt模型→生态位宽度→未来投影→适宜性地图。工具：MaxEnt, biomod2 R。输入：出现坐标+环境变量；输出：适宜性地图、生态位参数。 关键词: bioinformatics workflow, species distribution, Modeling, BioClim, MaxEnt, biomod2, Occurrence, Layers, skeleton template</desc>
+  <desc id="d-27_species_distribution">骨架流程：物种出现点→环境图层→BioClim/MaxEnt模型→生态位宽度→未来投影→适宜性地图。工具：MaxEnt, biomod2 R。输入：出现坐标+环境变量；输出：适宜性地图、生态位参数。</desc>
 <defs>
   <marker id="pp27__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

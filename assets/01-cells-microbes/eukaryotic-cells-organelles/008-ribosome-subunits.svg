@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="核糖体" data-name-en="Ribosome Subunits" data-cat="natural-sciences" aria-labelledby="t-16 d-16" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-16">核糖体 / Ribosomal subunits</title>
-  <desc id="d-16">展示核糖体大小亚基</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="核糖体（科研通用图元）" data-name-en="Ribosomal subunits" data-cat="01-cells-microbes" aria-labelledby="t-16 d-16" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="ribosome,subunit,translation,核糖体,ribosome subunits,subunits">
+  <title id="t-16">核糖体（科研通用图元） / Ribosomal subunits</title>
+  <desc id="d-16">展示核糖体大小亚基；细胞与微生物形态结构 · 真核细胞与细胞器类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-16-核糖体">
     <ellipse cx="60" cy="45" rx="35" ry="25" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
     <ellipse cx="60" cy="82" rx="28" ry="18" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>

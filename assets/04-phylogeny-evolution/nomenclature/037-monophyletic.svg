@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-nomenclature" role="img" aria-labelledby="t-37_monophyletic d-37_monophyletic" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-37_monophyletic d-37_monophyletic" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="单系" data-name-en="Monophyletic" data-tags="monophyletic,clade,单系">
   <title id="t-37_monophyletic">单系 / Monophyletic</title>
-  <desc id="d-37_monophyletic">单系群：包含共同祖先及其全部后代。关键词: monophyletic, clade</desc>
+  <desc id="d-37_monophyletic">单系群：包含共同祖先及其全部后代。</desc>
   <g id="layer-body" data-name="body">
     <path d="M50 14 L50 30" fill="none" stroke="#1B2733" data-pp="ink" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M30 30 L70 30" fill="none" stroke="#1B2733" data-pp="ink" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" data-name-zh="三层架构" data-name-en="Arch Three Tier" data-cat="diagrams-sw-uml" aria-labelledby="t-68 d-68" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" data-name-zh="三层架构" data-name-en="Arch Three Tier" data-cat="11-diagrams-charts" aria-labelledby="t-68 d-68" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="three-tier,architecture,layer,三层架构,arch three tier,arch,three,tier">
   <title id="t-68">三层架构 / Arch Three Tier</title>
   <desc id="d-68">客户端/应用/数据库三层架构图</desc>
   <g id="g-68-三层架构">

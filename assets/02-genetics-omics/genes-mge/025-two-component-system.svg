@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-25_two_component_system d-25_two_component_system" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-25_two_component_system d-25_two_component_system" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="双组分系统" data-name-en="Two-Component System" data-tags="two-component,histidine kinase,response regulator,phosphotransfer,双组分系统,two-component system,two,component,system">
   <title id="t-25_two_component_system">双组分系统 / Two-Component System</title>
-  <desc id="d-25_two_component_system">双组分信号转导: 膜上组氨酸激酶(HK)感知信号→His自磷酸化→磷酸基团转移至应答调节蛋白(RR)的Asp(典型两步磷转移；多步His→Asp→His→Asp体系称phosphorelay)→调控基因表达。关键词: two-component, histidine kinase, response regulator, phosphotransfer</desc>
+  <desc id="d-25_two_component_system">双组分信号转导: 膜上组氨酸激酶(HK)感知信号→His自磷酸化→磷酸基团转移至应答调节蛋白(RR)的Asp(典型两步磷转移；多步His→Asp→His→Asp体系称phosphorelay)→调控基因表达。</desc>
   <defs>
     <marker id="pp25__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink" />

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-variant_flags d-variant_flags" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-variant_flags d-variant_flags" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="变异位点 SNP/INDEL 标旗" data-name-en="Variant SNP &amp; INDEL Flags" data-tags="variant,snp,indel,flag,vcf,变异位点 snp/indel 标旗,variant snp &amp; indel flags,flags">
 <title id="t-variant_flags">变异位点 SNP/INDEL 标旗 / Variant SNP &amp; INDEL Flags</title>
-<desc id="d-variant_flags">变异位点标注：SNP 与 INDEL 标旗。位点坐标、QUAL 等标注为示例值(示意, 非真实 VCF 记录)。关键词: variant, SNP, INDEL, flag, VCF</desc>
+<desc id="d-variant_flags">变异位点标注：SNP 与 INDEL 标旗。位点坐标、QUAL 等标注为示例值(示意, 非真实 VCF 记录)。</desc>
 <g data-name="body"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
 <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Variant Flags: SNP &amp; INDEL</text>
 <text x="30" y="104" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">Ref</text><line x1="60" y1="100" x2="560" y2="100" stroke="#2E86AB" data-pp="bacteria" stroke-width="3" />

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-waste-label-general" data-cat="hz" data-spec="128"
-     data-tags="waste,general,label,废物,一般" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-waste-label-general" data-cat="09-safety-signage" data-spec="128"
+     data-tags="waste,general,label,废物,一般,一般废物标签,general waste label" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="一般废物标签" data-name-en="General Waste Label">
   <title id="t">一般废物标签 / General Waste Label</title>
-  <desc id="d">一般废物标签。</desc>
+  <desc id="d">一般废物标签；安全·防护与标识 · 危害警示标志类实验室流程与设备素材，用于科研图版示意。</desc>
   <g id="body"><rect x="10" y="16" width="108" height="96" rx="4" fill="#FFFFFF" stroke="#1B2733" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>
     <rect x="10" y="16" width="108" height="22" rx="4" fill="#5A6B7B" data-ls="thin"/>
     <text x="64" y="32" fill="#FFFFFF" font-family="Inter,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" data-ls="fill">GENERAL WASTE</text>

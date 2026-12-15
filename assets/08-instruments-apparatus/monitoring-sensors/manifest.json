@@ -53,7 +53,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "monitoring-sensors",
    "canvas": "0 0 128 128",
-   "desc": "气泡吸收管采样器。",
+   "desc": "气泡吸收管采样器；仪器与装置 · 监测与传感类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -77,7 +77,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "monitoring-sensors",
    "canvas": "0 0 128 128",
-   "desc": "三杯风速计。",
+   "desc": "三杯风速计；仪器与装置 · 监测与传感类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -202,7 +202,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "monitoring-sensors",
    "canvas": "0 0 128 128",
-   "desc": "GPS定位设备。",
+   "desc": "GPS定位设备；仪器与装置 · 监测与传感类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -302,7 +302,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "monitoring-sensors",
    "canvas": "0 0 128 128",
-   "desc": "雨量筒：翻斗式。",
+   "desc": "雨量筒：翻斗式；仪器与装置 · 监测与传感类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -812,7 +812,7 @@
   },
   {
    "file": "034-reference-electrode-sce.svg",
-   "name_zh": "饱和甘汞电极",
+   "name_zh": "饱和甘汞电极（实验室流程与设备）",
    "name_en": "SCE Reference Electrode",
    "tags": [
     "sce",
@@ -932,7 +932,7 @@
   },
   {
    "file": "039-timer-countdown-lab.svg",
-   "name_zh": "实验室计时器",
+   "name_zh": "实验室计时器（实验室流程与设备）",
    "name_en": "Lab Countdown Timer",
    "tags": [
     "timer",

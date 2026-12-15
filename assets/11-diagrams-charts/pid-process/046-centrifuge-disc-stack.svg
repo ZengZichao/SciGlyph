@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="uo-centrifuge-disc-stack" data-cat="uo" data-spec="128"
-     data-tags="centrifuge,disc-stack,separation,clarifier" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="uo-centrifuge-disc-stack" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="centrifuge,disc-stack,separation,clarifier,碟片离心机,disc stack centrifuge,disc,stack" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="碟片离心机" data-name-en="Disc Stack Centrifuge">
   <title id="t">碟片离心机 / Disc Stack Centrifuge</title>
   <desc id="d">碟片离心机正视，碟片组外缘呈多层水平线；左进料、右轻相出、底固相出</desc>
   <g id="body">

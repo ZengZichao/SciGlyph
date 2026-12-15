@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-crispr_array d-crispr_array" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-crispr_array d-crispr_array" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="CRISPR Array" data-name-en="CRISPR Array (Repeats + Spacers)" data-tags="crispr,repeat,spacer,leader,cas,crispr array,crispr array (repeats + spacers),array,repeats,spacers">
   <title id="t-crispr_array">CRISPR Array / CRISPR Array (Repeats + Spacers)</title>
-  <desc id="d-crispr_array">CRISPR 阵列：repeat 方块 + spacer + leader 序列。关键词: CRISPR, repeat, spacer, leader, Cas</desc>
+  <desc id="d-crispr_array">CRISPR Array：遗传信息与组学 · 序列图形类示意图表素材，用于科研图版示意。</desc>
   <g data-name="body">
     <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
     <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">CRISPR Array</text>

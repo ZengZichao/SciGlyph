@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="t d" data-id="an-melting-point-apparatus" data-cat="an" data-spec="128" data-tags="melting,point,apparatus,capillary,heating,block,temperature" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">熔点仪 / Melting Point Apparatus</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="t d" data-id="an-melting-point-apparatus" data-cat="08-instruments-apparatus" data-spec="128" data-tags="melting,point,apparatus,capillary,heating,block,temperature,熔点仪,melting point apparatus" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="熔点仪" data-name-en="Melting Point Apparatus (LabFlow)">
+  <title id="t">熔点仪 / Melting Point Apparatus (LabFlow)</title>
   <desc id="d">熔点测定仪：加热块、毛细管样品、放大镜/CCD相机。</desc>
   <g id="body">
     <rect x="22" y="18" width="84" height="92" rx="5" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />

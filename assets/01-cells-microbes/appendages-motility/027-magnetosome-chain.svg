@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-magnetosome_chain d-magnetosome_chain" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-magnetosome_chain d-magnetosome_chain" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="磁小体链" data-name-en="Magnetosome Chain" data-tags="magnetosome,fe3o4,magnetotaxis,biomineralization,磁小体链,magnetosome chain,chain">
   <title id="t-magnetosome_chain">磁小体链 / Magnetosome Chain</title>
-  <desc id="d-magnetosome_chain">Fe3O4 crystal chain with lipid/protein shell for magnetotaxis. 关键词: magnetosome, Fe3O4, magnetotaxis, biomineralization</desc>
+  <desc id="d-magnetosome_chain">磁小体链：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现磁小体链，用于科研图版示意。</desc>
   
   <g id="layer-body-magnetosome_chain" data-name="body">
     <ellipse cx="50" cy="50" rx="35" ry="20" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" fill-opacity="0.2"/>

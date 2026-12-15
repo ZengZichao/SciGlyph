@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-14_plasmid_typing d-14_plasmid_typing" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-14_plasmid_typing d-14_plasmid_typing" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="质粒组装与分型流程" data-name-en="Plasmid Assembly and Typing" data-tags="bioinformatics workflow,plasmid typing,assembly,reads,plasmidspades,amr,mob-suite,skeleton template,质粒组装与分型流程,plasmid assembly and typing">
   <title id="t-14_plasmid_typing">质粒组装与分型流程 / Plasmid Assembly and Typing</title>
-  <desc id="d-14_plasmid_typing">骨架流程：测序reads→PlasmidSPAdes组装→MOB扫描→MOB分型→复制子分型→AMR检查→质粒报告。工具：PlasmidSPAdes, MOB-suite, PlasmidFinder。输入：测序reads；输出：质粒序列、分型结果。 关键词: bioinformatics workflow, plasmid typing, Assembly, reads, PlasmidSPAdes, AMR, MOB-suite, skeleton template</desc>
+  <desc id="d-14_plasmid_typing">骨架流程：测序reads→PlasmidSPAdes组装→MOB扫描→MOB分型→复制子分型→AMR检查→质粒报告。工具：PlasmidSPAdes, MOB-suite, PlasmidFinder。输入：测序reads；输出：质粒序列、分型结果。</desc>
 <defs>
   <marker id="pp14__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

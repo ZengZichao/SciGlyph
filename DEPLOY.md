@@ -17,7 +17,9 @@
 
 ```bash
 python3 tools/check_repo.py        # 素材与元数据总闸门
-python3 tools/check_site.py        # 画廊索引与 assets/ 一一对应、页面自包含
+python3 tools/check_site.py        # 画廊索引新鲜度、一一对应与发布文档链接
+python3 tools/reorg/docs_gen.py --check  # 文档与生成器同步
+python3 tools/derive_en_variants.py --strict  # 中英文变体覆盖
 python3 tools/build_site.py        # 装配发布产物到 site/
 python3 -m http.server -d site 8000  # 本地预览
 ```
@@ -33,56 +35,15 @@ python3 -m http.server -d site 8000  # 本地预览
 当前采用**分支部署**（零构建，够用且最省事）：
 
 1. 仓库 **Settings → Pages → Build and deployment**，Source 选 **Deploy from a branch**，分支 `main` / 目录 `/`。
-2. 保存后 GitHub 构建 `main` 根目录，产物即 `index.html` + `assets/` + `preview/`。
-3. 之后每次推送到 `main` 都会自动重新发布。
+2. 保存后 GitHub 构建 `main` 根目录的**整仓文件**（按 4 KB 块估算约 19.4 MB，含 `tools/`、文档与各分类 SPEC），站点入口为 `index.html`。
+3. 访客实际加载的画廊与素材约 12.1 MB；`build_site.py` 可装配这份精简产物到 `site/`，但分支部署并不读取 `site/`。
+4. 之后每次推送到 `main` 都会自动重新发布。
 
-## 三、可选：用 Actions 先跑闸门
+## 三、质量闸门与可选 Actions 部署
 
-仓库当前**未内置**工作流文件。若希望部署前自动跑质检，可新建 `.github/workflows/pages.yml`，把 Pages 的 Source 改为 **GitHub Actions**，任一闸门失败即中止部署：
+仓库内置 `.github/workflows/qa.yml`，在 push / pull request 时运行 `check_repo.py`、`check_site.py`、`docs_gen.py --check`、`derive_en_variants.py --strict` 与画廊测试；**它只做质检，不负责部署**。
 
-```yaml
-name: Deploy gallery to Pages
-on:
-  push:
-    branches: [main]
-  workflow_dispatch:
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-concurrency:
-  group: pages
-  cancel-in-progress: true
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Quality gates
-        run: |
-          python3 tools/check_repo.py
-          python3 tools/check_site.py
-      - name: Assemble site
-        run: python3 tools/build_site.py
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
-```
-
-注意：GitHub 规定经 API/令牌创建工作流文件需要 `workflow` 作用域，可用 `gh auth refresh -s workflow` 补授权，或直接在网页 *Add file → Create new file* 粘贴。启用前请先确认 `check_site.py` 通过（页面自包含是硬约束）。
+Pages 仍保持分支部署。若要改为 GitHub Actions 部署，需要另行新增 `pages.yml` 并把 Pages 的 Source 改为 **GitHub Actions**；这会切换发布来源，必须先在仓库副本或预览地址验证线上站点不会中断，再在主仓启用。
 
 ## 四、改了什么之后
 
@@ -99,7 +60,7 @@ jobs:
 ## 五、访问控制与容量
 
 - GitHub Pages 的项目站点是公开可访问的；免费版不支持给 Pages 加密码。
-- 单站点软上限 1 GB、每月 100 GB 带宽；当前发布内容约 11.4 MB（2830 个主素材 + 260 个英文变体，共 3090 个 SVG，平均约 2.4 KB），远低于限制。
+- 单站点软上限 1 GB、每月 100 GB 带宽；分支部署发布整仓（按 4 KB 块估算约 19.4 MB），其中画廊与素材（`build_site.py` 精简产物）约 12.1 MB（2830 个主素材 + 260 个英文变体，共 3090 个 SVG，平均约 2.6 KB），远低于限制。
 - 根目录 `.nojekyll` 让 Pages 跳过 Jekyll，避免下划线开头的路径被忽略；`build_site.py` 也会在 `site/` 写一份。
 
 ## 相关文档

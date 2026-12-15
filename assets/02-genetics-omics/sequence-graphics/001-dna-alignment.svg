@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-dna_alignment d-dna_alignment" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-dna_alignment d-dna_alignment" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="DNA 序列比对视图" data-name-en="DNA Sequence Alignment" data-tags="alignment,conservation,msa,dna 序列比对视图,dna sequence alignment,dna,sequence">
 <title id="t-dna_alignment">DNA 序列比对视图 / DNA Sequence Alignment</title>
-<desc id="d-dna_alignment">列对齐多序列比对，保守位点高亮，一致度渐变轨道。关键词: alignment, conservation, MSA</desc>
+<desc id="d-dna_alignment">列对齐多序列比对，保守位点高亮，一致度渐变轨道。</desc>
 <g id="layer-bg" data-name="background">
 <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
 </g>

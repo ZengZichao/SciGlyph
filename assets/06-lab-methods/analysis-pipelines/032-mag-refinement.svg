@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-32_mag_refinement d-32_mag_refinement" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-32_mag_refinement d-32_mag_refinement" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="MAG 完善与去污染流程" data-name-en="MAG Refinement and Decontamination" data-tags="bioinformatics workflow,mag refinement,decontamination,bin,checkm2,das,tool,metawrap,skeleton template,mag 完善与去污染流程">
   <title id="t-32_mag_refinement">MAG 完善与去污染流程 / MAG Refinement and Decontamination</title>
-  <desc id="d-32_mag_refinement">骨架流程：原始bin→CheckM2质控→去污染→精细化→重新组装→最终质控→干净MAG。工具：CheckM2, DAS Tool, metaWRAP。输入：bins；输出：高质量MAG。 关键词: bioinformatics workflow, mag refinement, Decontamination, bin, CheckM2, DAS, Tool, metaWRAP, skeleton template</desc>
+  <desc id="d-32_mag_refinement">骨架流程：原始bin→CheckM2质控→去污染→精细化→重新组装→最终质控→干净MAG。工具：CheckM2, DAS Tool, metaWRAP。输入：bins；输出：高质量MAG。</desc>
 <defs>
   <marker id="pp32__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

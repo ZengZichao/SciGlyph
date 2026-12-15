@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="OTU / ASV 聚类" data-name-en="OTU and ASV Clustering" data-cat="05-eco-seq" data-tags="OTU,ASV,操作分类单元,聚类,低丰度过滤,噪声" role="img" aria-labelledby="t-28-otu-cluster d-28-otu-cluster" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="OTU / ASV 聚类" data-name-en="OTU and ASV Clustering" data-cat="02-genetics-omics" data-tags="otu,asv,操作分类单元,聚类,低丰度过滤,噪声,otu / asv 聚类,otu and asv clustering,and,clustering" role="img" aria-labelledby="t-28-otu-cluster d-28-otu-cluster" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-28-otu-cluster">OTU / ASV 聚类 / OTU and ASV Clustering</title>
   <desc id="d-28-otu-cluster">高变区序列按 97% 相似度聚类为 OTU，或经去噪算法（DADA2/UNOISE）推断 ASV；并依丰度阈值剔除噪声与嵌合体读段</desc>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">

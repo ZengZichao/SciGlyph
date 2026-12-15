@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-morphology" role="img" aria-labelledby="t-fusiform d-fusiform" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-fusiform">梭形杆菌 / Fusiform</title>
-  <desc id="d-fusiform">Spindle-shaped bacterium with pointed ends and peritrichous flagella. 关键词: fusiform, spindle, pointed ends, flagella</desc>
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-fusiform d-fusiform" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="梭形杆菌" data-name-en="Fusiform (Atlas)" data-tags="fusiform,spindle,pointed ends,flagella,梭形杆菌">
+  <title id="t-fusiform">梭形杆菌 / Fusiform (Atlas)</title>
+  <desc id="d-fusiform">梭形杆菌：细胞与微生物形态结构 · 形态与排列类插画素材，表现梭形杆菌，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <path d="M12,50 Q30,30 50,32 Q70,30 88,50 Q70,70 50,68 Q30,70 12,50 Z" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5"/>
     <path d="M88.0,50.0 L89.1,48.1 L90.3,49.1 L91.4,51.6 L92.6,51.6 L93.7,49.1 L94.9,48.1 L96.0,50.0" fill="none" stroke="#2E86AB" stroke-width="1" data-pp="bacteria" stroke-linecap="round"/>

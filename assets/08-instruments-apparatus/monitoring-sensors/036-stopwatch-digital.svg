@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="mt-stopwatch-digital" data-cat="mt" data-spec="128"
-     data-tags="stopwatch,timer,digital,秒表,计时" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="mt-stopwatch-digital" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="stopwatch,timer,digital,秒表,计时,数字秒表,digital stopwatch" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="数字秒表" data-name-en="Digital Stopwatch">
   <title id="t">数字秒表 / Digital Stopwatch</title>
   <desc id="d">数字秒表：LCD显示+按钮。</desc>
   <g id="body"><circle cx="64" cy="64" r="46" fill="#E8EDF2" stroke="#1B2733" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-spirit-lamp-covered" data-cat="hc" data-spec="128"
-     data-tags="spirit,lamp,covered,extinguished,safety" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hc-spirit-lamp-covered" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="spirit,lamp,covered,extinguished,safety,盖帽酒精灯（灭火姿态）,covered spirit lamp (extinguished)" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="盖帽酒精灯（灭火姿态）" data-name-en="Covered Spirit Lamp (Extinguished)">
   <title id="t">盖帽酒精灯（灭火姿态） / Covered Spirit Lamp (Extinguished)</title>
   <desc id="d">灯帽盖住的酒精灯，表示灭火状态</desc>
   <g id="body"><path d="M44 70 L84 70 L84 108 Q84 116 76 116 L52 116 Q44 116 44 108 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

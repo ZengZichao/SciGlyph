@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-56_psychrophile d-56_psychrophile" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-56_psychrophile d-56_psychrophile" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="冷适应" data-name-en="Psychrophile (Cold Adaptation)" data-tags="psychrophile,antifreeze,cold shock protein,unsaturated fa,冷适应,psychrophile (cold adaptation),cold,adaptation">
   <title id="t-56_psychrophile">冷适应 / Psychrophile (Cold Adaptation)</title>
-  <desc id="d-56_psychrophile">冷适应: 抗冻蛋白(AFP)、冷激蛋白(Csp)、不饱和脂肪酸增加膜流动性、冷活性酶(柔性结构)。图中标注的温度界限因生境与菌株而异, 为示意值。关键词: psychrophile, antifreeze, cold shock protein, unsaturated FA</desc>
+  <desc id="d-56_psychrophile">冷适应: 抗冻蛋白(AFP)、冷激蛋白(Csp)、不饱和脂肪酸增加膜流动性、冷活性酶(柔性结构)。图中标注的温度界限因生境与菌株而异, 为示意值。</desc>
   <g id="layer-body" data-name="body">
         <rect x="10" y="30" width="18" height="12" rx="1" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1"/>
     <text x="19.0" y="37.5" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">AFP</text>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-eco-interactions" role="img" aria-labelledby="t-lichen d-lichen" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-lichen d-lichen" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="地衣" data-name-en="Lichen Tripartite Symbiosis" data-tags="lichen,fungus,alga,cyanobacterium,tripartite,symbiosis,地衣,lichen tripartite symbiosis">
   <title id="t-lichen">Lichen Tripartite Symbiosis</title>
-  <desc id="d-lichen">Lichen: a tripartite symbiosis of fungus, alga and bacterium. Keywords: lichen, fungus, alga, cyanobacterium, tripartite, symbiosis</desc>
+  <desc id="d-lichen">Lichen: a tripartite symbiosis of fungus, alga and bacterium.</desc>
   <g id="layer-body" data-name="body">
     <ellipse cx="50" cy="50" rx="25" ry="18" fill="#8C6D3F" fill-opacity="0.4" stroke="#1B2733" stroke-width="1.5" data-pp="host"/>
     <circle cx="40" cy="45" r="6" fill="#00857A" data-pp="metabolism" stroke="#1B2733" stroke-width="0.5"/>

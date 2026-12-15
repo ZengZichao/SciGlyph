@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="分析天平" data-name-en="balance analytical" data-cat="lab-equipment" aria-labelledby="t-35 d-35" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-35">分析天平 / Balance Analytical</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="分析天平（科研通用图元）" data-name-en="Balance Analytical (Primitives)" data-cat="08-instruments-apparatus" aria-labelledby="t-35 d-35" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="天平,balance,称量,精确,分析天平,balance_analytical,analytical">
+  <title id="t-35">分析天平（科研通用图元） / Balance Analytical (Primitives)</title>
   <desc id="d-35">精确称量至0.1mg</desc>
   <g id="g-35-分析天平">
     <rect x="40" y="50" width="240" height="160" rx="8" fill="#E8EDF2" stroke="#1B2733" stroke-width="2"/>

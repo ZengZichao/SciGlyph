@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-figure-layout" role="img" aria-labelledby="t-03_scalebar_bootstrap d-03_scalebar_bootstrap" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-03_scalebar_bootstrap d-03_scalebar_bootstrap" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="10-figure-elements" data-series="atlas" data-name-zh="Bootstrap尺" data-name-en="Bootstrap %" data-tags="bootstrap,percent,support,bootstrap尺,bootstrap %,scalebar">
   <title id="t-03_scalebar_bootstrap">Bootstrap尺 / Bootstrap %</title>
-  <desc id="d-03_scalebar_bootstrap">16S bootstrap 百分度尺(0-100%)。骨架，配合系统树节点使用。关键词: bootstrap, percent, support</desc>
+  <desc id="d-03_scalebar_bootstrap">16S bootstrap 百分度尺(0-100%)。骨架，配合系统树节点使用。</desc>
   <g id="layer-body" data-name="body">
     <line x1="10" y1="40" x2="90" y2="40" stroke="#1B2733" data-pp="ink" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
     <line x1="10" y1="35" x2="10" y2="45" stroke="#1B2733" data-pp="ink" stroke-width="1" stroke-linecap="round"/>

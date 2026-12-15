@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-codon_usage_heatmap d-codon_usage_heatmap" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-codon_usage_heatmap d-codon_usage_heatmap" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="密码子使用表 64 格热图" data-name-en="Codon Usage 64-Cell Heatmap" data-tags="codon usage,heatmap,synonymous,rscu,密码子使用表 64 格热图,codon usage 64-cell heatmap,codon,usage,cell">
 <title id="t-codon_usage_heatmap">密码子使用表 64 格热图 / Codon Usage 64-Cell Heatmap</title>
-<desc id="d-codon_usage_heatmap">64 密码子使用频率热图骨架：行=前两碱基(16 行)、列=第三碱基(4 列)。关键词: codon usage, heatmap, synonymous, RSCU</desc>
+<desc id="d-codon_usage_heatmap">64 密码子使用频率热图骨架：行=前两碱基(16 行)、列=第三碱基(4 列)。</desc>
 <g data-name="body"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
 <text x="300" y="22" text-anchor="middle" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Codon Usage Heatmap (64 codons)</text>
 <text x="266" y="34" text-anchor="middle" font-size="9" font-family="Inter,Helvetica,Arial,sans-serif" fill="#93A0AC" data-pp="muted">Third base (3')</text>

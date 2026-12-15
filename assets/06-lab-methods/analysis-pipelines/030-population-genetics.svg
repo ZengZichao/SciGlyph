@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-30_population_genetics d-30_population_genetics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-30_population_genetics d-30_population_genetics" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="种群遗传学流程" data-name-en="Population Genetics Pipeline" data-tags="bioinformatics workflow,population genetics,cds,paml,hyphy,codeml,meme,skeleton template,种群遗传学流程,population genetics pipeline">
   <title id="t-30_population_genetics">种群遗传学流程 / Population Genetics Pipeline</title>
-  <desc id="d-30_population_genetics">骨架流程：直系同源基因→CDS比对→dN/dS计算→PAML密码子模型→HyPhy选择检验→选择压力检验→报告。工具：PAML (codeml), HyPhy (MEME/FEL)。输入：CDS比对+树；输出：选择压力结果。 关键词: bioinformatics workflow, population genetics, CDS, PAML, HyPhy, codeml, MEME, skeleton template</desc>
+  <desc id="d-30_population_genetics">骨架流程：直系同源基因→CDS比对→dN/dS计算→PAML密码子模型→HyPhy选择检验→选择压力检验→报告。工具：PAML (codeml), HyPhy (MEME/FEL)。输入：CDS比对+树；输出：选择压力结果。</desc>
 <defs>
   <marker id="pp30__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

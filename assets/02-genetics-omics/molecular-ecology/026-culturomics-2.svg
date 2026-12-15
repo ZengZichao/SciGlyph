@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-culturomics d-culturomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-culturomics d-culturomics" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="培养组学" data-name-en="Culturomics" data-tags="microbial ecology,culturomics,uncultured,matrix,pie,vbnc,plates,培养组学">
 <title id="t-culturomics">培养组学 / Culturomics</title>
-<desc id="d-culturomics">Cultured vs uncultured with stacked bars, plate matrix, and pie chart. schematic. 关键词: microbial ecology, culturomics, uncultured, matrix, pie, VBNC, Plates</desc>
+<desc id="d-culturomics">培养组学：遗传信息与组学 · 分子生态类示意图表素材，表现培养组学，用于科研图版示意。</desc>
 <g id="l-culturomics" data-name="culturomics">
 <rect x="0.0" y="0.0" width="400.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="200.0" y="25.0" font-size="12" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Culturomics Overview</text>

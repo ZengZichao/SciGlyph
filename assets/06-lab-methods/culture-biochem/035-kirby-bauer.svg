@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-kirby_bauer d-kirby_bauer" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-kirby_bauer d-kirby_bauer" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="纸片扩散" data-name-en="Kirby-Bauer" data-tags="kirby-bauer,disk diffusion,susceptibility,zone of inhibition,ast,纸片扩散,kirby,bauer">
   <title id="t-kirby_bauer">纸片扩散 / Kirby-Bauer</title>
-  <desc id="d-kirby_bauer">Kirby-Bauer纸片扩散法: 药敏纸片产生抑菌圈, 测量直径判定敏感性。关键词: Kirby-Bauer, disk diffusion, susceptibility, zone of inhibition, AST</desc>
+  <desc id="d-kirby_bauer">Kirby-Bauer纸片扩散法: 药敏纸片产生抑菌圈, 测量直径判定敏感性。</desc>
   <g id="layer-body" data-name="body">
     <circle cx="50" cy="48" r="30" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>
     <circle cx="50" cy="48" r="28" fill="#2E86AB" fill-opacity="0.15" data-pp="bacteria"/>

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="an-icp-oes" data-cat="an" data-spec="128"
-     data-tags="icp,oes,plasma,emission,spectrometer,argone" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">电感耦合等离子体发射光谱仪 / ICP-OES</title>
+     data-id="an-icp-oes" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="icp,oes,plasma,emission,spectrometer,argone,电感耦合等离子体发射光谱仪,icp-oes" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="电感耦合等离子体发射光谱仪（实验室流程与设备）" data-name-en="ICP-OES">
+  <title id="t">电感耦合等离子体发射光谱仪（实验室流程与设备） / ICP-OES</title>
   <desc id="d">ICP-OES：蠕动泵→雾化器→ICP炬管→光栅→检测器。</desc>
   <g id="body">
     <rect x="10" y="18" width="108" height="92" rx="5" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

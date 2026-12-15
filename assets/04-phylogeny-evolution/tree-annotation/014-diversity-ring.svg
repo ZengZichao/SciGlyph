@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     role="img" aria-labelledby="t-14 d-14" class="pp-diagram pp-tree-decor" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-14 d-14" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="多样性环形扇区" data-name-en="Diversity Ring Sector" data-tags="tree decoration,diversity ring,sector,多样性环形扇区,diversity ring sector,diversity,ring">
   <title id="t-14">多样性环形扇区 / Diversity Ring Sector</title>
-  <desc id="d-14">装饰零件，贴到树上用。环形扇区显示多样性指数。 关键词: tree decoration, diversity ring, Sector</desc>
+  <desc id="d-14">装饰零件，贴到树上用。环形扇区显示多样性指数。</desc>
   <rect x="0" y="0" width="400" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g data-name="diversity-ring">
     <path d="M 200.0 120.0 L 200.0 50.0 A 150 150 0 0 1 306.1 93.9 L 256.6 143.4 A 80 80 0 0 0 200.0 120.0 Z" fill="#3F8FBF" fill-opacity="0.30" stroke="#1B2733" stroke-width="0.5" data-pp="eukaryote"/>

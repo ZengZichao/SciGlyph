@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="el-transistor-pnp-bjt" data-cat="el" data-spec="128"
-     data-tags="transistor,pnp,bjt,三极管,PNP" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">PNP三极管 / PNP BJT Transistor</title>
+     data-id="el-transistor-pnp-bjt" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="transistor,pnp,bjt,三极管,pnp三极管,pnp bjt transistor" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="PNP三极管（实验室流程与设备）" data-name-en="PNP BJT Transistor">
+  <title id="t">PNP三极管（实验室流程与设备） / PNP BJT Transistor</title>
   <desc id="d">PNP三极管符号：带朝内箭头发射极。</desc>
   <g id="body"><circle cx="64" cy="64" r="30" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>
     <line x1="10" y1="64" x2="48" y2="64" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>

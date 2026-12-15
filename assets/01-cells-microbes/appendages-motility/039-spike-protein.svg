@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-spike_protein d-spike_protein" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-spike_protein d-spike_protein" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="刺突蛋白" data-name-en="Spike Protein" data-tags="spike protein,surface protein,host recognition,刺突蛋白,spike,protein">
   <title id="t-spike_protein">刺突蛋白 / Spike Protein</title>
-  <desc id="d-spike_protein">Surface spike proteins for host recognition. 关键词: spike protein, surface protein, host recognition</desc>
+  <desc id="d-spike_protein">刺突蛋白：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现刺突蛋白，用于科研图版示意。</desc>
   
   <g id="layer-body-spike_protein" data-name="body">
     <circle cx="50" cy="55" r="18" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>

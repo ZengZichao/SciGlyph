@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="gl-u-tube" data-cat="gl" data-spec="128"
-     data-tags="u-tube,drying,desiccant,u-shape,guard" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="gl-u-tube" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="u-tube,drying,desiccant,u-shape,guard,u形管,tube" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="U形管" data-name-en="U-Tube">
   <title id="t">U形管 / U-Tube</title>
   <desc id="d">U形干燥管，内填干燥剂，用于保护反应体系。</desc>
   <g id="body"><path d="M30 14 L30 88 Q30 112 54 112 L74 112 Q98 112 98 88 L98 14 L86 14 L86 88 Q86 100 74 100 L54 100 Q42 100 42 88 L42 14 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

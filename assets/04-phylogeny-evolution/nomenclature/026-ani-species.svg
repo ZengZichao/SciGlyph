@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-nomenclature" role="img" aria-labelledby="t-ani_species d-ani_species" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-ani_species d-ani_species" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="ANI定种" data-name-en="ANI species" data-tags="ani,genome,species,ani定种,ani species">
   <title id="t-ani_species">ANI定种 / ANI species</title>
-  <desc id="d-ani_species">Average Nucleotide Identity with 95% species threshold 关键词: ANI, genome, species</desc>
+  <desc id="d-ani_species">ANI定种：系统发育与进化 · 命名法规类示意图表素材，表现ani定种，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="15" y="30" width="30" height="8" rx="2" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/>

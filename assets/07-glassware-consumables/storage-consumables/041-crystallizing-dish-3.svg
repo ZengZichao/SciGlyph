@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="st-crystallizing-dish" data-cat="st" data-spec="128"
-     data-tags="crystallizing,dish,storage,deep,evaporation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="st-crystallizing-dish" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="crystallizing,dish,storage,deep,evaporation,结晶皿(储存用),crystallizing dish (storage)" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="结晶皿(储存用)" data-name-en="Crystallizing Dish (Storage)">
   <title id="t">结晶皿(储存用) / Crystallizing Dish (Storage)</title>
   <desc id="d">储存用结晶皿，较深型。</desc>
   <g id="body"><path d="M18 58 Q18 96 64 96 Q110 96 110 58 L110 50 Q110 44 104 44 L24 44 Q18 44 18 50 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

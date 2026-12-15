@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-dna_injection d-dna_injection" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-dna_injection d-dna_injection" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="DNA注入(尾鞘收缩)" data-name-en="DNA injection tail sheath contraction" data-tags="dna injection,sheath contraction,ghost,dna translocation,dna注入(尾鞘收缩),dna injection tail sheath contraction,dna,injection,tail,sheath">
   <title id="t-dna_injection">DNA注入(尾鞘收缩) / DNA injection tail sheath contraction</title>
-  <desc id="d-dna_injection">噬菌体DNA注入：尾鞘收缩驱动尾管穿透细胞壁/膜，将dsDNA从头部通过tail tube注入胞质。空衣壳留在胞外(ghost)。关键词: DNA injection, sheath contraction, ghost, DNA translocation</desc>
+  <desc id="d-dna_injection">噬菌体DNA注入：尾鞘收缩驱动尾管穿透细胞壁/膜，将dsDNA从头部通过tail tube注入胞质。空衣壳留在胞外(ghost)。</desc>
   <g id="layer-body-dna_injection" data-name="body">
     <rect x="15" y="55" width="70" height="30" rx="15" ry="15" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="15" y="55" width="70" height="8" rx="4" fill="#8C6D3F" data-pp="host" fill-opacity="0.4" stroke="#1B2733" stroke-width="0.5"/>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="判定菱形" data-name-en="decision-diamond" data-cat="flowchart-logic" aria-labelledby="t-05 d-05" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="判定菱形" data-name-en="Decision-Diamond" data-cat="11-diagrams-charts" aria-labelledby="t-05 d-05" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="flowchart,decision,if,判定菱形,decision-diamond,diamond">
   <title id="t-05">判定菱形 / Decision-Diamond</title>
-  <desc id="d-05">条件判定分支</desc>
+  <desc id="d-05">条件判定分支；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-05-判定菱形">
     <polygon points="60,8 112,40 60,72 8,40" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
     <text x="60" y="44" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#1B2733" text-anchor="middle">IF?</text>

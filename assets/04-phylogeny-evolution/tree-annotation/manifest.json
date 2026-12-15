@@ -28,7 +28,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。枝杈条带(clade strip/bracket)，标记进化枝。 关键词: tree decoration, clade strip, bracket, monophyly, iTOL",
+   "desc": "装饰零件，贴到树上用。枝杈条带(clade strip/bracket)，标记进化枝。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -52,7 +52,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。外框包围盒，高亮显示特定分组。 关键词: tree decoration, bounding box, highlight group, clade, iTOL",
+   "desc": "装饰零件，贴到树上用。外框包围盒，高亮显示特定分组。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -76,7 +76,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。虚线分组圈，标记相关分类群。 关键词: tree decoration, dashed grouping, taxon group, clade highlight, iTOL",
+   "desc": "装饰零件，贴到树上用。虚线分组圈，标记相关分类群。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -102,7 +102,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。色带标记，显示分类或属性。 关键词: tree decoration, color ribbon, bacteria, archaea, eukaryote, virus, metabolism",
+   "desc": "装饰零件，贴到树上用。色带标记，显示分类或属性。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -128,7 +128,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。半透明底片，高亮背景区域。 关键词: tree decoration, overlay, semi-transparent band, clade highlight, background shading",
+   "desc": "装饰零件，贴到树上用。半透明底片，高亮背景区域。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -154,7 +154,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。热图轨道，显示连续数值(如表达量、丰度)。 关键词: tree decoration, clade heatmap, continuous value, expression, abundance, heat track",
+   "desc": "装饰零件，贴到树上用。热图轨道，显示连续数值(如表达量、丰度)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -179,7 +179,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。二值性状矩阵(有/无)，黑白方块。 关键词: tree decoration, binary trait matrix, presence absence, 0/1 character, trait table",
+   "desc": "装饰零件，贴到树上用。二值性状矩阵(有/无)，黑白方块。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -203,7 +203,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。多状态性状矩阵，多色方块。 关键词: tree decoration, multi-state trait, character state, discrete trait matrix",
+   "desc": "装饰零件，贴到树上用。多状态性状矩阵，多色方块。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -227,7 +227,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。连续性状渐变条：顶端 High 色最深(不透明度最高)、底端 Low 色最浅，自下而上单调加深。 关键词: tree decoration, continuous gradient bar, Trait",
+   "desc": "装饰零件，贴到树上用。连续性状渐变条：顶端 High 色最深(不透明度最高)、底端 Low 色最浅，自下而上单调加深。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -253,7 +253,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。基因家族存在/缺失黑白色块矩阵。 关键词: tree decoration, gene presence absence, Family, Presence-Absence, Matrix, Present, Absent",
+   "desc": "装饰零件，贴到树上用。基因家族存在/缺失黑白色块矩阵。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -277,7 +277,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。基因组GC含量轨道。 关键词: tree decoration, GC content track, GC%, genome composition, per-genome bar",
+   "desc": "装饰零件，贴到树上用。基因组GC含量轨道。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -301,7 +301,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。物种丰度条形图轨道。 关键词: tree decoration, abundance bar track, relative abundance, per-taxon bar",
+   "desc": "装饰零件，贴到树上用。物种丰度条形图轨道。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -326,7 +326,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。堆叠丰度条，显示多组分贡献。 关键词: tree decoration, stacked abundance, community composition, relative abundance",
+   "desc": "装饰零件，贴到树上用。堆叠丰度条，显示多组分贡献。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -349,7 +349,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。环形扇区显示多样性指数。 关键词: tree decoration, diversity ring, Sector",
+   "desc": "装饰零件，贴到树上用。环形扇区显示多样性指数。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -372,7 +372,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "小树内部节点用点径表示支持值(12/10/8/6 四档), 右侧尺寸数值图例 关键词: support, dots, node, bootstrap",
+   "desc": "小树内部节点用点径表示支持值(12/10/8/6 四档), 右侧尺寸数值图例",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -394,7 +394,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "节点上方支持值竖条5档, 阈值横线 关键词: support, bars, threshold",
+   "desc": "节点上方支持值竖条5档, 阈值横线",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -420,7 +420,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。星号方式显示节点支持值。 关键词: tree decoration, support stars, bootstrap support, significance stars, node support, support value",
+   "desc": "装饰零件，贴到树上用。星号方式显示节点支持值。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -443,7 +443,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "迷你树节点旁数值标签, bootstrap样式含≥95高亮 关键词: support, text, bootstrap, highlight",
+   "desc": "迷你树节点旁数值标签, bootstrap样式含≥95高亮",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -465,7 +465,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "连续色带映射支持值, 色标条 关键词: support, gradient, colorbar",
+   "desc": "连续色带映射支持值, 色标条",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -488,7 +488,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "有根树拓扑示意(非按比例), 根节点用双环标记, 外群用括号标出 关键词: root, node, outgroup, rooted tree",
+   "desc": "有根树拓扑示意(非按比例), 根节点用双环标记, 外群用括号标出",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -511,7 +511,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "祖先节点空心与descendants填充对照, 最近共同祖先高亮 关键词: ancestor, MRCA, node, descendant",
+   "desc": "祖先节点空心与descendants填充对照, 最近共同祖先高亮",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -534,7 +534,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "节点pie分类占比与支持值环 关键词: support, pie, node, ring",
+   "desc": "节点pie分类占比与支持值环",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -558,7 +558,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "节点定年示意(非按比例, 年代数值仅为示例), 95% HPD误差棒, 时间轴 关键词: node, time, dating, HPD, chronogram",
+   "desc": "节点定年示意(非按比例, 年代数值仅为示例), 95% HPD误差棒, 时间轴",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -581,7 +581,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "树上一枝虚线终止加✕表示基因丢失, 另一枝保留 关键词: loss, gene, event, tree",
+   "desc": "树上一枝虚线终止加✕表示基因丢失, 另一枝保留",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -605,7 +605,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "跨枝橙色虚线弧转移事件, 供体受体实心点 关键词: HGT, transfer, horizontal, gene",
+   "desc": "跨枝橙色虚线弧转移事件, 供体受体实心点",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -629,7 +629,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "节点分叉为两个平行拷贝色块, 后续各自丢失 关键词: duplication, gene, paralog, event",
+   "desc": "节点分叉为两个平行拷贝色块, 后续各自丢失",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -654,7 +654,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "3节点祖先状态pie, 状态色图例 关键词: ASR, ancestral, state, pie, reconstruction",
+   "desc": "3节点祖先状态pie, 状态色图例",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -679,7 +679,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。环形刻度尺。 关键词: tree decoration, outer ring ruler, scale ring, circular layout",
+   "desc": "装饰零件，贴到树上用。环形刻度尺。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -704,7 +704,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。外环GC。 关键词: tree decoration, outer ring GC, GC%, circular layout, gradient ring",
+   "desc": "装饰零件，贴到树上用。外环GC。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -730,7 +730,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。圆形地质时间外环：半径 150 的刻度环，12 个主刻度沿顺时针从 0 Ma（顶部）到 1100 Ma，每 30° 一档、间隔 100 Ma（角度均匀，为示意刻度，不表示年代比例）。配合环形树使用，替换为实际起止年代与步长即可。 关键词: tree decoration, outer ring time, time scale ring, molecular clock, geologic time, Ma ticks, circular layout",
+   "desc": "装饰零件，贴到树上用。圆形地质时间外环：半径 150 的刻度环，12 个主刻度沿顺时针从 0 Ma（顶部）到 1100 Ma，每 30° 一档、间隔 100 Ma（角度均匀，为示意刻度，不表示年代比例）。配合环形树使用，替换为实际起止年代与步长即可。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -756,7 +756,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "4末端旁贴微型细胞剪影球杆螺旋古菌, 引线 关键词: species, thumbnail, coccus, bacillus, spirillum, archaea",
+   "desc": "4末端旁贴微型细胞剪影球杆螺旋古菌, 引线",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -782,7 +782,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。分类等级嵌套矩形: Domain→Phylum→Class→Order→Family→Genus→Species→Strain 共8级嵌套；颜色=等级层级，不表示域。 关键词: tree decoration, taxonomic ribbon, Domain, Phylum, Class, Order, Family, Genus, Species, Strain, nested, levels",
+   "desc": "装饰零件，贴到树上用。分类等级嵌套矩形: Domain→Phylum→Class→Order→Family→Genus→Species→Strain 共8级嵌套；颜色=等级层级，不表示域。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -808,7 +808,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。分支线型对比(实/虚/点/双/渐粗/渐细/彩色分段)。 关键词: tree decoration, branch line styles, dotted, double, dash-dot, segmented",
+   "desc": "装饰零件，贴到树上用。分支线型对比(实/虚/点/双/渐粗/渐细/彩色分段)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -832,7 +832,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。连续性状曲线祖先状态重建。 关键词: tree decoration, ASR, ancestral state reconstruction, continuous trait, trait curve",
+   "desc": "装饰零件，贴到树上用。连续性状曲线祖先状态重建。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -855,7 +855,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "离散双色分支概率深浅, 节点pie三要素同图 关键词: ASR, discrete, ancestral, state, binary",
+   "desc": "离散双色分支概率深浅, 节点pie三要素同图",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -881,7 +881,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "装饰零件，贴到树上用。把一棵树的时间轴切成等宽区间，柱高=该区间内平均分化速率(相对值，示意数据，未按真实速率标定)。红色柱表示高于全树均值的区间，青柱表示等于或低于均值。区间序号从左到右代表由深到浅的时间深度，不标注绝对地质年代。 关键词: rate through time, RTT, diversification rate, lineage-through-time, LTT, decoration, bar band, speciation",
+   "desc": "装饰零件，贴到树上用。把一棵树的时间轴切成等宽区间，柱高=该区间内平均分化速率(相对值，示意数据，未按真实速率标定)。红色柱表示高于全树均值的区间，青柱表示等于或低于均值。区间序号从左到右代表由深到浅的时间深度，不标注绝对地质年代。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -906,7 +906,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "LTT曲线: x轴为线性时间, y轴为ln(谱系数)；恒定速率=直线, 下凹=多样化速率下降, 95%置信带 关键词: LTT, lineage, diversification, through time",
+   "desc": "LTT曲线: x轴为线性时间, y轴为ln(谱系数)；恒定速率=直线, 下凹=多样化速率下降, 95%置信带",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -984,7 +984,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "同一组 4 个分类单元(A、B 枝长, C、D 枝短)的两种推断结果对照:左=长枝吸引造成的错误拓扑((A,B)聚在一起),右=正确拓扑((A,C)(B,D),每条长枝与一条短枝配对)。红枝=长枝,墨色枝=短枝;枝长按示意绘制,不代表真实替换数。 关键词: LBA, long branch attraction, artifact, topology error, phylogenetic artifact, maximum likelihood, parsimony",
+   "desc": "同一组 4 个分类单元(A、B 枝长, C、D 枝短)的两种推断结果对照:左=长枝吸引造成的错误拓扑((A,B)聚在一起),右=正确拓扑((A,C)(B,D),每条长枝与一条短枝配对)。红枝=长枝,墨色枝=短枝;枝长按示意绘制,不代表真实替换数。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)",
@@ -1011,7 +1011,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "迷你树右侧性状系统发育信号表含Blomberg K与λ列名, 行色块强弱 关键词: phylogenetic signal, Blomberg K, lambda, trait",
+   "desc": "迷你树右侧性状系统发育信号表含Blomberg K与λ列名, 行色块强弱",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1035,7 +1035,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "树基座装饰：粗干渐细主干、根部三角支撑与年轮式老化圈示意 关键词: tree, trunk, base, trunk taper, ring",
+   "desc": "树基座装饰：粗干渐细主干、根部三角支撑与年轮式老化圈示意",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1058,7 +1058,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "左侧迷你树右侧条形图每末端一根条共享y对齐线加轴 关键词: tree, bar, panel, association",
+   "desc": "左侧迷你树右侧条形图每末端一根条共享y对齐线加轴",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1082,7 +1082,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "左树右地图框地理点每末端分布色条连线到tip 关键词: tree, map, geography, distribution, panel",
+   "desc": "左树右地图框地理点每末端分布色条连线到tip",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1206,7 +1206,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "tips向下引出对齐导引线, 下方序列矩阵MSA条列色块与tip一一对应 关键词: tip, alignment, guide, MSA, sequence",
+   "desc": "tips向下引出对齐导引线, 下方序列矩阵MSA条列色块与tip一一对应",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1232,7 +1232,7 @@
    "category": "04-phylogeny-evolution",
    "subdir": "tree-annotation",
    "canvas": "0 0 400 400",
-   "desc": "迷你跨域树按更高分类单元着色示意(非按比例, 丰度百分比为示例值)。四类颜色对应细菌/古菌/真核/病毒, 命名用 GTDB 现行门名: Pseudomonadota(旧称 Proteobacteria)、Methanobacteriota(旧称 Euryarchaeota 拆分而来)、Caudoviricetes(旧称 Caudovirales 目), Ascomycota 为真核。关键词: taxonomy, color, legend, phylum, abundance, GTDB",
+   "desc": "迷你跨域树按更高分类单元着色示意(非按比例, 丰度百分比为示例值)。四类颜色对应细菌/古菌/真核/病毒, 命名用 GTDB 现行门名: Pseudomonadota(旧称 Proteobacteria)、Methanobacteriota(旧称 Euryarchaeota 拆分而来)、Caudoviricetes(旧称 Caudovirales 目), Ascomycota 为真核。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

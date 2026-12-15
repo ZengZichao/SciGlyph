@@ -10,8 +10,8 @@
  "items": [
   {
    "file": "001-beaker-low.svg",
-   "name_zh": "低型烧杯",
-   "name_en": "Beaker Low",
+   "name_zh": "低型烧杯（24×24 线性图标）",
+   "name_en": "Beaker Low (24x24 Icon)",
    "tags": [
     "低型烧杯",
     "beaker low",
@@ -31,7 +31,7 @@
   {
    "file": "002-beaker-tall.svg",
    "name_zh": "高型烧杯",
-   "name_en": "Beaker Tall",
+   "name_en": "Beaker Tall (24x24 Icon)",
    "tags": [
     "高型烧杯",
     "beaker tall",
@@ -50,7 +50,7 @@
   },
   {
    "file": "003-bottle-amber.svg",
-   "name_zh": "棕色试剂瓶",
+   "name_zh": "棕色试剂瓶（24×24 线性图标）",
    "name_en": "Bottle Amber",
    "tags": [
     "棕色试剂瓶",
@@ -83,7 +83,7 @@
    "category": "07-glassware-consumables",
    "subdir": "glassware",
    "canvas": "0 0 24 24",
-   "desc": "梨形瓶+毛细管瓶塞",
+   "desc": "梨形瓶+毛细管瓶塞；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -143,7 +143,7 @@
    "category": "07-glassware-consumables",
    "subdir": "glassware",
    "canvas": "0 0 24 24",
-   "desc": "扁圆柱+磨口小盖",
+   "desc": "扁圆柱+磨口小盖；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -164,7 +164,7 @@
    "category": "07-glassware-consumables",
    "subdir": "glassware",
    "canvas": "0 0 24 24",
-   "desc": "矮宽瓶身+磨砂塞",
+   "desc": "矮宽瓶身+磨砂塞；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -266,7 +266,7 @@
    "category": "07-glassware-consumables",
    "subdir": "glassware",
    "canvas": "0 0 24 24",
-   "desc": "平底浅圆柱+外翻边",
+   "desc": "平底浅圆柱+外翻边；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -292,7 +292,7 @@
   },
   {
    "file": "015-cylinder-graduated.svg",
-   "name_zh": "量筒",
+   "name_zh": "量筒（24×24 线性图标）",
    "name_en": "Cylinder Graduated",
    "tags": [
     "量筒",
@@ -332,8 +332,8 @@
   },
   {
    "file": "017-dropper-bottle.svg",
-   "name_zh": "滴瓶",
-   "name_en": "Dropper Bottle",
+   "name_zh": "滴瓶（24×24 线性图标）",
+   "name_en": "Dropper Bottle (24x24 Icon)",
    "tags": [
     "滴瓶",
     "dropper bottle",
@@ -392,8 +392,8 @@
   },
   {
    "file": "020-evaporating-dish.svg",
-   "name_zh": "蒸发皿",
-   "name_en": "Evaporating Dish",
+   "name_zh": "蒸发皿（24×24 线性图标）",
+   "name_en": "Evaporating Dish (24x24 Icon)",
    "tags": [
     "蒸发皿",
     "evaporating dish",
@@ -405,7 +405,7 @@
    "category": "07-glassware-consumables",
    "subdir": "glassware",
    "canvas": "0 0 24 24",
-   "desc": "半球浅碗+小倾倒嘴",
+   "desc": "半球浅碗+小倾倒嘴；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -445,7 +445,7 @@
    "category": "07-glassware-consumables",
    "subdir": "glassware",
    "canvas": "0 0 24 24",
-   "desc": "球身+斜侧支管+塞",
+   "desc": "球身+斜侧支管+塞；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -513,7 +513,7 @@
   },
   {
    "file": "026-flask-round-bottom.svg",
-   "name_zh": "圆底烧瓶",
+   "name_zh": "圆底烧瓶（24×24 线性图标）",
    "name_en": "Flask Round Bottom",
    "tags": [
     "圆底烧瓶",
@@ -548,14 +548,14 @@
    "category": "07-glassware-consumables",
    "subdir": "glassware",
    "canvas": "0 0 24 24",
-   "desc": "扁瓶+双短管贯穿塞",
+   "desc": "扁瓶+双短管贯穿塞；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "028-flask-volumetric.svg",
-   "name_zh": "容量瓶",
+   "name_zh": "容量瓶（24×24 线性图标）",
    "name_en": "Flask Volumetric",
    "tags": [
     "容量瓶",
@@ -588,7 +588,7 @@
    "category": "07-glassware-consumables",
    "subdir": "glassware",
    "canvas": "0 0 24 24",
-   "desc": "顶钮+联排8枪头",
+   "desc": "顶钮+联排8枪头；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -615,8 +615,8 @@
   },
   {
    "file": "031-petri-dish-2.svg",
-   "name_zh": "培养皿",
-   "name_en": "Petri Dish",
+   "name_zh": "培养皿（24×24 线性图标）",
+   "name_en": "Petri Dish (24x24 Icon)",
    "tags": [
     "培养皿",
     "petri dish",
@@ -628,7 +628,7 @@
    "category": "07-glassware-consumables",
    "subdir": "glassware",
    "canvas": "0 0 24 24",
-   "desc": "俯视双同心圈+盖缘",
+   "desc": "俯视双同心圈+盖缘；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -715,7 +715,7 @@
   },
   {
    "file": "036-surface-dish.svg",
-   "name_zh": "表面皿",
+   "name_zh": "表面皿（24×24 线性图标）",
    "name_en": "Surface Dish",
    "tags": [
     "表面皿",
@@ -728,7 +728,7 @@
    "category": "07-glassware-consumables",
    "subdir": "glassware",
    "canvas": "0 0 24 24",
-   "desc": "浅凹双弧椭圆",
+   "desc": "浅凹双弧椭圆；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -749,7 +749,7 @@
    "category": "07-glassware-consumables",
    "subdir": "glassware",
    "canvas": "0 0 24 24",
-   "desc": "架体孔位+两支立管",
+   "desc": "架体孔位+两支立管；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -790,7 +790,7 @@
    "category": "07-glassware-consumables",
    "subdir": "glassware",
    "canvas": "0 0 24 24",
-   "desc": "圆底直管+外卷边",
+   "desc": "圆底直管+外卷边；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -810,7 +810,7 @@
    "category": "07-glassware-consumables",
    "subdir": "glassware",
    "canvas": "0 0 24 24",
-   "desc": "锥尖底+卷边口",
+   "desc": "锥尖底+卷边口；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -890,7 +890,7 @@
    "category": "07-glassware-consumables",
    "subdir": "glassware",
    "canvas": "0 0 24 24",
-   "desc": "平底直管+刻度+塞",
+   "desc": "平底直管+刻度+塞；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -931,7 +931,7 @@
    "category": "07-glassware-consumables",
    "subdir": "glassware",
    "canvas": "0 0 24 24",
-   "desc": "铝帽隔垫瓶+翻边",
+   "desc": "铝帽隔垫瓶+翻边；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -972,7 +972,7 @@
    "category": "07-glassware-consumables",
    "subdir": "glassware",
    "canvas": "0 0 24 24",
-   "desc": "小瓶+螺纹高盖",
+   "desc": "小瓶+螺纹高盖；器皿·耗材与通用器材 · 玻璃器皿类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1029,7 +1029,7 @@
   },
   {
    "file": "051-beaker-low-form.svg",
-   "name_zh": "低型烧杯",
+   "name_zh": "低型烧杯（实验室流程与设备）",
    "name_en": "Low Form Beaker",
    "tags": [
     "beaker",
@@ -1055,7 +1055,7 @@
   },
   {
    "file": "052-beaker-tall-form.svg",
-   "name_zh": "高型烧杯",
+   "name_zh": "高型烧杯（实验室流程与设备）",
    "name_en": "Tall Form Beaker",
    "tags": [
     "beaker",
@@ -1202,7 +1202,7 @@
   {
    "file": "058-condenser-liebig.svg",
    "name_zh": "直形冷凝管（卧式）",
-   "name_en": "Liebig Condenser",
+   "name_en": "Liebig Condenser (LabFlow)",
    "tags": [
     "condenser",
     "liebig",
@@ -1225,8 +1225,8 @@
   },
   {
    "file": "059-crystallizing-dish-2.svg",
-   "name_zh": "结晶皿",
-   "name_en": "Crystallizing Dish",
+   "name_zh": "结晶皿（实验室流程与设备）",
+   "name_en": "Crystallizing Dish (LabFlow)",
    "tags": [
     "crystallizing",
     "dish",
@@ -1395,8 +1395,8 @@
   },
   {
    "file": "066-erlenmeyer-flask-2.svg",
-   "name_zh": "锥形瓶",
-   "name_en": "Erlenmeyer Flask",
+   "name_zh": "锥形瓶（实验室流程与设备）",
+   "name_en": "Erlenmeyer Flask (LabFlow)",
    "tags": [
     "erlenmeyer",
     "flask",
@@ -1585,7 +1585,7 @@
   },
   {
    "file": "074-graduated-measuring-cylinder.svg",
-   "name_zh": "量筒",
+   "name_zh": "量筒（实验室流程与设备）",
    "name_en": "Graduated Measuring Cylinder",
    "tags": [
     "cylinder",
@@ -1823,8 +1823,8 @@
   },
   {
    "file": "084-round-bottom-flask-rlb.svg",
-   "name_zh": "圆底烧瓶",
-   "name_en": "Round Bottom Flask",
+   "name_zh": "圆底烧瓶（实验室流程与设备）",
+   "name_en": "Round Bottom Flask (LabFlow)",
    "tags": [
     "round bottom",
     "flask",
@@ -1943,8 +1943,8 @@
   },
   {
    "file": "089-test-tube-4.svg",
-   "name_zh": "试管",
-   "name_en": "Test Tube",
+   "name_zh": "试管（实验室流程与设备）",
+   "name_en": "Test Tube (LabFlow)",
    "tags": [
     "test tube",
     "glass",
@@ -1990,8 +1990,8 @@
   },
   {
    "file": "091-volumetric-flask-2.svg",
-   "name_zh": "容量瓶",
-   "name_en": "Volumetric Flask",
+   "name_zh": "容量瓶（实验室流程与设备）",
+   "name_en": "Volumetric Flask (LabFlow)",
    "tags": [
     "volumetric",
     "flask",
@@ -2040,8 +2040,8 @@
   },
   {
    "file": "093-watch-glass-2.svg",
-   "name_zh": "表面皿",
-   "name_en": "Watch Glass",
+   "name_zh": "表面皿（实验室流程与设备）",
+   "name_en": "Watch Glass (LabFlow)",
    "tags": [
     "watch glass",
     "cover",

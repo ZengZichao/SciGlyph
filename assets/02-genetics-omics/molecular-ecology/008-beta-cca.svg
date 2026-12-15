@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-beta_cca d-beta_cca" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-beta_cca d-beta_cca" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="CCA排序" data-name-en="CCA ordination" data-tags="microbial ecology,beta cca,ordination,eigenvalue,ratio,constrained,cca1,cca排序,cca ordination,cca">
 <title id="t-beta_cca">CCA排序 / CCA ordination</title>
-<desc id="d-beta_cca">CCA with env vectors and eigenvalue ratio annotation. schematic. 关键词: microbial ecology, beta cca, ordination, eigenvalue, ratio, Constrained, CCA1</desc>
+<desc id="d-beta_cca">CCA排序：遗传信息与组学 · 分子生态类示意图表素材，表现cca排序，用于科研图版示意。</desc>
 <g id="l-beta_cca" data-name="cca">
 <rect x="0.0" y="0.0" width="600.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="200.0" y="28.0" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">CCA (Constrained)</text>

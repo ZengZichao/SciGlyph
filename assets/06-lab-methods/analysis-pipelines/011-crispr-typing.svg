@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-11_crispr_typing d-11_crispr_typing" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-11_crispr_typing d-11_crispr_typing" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="CRISPR 谱系分型流程" data-name-en="CRISPR Typing Pipeline" data-tags="bioinformatics workflow,crispr typing,crisprdetect,crisprcasfinder,minced,fasta,spacer,skeleton template,crispr 谱系分型流程,crispr typing pipeline">
   <title id="t-11_crispr_typing">CRISPR 谱系分型流程 / CRISPR Typing Pipeline</title>
-  <desc id="d-11_crispr_typing">骨架流程：基因组→CRISPRDetect/CrisprCasFinder搜索阵列→间隔序列提取→数据库比对→类型判定→谱系分型。工具：CRISPRDetect, CrisprCasFinder, MinCED（CRISPRScan 为 sgRNA 设计工具，不用于基因组阵列识别）。输入：基因组FASTA；输出：CRISPR阵列、分型结果。 关键词: bioinformatics workflow, crispr typing, CRISPRDetect, CrisprCasFinder, MinCED, FASTA, Spacer, skeleton template</desc>
+  <desc id="d-11_crispr_typing">骨架流程：基因组→CRISPRDetect/CrisprCasFinder搜索阵列→间隔序列提取→数据库比对→类型判定→谱系分型。工具：CRISPRDetect, CrisprCasFinder, MinCED（CRISPRScan 为 sgRNA 设计工具，不用于基因组阵列识别）。输入：基因组FASTA；输出：CRISPR阵列、分型结果。</desc>
 <defs>
   <marker id="pp11__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

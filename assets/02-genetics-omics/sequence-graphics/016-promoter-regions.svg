@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-promoter_regions d-promoter_regions" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-promoter_regions d-promoter_regions" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="启动子 -10/-35" data-name-en="Promoter -10/-35 Regions" data-tags="promoter,-10,-35,tataat,ttgaca,sigma,启动子 -10/-35,promoter -10/-35 regions,regions">
   <title id="t-promoter_regions">启动子 -10/-35 / Promoter -10/-35 Regions</title>
-  <desc id="d-promoter_regions">原核启动子 -35 和 -10 元件示意。关键词: promoter, -10, -35, TATAAT, TTGACA, sigma</desc>
+  <desc id="d-promoter_regions">原核启动子 -35 和 -10 元件示意。</desc>
   <defs>
     <marker id="pp16__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink" />

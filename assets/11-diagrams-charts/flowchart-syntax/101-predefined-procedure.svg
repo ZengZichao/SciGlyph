@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="pf-predefined-procedure" data-cat="pf" data-spec="160"
-     data-tags="procedure,subroutine,sub-process,double-vertical,flowchart" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pf-predefined-procedure" data-cat="11-diagrams-charts" data-spec="160"
+     data-tags="procedure,subroutine,sub-process,double-vertical,flowchart,子流程双竖边框,predefined procedure,predefined" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="折叠子流程" data-name-en="Collapsed Subprocess">
   <title id="t">折叠子流程 / Collapsed Subprocess</title>
   <desc id="d">BPMN 折叠子流程符号，圆角矩形中心带圆圈加号标记</desc>
   <g id="body">

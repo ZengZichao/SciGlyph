@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-18 d-18" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-18 d-18" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="ML树" data-name-en="Maximum Likelihood Tree" data-tags="phylogenetic tree,ml tree,maximum,likelihood,iq-tree,raxml,skeleton template,phylogenetics,ml树,maximum likelihood tree">
   <title id="t-18">ML树 / Maximum Likelihood Tree</title>
-  <desc id="d-18">骨架，配合IQ-TREE/RAxML使用。最大似然法推断的系统发育树。 关键词: phylogenetic tree, ml tree, Maximum, Likelihood, IQ-TREE, RAxML, skeleton template, phylogenetics</desc>
+  <desc id="d-18">骨架，配合IQ-TREE/RAxML使用。最大似然法推断的系统发育树。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp18__clades" data-name="clade-shading">
     <rect x="206" y="24.0" width="268" height="118.7" fill="#2E86AB" data-pp="bacteria" fill-opacity="0.12" data-name="clade-A"/>

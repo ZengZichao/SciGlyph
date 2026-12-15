@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="正弦曲线" data-name-en="Function Graph Sin" data-cat="geometry-math" aria-labelledby="t-60 d-60" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="正弦曲线" data-name-en="Function Graph Sin" data-cat="10-figure-elements" aria-labelledby="t-60 d-60" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="sine,curve,function,正弦曲线,function graph sin,graph,sin">
   <title id="t-60">正弦曲线 / Function Graph Sin</title>
   <desc id="d-60">坐标系中y=sin(x)曲线</desc>
   <g id="g-60-正弦曲线">

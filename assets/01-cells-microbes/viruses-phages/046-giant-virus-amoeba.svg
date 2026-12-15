@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-giant_virus_amoeba d-giant_virus_amoeba" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-giant_virus_amoeba d-giant_virus_amoeba" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="巨型病毒与阿米巴" data-name-en="Giant virus amoeba host infection" data-tags="giant virus,mimivirus,amoeba,acanthamoeba,virus factory,巨型病毒与阿米巴,giant virus amoeba host infection,giant,virus,host">
   <title id="t-giant_virus_amoeba">巨型病毒与阿米巴 / Giant virus amoeba host infection</title>
-  <desc id="d-giant_virus_amoeba">巨型病毒(如Mimivirus)感染阿米巴(Acanthamoeba)。病毒通过吞噬进入，在胞质病毒工厂中复制。单层二十面体衣壳+衣壳下脂质内膜+表面纤维冠。与细菌小细胞并置比尺寸。关键词: giant virus, Mimivirus, amoeba, Acanthamoeba, virus factory</desc>
+  <desc id="d-giant_virus_amoeba">巨型病毒(如Mimivirus)感染阿米巴(Acanthamoeba)。病毒通过吞噬进入，在胞质病毒工厂中复制。单层二十面体衣壳+衣壳下脂质内膜+表面纤维冠。与细菌小细胞并置比尺寸。</desc>
   <g id="layer-body-giant_virus_amoeba" data-name="body">
     <path d="M10,50 Q5,30 20,20 Q40,10 60,15 Q80,20 85,40 Q88,55 75,65 Q55,75 35,70 Q15,65 10,50" fill="#8C6D3F" data-pp="host" stroke="#1B2733" stroke-width="1.5"/>
     <circle cx="35" cy="42" r="10" fill="#F4F1EA" data-pp="bg" stroke="#1B2733" stroke-width="1"/>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="安全瓶" data-name-en="safety bottle" data-cat="lab-equipment" aria-labelledby="t-20 d-20" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="安全瓶" data-name-en="safety bottle" data-cat="07-glassware-consumables" aria-labelledby="t-20 d-20" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="安全瓶,woulff,缓冲,减压,woulff_bottle,bottle">
   <title id="t-20">安全瓶 / safety bottle</title>
-  <desc id="d-20">减压蒸馏中缓冲安全。关键词: 安全瓶,safety,缓冲,减压</desc>
+  <desc id="d-20">减压蒸馏中缓冲安全。</desc>
   <g id="g-20-安全瓶">
     <path d="M 52 26 L 52 42 Q 34 50 34 66 L 34 100 Q 34 106 40 106 L 80 106 Q 86 106 86 100 L 86 66 Q 86 50 68 42 L 68 26 Z" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
     <path d="M 34 88 L 34 100 Q 34 106 40 106 L 80 106 Q 86 106 86 100 L 86 88 Z" fill="#0072B2" stroke="none" data-drole="series-1"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-sign-must-wear-mask" data-cat="hz" data-spec="128"
-     data-tags="mandatory,mask,respirator,PPE,必须,口罩" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-sign-must-wear-mask" data-cat="09-safety-signage" data-spec="128"
+     data-tags="mandatory,mask,respirator,ppe,必须,口罩,必须戴口罩标志,must wear mask,must,wear" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="必须戴口罩标志" data-name-en="Must Wear Mask">
   <title id="t">必须戴口罩标志 / Must Wear Mask</title>
   <desc id="d">指令标志：蓝底白色口罩。</desc>
   <g id="body"><circle cx="64" cy="64" r="48" fill="#2B7DE9" stroke="#2B7DE9" stroke-width="2" data-ls="accent"/>

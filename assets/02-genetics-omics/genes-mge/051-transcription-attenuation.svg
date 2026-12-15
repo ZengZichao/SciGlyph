@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-51_transcription_attenuation d-51_transcription_attenuation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-51_transcription_attenuation d-51_transcription_attenuation" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="转录衰减" data-name-en="Transcription Attenuation" data-tags="attenuation,leader peptide,trp operon,3:4 terminator,2:3 antiterminator,转录衰减,transcription attenuation,transcription">
   <title id="t-51_transcription_attenuation">转录衰减 / Transcription Attenuation</title>
-  <desc id="d-51_transcription_attenuation">trpL前导肽介导的转录衰减(trp操纵子)。高色氨酸时核糖体顺利翻译覆盖序列1，形成3:4终止发夹(转录终止)；低色氨酸时核糖体停在1区，暴露2区形成2:3抗终止发夹→RNA聚合酶通读。关键词: attenuation, leader peptide, trp operon, 3:4 terminator, 2:3 antiterminator</desc>
+  <desc id="d-51_transcription_attenuation">trpL前导肽介导的转录衰减(trp操纵子)。高色氨酸时核糖体顺利翻译覆盖序列1，形成3:4终止发夹(转录终止)；低色氨酸时核糖体停在1区，暴露2区形成2:3抗终止发夹→RNA聚合酶通读。</desc>
   <g id="layer-body" data-name="body">
         <rect x="5" y="30" width="15" height="10" rx="1" fill="#00857A" data-pp="metabolism" stroke="#1B2733" stroke-width="1" />
     <text x="13.52" y="36.5" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="ink">leader</text>

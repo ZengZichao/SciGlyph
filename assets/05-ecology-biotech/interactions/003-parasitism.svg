@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-eco-interactions" role="img" aria-labelledby="t-parasitism d-parasitism" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-parasitism d-parasitism" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="寄生" data-name-en="Parasitism" data-tags="parasitism,+/−,damage,寄生">
   <title id="t-parasitism">寄生 / Parasitism</title>
-  <desc id="d-parasitism">Parasitism with damaged host and attached parasite, −/+ symbols 关键词: parasitism, +/−, damage</desc>
+  <desc id="d-parasitism">寄生：生态·生境与应用 · 互作与物质流类插画素材，表现寄生，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body" transform="translate(11,0)">
     <circle cx="35" cy="45" r="15" fill="#2E86AB" stroke="#1B2733" stroke-width="1.5" data-pp="bacteria"/>

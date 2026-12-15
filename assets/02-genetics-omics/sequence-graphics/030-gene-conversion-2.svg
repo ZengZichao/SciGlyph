@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-gene_conversion d-gene_conversion" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-<title id="t-gene_conversion">基因转换 / Gene Conversion</title>
-<desc id="d-gene_conversion">基因转换：一个等位基因序列被另一等位基因覆盖。关键词: gene conversion, non-reciprocal, recombination</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-gene_conversion d-gene_conversion" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="基因转换（微生物图谱）" data-name-en="Gene Conversion (Atlas)" data-tags="gene conversion,non-reciprocal,recombination,基因转换,gene,conversion">
+<title id="t-gene_conversion">基因转换（微生物图谱） / Gene Conversion (Atlas)</title>
+<desc id="d-gene_conversion">基因转换：一个等位基因序列被另一等位基因覆盖。</desc>
 <defs>
 <marker id="pp30__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink" />

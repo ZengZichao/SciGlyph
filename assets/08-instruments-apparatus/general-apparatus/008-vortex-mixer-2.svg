@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="涡旋混合器" data-name-en="vortex mixer" data-cat="lab-equipment" aria-labelledby="t-51 d-51" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="涡旋混合器" data-name-en="Vortex Mixer" data-cat="08-instruments-apparatus" aria-labelledby="t-51 d-51" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="混合器,vortex,混匀,试管,涡旋混合器,vortex_mixer,mixer">
   <title id="t-51">涡旋混合器 / Vortex Mixer</title>
-  <desc id="d-51">快速混匀试管中液体</desc>
+  <desc id="d-51">快速混匀试管中液体；仪器与装置 · 通用装置类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-51-涡旋混合器">
     <rect x="80" y="100" width="160" height="110" rx="10" fill="#E8EDF2" stroke="#1B2733" stroke-width="2"/>
     <path d="M 120 100 Q 120 70 160 65 Q 200 70 200 100 Z" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>

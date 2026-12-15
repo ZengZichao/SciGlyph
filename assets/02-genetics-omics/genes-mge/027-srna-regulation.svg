@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-27_srna_regulation d-27_srna_regulation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-27_srna_regulation d-27_srna_regulation" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="小RNA调控" data-name-en="sRNA Regulation" data-tags="srna,antisense,hfq,regulation,小rna调控,srna regulation">
   <title id="t-27_srna_regulation">小RNA调控 / sRNA Regulation</title>
-  <desc id="d-27_srna_regulation">sRNA antisense pairing with mRNA blocking ribosome via Hfq 关键词: sRNA, antisense, Hfq, regulation</desc>
+  <desc id="d-27_srna_regulation">小RNA调控：遗传信息与组学 · 基因与移动遗传元件类示意图表素材，表现小rna调控，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <line x1="20" y1="40" x2="80" y2="40" stroke="#6C3FA0" stroke-width="2" stroke-linecap="round" data-pp="gene"/>

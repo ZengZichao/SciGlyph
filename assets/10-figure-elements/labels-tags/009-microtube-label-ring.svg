@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="lb-microtube-label-ring" data-cat="lb" data-spec="160"
-     data-tags="microtube,label,ring,1.5ml,tube,wrap" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lb-microtube-label-ring" data-cat="10-figure-elements" data-spec="160"
+     data-tags="microtube,label,ring,1.5ml,tube,wrap,管壁环形标签,microtube label ring" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="管壁环形标签" data-name-en="Microtube Label Ring">
   <title id="t">管壁环形标签 / Microtube Label Ring</title>
   <desc id="d">管壁环形标签，1.5mL管剖面。</desc>
   <g id="body">

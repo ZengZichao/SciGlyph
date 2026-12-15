@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-20_dna_extraction d-20_dna_extraction" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-20_dna_extraction d-20_dna_extraction" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="DNA 抽提到建库流程" data-name-en="DNA Extraction to Library Prep" data-tags="bioinformatics workflow,dna extraction,library,prep,nanodrop,bioanalyzer,biomass,lysis,skeleton template,dna 抽提到建库流程">
   <title id="t-20_dna_extraction">DNA 抽提到建库流程 / DNA Extraction to Library Prep</title>
-  <desc id="d-20_dna_extraction">骨架流程：生物量→裂解→柱结合→洗涤→洗脱DNA→NanoDrop质控→建库→Bioanalyzer质控。输入：生物样本；输出：合格测序文库。 关键词: bioinformatics workflow, dna extraction, Library, Prep, NanoDrop, Bioanalyzer, Biomass, Lysis, skeleton template</desc>
+  <desc id="d-20_dna_extraction">骨架流程：生物量→裂解→柱结合→洗涤→洗脱DNA→NanoDrop质控→建库→Bioanalyzer质控。输入：生物样本；输出：合格测序文库。</desc>
 <defs>
   <marker id="pp20__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

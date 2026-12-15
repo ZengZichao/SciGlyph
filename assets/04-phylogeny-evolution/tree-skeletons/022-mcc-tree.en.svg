@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="MCC 树与节点后验" data-name-en="MCC tree" data-cat="04-phylo" data-tags="最大枝可信度树,MCC,后验,节点标注,支长加宽" aria-labelledby="t-22-mcc-tree d-22-mcc-tree" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="MCC 树与节点后验" data-name-en="MCC tree" data-cat="04-phylogeny-evolution" data-tags="最大枝可信度树,mcc,后验,节点标注,支长加宽,mcc 树与节点后验,mcc tree,tree" aria-labelledby="t-22-mcc-tree d-22-mcc-tree" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-22-mcc-tree">MCC tree</title>
   <desc id="d-22-mcc-tree">Maximum clade credibility (MCC) tree: branch widths correspond to node posterior values (3.0 / 2.0 / 1.2 px), and the line plot at right gives posterior clade credibility for each of the four internal nodes.</desc>
   <g stroke-linecap="round" stroke-linejoin="round">

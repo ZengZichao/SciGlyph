@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -20 100 100" width="100" height="100" class="pp-icon pp-appendages" role="img" aria-labelledby="t-flagellum_structure_gram_neg d-flagellum_structure_gram_neg" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -20 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-flagellum_structure_gram_neg d-flagellum_structure_gram_neg" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="鞭毛基体结构G-" data-name-en="Flagellar Basal Body G-negative" data-tags="flic,hook,basal body,l ring,p ring,ms ring,c ring,鞭毛基体结构g-,flagellar basal body g-negative,flagellar">
   <title id="t-flagellum_structure_gram_neg">鞭毛基体结构G- / Flagellar Basal Body G-negative</title>
-  <desc id="d-flagellum_structure_gram_neg">FliC filament (11 protofilaments) + hook + basal body with L/P/MS/C rings (4 rings). Gram-negative. 关键词: FliC, hook, basal body, L ring, P ring, MS ring, C ring</desc>
+  <desc id="d-flagellum_structure_gram_neg">鞭毛基体结构G-：细胞与微生物形态结构 · 附属结构与运动类插画素材，表现鞭毛基体结构g-，用于科研图版示意。</desc>
   
   <g id="layer-body-flagellum_structure_gram_neg" data-name="body">
     <rect x="5" y="20" width="90" height="3" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="0.5" rx="1" />

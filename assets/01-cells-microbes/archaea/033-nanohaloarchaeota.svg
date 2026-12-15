@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-nanohaloarchaeota d-nanohaloarchaeota" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-nanohaloarchaeota d-nanohaloarchaeota" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="纳米盐古菌" data-name-en="Nanohaloarchaeota" data-tags="nanohaloarchaeota,ultra-small,halophile,s-layer,dpann,纳米盐古菌">
   <title id="t-nanohaloarchaeota">纳米盐古菌 / Nanohaloarchaeota</title>
-  <desc id="d-nanohaloarchaeota">Ultra-small halophilic archaea (DPANN-related); cell morphology largely unknown (MAG-based), S-layer dots shown. 关键词: Nanohaloarchaeota, ultra-small, halophile, S-layer, DPANN</desc>
+  <desc id="d-nanohaloarchaeota">纳米盐古菌：细胞与微生物形态结构 · 古菌类插画素材，表现纳米盐古菌，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <circle cx="50" cy="47" r="16" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5"/>
     <circle cx="44" cy="41" r="0.8" fill="#93A0AC" data-pp="muted"/>

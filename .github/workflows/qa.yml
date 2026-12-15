@@ -1,0 +1,29 @@
+name: QA
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Python gates
+        run: |
+          python3 tools/check_repo.py
+          python3 tools/check_site.py
+          python3 tools/reorg/docs_gen.py --check
+          python3 tools/derive_en_variants.py --strict
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - run: npm ci
+      - run: npm run gallery:test

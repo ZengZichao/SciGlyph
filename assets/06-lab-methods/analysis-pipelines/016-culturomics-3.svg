@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-16_culturomics d-16_culturomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-16_culturomics d-16_culturomics" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="培养组学流程" data-name-en="Culturomics Pipeline" data-tags="bioinformatics workflow,culturomics,maldi-tof,rrna,multi,condition,culture,isolate,bank,skeleton template">
   <title id="t-16_culturomics">培养组学流程 / Culturomics Pipeline</title>
-  <desc id="d-16_culturomics">骨架流程：样本→多条件培养→培养物→MALDI-TOF鉴定→16S rRNA鉴定→分离株库。工具：MALDI-TOF MS, 16S测序。输入：临床/环境样本；输出：可培养分离株库。 关键词: bioinformatics workflow, culturomics, MALDI-TOF, rRNA, Multi, Condition, Culture, Isolate, Bank, skeleton template</desc>
+  <desc id="d-16_culturomics">骨架流程：样本→多条件培养→培养物→MALDI-TOF鉴定→16S rRNA鉴定→分离株库。工具：MALDI-TOF MS, 16S测序。输入：临床/环境样本；输出：可培养分离株库。</desc>
 <defs>
   <marker id="pp16__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

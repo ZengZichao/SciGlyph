@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-mother_machine d-mother_machine" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-mother_machine d-mother_machine" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="微流控" data-name-en="Mother Machine" data-tags="mother machine,microfluidics,single cell,time lapse,lineage,微流控,mother,machine">
   <title id="t-mother_machine">Mother Machine</title>
-  <desc id="d-mother_machine">Mother-machine microfluidic chip: long-term tracking of single cells to study ageing and division. Keywords: mother machine, microfluidics, single cell, time lapse, lineage</desc>
+  <desc id="d-mother_machine">Mother-machine microfluidic chip: long-term tracking of single cells to study ageing and division.</desc>
   <g id="layer-body" data-name="body">
     <rect x="15" y="30" width="70" height="10" rx="2" fill="#00857A" fill-opacity="0.2" stroke="#1B2733" stroke-width="1" data-pp="metabolism"/>
     <rect x="22" y="40" width="4" height="30" rx="1" fill="#00857A" fill-opacity="0.15" stroke="#93A0AC" stroke-width="0.5" data-pp="metabolism"/>

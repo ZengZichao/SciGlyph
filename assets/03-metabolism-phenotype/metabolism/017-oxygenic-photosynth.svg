@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-17_oxygenic_photosynth d-17_oxygenic_photosynth" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-17_oxygenic_photosynth d-17_oxygenic_photosynth" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="产氧光合" data-name-en="Oxygenic Photosynthesis" data-tags="psii,psi,cyanobacteria,oxygen evolution,产氧光合,oxygenic photosynthesis,oxygenic,photosynthesis,photosynth">
   <title id="t-17_oxygenic_photosynth">产氧光合 / Oxygenic Photosynthesis</title>
-  <desc id="d-17_oxygenic_photosynth">蓝细菌PSI/PSII双光系统+放氧复合体。H2O为电子供体，产生O2。关键词: PSII, PSI, cyanobacteria, oxygen evolution</desc>
+  <desc id="d-17_oxygenic_photosynth">蓝细菌PSI/PSII双光系统+放氧复合体。H2O为电子供体，产生O2。</desc>
   <defs>
     <marker id="pp17__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

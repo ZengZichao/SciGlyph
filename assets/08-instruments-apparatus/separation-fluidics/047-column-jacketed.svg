@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sp-column-jacketed" data-cat="sp" data-spec="128"
-     data-tags="column,jacketed,chromatography,temperature" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sp-column-jacketed" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="column,jacketed,chromatography,temperature,夹套层析柱,jacketed chromatography column" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="夹套层析柱" data-name-en="Jacketed Chromatography Column">
   <title id="t">夹套层析柱 / Jacketed Chromatography Column</title>
   <desc id="d">夹套层析柱，可通恒温水控温</desc>
   <g id="body"><path d="M48 10 L80 10 L80 14 L78 14 L78 100 L80 104 L80 110 L76 114 L52 114 L48 110 L48 104 L50 100 L50 14 L48 14 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

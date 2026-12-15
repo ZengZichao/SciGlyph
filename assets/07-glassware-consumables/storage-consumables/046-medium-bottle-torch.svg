@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="st-medium-bottle-torch" data-cat="st" data-spec="128"
-     data-tags="culture,medium,bottle,tissue,autoclave,plant" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="st-medium-bottle-torch" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="culture,medium,bottle,tissue,autoclave,plant,组培瓶,culture medium bottle,torch" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="组培瓶" data-name-en="Culture Medium Bottle">
   <title id="t">组培瓶 / Culture Medium Bottle</title>
   <desc id="d">组培瓶(培养基瓶)，耐高温高压，用于植物组织培养。</desc>
   <g id="body"><path d="M42 18 L42 32 L32 40 L32 108 Q32 114 38 114 L90 114 Q96 114 96 108 L96 40 L86 32 L86 18 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

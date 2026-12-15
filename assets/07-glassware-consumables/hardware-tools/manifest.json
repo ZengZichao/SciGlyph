@@ -138,7 +138,7 @@
   },
   {
    "file": "007-clay-pipe-triangle.svg",
-   "name_zh": "泥三角",
+   "name_zh": "泥三角（24×24 线性图标）",
    "name_en": "Pipeclay Triangle",
    "tags": [
     "泥三角",
@@ -385,7 +385,7 @@
   },
   {
    "file": "019-glass-rod-stirring.svg",
-   "name_zh": "玻璃搅拌棒",
+   "name_zh": "玻璃搅拌棒（24×24 线性图标）",
    "name_en": "Glass Rod Stirring",
    "tags": [
     "玻璃搅拌棒",
@@ -419,7 +419,7 @@
    "category": "07-glassware-consumables",
    "subdir": "hardware-tools",
    "canvas": "0 0 24 24",
-   "desc": "顶圈+三条腿+地脚",
+   "desc": "顶圈+三条腿+地脚；器皿·耗材与通用器材 · 支架与工具类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -462,7 +462,7 @@
    "category": "07-glassware-consumables",
    "subdir": "hardware-tools",
    "canvas": "0 0 24 24",
-   "desc": "笔身+双头帽+夹环",
+   "desc": "笔身+双头帽+夹环；器皿·耗材与通用器材 · 支架与工具类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -565,7 +565,7 @@
    "category": "07-glassware-consumables",
    "subdir": "hardware-tools",
    "canvas": "0 0 24 24",
-   "desc": "船形瓷槽+翘口+柄",
+   "desc": "船形瓷槽+翘口+柄；器皿·耗材与通用器材 · 支架与工具类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -573,7 +573,7 @@
   {
    "file": "028-retort-stand.svg",
    "name_zh": "铁架台",
-   "name_en": "Retort Stand",
+   "name_en": "Retort Stand (24x24 Icon)",
    "tags": [
     "铁架台",
     "retort stand",
@@ -676,7 +676,7 @@
   },
   {
    "file": "033-support-ring-iron.svg",
-   "name_zh": "铁圈",
+   "name_zh": "铁圈（24×24 线性图标）",
    "name_en": "Support Ring Iron",
    "tags": [
     "铁圈",
@@ -780,7 +780,7 @@
   },
   {
    "file": "038-tongs-crucible.svg",
-   "name_zh": "坩埚钳",
+   "name_zh": "坩埚钳（24×24 线性图标）",
    "name_en": "Tongs Crucible",
    "tags": [
     "坩埚钳",
@@ -822,7 +822,7 @@
   {
    "file": "040-weighing-boat.svg",
    "name_zh": "称量纸船",
-   "name_en": "Weighing Boat",
+   "name_en": "Weighing Boat (24x24 Icon)",
    "tags": [
     "称量纸船",
     "weighing boat",

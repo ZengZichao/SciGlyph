@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-heating-mantle" data-cat="hc" data-spec="128"
-     data-tags="heating,mantle,electric,round-bottom,flask" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">电热套 / Electric Heating Mantle</title>
+     data-id="hc-heating-mantle" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="heating,mantle,electric,round-bottom,flask,电热套,electric heating mantle" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="电热套（实验室流程与设备）" data-name-en="Electric Heating Mantle">
+  <title id="t">电热套（实验室流程与设备） / Electric Heating Mantle</title>
   <desc id="d">电热套，剖面画球形烧瓶在套内</desc>
   <g id="body"><path d="M28 60 L100 60 L100 108 Q100 116 92 116 L36 116 Q28 116 28 108 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>
     <path d="M40 60 Q40 100 64 100 Q88 100 88 60" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

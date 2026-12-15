@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="直形冷凝管" data-name-en="liebig condenser" data-cat="lab-equipment" aria-labelledby="t-18 d-18" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="直形冷凝管" data-name-en="Liebig Condenser" data-cat="07-glassware-consumables" aria-labelledby="t-18 d-18" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="冷凝管,condenser,蒸馏,冷却,直形冷凝管,liebig_condenser,liebig">
   <title id="t-18">直形冷凝管 / Liebig Condenser</title>
-  <desc id="d-18">蒸馏冷凝蒸气</desc>
+  <desc id="d-18">蒸馏冷凝蒸气；器皿·耗材与通用器材 · 通用器材类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-18-直形冷凝管">
     <line x1="15" y1="95" x2="145" y2="25" stroke="#1B2733" stroke-width="1.5"/>
     <line x1="15" y1="105" x2="145" y2="35" stroke="#1B2733" stroke-width="1.5"/>

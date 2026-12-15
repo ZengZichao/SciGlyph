@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" data-name-zh="水循环" data-name-en="Water Cycle" data-cat="natural-sciences" aria-labelledby="t-63 d-63" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" data-name-zh="水循环" data-name-en="Water Cycle" data-cat="05-ecology-biotech" aria-labelledby="t-63 d-63" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="water cycle,evaporation,precipitation,水循环,water,cycle">
   <title id="t-63">水循环 / Water Cycle</title>
-  <desc id="d-63">展示水循环过程</desc>
+  <desc id="d-63">展示水循环过程；生态·生境与应用 · 互作与物质流类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-63-水循环" transform="translate(0,-60)">
     <rect x="20" y="280" width="440" height="60" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
     <path d="M100,280 C100,240 120,220 160,220 C200,220 220,200 220,180 C220,160 200,140 160,140 C120,140 100,160 100,180" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>

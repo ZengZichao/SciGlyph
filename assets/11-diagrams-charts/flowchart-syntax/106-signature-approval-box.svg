@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="pf-signature-approval-box" data-cat="pf" data-spec="160"
-     data-tags="signature,approval,sign-off,review,flowchart" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pf-signature-approval-box" data-cat="11-diagrams-charts" data-spec="160"
+     data-tags="signature,approval,sign-off,review,flowchart,签核框,signature approval box,box" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="签核框" data-name-en="Signature Approval Box">
   <title id="t">签核框 / Signature Approval Box</title>
   <desc id="d">流程图签核审批符号，带签名线的框。</desc>
   <g id="body">

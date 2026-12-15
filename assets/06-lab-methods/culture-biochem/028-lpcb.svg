@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-lpCB d-lpCB" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-lpCB d-lpCB" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="乳酸酚棉蓝" data-name-en="LPCB" data-tags="lpcb,lactophenol cotton blue,hyphae,actinomycete,fungi,乳酸酚棉蓝">
   <title id="t-lpCB">乳酸酚棉蓝 / LPCB</title>
-  <desc id="d-lpCB">乳酸酚棉蓝染色观察菌丝与孢子结构, 用于放线菌和丝状真菌鉴定。关键词: LPCB, lactophenol cotton blue, hyphae, actinomycete, fungi</desc>
+  <desc id="d-lpCB">乳酸酚棉蓝染色观察菌丝与孢子结构, 用于放线菌和丝状真菌鉴定。</desc>
   <g id="layer-body" data-name="body">
     <rect x="15" y="20" width="70" height="55" rx="3" fill="#F4F1EA" stroke="#1B2733" stroke-width="1" data-pp="bg"/>
     <path d="M18,67 L82,67" fill="none" stroke="#6C3FA0" stroke-width="3.2" stroke-opacity="0.45" stroke-linecap="round" data-pp="gene"/>

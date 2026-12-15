@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-32 d-32" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-32 d-32" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="带外群树" data-name-en="Tree with Outgroup" data-tags="phylogenetic tree,outgroup tree,iq-tree,raxml,out_a,skeleton template,带外群树,tree with outgroup,tree,with">
   <title id="t-32">带外群树 / Tree with Outgroup</title>
-  <desc id="d-32">骨架，配合IQ-TREE/RAxML使用。外群 Out_A 最先分出、其枝以虚线标示，用于确定树根。 关键词: phylogenetic tree, outgroup tree, IQ-TREE, RAxML, Out_A, skeleton template</desc>
+  <desc id="d-32">骨架，配合IQ-TREE/RAxML使用。外群 Out_A 最先分出、其枝以虚线标示，用于确定树根。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp32__clades" data-name="clade-shading">
     <rect x="370.0" y="114.0" width="152.0" height="72.0" fill="#6C3FA0" data-pp="gene" fill-opacity="0.12" data-name="clade-AB"/>

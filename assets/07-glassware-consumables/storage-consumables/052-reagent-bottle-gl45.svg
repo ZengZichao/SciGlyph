@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="st-reagent-bottle-gl45" data-cat="st" data-spec="128"
-     data-tags="reagent,bottle,borosilicate,GL45,试剂瓶" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="st-reagent-bottle-gl45" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="reagent,bottle,borosilicate,gl45,试剂瓶,gl45 试剂瓶,reagent bottle (gl45)" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="GL45 试剂瓶" data-name-en="Reagent Bottle (GL45)">
   <title id="t">GL45 试剂瓶 / Reagent Bottle (GL45)</title>
   <desc id="d">硼硅玻璃试剂瓶，带GL45标准螺口，用于试剂储存。</desc>
   <g id="body"><path d="M52 14 L52 28 L36 38 L36 108 Q36 114 42 114 L86 114 Q92 114 92 108 L92 38 L76 28 L76 14 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

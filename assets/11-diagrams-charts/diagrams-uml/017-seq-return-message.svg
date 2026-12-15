@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="返回消息" data-name-en="Seq Return Message" data-cat="diagrams-sw-uml" aria-labelledby="t-17 d-17" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="返回消息" data-name-en="Seq Return Message" data-cat="11-diagrams-charts" aria-labelledby="t-17 d-17" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="return,message,dashed,返回消息,seq return message,seq">
   <title id="t-17">返回消息 / Seq Return Message</title>
   <desc id="d-17">时序图中虚线返回箭头</desc>
   <g id="g-17-返回消息">

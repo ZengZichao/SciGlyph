@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="比例尺条" data-name-en="scalebar-10um" data-cat="tables-frames" aria-labelledby="t-29 d-29" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="比例尺条" data-name-en="Scalebar-10Um" data-cat="10-figure-elements" aria-labelledby="t-29 d-29" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="比例尺,标尺,显微,比例尺条,scalebar-10um,scalebar,10um">
   <title id="t-29">比例尺条 / Scalebar-10Um</title>
-  <desc id="d-29">10微米比例尺</desc>
+  <desc id="d-29">10微米比例尺；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-29-比例尺条">
     <line x1="20" y1="50" x2="100" y2="50" stroke="#1B2733" stroke-width="2" fill="none"/>
     <line x1="20" y1="44" x2="20" y2="56" stroke="#1B2733" stroke-width="1.5" fill="none"/>

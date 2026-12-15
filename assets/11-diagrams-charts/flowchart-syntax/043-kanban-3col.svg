@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="三列看板" data-name-en="kanban-3col" data-cat="flowchart-logic" aria-labelledby="t-43 d-43" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="三列看板" data-name-en="Kanban-3Col" data-cat="11-diagrams-charts" aria-labelledby="t-43 d-43" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="kanban,board,三列看板,kanban-3col,3col">
   <title id="t-43">三列看板 / Kanban-3Col</title>
-  <desc id="d-43">三列看板面板</desc>
+  <desc id="d-43">三列看板面板；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-43-三列看板">
     <rect x="10" y="10" width="96" height="220" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="112" y="10" width="96" height="220" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>

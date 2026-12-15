@@ -1,5 +1,5 @@
-<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">压力变送器 / Sensor Pressure Transmitter</title>
+<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-cat="11-diagrams-charts" data-series="icon24" data-name-zh="压力变送器（24×24 线性图标）" data-name-en="Sensor Pressure Transmitter" data-tags="压力变送器,sensor pressure transmitter,sensor,pressure,transmitter">
+  <title id="t">压力变送器（24×24 线性图标） / Sensor Pressure Transmitter</title>
   <desc id="d">下部膜片+本体外壳+侧接线+过程接头</desc>
   <rect x="7" y="4" width="10" height="8" rx="0.5"/>
   <circle cx="12" cy="8" r="2.5" stroke-width="0.75"/>

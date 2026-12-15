@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-tupanvirus d-tupanvirus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-tupanvirus d-tupanvirus" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="Tupanvirus巨病毒" data-name-en="Tupanvirus giant virus" data-tags="tupanvirus,giant virus,mimiviridae,ncldv,long tail,tupanvirus巨病毒,tupanvirus giant virus,giant,virus">
   <title id="t-tupanvirus">Tupanvirus巨病毒 / Tupanvirus giant virus</title>
-  <desc id="d-tupanvirus">Tupanvirus，Mimiviridae科巨病毒(NCLDV)，2018年分离自巴西碱湖，深海亦有发现。二十面体衣壳(约450nm)上加极长的尾状结构(约500nm)，总长约1.2um，感染阿米巴。含内部脂质膜、致密核心与纤维冠，基因组携带大量翻译相关基因。关键词: Tupanvirus, giant virus, Mimiviridae, NCLDV, long tail</desc>
+  <desc id="d-tupanvirus">Tupanvirus，Mimiviridae科巨病毒(NCLDV)，2018年分离自巴西碱湖，深海亦有发现。二十面体衣壳(约450nm)上加极长的尾状结构(约500nm)，总长约1.2um，感染阿米巴。含内部脂质膜、致密核心与纤维冠，基因组携带大量翻译相关基因。</desc>
   <g id="layer-body-tupanvirus" data-name="body">
     <!-- Icosahedral capsid -->
     <polygon points="50,63 63,70.5 63,85.5 50,93 37,85.5 37,70.5" fill="#5B8C3E" data-pp="virus" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>

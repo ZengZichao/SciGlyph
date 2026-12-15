@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-taxonomy_stacked d-taxonomy_stacked" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-taxonomy_stacked d-taxonomy_stacked" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="分类堆叠条形" data-name-en="Taxonomy stacked bar" data-tags="taxonomy,stacked bar,phylum,abundance,gtdb,pseudomonadota,分类堆叠条形,taxonomy stacked bar,stacked,bar">
   <title id="t-taxonomy_stacked">分类堆叠条形 / Taxonomy stacked bar</title>
-  <desc id="d-taxonomy_stacked">按门(Phylum)统计的相对丰度堆叠条形示意(schematic, not to scale; 数值为示例)。三个类群均为细菌，统一用 bacteria 蓝的 100%/60%/30% 三档 fill-opacity 区分；底部灰条为未分类读段。命名用 GTDB 现行门名: Pseudomonadota(旧称 Proteobacteria)、Bacteroidota(旧 Bacteroidetes)、Bacillota(旧 Firmicutes)。关键词: taxonomy, stacked bar, phylum, abundance, GTDB, Pseudomonadota</desc>
+  <desc id="d-taxonomy_stacked">按门(Phylum)统计的相对丰度堆叠条形示意(schematic, not to scale; 数值为示例)。三个类群均为细菌，统一用 bacteria 蓝的 100%/60%/30% 三档 fill-opacity 区分；底部灰条为未分类读段。命名用 GTDB 现行门名: Pseudomonadota(旧称 Proteobacteria)、Bacteroidota(旧 Bacteroidetes)、Bacillota(旧 Firmicutes)。</desc>
 <g id="l-taxonomy_stacked" data-name="stacked">
   <text x="300" y="30" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Phylum Composition</text>
   <rect x="80" y="100" width="60" height="120" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-46_pts_system d-46_pts_system" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-46_pts_system d-46_pts_system" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="PTS糖摄取" data-name-en="PTS (Phosphotransferase System)" data-tags="pts,phosphotransferase,pep,enzi,hpr,eii,sugar uptake,pts糖摄取,pts (phosphotransferase system),system">
   <title id="t-46_pts_system">PTS糖摄取 / PTS (Phosphotransferase System)</title>
-  <desc id="d-46_pts_system">磷酸转移酶系统(PTS)。PEP→EnzI→HPr→EII→糖-P。糖摄取同时磷酸化。关键词: PTS, phosphotransferase, PEP, EnzI, HPr, EII, sugar uptake</desc>
+  <desc id="d-46_pts_system">磷酸转移酶系统(PTS)。PEP→EnzI→HPr→EII→糖-P。糖摄取同时磷酸化。</desc>
   <defs>
     <marker id="pp46__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

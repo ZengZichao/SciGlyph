@@ -155,7 +155,7 @@
   },
   {
    "file": "008-distillation-rotary-evaporator.svg",
-   "name_zh": "旋转蒸发仪",
+   "name_zh": "旋转蒸发仪（24×24 线性图标）",
    "name_en": "Distillation Rotary Evaporator",
    "tags": [
     "旋转蒸发仪",
@@ -336,14 +336,14 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 24 24",
-   "desc": "扇形折痕+锥边",
+   "desc": "扇形折痕+锥边；仪器与装置 · 分离与流控类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "017-filter-paper-round.svg",
-   "name_zh": "圆形定性滤纸",
+   "name_zh": "圆形定性滤纸（24×24 线性图标）",
    "name_en": "Filter Paper Round",
    "tags": [
     "圆形定性滤纸",
@@ -439,7 +439,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 24 24",
-   "desc": "小锥+砂芯板+长管",
+   "desc": "小锥+砂芯板+长管；仪器与装置 · 分离与流控类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -481,14 +481,14 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 24 24",
-   "desc": "大口宽锥+粗短管",
+   "desc": "大口宽锥+粗短管；仪器与装置 · 分离与流控类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "024-funnel-pressure-equalizing.svg",
-   "name_zh": "恒压滴液漏斗",
+   "name_zh": "恒压滴液漏斗（24×24 线性图标）",
    "name_en": "Funnel Pressure Equalizing",
    "tags": [
     "恒压滴液漏斗",
@@ -509,7 +509,7 @@
   },
   {
    "file": "025-funnel-separating.svg",
-   "name_zh": "梨形分液漏斗",
+   "name_zh": "梨形分液漏斗（24×24 线性图标）",
    "name_en": "Funnel Separating",
    "tags": [
     "梨形分液漏斗",
@@ -542,7 +542,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 24 24",
-   "desc": "小锥口+超长颈管",
+   "desc": "小锥口+超长颈管；仪器与装置 · 分离与流控类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -755,8 +755,8 @@
   },
   {
    "file": "037-vacuum-desiccator.svg",
-   "name_zh": "真空干燥器",
-   "name_en": "Vacuum Desiccator",
+   "name_zh": "真空干燥器（24×24 线性图标）",
+   "name_en": "Vacuum Desiccator (24x24 Icon)",
    "tags": [
     "真空干燥器",
     "vacuum desiccator",
@@ -897,7 +897,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 128 128",
-   "desc": "折叠膜滤芯剖面结构",
+   "desc": "折叠膜滤芯剖面结构；仪器与装置 · 分离与流控类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1049,7 +1049,7 @@
   {
    "file": "050-dialysis-cassette-2.svg",
    "name_zh": "盒式透析装置（扁平盒）",
-   "name_en": "Dialysis Cassette",
+   "name_en": "Dialysis Cassette (LabFlow)",
    "tags": [
     "dialysis",
     "cassette",
@@ -1117,8 +1117,8 @@
   },
   {
    "file": "053-distillation-rotary-evaporator-2.svg",
-   "name_zh": "旋转蒸发仪",
-   "name_en": "Rotary Evaporator",
+   "name_zh": "旋转蒸发仪（实验室流程与设备）",
+   "name_en": "Rotary Evaporator (LabFlow)",
    "tags": [
     "rotary",
     "evaporator",
@@ -1141,7 +1141,7 @@
   {
    "file": "054-extractor-soxhlet.svg",
    "name_zh": "索氏提取器（提取筒单体）",
-   "name_en": "Soxhlet Extractor",
+   "name_en": "Soxhlet Extractor (LabFlow)",
    "tags": [
     "soxhlet",
     "extractor",
@@ -1340,7 +1340,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 128 128",
-   "desc": "中空纤维膜柱组件",
+   "desc": "中空纤维膜柱组件；仪器与装置 · 分离与流控类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1364,7 +1364,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 128 128",
-   "desc": "离子交换层析柱",
+   "desc": "离子交换层析柱；仪器与装置 · 分离与流控类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1387,7 +1387,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 128 128",
-   "desc": "Kuderna-Danish浓缩装置",
+   "desc": "Kuderna-Danish浓缩器：仪器与装置 · 分离与流控类插画素材，表现kuderna-danish浓缩器，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1409,7 +1409,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 128 128",
-   "desc": "磁力搅拌分离装置",
+   "desc": "磁力搅拌分离装置；仪器与装置 · 分离与流控类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1454,7 +1454,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "separation-fluidics",
    "canvas": "0 0 128 128",
-   "desc": "旋转蒸发仪水浴锅",
+   "desc": "旋转蒸发仪水浴锅；仪器与装置 · 分离与流控类实验室流程与设备素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1601,7 +1601,7 @@
   },
   {
    "file": "074-ultrafiltration-device-2.svg",
-   "name_zh": "超滤离心管",
+   "name_zh": "超滤离心管（实验室流程与设备）",
    "name_en": "Ultrafiltration Device (MWCO)",
    "tags": [
     "ultrafiltration",

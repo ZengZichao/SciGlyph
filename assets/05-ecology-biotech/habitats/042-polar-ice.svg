@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-polar_ice d-polar_ice" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-polar_ice d-polar_ice" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="极地海冰" data-name-en="Polar sea ice" data-tags="polar,ice,brine channel,algae,极地海冰,polar sea ice,sea">
   <title id="t-polar_ice">极地海冰 / Polar sea ice</title>
-  <desc id="d-polar_ice">Sea ice with hexagonal crystals, brine channels containing algae 关键词: polar, ice, brine channel, algae</desc>
+  <desc id="d-polar_ice">极地海冰：生态·生境与应用 · 生境类插画素材，表现极地海冰，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <path d="M10,15 L30,10 L80,10 L90,15 L90,55 L80,60 L30,60 L10,55 Z" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" data-pp="bg"/>

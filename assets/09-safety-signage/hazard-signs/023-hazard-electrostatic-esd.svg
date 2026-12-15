@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-hazard-electrostatic-esd" data-cat="hz" data-spec="128"
-     data-tags="esd,electrostatic,discharge,静电" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-hazard-electrostatic-esd" data-cat="09-safety-signage" data-spec="128"
+     data-tags="esd,electrostatic,discharge,静电,静电esd警告标志,esd electrostatic hazard,hazard" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="静电ESD警告标志" data-name-en="ESD Electrostatic Hazard">
   <title id="t">静电ESD警告标志 / ESD Electrostatic Hazard</title>
   <desc id="d">静电放电敏感器件警告（ANSI/ESD S8.1 风格）：黄色三角形内手掌触及放电点。</desc>
   <g id="body"><path d="M64 12 L116 104 L12 104Z" fill="#F5A623" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="warn" data-ls-stroke="stroke"/>

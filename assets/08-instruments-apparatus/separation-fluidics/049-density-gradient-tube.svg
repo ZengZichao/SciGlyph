@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sp-density-gradient-tube" data-cat="sp" data-spec="128"
-     data-tags="density,gradient,tube,separation,centrifuge" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sp-density-gradient-tube" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="density,gradient,tube,separation,centrifuge,梯度分层管,density gradient tube" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="梯度分层管" data-name-en="Density Gradient Tube">
   <title id="t">梯度分层管 / Density Gradient Tube</title>
   <desc id="d">密度梯度离心管，显示分层和分离箭头</desc>
   <g id="body"><path d="M52 10 L76 10 L76 100 L78 106 L78 116 L50 116 L50 106 L52 100 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

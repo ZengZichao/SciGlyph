@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hc-circulating-water-bath-chiller" data-cat="hc" data-spec="128"
-     data-tags="circulating,chiller,water-bath,cooling,temperature" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hc-circulating-water-bath-chiller" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="circulating,chiller,water-bath,cooling,temperature,低温冷却循环水浴机,circulating water bath chiller,water,bath" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="低温冷却循环水浴机" data-name-en="Circulating Water Bath Chiller">
   <title id="t">低温冷却循环水浴机 / Circulating Water Bath Chiller</title>
   <desc id="d">低温循环水浴/冷却循环，内外回路箭头</desc>
   <g id="body"><rect x="20" y="30" width="88" height="78" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

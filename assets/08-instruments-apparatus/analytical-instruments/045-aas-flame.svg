@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="an-aas-flame" data-cat="an" data-spec="128"
-     data-tags="aas,flame,atomic,absorption,spectrometer,hollow,cathode" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="an-aas-flame" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="aas,flame,atomic,absorption,spectrometer,hollow,cathode,火焰原子吸收光谱仪,flame aas" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="火焰原子吸收光谱仪" data-name-en="Flame AAS">
   <title id="t">火焰原子吸收光谱仪 / Flame AAS</title>
   <desc id="d">火焰原子吸收光谱仪流程示意（模块排布非真实光学几何）：空心阴极灯→雾化器→火焰原子化器→单色器→检测器→读数；蓝色线段为光路，它穿过火焰（真实仪器中光束只经火焰，雾化器侧向进料）。</desc>
   <g id="body">

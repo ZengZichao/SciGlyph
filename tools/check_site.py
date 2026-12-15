@@ -18,10 +18,52 @@ from __future__ import annotations
 import json
 import re
 import sys
+import tempfile
 from pathlib import Path
+from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
+sys.path.insert(0, str(ROOT / "tools" / "reorg"))
+sys.path.insert(0, str(ROOT / "tools"))
+
+import build_gallery  # noqa: E402
+import build_site  # noqa: E402
+
+
+def check_fresh(fails, html: str):
+    """index.html 必须与当前 manifest 由生成器渲染的结果逐字节一致。"""
+    try:
+        expected, n = build_gallery.render_html()
+    except SystemExit as e:  # manifest 无法渲染
+        fails.append(f"index.html 无法校验：{e}")
+        return
+    if html != expected:
+        fails.append(f"index.html 相对 manifest 已过期（应为 {n} 素材），"
+                     "请运行 python3 tools/reorg/build_gallery.py")
+
+
+def check_published_links(fails):
+    """装配发布产物后，检查每份已发布 Markdown 的相对链接都能落到发布文件。"""
+    with tempfile.TemporaryDirectory(prefix="sciglyph-site-") as td:
+        site = Path(td) / "site"
+        build_site.assemble(site)
+        site_root = site.resolve()
+        for md in sorted(site.rglob("*.md")):
+            text = md.read_text(encoding="utf-8")
+            text = re.sub(r"^```.*?^```", "", text, flags=re.S | re.M)
+            for m in re.finditer(r"!?\[[^\]]*\]\(([^)]+)\)", text):
+                raw = m.group(1).strip().strip("<>")
+                if raw.startswith(("http://", "https://", "mailto:", "tel:", "#")):
+                    continue
+                target = unquote(raw.split("#", 1)[0].split("?", 1)[0])
+                if not target:
+                    continue
+                p = (md.parent / target).resolve()
+                if site_root not in p.parents and p != site_root:
+                    fails.append(f"发布文档链接越界 {md.relative_to(site)} -> {raw}")
+                elif not p.exists():
+                    fails.append(f"发布文档断链 {md.relative_to(site)} -> {raw}")
 
 
 def main():
@@ -31,6 +73,8 @@ def main():
         pass
     fails = []
     html = (ROOT / "index.html").read_text(encoding="utf-8")
+    check_fresh(fails, html)
+    check_published_links(fails)
 
     i = html.find("const DATA=")
     if i < 0:

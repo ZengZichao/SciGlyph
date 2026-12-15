@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-size_1um_bacillus d-size_1um_bacillus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-size_1um_bacillus d-size_1um_bacillus" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="10-figure-elements" data-series="atlas" data-name-zh="1µm杆菌宽度" data-name-en="1µm bacillus width" data-tags="size scale,1 µm,scale bar,1µm杆菌宽度,1µm bacillus width,bacillus,width,size,1um">
   <title id="t-size_1um_bacillus">1µm杆菌宽度 / 1µm bacillus width</title>
-  <desc id="d-size_1um_bacillus">尺度图标：1µm杆菌宽度，大小约1 µm。典型杆菌宽度约1µm。 Scale bar=1 µm。假设放大倍率: ×10^3 (1cm = 10µm)。关键词: size scale, 1 µm, scale bar</desc>
+  <desc id="d-size_1um_bacillus">尺度图标：1µm杆菌宽度，大小约1 µm。典型杆菌宽度约1µm。 Scale bar=1 µm。假设放大倍率: ×10^3 (1cm = 10µm)。</desc>
   <g id="layer-body-size_1um_bacillus" data-name="body">
     <!-- Bacillus showing width ~1µm -->
     <rect x="20" y="30" width="45" height="15" rx="7" ry="7" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5"/>

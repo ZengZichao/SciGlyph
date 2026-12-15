@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     class="pp-diagram pp-molecular-ecology" role="img" aria-labelledby="t-venn d-venn" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-venn d-venn" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="Venn图" data-name-en="Venn diagram" data-tags="venn,otu,overlap,shared,venn图,venn diagram,diagram">
 <title id="t-venn">Venn图 / Venn diagram</title>
-<desc id="d-venn">三组两两重叠韦恩图, 各交区计数, 外部标注唯一OTU数 关键词: Venn, OTU, overlap, shared</desc>
+<desc id="d-venn">三组两两重叠韦恩图, 各交区计数, 外部标注唯一OTU数</desc>
 <g data-name="body">
 <rect x="0.0" y="0.0" width="400.0" height="400.0" fill="#F4F1EA" data-pp="bg"/>
 <text x="200.0" y="25.0" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">OTU Overlap</text>

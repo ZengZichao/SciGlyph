@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-photoculture d-photoculture" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-photoculture d-photoculture" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="光培养" data-name-en="Photoculture" data-tags="photoculture,cyanobacteria,light,photosynthesis,光培养">
   <title id="t-photoculture">光培养 / Photoculture</title>
-  <desc id="d-photoculture">光照条件下培养光合微生物(蓝细菌、藻类)。关键词: photoculture, cyanobacteria, light, photosynthesis</desc>
+  <desc id="d-photoculture">光照条件下培养光合微生物(蓝细菌、藻类)。</desc>
   <g id="layer-body" data-name="body">
     <rect x="30" y="30" width="40" height="50" rx="3" fill="#00857A" fill-opacity="0.2" stroke="#1B2733" stroke-width="1.5" data-pp="metabolism"/>
     <rect x="32" y="50" width="36" height="28" rx="2" fill="#00857A" fill-opacity="0.3" data-pp="metabolism"/>

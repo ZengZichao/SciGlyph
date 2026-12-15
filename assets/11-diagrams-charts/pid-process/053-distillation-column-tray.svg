@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="uo-distillation-column-tray" data-cat="uo" data-spec="128"
-     data-tags="distillation,column,tray,rectification,boiler,reflux" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">板式精馏塔 / Tray Distillation Column</title>
+     data-id="uo-distillation-column-tray" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="distillation,column,tray,rectification,boiler,reflux,板式精馏塔,tray distillation column" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="板式精馏塔（实验室流程与设备）" data-name-en="Tray Distillation Column">
+  <title id="t">板式精馏塔（实验室流程与设备） / Tray Distillation Column</title>
   <desc id="d">板式精馏塔，带再沸器、回流罐和塔顶冷凝。</desc>
   <g id="body">
     <rect x="40" y="10" width="36" height="108" rx="18" ry="18" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

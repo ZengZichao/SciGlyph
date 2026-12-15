@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-20 d-20" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-20 d-20" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="Bayesian树" data-name-en="Bayesian Inference Tree" data-tags="phylogenetic tree,bayesian tree,inference,mrbayes,beast,skeleton template,phylogenetics,bayesian树,bayesian inference tree,bayesian">
   <title id="t-20">Bayesian树 / Bayesian Inference Tree</title>
-  <desc id="d-20">骨架，配合MrBayes/BEAST使用。贝叶斯推断法推断的系统发育树。 关键词: phylogenetic tree, bayesian tree, Inference, MrBayes, BEAST, skeleton template, phylogenetics</desc>
+  <desc id="d-20">骨架，配合MrBayes/BEAST使用。贝叶斯推断法推断的系统发育树。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp20__clades" data-name="clade-shading">
     <rect x="206" y="24.0" width="268" height="118.7" fill="#2E86AB" data-pp="bacteria" fill-opacity="0.12" data-name="clade-A"/>

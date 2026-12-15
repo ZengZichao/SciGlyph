@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-37 d-37" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-37 d-37" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="环状单倍型网络" data-name-en="Ring Haplotype Network" data-tags="phylogenetic tree,haplotype ring,network,popart,skeleton template,环状单倍型网络,ring haplotype network,ring,haplotype">
   <title id="t-37">环状单倍型网络 / Ring Haplotype Network</title>
-  <desc id="d-37">骨架，配合popART使用。环状系统地理单倍型网络。 关键词: phylogenetic tree, haplotype ring, Network, popART, skeleton template</desc>
+  <desc id="d-37">骨架，配合popART使用。环状系统地理单倍型网络。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g data-name="network-edges">
     <line x1="300" y1="80" x2="404" y2="140" stroke="#1B2733" stroke-width="1.5" data-pp="ink" stroke-linecap="round"/>

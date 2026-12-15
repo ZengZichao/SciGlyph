@@ -190,7 +190,7 @@
    "category": "11-diagrams-charts",
    "subdir": "pid-process",
    "canvas": "0 0 24 24",
-   "desc": "圆+跨管线箭头流向",
+   "desc": "圆+跨管线箭头流向；图示语法·流程与图表 · 工艺流程与单元操作类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -211,7 +211,7 @@
    "category": "11-diagrams-charts",
    "subdir": "pid-process",
    "canvas": "0 0 24 24",
-   "desc": "圆+容器壁相接引线",
+   "desc": "圆+容器壁相接引线；图示语法·流程与图表 · 工艺流程与单元操作类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -232,7 +232,7 @@
    "category": "11-diagrams-charts",
    "subdir": "pid-process",
    "canvas": "0 0 24 24",
-   "desc": "圆+引线+管线相交",
+   "desc": "圆+引线+管线相交；图示语法·流程与图表 · 工艺流程与单元操作类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -316,7 +316,7 @@
    "category": "11-diagrams-charts",
    "subdir": "pid-process",
    "canvas": "0 0 24 24",
-   "desc": "两线+跨接半圆",
+   "desc": "两线+跨接半圆；图示语法·流程与图表 · 工艺流程与单元操作类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -554,7 +554,7 @@
   },
   {
    "file": "027-sensor-flow-rotameter.svg",
-   "name_zh": "转子流量计",
+   "name_zh": "转子流量计（24×24 线性图标）",
    "name_en": "Sensor Flow Rotameter",
    "tags": [
     "转子流量计",
@@ -597,7 +597,7 @@
   },
   {
    "file": "029-sensor-pressure-transmitter.svg",
-   "name_zh": "压力变送器",
+   "name_zh": "压力变送器（24×24 线性图标）",
    "name_en": "Sensor Pressure Transmitter",
    "tags": [
     "压力变送器",
@@ -1081,7 +1081,7 @@
   },
   {
    "file": "051-cyclone-separator.svg",
-   "name_zh": "旋风分离器",
+   "name_zh": "旋风分离器（实验室流程与设备）",
    "name_en": "Cyclone Separator",
    "tags": [
     "cyclone",
@@ -1127,7 +1127,7 @@
   },
   {
    "file": "053-distillation-column-tray.svg",
-   "name_zh": "板式精馏塔",
+   "name_zh": "板式精馏塔（实验室流程与设备）",
    "name_en": "Tray Distillation Column",
    "tags": [
     "distillation",
@@ -1268,7 +1268,7 @@
   },
   {
    "file": "059-fermenter-bioreactor-baffled.svg",
-   "name_zh": "发酵罐",
+   "name_zh": "发酵罐（实验室流程与设备）",
    "name_en": "Fermenter Bioreactor",
    "tags": [
     "fermenter",
@@ -1340,7 +1340,7 @@
   },
   {
    "file": "062-heat-exchanger-plate.svg",
-   "name_zh": "板式换热器",
+   "name_zh": "板式换热器（实验室流程与设备）",
    "name_en": "Plate Heat Exchanger",
    "tags": [
     "heat-exchanger",
@@ -1390,7 +1390,7 @@
   },
   {
    "file": "064-ion-exchange-resin-column.svg",
-   "name_zh": "离子交换柱",
+   "name_zh": "离子交换柱（实验室流程与设备）",
    "name_en": "Ion Exchange Resin Column",
    "tags": [
     "ion-exchange",
@@ -1486,7 +1486,7 @@
   },
   {
    "file": "068-pump-centrifugal-2.svg",
-   "name_zh": "离心泵",
+   "name_zh": "离心泵（实验室流程与设备）",
    "name_en": "Centrifugal Pump",
    "tags": [
     "pump",

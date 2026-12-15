@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-12 d-12" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-12 d-12" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="三域经典模型" data-name-en="Three-domains Classical" data-tags="phylogenetic tree,three domains classical,three-domains,woese,skeleton template,三域经典模型,three-domains classical,three,domains,classical">
   <title id="t-12">三域经典模型 / Three-domains Classical</title>
-  <desc id="d-12">骨架，配合Woese 1990经典三域模型使用。细菌、古菌、真核三域并列。 关键词: phylogenetic tree, three domains classical, Three-domains, Woese, skeleton template</desc>
+  <desc id="d-12">骨架，配合Woese 1990经典三域模型使用。细菌、古菌、真核三域并列。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp12__clades" data-name="clade-shading">
     <rect x="114" y="30" width="348" height="100" fill="#2E86AB" data-pp="bacteria" fill-opacity="0.12" data-name="clade-A"/>

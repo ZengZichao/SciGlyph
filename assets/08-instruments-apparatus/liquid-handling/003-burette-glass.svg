@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="lh-burette-glass" data-cat="lh" data-spec="128"
-     data-tags="burette,glass,titration,graduated,volumetric" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lh-burette-glass" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="burette,glass,titration,graduated,volumetric,玻璃滴定管,glass burette" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="玻璃滴定管" data-name-en="Glass Burette">
   <title id="t">玻璃滴定管 / Glass Burette</title>
   <desc id="d">酸式玻璃滴定管，0.1mL刻度，带旋塞</desc>
   <g id="body"><path d="M60 10 L68 10 L68 14 L66 14 L66 100 L68 104 L68 110 L64 114 L60 110 L60 104 L62 100 L62 14 L60 14 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

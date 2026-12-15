@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-nomenclature" role="img" aria-labelledby="t-31_type_strain d-31_type_strain" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-31_type_strain d-31_type_strain" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="模式株" data-name-en="Type strain" data-tags="type strain,culture collection,atcc,dsm,superscript t,模式株,type,strain">
   <title id="t-31_type_strain">模式株 / Type strain</title>
-  <desc id="d-31_type_strain">模式株(ATCC/DSM/JCM/CCTCC 等保藏编号)；株名后上标 T 为模式株法规标识，如 DSM 1234ᵀ。关键词: type strain, culture collection, ATCC, DSM, superscript T</desc>
+  <desc id="d-31_type_strain">模式株(ATCC/DSM/JCM/CCTCC 等保藏编号)；株名后上标 T 为模式株法规标识，如 DSM 1234ᵀ。</desc>
   <g id="layer-body" data-name="body">
     <rect x="10" y="16" width="80" height="58" rx="5" fill="#F4F1EA" data-pp="bg" stroke="#1B2733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="50" y="30" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">TYPE STRAIN</text>

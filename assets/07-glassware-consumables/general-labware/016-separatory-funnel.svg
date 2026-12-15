@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="分液漏斗" data-name-en="separatory funnel" data-cat="lab-equipment" aria-labelledby="t-16 d-16" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="分液漏斗" data-name-en="Separatory Funnel" data-cat="07-glassware-consumables" aria-labelledby="t-16 d-16" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="分液漏斗,funnel,萃取,分离,separatory_funnel,separatory">
   <title id="t-16">分液漏斗 / Separatory Funnel</title>
-  <desc id="d-16">液液萃取和分离</desc>
+  <desc id="d-16">液液萃取和分离；器皿·耗材与通用器材 · 通用器材类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-16-分液漏斗">
     <path d="M 50 10 L 50 25 Q 30 40 28 60 Q 26 80 45 90 L 55 95 L 55 105 L 65 105 L 65 95 L 75 90 Q 94 80 92 60 Q 90 40 70 25 L 70 10 Z" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
     <rect x="48" y="6" width="24" height="6" rx="2" fill="#E8EDF2" stroke="#1B2733" stroke-width="0.75"/>

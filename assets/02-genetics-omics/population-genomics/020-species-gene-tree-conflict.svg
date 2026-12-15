@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-species_gene_tree_conflict d-species_gene_tree_conflict" class="pp-diagram pp-population-genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-species_gene_tree_conflict d-species_gene_tree_conflict" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="物种树 vs 基因树冲突" data-name-en="Species tree vs gene tree conflict" data-tags="ils,hgt,conflict,物种树 vs 基因树冲突,species tree vs gene tree conflict,species,tree,gene">
   <title id="t-species_gene_tree_conflict">物种树 vs 基因树冲突 / Species tree vs gene tree conflict</title>
-  <desc id="d-species_gene_tree_conflict">物种树把 A、B 聚为一支，基因树把 A、C 聚为一支——拓扑冲突提示 ILS 或 HGT。schematic, not to scale. 关键词: ILS, HGT, conflict</desc>
+  <desc id="d-species_gene_tree_conflict">物种树把 A、B 聚为一支，基因树把 A、C 聚为一支——拓扑冲突提示 ILS 或 HGT。schematic, not to scale.</desc>
 
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="species-tree">

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="el-transformer-two-winding" data-cat="el" data-spec="128"
-     data-tags="transformer,winding,core,变压器" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="el-transformer-two-winding" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="transformer,winding,core,变压器,双绕组变压器,two winding transformer,two" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="双绕组变压器" data-name-en="Two Winding Transformer">
   <title id="t">双绕组变压器 / Two Winding Transformer</title>
   <desc id="d">变压器符号：两弧+铁芯双线。</desc>
   <g id="body"><path d="M36 36 Q52 44 36 52" fill="none" stroke="#1B2733" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" data-ls="stroke"/>

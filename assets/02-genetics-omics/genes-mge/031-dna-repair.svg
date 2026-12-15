@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-31_dna_repair d-31_dna_repair" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-31_dna_repair d-31_dna_repair" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="DNA损伤修复" data-name-en="DNA Damage Repair" data-tags="dna repair,photolyase,muts,mutl,uvrabc,mismatch repair,dna损伤修复,dna damage repair,dna,damage">
   <title id="t-31_dna_repair">DNA损伤修复 / DNA Damage Repair</title>
-  <desc id="d-31_dna_repair">光复活(photolyase)、错配修复(MutS/L链识别)、核苷酸切除修复(UvrABC)。关键词: DNA repair, photolyase, MutS, MutL, UvrABC, mismatch repair</desc>
+  <desc id="d-31_dna_repair">光复活(photolyase)、错配修复(MutS/L链识别)、核苷酸切除修复(UvrABC)。</desc>
   <g id="layer-body" data-name="body">
         <rect x="5" y="25" width="25" height="12" rx="1" fill="#00857A" data-pp="metabolism" stroke="#1B2733" stroke-width="1"/>
     <text x="22.2" y="32.5" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="ink">photolyase</text>

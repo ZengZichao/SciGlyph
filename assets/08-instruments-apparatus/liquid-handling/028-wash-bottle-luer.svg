@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="lh-wash-bottle-luer" data-cat="lh" data-spec="128"
-     data-tags="wash-bottle,luER,rinse,cleaning" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lh-wash-bottle-luer" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="wash-bottle,luer,rinse,cleaning,洗瓶（鲁尔接口）,wash bottle (luer),wash,bottle" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="洗瓶（鲁尔接口）" data-name-en="Wash Bottle (Luer)">
   <title id="t">洗瓶（鲁尔接口） / Wash Bottle (Luer)</title>
   <desc id="d">洗瓶，带鲁尔接口，用于冲洗</desc>
   <g id="body"><path d="M44 40 L84 40 L84 108 Q84 116 76 116 L52 116 Q44 116 44 108 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

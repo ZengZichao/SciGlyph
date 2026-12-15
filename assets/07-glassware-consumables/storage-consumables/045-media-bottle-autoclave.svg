@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="st-media-bottle-autoclave" data-cat="st" data-spec="128"
-     data-tags="media,bottle,autoclave,sterilize,filter cap" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="st-media-bottle-autoclave" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="media,bottle,autoclave,sterilize,filter cap,培养基瓶(可灭菌),media bottle (autoclavable),autoclavable" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="培养基瓶(可灭菌)" data-name-en="Media Bottle (Autoclavable)">
   <title id="t">培养基瓶(可灭菌) / Media Bottle (Autoclavable)</title>
   <desc id="d">可高压灭菌培养基瓶，带通气滤帽。</desc>
   <g id="body"><path d="M50 18 L50 30 L34 40 L34 108 Q34 114 40 114 L88 114 Q94 114 94 108 L94 40 L78 30 L78 18 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-virology" role="img" aria-labelledby="t-procapsid_maturation d-procapsid_maturation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-procapsid_maturation d-procapsid_maturation" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="前衣壳到成熟衣壳" data-name-en="Procapsid to mature capsid DNA packaging" data-tags="procapsid,dna packaging,capsid expansion,portal,前衣壳到成熟衣壳,procapsid to mature capsid dna packaging,mature,capsid,dna,packaging">
   <title id="t-procapsid_maturation">前衣壳到成熟衣壳 / Procapsid to mature capsid DNA packaging</title>
-  <desc id="d-procapsid_maturation">噬菌体装配：前衣壳(procapsid)为球形空壳，通过portal vertex包装DNA后发生构象变化(expansion)成为角状成熟衣壳。DNA在头内堆积密度约500 mg/mL。关键词: procapsid, DNA packaging, capsid expansion, portal</desc>
+  <desc id="d-procapsid_maturation">噬菌体装配：前衣壳(procapsid)为球形空壳，通过portal vertex包装DNA后发生构象变化(expansion)成为角状成熟衣壳。DNA在头内堆积密度约500 mg/mL。</desc>
   <g id="layer-body-procapsid_maturation" data-name="body">
     <circle cx="20" cy="45" r="15" fill="#F4F1EA" data-pp="bg" stroke="#5B8C3E" stroke-width="2"/>
     <path d="M14,42 Q17,38 20,42 Q23,46 26,42" fill="none" stroke="#93A0AC" data-pp="muted" stroke-width="0.8"/>

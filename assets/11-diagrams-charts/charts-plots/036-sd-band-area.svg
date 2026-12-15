@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" data-name-zh="标准差带" data-name-en="SD Band Area" data-cat="charts-plots" aria-labelledby="t-36 d-36" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" data-name-zh="标准差带" data-name-en="Sd Band Area" data-cat="11-diagrams-charts" aria-labelledby="t-36 d-36" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="sd,band,area,spread,标准差带,sd band area">
   <title id="t-36">标准差带 / Sd Band Area</title>
   <desc id="d-36">均值线加标准差面积带</desc>
   <g id="g-36-标准差带">

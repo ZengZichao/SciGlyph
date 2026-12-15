@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="全等三角形对" data-name-en="Triangle Congruent Pair" data-cat="geometry-math" aria-labelledby="t-25 d-25" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="全等三角形对" data-name-en="Triangle Congruent Pair" data-cat="10-figure-elements" aria-labelledby="t-25 d-25" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="congruent,triangle,geometry,全等三角形对,triangle congruent pair,pair">
   <title id="t-25">全等三角形对 / Triangle Congruent Pair</title>
-  <desc id="d-25">两个全等三角形对比</desc>
+  <desc id="d-25">两个全等三角形对比；图版构件 · 几何与数学类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-25-全等三角形对">
     <polygon points="10,90 50,90 30,30" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
     <polygon points="65,90 105,90 85,30" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>

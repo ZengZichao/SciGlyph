@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" data-name-zh="热力矩阵" data-name-en="Heatmap 4x4" data-cat="charts-plots" aria-labelledby="t-25 d-25" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" data-name-zh="热力矩阵" data-name-en="Heatmap 4X4" data-cat="11-diagrams-charts" aria-labelledby="t-25 d-25" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="heatmap,matrix,grid,热力矩阵,heatmap 4x4,4x4">
   <title id="t-25">热力矩阵 / Heatmap 4X4</title>
-  <desc id="d-25">4x4热力矩阵</desc>
+  <desc id="d-25">4x4热力矩阵；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-25-热力矩阵">
     <rect x="80" y="40" width="65" height="55" fill="#D55E00" stroke="#1B2733" stroke-width="0.75" data-drole="series-1"/>
     <text x="112" y="70" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle">3</text>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-riboswitch d-riboswitch" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-riboswitch d-riboswitch" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="核糖开关两态构象" data-name-en="Riboswitch Two-State Conformation" data-tags="riboswitch,aptamer,expression platform,on off,核糖开关两态构象,riboswitch two-state conformation,two,state,conformation">
 <title id="t-riboswitch">核糖开关两态构象 / Riboswitch Two-State Conformation</title>
-<desc id="d-riboswitch">核糖开关无配体 (ON) 与有配体 (OFF) 两态构象。关键词: riboswitch, aptamer, expression platform, ON OFF</desc>
+<desc id="d-riboswitch">核糖开关无配体 (ON) 与有配体 (OFF) 两态构象。</desc>
 <defs>
 <marker id="pp24__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink" />

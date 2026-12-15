@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="uo-extruder-screw" data-cat="uo" data-spec="128"
-     data-tags="extruder,screw,barrel,polymer,processing" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="uo-extruder-screw" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="extruder,screw,barrel,polymer,processing,挤出机螺杆料筒,screw extruder" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="挤出机螺杆料筒" data-name-en="Screw Extruder">
   <title id="t">挤出机螺杆料筒 / Screw Extruder</title>
   <desc id="d">螺杆挤出机，料筒内螺杆。</desc>
   <g id="body">

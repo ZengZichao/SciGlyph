@@ -197,6 +197,8 @@ def pass_b(p: Path) -> int:
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--filter", default="")
+    ap.add_argument("--check", "--dry-run", dest="check", action="store_true",
+                    help="只报告不落盘")
     args = ap.parse_args(argv)
     residual = []
     for p in sorted((ROOT / "assets").rglob("*.svg")):
@@ -204,13 +206,14 @@ def main(argv=None):
         if args.filter and args.filter not in rel:
             continue
         raw = p.read_text(encoding="utf-8")
-        new = pass_a(raw)
-        if new != raw:
-            p.write_text(new, encoding="utf-8")
-        for _ in range(3):
-            n = pass_b(p)
-            if not n:
-                break
+        if not args.check:
+            new = pass_a(raw)
+            if new != raw:
+                p.write_text(new, encoding="utf-8")
+            for _ in range(3):
+                n = pass_b(p)
+                if not n:
+                    break
         # 复查
         info = flo.analyze(p.read_text(encoding="utf-8"))
         if info:

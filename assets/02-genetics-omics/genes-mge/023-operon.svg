@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-23_operon d-23_operon" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-23_operon d-23_operon" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="操纵子" data-name-en="Operon" data-tags="operon,promoter,operator,polycistronic,lac operon,操纵子">
   <title id="t-23_operon">操纵子 / Operon</title>
-  <desc id="d-23_operon">多顺反子操纵子: 启动子(P)+操作子(O)+结构基因。乳糖操纵子lacZYA。关键词: operon, promoter, operator, polycistronic, lac operon</desc>
+  <desc id="d-23_operon">多顺反子操纵子: 启动子(P)+操作子(O)+结构基因。乳糖操纵子lacZYA。</desc>
   <g id="layer-body" data-name="body">
         <rect x="5" y="40" width="10" height="12" rx="1" fill="#00857A" data-pp="metabolism" stroke="#1B2733" stroke-width="1"/>
     <text x="10.0" y="47.5" text-anchor="middle" font-size="7" font-family="Inter,Helvetica,Arial,sans-serif" fill="#FFFFFF" data-pp="ink">P</text>

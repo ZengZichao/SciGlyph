@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ch-chart-sankey-three-flows" data-cat="ch" data-spec="128"
-     data-tags="chart,sankey,three,flows,band,width,gradient" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ch-chart-sankey-three-flows" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="chart,sankey,three,flows,band,width,gradient,桑基图三流,chart sankey three flows" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="桑基图三流" data-name-en="Chart Sankey Three Flows">
   <title id="t">桑基图三流 / Chart Sankey Three Flows</title>
   <desc id="d">桑基三股带宽渐变用不同opacity。</desc>
   <g id="body">

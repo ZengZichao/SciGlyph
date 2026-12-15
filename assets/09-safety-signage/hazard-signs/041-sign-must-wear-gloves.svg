@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="hz-sign-must-wear-gloves" data-cat="hz" data-spec="128"
-     data-tags="mandatory,gloves,PPE,hand,必须,手套" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="hz-sign-must-wear-gloves" data-cat="09-safety-signage" data-spec="128"
+     data-tags="mandatory,gloves,ppe,hand,必须,手套,必须戴手套标志,must wear gloves,must,wear" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="必须戴手套标志" data-name-en="Must Wear Gloves">
   <title id="t">必须戴手套标志 / Must Wear Gloves</title>
   <desc id="d">指令标志：蓝底白色手套。</desc>
   <g id="body"><circle cx="64" cy="64" r="48" fill="#2B7DE9" stroke="#2B7DE9" stroke-width="2" data-ls="accent"/>

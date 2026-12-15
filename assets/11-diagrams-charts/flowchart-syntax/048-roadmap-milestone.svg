@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="160" viewBox="0 0 480 160" role="img" data-name-zh="里程碑路线" data-name-en="roadmap-milestone" data-cat="flowchart-logic" aria-labelledby="t-48 d-48" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="160" viewBox="0 0 480 160" role="img" data-name-zh="里程碑路线" data-name-en="Roadmap-Milestone" data-cat="11-diagrams-charts" aria-labelledby="t-48 d-48" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="roadmap,milestone,里程碑路线,roadmap-milestone">
   <title id="t-48">里程碑路线 / Roadmap-Milestone</title>
-  <desc id="d-48">四季度里程碑路线</desc>
+  <desc id="d-48">四季度里程碑路线；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-48-里程碑路线">
     <line fill="none" x1="30" y1="80" x2="450" y2="80" stroke="#1B2733" stroke-width="2"/>
     <polygon points="446,76 454,80 446,84" fill="#1B2733"/>

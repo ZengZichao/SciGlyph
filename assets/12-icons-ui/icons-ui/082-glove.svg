@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
      role="img" aria-labelledby="t d"
-     data-id="ic-glove" data-cat="ic" data-spec="24"
-     data-tags="icon,glove,safety,ppe,protection" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ic-glove" data-cat="12-icons-ui" data-spec="24"
+     data-tags="icon,glove,safety,ppe,protection,手套图标,icon glove" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-name-zh="手套图标" data-name-en="Icon Glove">
   <title id="t">手套图标 / Icon Glove</title>
   <desc id="d">手套微型图标：掌部 + 四根不等长指套 + 单侧拇指 + 腕口收紧线。</desc>
   <g id="body">

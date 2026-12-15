@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-11_genomic_island d-11_genomic_island" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-11_genomic_island d-11_genomic_island" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="基因组岛" data-name-en="Genomic Island (GI)" data-tags="genomic island,gc content,codon bias,direct repeat,trna,pathogenicity island,基因组岛,genomic island (gi),genomic,island">
   <title id="t-11_genomic_island">基因组岛 / Genomic Island (GI)</title>
-  <desc id="d-11_genomic_island">基因组岛判据: GC含量异常+密码子偏好不同+两侧直接重复(DR)+常插入tRNA基因+含整合酶/转座酶。常含致病岛/共生岛/代谢岛。关键词: genomic island, GC content, codon bias, direct repeat, tRNA, pathogenicity island</desc>
+  <desc id="d-11_genomic_island">基因组岛判据: GC含量异常+密码子偏好不同+两侧直接重复(DR)+常插入tRNA基因+含整合酶/转座酶。常含致病岛/共生岛/代谢岛。</desc>
   <g id="layer-body" data-name="body">
     <line x1="5" y1="30" x2="95" y2="30" stroke="#6C3FA0" data-pp="gene" stroke-width="1"/>
     <rect x="30" y="25" width="40" height="10" fill="#E8871E" data-pp="mge" fill-opacity="0.4"/>

@@ -184,7 +184,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "analytical-instruments",
    "canvas": "0 0 24 24",
-   "desc": "表头+探头+电缆环",
+   "desc": "表头+探头+电缆环；仪器与装置 · 分析仪器类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -549,7 +549,7 @@
   },
   {
    "file": "028-microscope-confocal.svg",
-   "name_zh": "共聚焦显微镜",
+   "name_zh": "共聚焦显微镜（24×24 线性图标）",
    "name_en": "Microscope Confocal",
    "tags": [
     "共聚焦显微镜",
@@ -582,7 +582,7 @@
    "category": "08-instruments-apparatus",
    "subdir": "analytical-instruments",
    "canvas": "0 0 24 24",
-   "desc": "摄像头目镜+臂+屏",
+   "desc": "摄像头目镜+臂+屏；仪器与装置 · 分析仪器类24×24 线性图标素材，用于科研图版示意。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1449,7 +1449,7 @@
   },
   {
    "file": "068-icp-ms-2.svg",
-   "name_zh": "电感耦合等离子体质谱仪",
+   "name_zh": "电感耦合等离子体质谱仪（实验室流程与设备）",
    "name_en": "ICP-MS",
    "tags": [
     "icp",
@@ -1474,7 +1474,7 @@
   },
   {
    "file": "069-icp-oes-2.svg",
-   "name_zh": "电感耦合等离子体发射光谱仪",
+   "name_zh": "电感耦合等离子体发射光谱仪（实验室流程与设备）",
    "name_en": "ICP-OES",
    "tags": [
     "icp",
@@ -1599,7 +1599,7 @@
   {
    "file": "074-melting-point-apparatus-2.svg",
    "name_zh": "熔点仪",
-   "name_en": "Melting Point Apparatus",
+   "name_en": "Melting Point Apparatus (LabFlow)",
    "tags": [
     "melting",
     "point",
@@ -1746,8 +1746,8 @@
   },
   {
    "file": "080-polarimeter-2.svg",
-   "name_zh": "旋光仪",
-   "name_en": "Polarimeter",
+   "name_zh": "旋光仪（实验室流程与设备）",
+   "name_en": "Polarimeter (LabFlow)",
    "tags": [
     "polarimeter",
     "optical",
@@ -1869,7 +1869,7 @@
   },
   {
    "file": "085-toc-analyzer.svg",
-   "name_zh": "总有机碳分析仪",
+   "name_zh": "总有机碳分析仪（实验室流程与设备）",
    "name_en": "TOC Analyzer",
    "tags": [
     "toc",

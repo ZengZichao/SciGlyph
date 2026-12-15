@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-21_crispr_stages d-21_crispr_stages" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-21_crispr_stages d-21_crispr_stages" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="CRISPR三阶段" data-name-en="CRISPR Three Stages" data-tags="crispr,adaptation,expression,interference,priming,crispr三阶段,crispr three stages,three,stages">
   <title id="t-21_crispr_stages">CRISPR三阶段 / CRISPR Three Stages</title>
-  <desc id="d-21_crispr_stages">CRISPR三阶段: adaptation(获取spacer)→expression(转录加工crRNA)→interference(靶标切割)。priming加速获取。关键词: CRISPR, adaptation, expression, interference, priming</desc>
+  <desc id="d-21_crispr_stages">CRISPR三阶段：遗传信息与组学 · 基因与移动遗传元件类示意图表素材，表现crispr三阶段，用于科研图版示意。</desc>
   <defs>
     <marker id="pp21__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="数据流过程" data-name-en="Dataflow Process Circle" data-cat="diagrams-sw-uml" aria-labelledby="t-49 d-49" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="数据流过程" data-name-en="Dataflow Process Circle" data-cat="11-diagrams-charts" aria-labelledby="t-49 d-49" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="process,circle,dfd,数据流过程,dataflow process circle,dataflow">
   <title id="t-49">数据流过程 / Dataflow Process Circle</title>
   <desc id="d-49">数据流图圆形过程节点</desc>
   <g id="g-49-数据流过程">

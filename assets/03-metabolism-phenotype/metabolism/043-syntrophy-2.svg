@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-43_syntrophy d-43_syntrophy" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-43_syntrophy d-43_syntrophy" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="互营营养" data-name-en="Syntrophy (Interspecies Transfer)" data-tags="syntrophy,interspecies h2 transfer,formate,diet,互营营养,syntrophy (interspecies transfer),interspecies,transfer">
   <title id="t-43_syntrophy">互营营养 / Syntrophy (Interspecies Transfer)</title>
-  <desc id="d-43_syntrophy">互营营养: H₂/甲酸/直接电子传递。产酸菌+产甲烷菌共生。ΔG>0的反应需伙伴消耗H₂驱动。关键词: syntrophy, interspecies H2 transfer, formate, DIET</desc>
+  <desc id="d-43_syntrophy">互营营养: H₂/甲酸/直接电子传递。产酸菌+产甲烷菌共生。ΔG&gt;0的反应需伙伴消耗H₂驱动。</desc>
   <defs>
     <marker id="pp43__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

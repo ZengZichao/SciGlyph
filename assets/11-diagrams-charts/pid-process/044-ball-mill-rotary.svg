@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="uo-ball-mill-rotary" data-cat="uo" data-spec="128"
-     data-tags="ball-mill,rotary,grinding,media,milling" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="uo-ball-mill-rotary" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="ball-mill,rotary,grinding,media,milling,球磨机,ball mill rotary,ball,mill" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="球磨机" data-name-en="Ball Mill Rotary">
   <title id="t">球磨机 / Ball Mill Rotary</title>
   <desc id="d">球磨机，旋转圆筒内含研磨球。</desc>
   <g id="body">

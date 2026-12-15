@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-fastqc_panel d-fastqc_panel" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-fastqc_panel d-fastqc_panel" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="FastQC 多面板缩略骨架" data-name-en="FastQC Multi-Panel Thumbnail" data-tags="fastqc,quality,per-base,gc,adapter,overview,fastqc 多面板缩略骨架,fastqc multi-panel thumbnail,multi,panel">
 <title id="t-fastqc_panel">FastQC 多面板缩略骨架 / FastQC Multi-Panel Thumbnail</title>
-<desc id="d-fastqc_panel">FastQC 质量报告多面板缩略骨架。关键词: FastQC, quality, per-base, GC, adapter, overview</desc>
+<desc id="d-fastqc_panel">FastQC 质量报告多面板缩略骨架。</desc>
 <g data-name="body"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
 <text x="300" y="22" text-anchor="middle" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">FastQC Quality Report (Overview)</text>
 <rect x="30" y="40" width="170" height="120" rx="3" fill="#FFFFFF" data-pp="white" stroke="#93A0AC" data-pp-stroke="muted" stroke-width="1" />

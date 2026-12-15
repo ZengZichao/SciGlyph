@@ -38,6 +38,7 @@ function state() {
 
 console.log("[1] 初始态（zh × auto→按 jsdom 默认 light）");
 let s = state();
+ok(s.lang === "zh-CN", "html lang=zh-CN");
 ok(s.cards === 120, `首屏渲染 120 卡片（实际 ${s.cards}）`);
 ok(s.imgs.every(i => i.getAttribute("alt")), "全部 img 带 alt");
 ok(s.count === "2830", `计数 2830（实际 ${s.count}）`);

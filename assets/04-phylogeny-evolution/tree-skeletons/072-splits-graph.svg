@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-trees" role="img" aria-labelledby="t-40 d-40" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-40 d-40" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="Splits分裂图" data-name-en="Splits Graph" data-tags="phylogenetic tree,splits graph,network,alternative,paths,support,conflicting,splits分裂图,splits,graph">
 <title id="t-40">Splits分裂图 / Splits Graph</title>
-<desc id="d-40">Splits graph network with box, alternative paths, and split support values. 关键词: phylogenetic tree, splits graph, network, alternative, paths, support, Conflicting</desc>
+<desc id="d-40">Splits分裂图：系统发育与进化 · 树骨架类示意图表素材，表现splits分裂图，用于科研图版示意。</desc>
 <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
 <g data-name="splits-edges">
 <line x1="230.0" y1="140.0" x2="370.0" y2="140.0" stroke="#1B2733" stroke-width="2" data-pp="ink" stroke-linecap="round"/>

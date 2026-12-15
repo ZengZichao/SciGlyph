@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-fluorescence d-fluorescence" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-fluorescence d-fluorescence" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="荧光显微镜" data-name-en="Fluorescence microscopy epifluorescence" data-tags="fluorescence,epifluorescence,dichroic mirror,excitation,emission,emission filter,stokes shift,荧光显微镜,fluorescence microscopy epifluorescence,microscopy">
   <title id="t-fluorescence">荧光显微镜 / Fluorescence microscopy epifluorescence</title>
-  <desc id="d-fluorescence">荧光显微镜(落射荧光)光路：光源→激发滤片→二色镜(45°,反射激发光)→物镜→样品；荧光发射反向经物镜→透过二色镜→发射滤片→目镜/检测器。发射波长长于激发波长(Stokes位移)。关键词: fluorescence, epifluorescence, dichroic mirror, excitation, emission, emission filter, Stokes shift</desc>
+  <desc id="d-fluorescence">荧光显微镜(落射荧光)光路：光源→激发滤片→二色镜(45°,反射激发光)→物镜→样品；荧光发射反向经物镜→透过二色镜→发射滤片→目镜/检测器。发射波长长于激发波长(Stokes位移)。</desc>
   <defs>
     <marker id="pp05__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="菱形空心端头" data-name-en="head diamond open" data-cat="arrows-connectors" aria-labelledby="t-35 d-35" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="菱形空心端头" data-name-en="Head Diamond Open" data-cat="10-figure-elements" aria-labelledby="t-35 d-35" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="head,diamond,open,outline,菱形空心端头,head diamond open">
   <title id="t-35">菱形空心端头 / Head Diamond Open</title>
-  <desc id="d-35">空心菱形线端头</desc>
+  <desc id="d-35">空心菱形线端头；图版构件 · 箭头与连接件类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-35-菱形空心端头">
     <line x1="10" y1="24" x2="70" y2="24" stroke="#1B2733" stroke-width="1.5" fill="none"/>
     <polygon points="80,14 90,24 80,34 70,24" fill="none" stroke="#1B2733" stroke-width="1.5"/>

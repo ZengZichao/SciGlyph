@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round" data-name-zh="质粒" data-name-en="Plasmid" data-cat="02-structures" data-tags="质粒,染色体外,环状双链DNA,抗性基因,复制子,接合" role="img" aria-labelledby="t-21-plasmid d-21-plasmid" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round" data-name-zh="质粒" data-name-en="Plasmid" data-cat="01-cells-microbes" data-tags="质粒,染色体外,环状双链dna,抗性基因,复制子,接合,plasmid" role="img" aria-labelledby="t-21-plasmid d-21-plasmid" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-21-plasmid">质粒 / Plasmid</title>
   <desc id="d-21-plasmid">质粒是染色体外可自主复制的环状双链 DNA，常携带抗生素抗性、毒力或接合转移基因，可通过接合在菌群间传播</desc>
 <g stroke-linecap="round" stroke-linejoin="round">

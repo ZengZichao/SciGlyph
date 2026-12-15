@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-dnds_along_branches d-dnds_along_branches" class="pp-diagram pp-population-genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-dnds_along_branches d-dnds_along_branches" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="dN/dS 沿分支" data-name-en="dN/dS ratios along branches" data-tags="dn/ds,omega,selection,dn/ds 沿分支,dn/ds ratios along branches,ratios,along,branches,dnds">
   <title id="t-dnds_along_branches">dN/dS 沿分支 / dN/dS ratios along branches</title>
-  <desc id="d-dnds_along_branches">系统发育树各分支的dN/dS值。schematic, not to scale. 关键词: dN/dS, omega, selection</desc>
+  <desc id="d-dnds_along_branches">系统发育树各分支的dN/dS值。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="tree">

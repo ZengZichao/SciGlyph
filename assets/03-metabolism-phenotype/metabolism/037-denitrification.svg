@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-37_denitrification d-37_denitrification" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-37_denitrification d-37_denitrification" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="反硝化" data-name-en="Denitrification" data-tags="denitrification,nar,nir,nor,nos,n2o,反硝化">
   <title id="t-37_denitrification">反硝化 / Denitrification</title>
-  <desc id="d-37_denitrification">NO₃⁻→NO₂⁻→NO→N₂O→N₂。Nar-Nir-Nor-Nos四步还原。Pseudomonas, Paracoccus。关键词: denitrification, Nar, Nir, Nor, Nos, N2O</desc>
+  <desc id="d-37_denitrification">反硝化：代谢与生理表型 · 代谢类插画素材，表现反硝化，用于科研图版示意。</desc>
   <defs>
     <marker id="pp37__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

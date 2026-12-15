@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-theta_replication d-theta_replication" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-<title id="t-theta_replication">Theta 复制 / Theta Replication</title>
-<desc id="d-theta_replication">环状 DNA 的 θ 复制模式。关键词: theta replication, circular DNA, bidirectional, oriC</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-theta_replication d-theta_replication" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="Theta 复制" data-name-en="Theta Replication (Atlas)" data-tags="theta replication,circular dna,bidirectional,oric,theta 复制,theta,replication">
+<title id="t-theta_replication">Theta 复制 / Theta Replication (Atlas)</title>
+<desc id="d-theta_replication">环状 DNA 的 θ 复制模式。</desc>
 <defs>
 <marker id="pp26__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink" />

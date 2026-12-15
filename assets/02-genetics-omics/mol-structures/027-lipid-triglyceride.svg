@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="甘油三酯" data-name-en="Lipid Triglyceride" data-cat="natural-sciences" aria-labelledby="t-38 d-38" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" data-name-zh="甘油三酯" data-name-en="Lipid Triglyceride" data-cat="02-genetics-omics" aria-labelledby="t-38 d-38" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="triglyceride,lipid,energy storage,甘油三酯,lipid triglyceride">
   <title id="t-38">甘油三酯 / Lipid Triglyceride</title>
-  <desc id="d-38">展示甘油三酯结构</desc>
+  <desc id="d-38">展示甘油三酯结构；遗传信息与组学 · 分子结构类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-38-甘油三酯">
     <circle cx="80" cy="30" r="10" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <text x="80" y="34" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#1B2733" text-anchor="middle">G</text>

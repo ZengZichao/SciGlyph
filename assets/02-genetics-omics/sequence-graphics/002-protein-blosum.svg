@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-protein_blosum d-protein_blosum" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-protein_blosum d-protein_blosum" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="蛋白比对 BLOSUM 5 级着色" data-name-en="Protein BLOSUM 5-Level Coloring" data-tags="protein,blosum,alignment,coloring,blosum62,蛋白比对 blosum 5 级着色,protein blosum 5-level coloring,level">
   <title id="t-protein_blosum">蛋白比对 BLOSUM 5 级着色 / Protein BLOSUM 5-Level Coloring</title>
-  <desc id="d-protein_blosum">BLOSUM62 分值分 5 级着色蛋白多序列比对：按列多数残基着 Identical(红)；替代打分 ≥+2 着 Strong+(橙，如 I/V=+3、K/R=+2)；+1 着 Weak+(蓝，如 A/S)；−1 着 Negative(浅底，如 A/L=−1)。schematic. 关键词: protein, BLOSUM, alignment, coloring, BLOSUM62</desc>
+  <desc id="d-protein_blosum">BLOSUM62 分值分 5 级着色蛋白多序列比对：按列多数残基着 Identical(红)；替代打分 ≥+2 着 Strong+(橙，如 I/V=+3、K/R=+2)；+1 着 Weak+(蓝，如 A/S)；−1 着 Negative(浅底，如 A/L=−1)。schematic.</desc>
   <g data-name="body">
     <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
     <text x="300" y="30" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Protein BLOSUM 5-Level Coloring</text>

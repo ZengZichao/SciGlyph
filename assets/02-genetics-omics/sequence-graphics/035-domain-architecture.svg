@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-domain_architecture d-domain_architecture" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-domain_architecture d-domain_architecture" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="结构域拱形图" data-name-en="Domain Architecture (InterPro-style)" data-tags="domain,architecture,interpro,pfam,protein,结构域拱形图,domain architecture (interpro-style),style">
 <title id="t-domain_architecture">结构域拱形图 / Domain Architecture (InterPro-style)</title>
-<desc id="d-domain_architecture">N 端在左、C 端在右；Protein C 为 I 型单次跨膜受体(ECD→TM→ICD)。蛋白结构域拱形图。关键词: domain, architecture, InterPro, Pfam, protein</desc>
+<desc id="d-domain_architecture">N 端在左、C 端在右；Protein C 为 I 型单次跨膜受体(ECD→TM→ICD)。蛋白结构域拱形图。</desc>
 <g data-name="body"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
 <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Domain Architecture</text>
 <text x="30" y="58" font-size="10" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink">Protein A</text><line x1="50" y1="80" x2="450" y2="80" stroke="#93A0AC" data-pp="muted" stroke-width="2" /><rect x="60" y="65" width="80" height="30" rx="10" fill="#2E86AB" data-pp="bacteria" fill-opacity="0.4" stroke="#2E86AB" stroke-width="1.5" />

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-28 d-28" class="pp-diagram pp-trees" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-28 d-28" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="Tip着色型树" data-name-en="Tip-colored Tree" data-tags="phylogenetic tree,tip colored tree,tip-colored,itol,ggtree,skeleton template,tip着色型树,tip-colored tree,tip,colored">
   <title id="t-28">Tip着色型树 / Tip-colored Tree</title>
-  <desc id="d-28">骨架，配合iTOL/ggtree使用。Tip标签按分类群着色。 关键词: phylogenetic tree, tip colored tree, Tip-colored, iTOL, ggtree, skeleton template</desc>
+  <desc id="d-28">骨架，配合iTOL/ggtree使用。Tip标签按分类群着色。</desc>
   <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g id="pp28__clades" data-name="clade-shading"/>
   <g id="pp28__branches" data-name="branches">

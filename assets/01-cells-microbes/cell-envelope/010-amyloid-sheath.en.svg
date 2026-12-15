@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-cell-envelope" role="img" aria-labelledby="t-amyloid_sheath d-amyloid_sheath" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-amyloid_sheath d-amyloid_sheath" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="淀粉样鞘蛋白" data-name-en="Amyloid sheath" data-tags="amyloid,sheath,fiber,淀粉样鞘蛋白,amyloid sheath">
   <title id="t-amyloid_sheath">Amyloid sheath</title>
   <desc id="d-amyloid_sheath">Amyloid fiber sheath surrounding bacterial cell with layered fibrous structure</desc>
   

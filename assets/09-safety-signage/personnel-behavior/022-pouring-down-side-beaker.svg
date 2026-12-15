@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="pp-pouring-down-side-beaker" data-cat="pp" data-spec="128"
-     data-tags="pouring,beaker,glass rod,side wall,decanting" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pp-pouring-down-side-beaker" data-cat="09-safety-signage" data-spec="128"
+     data-tags="pouring,beaker,glass rod,side wall,decanting,沿杯壁倾倒引流,pouring down side beaker,down,side" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="沿杯壁倾倒引流" data-name-en="Pouring Down Side Beaker">
   <title id="t">沿杯壁倾倒引流 / Pouring Down Side Beaker</title>
   <desc id="d">沿杯壁倾倒液体，使用玻棒引流。</desc>
   

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="gl-volumetric-flask" data-cat="gl" data-spec="128"
-     data-tags="volumetric,flask,calibrated,neck,meniscus,precise" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">容量瓶 / Volumetric Flask</title>
+     data-id="gl-volumetric-flask" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="volumetric,flask,calibrated,neck,meniscus,precise,容量瓶,volumetric flask" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="容量瓶（实验室流程与设备）" data-name-en="Volumetric Flask (LabFlow)">
+  <title id="t">容量瓶（实验室流程与设备） / Volumetric Flask (LabFlow)</title>
   <desc id="d">细颈单刻度线容量瓶，带磨口塞，用于精确定容。</desc>
   <g id="body"><path d="M59 12 L59 48 Q26 58 26 86 Q26 114 46 114 L82 114 Q102 114 102 86 Q102 58 69 48 L69 12 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>
   <g id="detail"><path d="M28.5 88 L99.5 88 Q99.5 112.5 82 112.5 L46 112.5 Q28.5 112.5 28.5 88 Z" fill="#BFE0FF" opacity="0.75" stroke="none" data-ls="liquid"/><g id="graduations"><path d="M59 34 L69 34" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/></g><path d="M57 6 L57 14 L71 14 L71 6 Q67 4 64 4 Q60 4 57 6 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/><path d="M61 8 L61 14 M67 8 L67 14" fill="none" stroke="#5A6B7B" stroke-linecap="round" stroke-width="1.75" data-ls="thin"/></g>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="st-reagent-bottle-square-narrow" data-cat="st" data-spec="128"
-     data-tags="reagent,bottle,square,narrow,storage,GL45" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="st-reagent-bottle-square-narrow" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="reagent,bottle,square,narrow,storage,gl45,方形窄口试剂瓶,square narrow mouth reagent bottle,mouth" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="方形窄口试剂瓶" data-name-en="Square Narrow Mouth Reagent Bottle">
   <title id="t">方形窄口试剂瓶 / Square Narrow Mouth Reagent Bottle</title>
   <desc id="d">方形窄口试剂瓶，带螺帽，用于储存试剂。</desc>
   <g id="body"><path d="M52 14 L52 26 L36 26 L36 114 L92 114 L92 26 L76 26 L76 14 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

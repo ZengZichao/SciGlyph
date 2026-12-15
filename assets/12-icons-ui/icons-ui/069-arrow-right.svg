@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
      role="img" aria-labelledby="t d"
-     data-id="ic-arrow-right" data-cat="ic" data-spec="24"
-     data-tags="icon,arrow,right,direction,navigate" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ic-arrow-right" data-cat="12-icons-ui" data-spec="24"
+     data-tags="icon,arrow,right,direction,navigate,右箭头图标,icon arrow right" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-name-zh="右箭头图标" data-name-en="Icon Arrow Right">
   <title id="t">右箭头图标 / Icon Arrow Right</title>
-  <desc id="d">右箭头微型图标。</desc>
+  <desc id="d">右箭头微型图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g id="body">
     <line x1="4" y1="12" x2="18" y2="12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" data-ls="stroke"/>
     <polyline points="14,8 18,12 14,16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" data-ls="stroke"/>

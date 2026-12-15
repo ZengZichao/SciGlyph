@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="cs-syringe-needle-blunt" data-cat="cs" data-spec="128"
-     data-tags="syringe,needle,blunt,metal,stainless,flat tip" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="cs-syringe-needle-blunt" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="syringe,needle,blunt,metal,stainless,flat tip,平头金属针,blunt metal needle" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="平头金属针" data-name-en="Blunt Metal Needle">
   <title id="t">平头金属针 / Blunt Metal Needle</title>
   <desc id="d">平头不锈钢针，用于精确加液。</desc>
   <g id="body"><path d="M60 10 L60 100 L62 110 L66 110 L68 100 L68 10 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/></g>

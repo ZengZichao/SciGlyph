@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-first-aid-kit-open" data-cat="sf" data-spec="128"
-     data-tags="first aid,open,gauze,bandage,scissors,contents" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-first-aid-kit-open" data-cat="09-safety-signage" data-spec="128"
+     data-tags="first aid,open,gauze,bandage,scissors,contents,急救箱打开,first aid kit open,first,aid" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="急救箱打开" data-name-en="First Aid Kit Open">
   <title id="t">急救箱打开 / First Aid Kit Open</title>
   <desc id="d">打开的急救箱剖面，展示纱布、绷带、剪刀等物品。</desc>
   <g id="body"><rect x="12" y="48" width="104" height="64" rx="4" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

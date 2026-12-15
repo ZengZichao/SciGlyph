@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-oral_plaque d-oral_plaque" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-oral_plaque d-oral_plaque" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="口腔牙菌斑" data-name-en="Oral plaque" data-tags="oral,plaque,口腔牙菌斑,oral plaque">
   <title id="t-oral_plaque">Oral plaque</title>
   <desc id="d-oral_plaque">Dental biofilm with Streptococcus-like cocci chains</desc>
   <g id="l-oral_plaque-bg" data-name="habitat-bg">

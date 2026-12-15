@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="pf-reference-tag-circle" data-cat="pf" data-spec="160"
-     data-tags="reference,tag,circle,number,cross-ref,flowchart" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="pf-reference-tag-circle" data-cat="11-diagrams-charts" data-spec="160"
+     data-tags="reference,tag,circle,number,cross-ref,flowchart,编号圆,reference tag circle" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="编号圆" data-name-en="Reference Tag Circle">
   <title id="t">编号圆 / Reference Tag Circle</title>
   <desc id="d">流程图编号引用圆，内标数字。</desc>
   <g id="body">

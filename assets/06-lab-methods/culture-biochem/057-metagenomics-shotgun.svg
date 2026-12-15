@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-metagenomics_shotgun d-metagenomics_shotgun" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-metagenomics_shotgun d-metagenomics_shotgun" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="宏基因组" data-name-en="Metagenomics Shotgun" data-tags="metagenomics,shotgun sequencing,environmental dna,community,uncultured,宏基因组,metagenomics shotgun,shotgun">
   <title id="t-metagenomics_shotgun">宏基因组 / Metagenomics Shotgun</title>
-  <desc id="d-metagenomics_shotgun">宏基因组鸟枪法测序: 环境样品全部DNA随机打断测序, 无需培养。关键词: metagenomics, shotgun sequencing, environmental DNA, community, uncultured</desc>
+  <desc id="d-metagenomics_shotgun">宏基因组鸟枪法测序: 环境样品全部DNA随机打断测序, 无需培养。</desc>
   <g id="layer-body" data-name="body">
     <circle cx="30" cy="40" r="10" fill="#2E86AB" fill-opacity="0.4" stroke="#1B2733" stroke-width="1" data-pp="bacteria"/>
     <circle cx="50" cy="35" r="8" fill="#A2305B" fill-opacity="0.4" stroke="#1B2733" stroke-width="1" data-pp="archaea"/>

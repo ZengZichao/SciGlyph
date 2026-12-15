@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" data-name-zh="环形图" data-name-en="Donut 3 Seg" data-cat="charts-plots" aria-labelledby="t-16 d-16" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" data-name-zh="环形图" data-name-en="Donut 3 Seg" data-cat="11-diagrams-charts" aria-labelledby="t-16 d-16" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="donut,ring,three,环形图,donut 3 seg,seg,3seg">
   <title id="t-16">环形图 / Donut 3 Seg</title>
-  <desc id="d-16">三段环形图</desc>
+  <desc id="d-16">三段环形图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-16-环形图">
     <path d="M120.0,30.0 A90,90 0 0 1 197.9,165.0 L163.3,145.0 A50,50 0 0 0 120.0,70.0 Z" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
     <text x="181" y="88" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle">A</text>

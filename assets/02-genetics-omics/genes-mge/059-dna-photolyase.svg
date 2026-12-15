@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-59_dna_photolyase d-59_dna_photolyase" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-59_dna_photolyase d-59_dna_photolyase" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="光复活修复" data-name-en="DNA Photolyase" data-tags="photolyase,light repair,dimer,光复活修复,dna photolyase,dna">
   <title id="t-59_dna_photolyase">光复活修复 / DNA Photolyase</title>
-  <desc id="d-59_dna_photolyase">DNA photolyase repairing pyrimidine dimer with blue light 关键词: photolyase, light repair, dimer</desc>
+  <desc id="d-59_dna_photolyase">光复活修复：遗传信息与组学 · 基因与移动遗传元件类示意图表素材，表现光复活修复，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <line x1="15" y1="40" x2="85" y2="40" stroke="#6C3FA0" stroke-width="2" stroke-linecap="round" data-pp="gene"/>

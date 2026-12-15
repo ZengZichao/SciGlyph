@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-appendages" role="img" aria-labelledby="t-amyloid_pilus_fim d-amyloid_pilus_fim" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-amyloid_pilus_fim d-amyloid_pilus_fim" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="curli淀粉样纤维" data-name-en="Curli amyloid fibers" data-tags="curli,csga,amyloid,biofilm,adhesive,curli淀粉样纤维,curli amyloid fibers,fibers">
   <title id="t-amyloid_pilus_fim">curli淀粉样纤维 / Curli amyloid fibers</title>
-  <desc id="d-amyloid_pilus_fim">Curli (CsgA/CsgB 编码) 淀粉样胞外纤维，介导生物被膜附着与基质成网。(FimA 属 I 型菌毛，为另一种结构。) 关键词: curli, CsgA, amyloid, biofilm, adhesive</desc>
+  <desc id="d-amyloid_pilus_fim">Curli (CsgA/CsgB 编码) 淀粉样胞外纤维，介导生物被膜附着与基质成网。(FimA 属 I 型菌毛，为另一种结构。)</desc>
   <g id="layer-body" data-name="body">
     <ellipse cx="22" cy="50" rx="12" ry="10" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5"/>
     <path d="M34.0,44.0 L36.6,46.5 L39.3,47.9 L41.9,47.7 L44.5,45.9 L47.2,43.3 L49.8,41.1 L52.4,40.0 L55.1,40.7 L57.7,42.7 L60.3,45.3 L62.9,47.3 L65.6,48.0 L68.2,46.9 L70.8,44.7 L73.5,42.1 L76.1,40.3 L78.7,40.1 L81.4,41.5 L84.0,44.0" fill="none" stroke="#6C3FA0" stroke-width="1.5" data-pp="gene" stroke-linecap="round"/>

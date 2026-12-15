@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="三维坐标轴" data-name-en="Axes 3D" data-cat="geometry-math" aria-labelledby="t-47 d-47" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="三维坐标轴" data-name-en="Axes 3D" data-cat="10-figure-elements" aria-labelledby="t-47 d-47" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="axes,3d,coordinate,三维坐标轴,axes 3d">
   <title id="t-47">三维坐标轴 / Axes 3D</title>
-  <desc id="d-47">xyz三轴带箭头</desc>
+  <desc id="d-47">xyz三轴带箭头；图版构件 · 几何与数学类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-47-三维坐标轴">
     <line fill="none" x1="20" y1="90" x2="100" y2="90" stroke="#1B2733" stroke-width="1.5"/>
     <polygon points="97,87 97,93 104,90" fill="#1B2733" stroke="none"/>

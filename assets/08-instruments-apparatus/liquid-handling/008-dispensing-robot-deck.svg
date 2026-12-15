@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="lh-dispensing-robot-deck" data-cat="lh" data-spec="128"
-     data-tags="robot,deck,automation,dispensing,workstation" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lh-dispensing-robot-deck" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="robot,deck,automation,dispensing,workstation,移液工作站,dispensing robot deck" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="移液工作站" data-name-en="Dispensing Robot Deck">
   <title id="t">移液工作站 / Dispensing Robot Deck</title>
   <desc id="d">移液工作站台面，含板位和模块布局</desc>
   <g id="body"><rect x="16" y="40" width="96" height="72" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

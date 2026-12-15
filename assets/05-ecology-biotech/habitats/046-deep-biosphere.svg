@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-deep_biosphere d-deep_biosphere" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-deep_biosphere d-deep_biosphere" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="深层生物圈" data-name-en="Deep biosphere" data-tags="deep,biosphere,fracture,biofilm,深层生物圈,deep biosphere">
   <title id="t-deep_biosphere">深层生物圈 / Deep biosphere</title>
-  <desc id="d-deep_biosphere">Deep subsurface rock fractures with biofilm and slow-growing microbes 关键词: deep, biosphere, fracture, biofilm</desc>
+  <desc id="d-deep_biosphere">深层生物圈：生态·生境与应用 · 生境类插画素材，表现深层生物圈，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <rect x="5" y="10" width="90" height="75" rx="2" fill="#8C6D3F" stroke="#1B2733" stroke-width="1.5" data-pp="host" fill-opacity="0.5"/>

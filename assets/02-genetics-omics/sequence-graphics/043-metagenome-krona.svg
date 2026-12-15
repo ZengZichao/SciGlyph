@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-metagenome_krona d-metagenome_krona" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-metagenome_krona d-metagenome_krona" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="宏基因组同心环分类图" data-name-en="Metagenome Krona-style Concentric Ring" data-tags="krona,metagenome,taxonomy,concentric,ring,宏基因组同心环分类图,metagenome krona-style concentric ring,style">
 <title id="t-metagenome_krona">宏基因组同心环分类图 / Metagenome Krona-style Concentric Ring</title>
-<desc id="d-metagenome_krona">Krona 式同心环分类图骨架：根(Sample)在圆心，环由内向外为 Domain、Phylum、Class，子弧角度区间完整落在父弧内，弧长正比于相对丰度。关键词: Krona, metagenome, taxonomy, concentric, ring</desc>
+<desc id="d-metagenome_krona">Krona 式同心环分类图骨架：根(Sample)在圆心，环由内向外为 Domain、Phylum、Class，子弧角度区间完整落在父弧内，弧长正比于相对丰度。</desc>
 <g data-name="body">
 <rect x="0" y="0" width="400" height="400" fill="#F4F1EA" data-pp="bg" />
 <text x="200" y="22" text-anchor="middle" font-size="12" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">Metagenome Taxonomy (Krona-style)</text>

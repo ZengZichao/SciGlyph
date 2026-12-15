@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-49_d_loop d-49_d_loop" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-49_d_loop d-49_d_loop" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="D-loop复制" data-name-en="D-loop Replication" data-tags="d-loop,displacement,invasion,d-loop复制,d-loop replication,loop,replication">
   <title id="t-49_d_loop">D-loop复制 / D-loop Replication</title>
-  <desc id="d-49_d_loop">D-loop with invading strand and 3' extension 关键词: D-loop, displacement, invasion</desc>
+  <desc id="d-49_d_loop">D-loop复制：遗传信息与组学 · 基因与移动遗传元件类示意图表素材，表现d-loop复制，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <circle cx="50" cy="45" r="20" fill="none" stroke="#6C3FA0" stroke-width="2" data-pp="gene"/>

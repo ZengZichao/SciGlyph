@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="世代时间与倍增" data-name-en="Generation Time" data-cat="03-phenotype" data-tags="世代时间,倍增时间,g值,对数生长,细胞数,指数曲线" role="img" aria-labelledby="t-31-generation-time d-31-generation-time" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-name-zh="世代时间与倍增" data-name-en="Generation Time" data-cat="03-metabolism-phenotype" data-tags="世代时间,倍增时间,g值,对数生长,细胞数,指数曲线,世代时间与倍增,generation time,generation,time" role="img" aria-labelledby="t-31-generation-time d-31-generation-time" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-31-generation-time">世代时间与倍增 / Generation Time</title>
   <desc id="d-31-generation-time">在对数生长期细胞数由 n 增至 2n 所需时间为一个世代 g（g = Δt / log₂(n₂/n₁)）；以细胞数—时间曲线标出 n→2n 的倍增区间</desc>
 <g stroke-linecap="round" stroke-linejoin="round">

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="自环箭头" data-name-en="arrow loop self" data-cat="arrows-connectors" aria-labelledby="t-23 d-23" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48" role="img" data-name-zh="自环箭头" data-name-en="Arrow Loop Self" data-cat="10-figure-elements" aria-labelledby="t-23 d-23" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="arrow,loop,self,cycle,自环箭头,arrow loop self">
   <title id="t-23">自环箭头 / Arrow Loop Self</title>
-  <desc id="d-23">自循环回路箭头</desc>
+  <desc id="d-23">自循环回路箭头；图版构件 · 箭头与连接件类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-23-自环箭头">
     <path d="M 34 32.5 L 34 15.7 Q 34 7.3 48 7.3 Q 62 7.3 62 15.7 L 62 32.5 Q 62 40.9 50.1 35.3" stroke="#1B2733" stroke-width="2" fill="none"/>
     <polygon points="38.1,29.7 52.6,29.9 47.6,40.7" fill="#1B2733"/>

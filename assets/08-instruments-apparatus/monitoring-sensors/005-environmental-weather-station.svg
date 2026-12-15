@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="en-environmental-weather-station" data-cat="en" data-spec="128"
-     data-tags="weather,station,wind,rain,temperature,气象站" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="en-environmental-weather-station" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="weather,station,wind,rain,temperature,气象站,environmental weather station,environmental" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="气象站" data-name-en="Environmental Weather Station">
   <title id="t">气象站 / Environmental Weather Station</title>
   <desc id="d">气象站：立杆+风速风向标+雨量筒+温湿度屏。</desc>
   <g id="body"><line x1="64" y1="12" x2="64" y2="118" stroke="#1B2733" stroke-linecap="round" stroke-width="3" data-ls="stroke"/>

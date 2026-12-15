@@ -21,7 +21,7 @@ ASSETS = ROOT / "assets"
 
 REPO_URL = "https://github.com/ZengZichao/SciGlyph"
 SITE_URL = "https://zengzichao.github.io/SciGlyph/"
-RELEASE_DATE = "2026-10-05"
+RELEASE_DATE = "2026-12-16"
 EXPECTED_TOTAL = 2830
 
 CATS = [
@@ -64,48 +64,6 @@ SERIES_NAME_ZH = {s[0]: s[1] for s in SERIES}
 SERIES_NAME_EN = {s[0]: s[3] for s in SERIES}
 FORMAT_NAME_ZH = {f[0]: f[1] for f in FORMATS}
 FORMAT_NAME_EN = {f[0]: f[2] for f in FORMATS}
-
-PAGES_YAML = """name: Deploy gallery to Pages
-on:
-  push:
-    branches: [main]
-  workflow_dispatch:
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-concurrency:
-  group: pages
-  cancel-in-progress: true
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Quality gates
-        run: |
-          python3 tools/check_repo.py
-          python3 tools/check_site.py
-      - name: Assemble site
-        run: python3 tools/build_site.py
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
-"""
-
 
 # --------------------------------------------------------------------------- 数据
 
@@ -153,16 +111,16 @@ def dimension_counts():
 PUBLISH_FILES = [
     "LICENSE", "LICENSE.md", "LICENSE-ASSETS", "NOTICE", "NOTICE.en.md", "CITATION.cff",
     "README.md", "README.en.md", "README-SERIES.md", "README-SERIES.en.md",
-    "CONTRIBUTING.md", "CONTRIBUTING.en.md",
+    "CONTRIBUTING.md", "CONTRIBUTING.en.md", "DEPLOY.md", "DEPLOY.en.md",
 ]
 
 
 def publish_stats():
-    """与 tools/build_site.py 的装配口径一致：index.html + assets/（不含 SPEC）+ preview/ + 顶层文档。"""
+    """与 tools/build_site.py 的装配口径一致：index.html + assets/（含 SPEC）+ preview/ + 顶层文档。"""
     svgs = list(ASSETS.rglob("*.svg"))
     total = (ROOT / "index.html").stat().st_size
     for p in ASSETS.rglob("*"):
-        if p.is_file() and not p.name.startswith("SPEC"):
+        if p.is_file():
             total += p.stat().st_size
     for p in (ROOT / "preview").rglob("*"):
         if p.is_file():
@@ -173,6 +131,17 @@ def publish_stats():
             total += f.stat().st_size
     avg_kb = sum(p.stat().st_size for p in svgs) / len(svgs) / 1024
     return total / 1048576, avg_kb, len(svgs)
+
+
+def repo_size_mb():
+    """分支部署实际发布的整仓体积（按 4 KB 块估算，排除 .git、本地依赖与可重建产物）。"""
+    skip = {".git", "node_modules", "site", "qa", "__pycache__", ".uploads"}
+    total = 0
+    for p in ROOT.rglob("*"):
+        if p.is_file() and not (set(p.parts) & skip):
+            size = p.stat().st_size
+            total += -(-size // 4096) * 4096
+    return total / 1048576
 
 
 def pct(n, total):
@@ -279,7 +248,7 @@ def build_readme(rows, total, fmt, en_n):
     zh.append("| `python3 tools/check_site.py` | 画廊一致性：`index.html` 内联数据与 `assets/`、manifest 一一对应，且页面自包含 |")
     zh.append("| `python3 tools/reorg/docs_gen.py` | 统一生成全部文档（README / README-SERIES / 12×SPEC / CONTRIBUTING / DEPLOY / NOTICE / CITATION）；产物请勿手工修改 |")
     zh.append("")
-    zh.append("> 渲染预览图还需安装 `requirements-dev.txt` 中的依赖（cairosvg、Pillow、numpy、scipy）；画廊交互测试需 Node ≥ 18 与 jsdom。\n")
+    zh.append("> 渲染预览图还需安装 `requirements-dev.txt` 中的依赖（cairosvg、Pillow）；画廊交互测试需 Node ≥ 18 与 jsdom。\n")
     zh.append("## 目录结构\n")
     zh.append("```")
     zh.append("SciGlyph/")
@@ -362,7 +331,7 @@ def build_readme(rows, total, fmt, en_n):
     en.append("| `python3 tools/check_site.py` | Gallery consistency: inline data in `index.html` matches `assets/` and manifests one-to-one, and the page is self-contained |")
     en.append("| `python3 tools/reorg/docs_gen.py` | Generate all documentation (README / README-SERIES / 12×SPEC / CONTRIBUTING / DEPLOY / NOTICE / CITATION); do not edit the output by hand |")
     en.append("")
-    en.append("> Rendering previews additionally needs the packages in `requirements-dev.txt` (cairosvg, Pillow, numpy, scipy); gallery interaction tests need Node ≥ 18 and jsdom.\n")
+    en.append("> Rendering previews additionally needs the packages in `requirements-dev.txt` (cairosvg, Pillow); gallery interaction tests need Node ≥ 18 and jsdom.\n")
     en.append("## Layout\n")
     en.append("```")
     en.append("SciGlyph/")
@@ -635,7 +604,7 @@ def build_contributing():
     cz.append("- [相关文档](#相关文档)\n")
     cz.append("## 一、环境\n")
     cz.append("- **Python 3**：全部质检闸门只用标准库，无第三方依赖。")
-    cz.append("- **可选渲染依赖**：`pip install -r requirements-dev.txt`（cairosvg / Pillow / numpy / scipy），仅渲染类工具需要。")
+    cz.append("- **可选渲染依赖**：`pip install -r requirements-dev.txt`（cairosvg / Pillow），仅渲染类工具需要。")
     cz.append("- **可选 Node**：Node ≥ 18 与 `npm i -D jsdom`，仅画廊交互测试（`tools/reorg/gallery.test.mjs`）需要。\n")
     cz.append("## 二、新增或修改素材\n")
     cz.append("1. 放入 `assets/<大类>/<子目录>/`；中文原图命名 `NNN-slug.svg`，序号取该子目录下一个未占用的三位数。")
@@ -690,7 +659,7 @@ def build_contributing():
     ce.append("- [Related documents](#related-documents)\n")
     ce.append("## 1. Environment\n")
     ce.append("- **Python 3**: every gate uses the standard library only, with no third-party dependency.")
-    ce.append("- **Optional rendering deps**: `pip install -r requirements-dev.txt` (cairosvg / Pillow / numpy / scipy), only for rendering tools.")
+    ce.append("- **Optional rendering deps**: `pip install -r requirements-dev.txt` (cairosvg / Pillow), only for rendering tools.")
     ce.append("- **Optional Node**: Node ≥ 18 and `npm i -D jsdom`, only for gallery interaction tests (`tools/reorg/gallery.test.mjs`).\n")
     ce.append("## 2. Adding or editing assets\n")
     ce.append("1. Place files in `assets/<category>/<subfolder>/`; name Chinese originals `NNN-slug.svg`, taking the next free three-digit number in that subfolder.")
@@ -735,7 +704,7 @@ def build_contributing():
 
 # --------------------------------------------------------------------------- DEPLOY
 
-def build_deploy(mb, avg_kb, n_svg, total, en_n):
+def build_deploy(mb, repo_mb, avg_kb, n_svg, total, en_n):
     dz = ["# 部署到 GitHub Pages\n"]
     dz.append("**SciGlyph 的画廊是零构建静态站点：`index.html` 内联全部素材索引，缩略图按相对路径引用 `assets/…`，没有打包步骤，也没有后端。** "
               "Pages 只需把仓库文件原样发布出去。\n")
@@ -750,7 +719,9 @@ def build_deploy(mb, avg_kb, n_svg, total, en_n):
     dz.append("## 一、发布前自检\n")
     dz.append("```bash")
     dz.append("python3 tools/check_repo.py        # 素材与元数据总闸门")
-    dz.append("python3 tools/check_site.py        # 画廊索引与 assets/ 一一对应、页面自包含")
+    dz.append("python3 tools/check_site.py        # 画廊索引新鲜度、一一对应与发布文档链接")
+    dz.append("python3 tools/reorg/docs_gen.py --check  # 文档与生成器同步")
+    dz.append("python3 tools/derive_en_variants.py --strict  # 中英文变体覆盖")
     dz.append("python3 tools/build_site.py        # 装配发布产物到 site/")
     dz.append("python3 -m http.server -d site 8000  # 本地预览")
     dz.append("```\n")
@@ -761,16 +732,14 @@ def build_deploy(mb, avg_kb, n_svg, total, en_n):
     dz.append(f"线上站点：<{SITE_URL}>\n")
     dz.append("当前采用**分支部署**（零构建，够用且最省事）：\n")
     dz.append("1. 仓库 **Settings → Pages → Build and deployment**，Source 选 **Deploy from a branch**，分支 `main` / 目录 `/`。")
-    dz.append("2. 保存后 GitHub 构建 `main` 根目录，产物即 `index.html` + `assets/` + `preview/`。")
-    dz.append("3. 之后每次推送到 `main` 都会自动重新发布。\n")
-    dz.append("## 三、可选：用 Actions 先跑闸门\n")
-    dz.append("仓库当前**未内置**工作流文件。若希望部署前自动跑质检，可新建 `.github/workflows/pages.yml`，"
-              "把 Pages 的 Source 改为 **GitHub Actions**，任一闸门失败即中止部署：\n")
-    dz.append("```yaml")
-    dz.append(PAGES_YAML.rstrip("\n"))
-    dz.append("```\n")
-    dz.append("注意：GitHub 规定经 API/令牌创建工作流文件需要 `workflow` 作用域，可用 `gh auth refresh -s workflow` 补授权，"
-              "或直接在网页 *Add file → Create new file* 粘贴。启用前请先确认 `check_site.py` 通过（页面自包含是硬约束）。\n")
+    dz.append(f"2. 保存后 GitHub 构建 `main` 根目录的**整仓文件**（按 4 KB 块估算约 {repo_mb:.1f} MB，含 `tools/`、文档与各分类 SPEC），站点入口为 `index.html`。")
+    dz.append(f"3. 访客实际加载的画廊与素材约 {mb:.1f} MB；`build_site.py` 可装配这份精简产物到 `site/`，但分支部署并不读取 `site/`。")
+    dz.append("4. 之后每次推送到 `main` 都会自动重新发布。\n")
+    dz.append("## 三、质量闸门与可选 Actions 部署\n")
+    dz.append("仓库内置 `.github/workflows/qa.yml`，在 push / pull request 时运行 `check_repo.py`、`check_site.py`、"
+              "`docs_gen.py --check`、`derive_en_variants.py --strict` 与画廊测试；**它只做质检，不负责部署**。\n")
+    dz.append("Pages 仍保持分支部署。若要改为 GitHub Actions 部署，需要另行新增 `pages.yml` 并把 Pages 的 Source 改为 **GitHub Actions**；"
+              "这会切换发布来源，必须先在仓库副本或预览地址验证线上站点不会中断，再在主仓启用。\n")
     dz.append("## 四、改了什么之后\n")
     dz += md_table(["改了什么", "需要重跑"], [
         ["`assets/**` 里的 SVG", "`python3 tools/check_repo.py`"],
@@ -783,7 +752,9 @@ def build_deploy(mb, avg_kb, n_svg, total, en_n):
     dz.append("`index.html` 由 `tools/reorg/build_gallery.py` 生成，请勿手工编辑，否则下一次生成会覆盖你的改动。\n")
     dz.append("## 五、访问控制与容量\n")
     dz.append("- GitHub Pages 的项目站点是公开可访问的；免费版不支持给 Pages 加密码。")
-    dz.append(f"- 单站点软上限 1 GB、每月 100 GB 带宽；当前发布内容约 {mb:.1f} MB（{total} 个主素材 + {en_n} 个英文变体，共 {n_svg} 个 SVG，平均约 {avg_kb:.1f} KB），远低于限制。")
+    dz.append(f"- 单站点软上限 1 GB、每月 100 GB 带宽；分支部署发布整仓（按 4 KB 块估算约 {repo_mb:.1f} MB），"
+              f"其中画廊与素材（`build_site.py` 精简产物）约 {mb:.1f} MB"
+              f"（{total} 个主素材 + {en_n} 个英文变体，共 {n_svg} 个 SVG，平均约 {avg_kb:.1f} KB），远低于限制。")
     dz.append("- 根目录 `.nojekyll` 让 Pages 跳过 Jekyll，避免下划线开头的路径被忽略；`build_site.py` 也会在 `site/` 写一份。\n")
     dz += related_docs("", True)
     deploy_zh = "\n".join(dz)
@@ -802,7 +773,9 @@ def build_deploy(mb, avg_kb, n_svg, total, en_n):
     de.append("## 1. Verify before publishing\n")
     de.append("```bash")
     de.append("python3 tools/check_repo.py        # asset and metadata gate")
-    de.append("python3 tools/check_site.py        # gallery index matches assets/, page is self-contained")
+    de.append("python3 tools/check_site.py        # gallery freshness, one-to-one mapping and published doc links")
+    de.append("python3 tools/reorg/docs_gen.py --check  # docs match the generator")
+    de.append("python3 tools/derive_en_variants.py --strict  # zh/en variant coverage")
     de.append("python3 tools/build_site.py        # assemble the publishable artifact into site/")
     de.append("python3 -m http.server -d site 8000  # local preview")
     de.append("```\n")
@@ -813,16 +786,16 @@ def build_deploy(mb, avg_kb, n_svg, total, en_n):
     de.append(f"Live site: <{SITE_URL}>\n")
     de.append("The site currently uses **branch deployment** (build-free and sufficient):\n")
     de.append("1. In **Settings → Pages → Build and deployment**, set Source to *Deploy from a branch*, branch `main`, folder `/`.")
-    de.append("2. GitHub then builds the `main` root, i.e. `index.html` + `assets/` + `preview/`.")
-    de.append("3. Every later push to `main` republishes automatically.\n")
-    de.append("## 3. Optional: run the gates via Actions\n")
-    de.append("The repository does **not** ship a workflow file today. To run the quality gates before each deployment, add `.github/workflows/pages.yml`, "
-              "switch the Pages Source to **GitHub Actions**, and any failing gate will abort the deployment:\n")
-    de.append("```yaml")
-    de.append(PAGES_YAML.rstrip("\n"))
-    de.append("```\n")
-    de.append("Note: creating workflow files through the API/token requires the `workflow` scope — run `gh auth refresh -s workflow`, "
-              "or paste the file in the web UI (*Add file → Create new file*). Make sure `check_site.py` passes first: a self-contained page is a hard requirement.\n")
+    de.append(f"2. GitHub then builds the **whole repository tree** at the `main` root (about {repo_mb:.1f} MB at a 4 KB block estimate, including `tools/`, docs and per-category SPECs); the site entry is `index.html`.")
+    de.append(f"3. Visitors actually load about {mb:.1f} MB of gallery and assets; `build_site.py` can assemble that lean artifact into `site/`, but branch deployment does not read `site/`.")
+    de.append("4. Every later push to `main` republishes automatically.\n")
+    de.append("## 3. Quality gates and optional Actions deployment\n")
+    de.append("The repository ships `.github/workflows/qa.yml`, which runs `check_repo.py`, `check_site.py`, "
+              "`docs_gen.py --check`, `derive_en_variants.py --strict` and the gallery tests on pushes and pull requests; "
+              "**it only runs QA, it does not deploy**.\n")
+    de.append("Pages stays on branch deployment. Switching to GitHub Actions deployment requires a separate `pages.yml` and "
+              "changing the Pages Source to **GitHub Actions**; that changes the publishing source, so verify on a fork or preview URL "
+              "that the live site will not be interrupted before enabling it on the main repository.\n")
     de.append("## 4. After changing anything\n")
     de += md_table(["What changed", "Re-run"], [
         ["SVGs under `assets/**`", "`python3 tools/check_repo.py`"],
@@ -835,7 +808,8 @@ def build_deploy(mb, avg_kb, n_svg, total, en_n):
     de.append("`index.html` is generated by `tools/reorg/build_gallery.py`; edit the generator or the manifests instead, otherwise the next run overwrites your edits.\n")
     de.append("## 5. Access and capacity\n")
     de.append("- Project Pages sites are public to anyone with the URL; the free plan cannot password-protect them.")
-    de.append(f"- Soft limits are 1 GB per site and 100 GB of monthly bandwidth. This publishable content is about {mb:.1f} MB "
+    de.append(f"- Soft limits are 1 GB per site and 100 GB of monthly bandwidth. Branch deployment publishes the whole repository, "
+              f"about {repo_mb:.1f} MB at a 4 KB block estimate; the gallery and assets actually served (the lean `build_site.py` artifact) are about {mb:.1f} MB "
               f"({total} base assets plus {en_n} English variants, {n_svg} SVGs, averaging about {avg_kb:.1f} KB) — far below both.")
     de.append("- The root `.nojekyll` makes Pages skip Jekyll so underscore-prefixed paths are never dropped; `build_site.py` writes one into `site/` too.\n")
     de += related_docs("", False)
@@ -981,6 +955,7 @@ def render_all():
     en_n = en_total()
     ser, fmt, per_cat = dimension_counts()
     mb, avg_kb, n_svg = publish_stats()
+    repo_mb = repo_size_mb()
 
     docs = {}
     r_zh, r_en = build_readme(rows, total, fmt, en_n)
@@ -1001,7 +976,7 @@ def render_all():
     docs["CONTRIBUTING.md"] = c_zh
     docs["CONTRIBUTING.en.md"] = c_en
 
-    d_zh, d_en = build_deploy(mb, avg_kb, n_svg, total, en_n)
+    d_zh, d_en = build_deploy(mb, repo_mb, avg_kb, n_svg, total, en_n)
     docs["DEPLOY.md"] = d_zh
     docs["DEPLOY.en.md"] = d_en
 

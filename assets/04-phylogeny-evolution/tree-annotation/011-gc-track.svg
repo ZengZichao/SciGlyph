@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"
-     role="img" aria-labelledby="t-11 d-11" class="pp-diagram pp-tree-decor" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-11 d-11" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="GC%轨道" data-name-en="GC% Track" data-tags="tree decoration,gc content track,gc%,genome composition,per-genome bar,gc%轨道,gc% track,track">
   <title id="t-11">GC%轨道 / GC% Track</title>
-  <desc id="d-11">装饰零件，贴到树上用。基因组GC含量轨道。 关键词: tree decoration, GC content track, GC%, genome composition, per-genome bar</desc>
+  <desc id="d-11">装饰零件，贴到树上用。基因组GC含量轨道。</desc>
   <rect x="0" y="0" width="400" height="400" fill="#F4F1EA" data-pp="bg"/>
   <g data-name="gc-track">
     <rect x="100" y="203.8" width="25" height="96.2" fill="#00857A" fill-opacity="0.6" stroke="#1B2733" stroke-width="0.5" data-pp="metabolism"/>

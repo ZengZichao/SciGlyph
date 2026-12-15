@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" data-name-zh="双Y轴" data-name-en="Axis Dual Left Right" data-cat="charts-plots" aria-labelledby="t-52 d-52" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" data-name-zh="双Y轴" data-name-en="Axis Dual Left Right" data-cat="11-diagrams-charts" aria-labelledby="t-52 d-52" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="axis,dual,left,right,双y轴,axis dual left right">
   <title id="t-52">双Y轴 / Axis Dual Left Right</title>
-  <desc id="d-52">左右双Y轴</desc>
+  <desc id="d-52">左右双Y轴；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-52-双Y轴">
     <line x1="30" y1="15" x2="30" y2="115" stroke="#0072B2" stroke-width="1.5" data-drole="series-1"/>
     <line x1="215" y1="15" x2="215" y2="115" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="6 3" data-drole="series-2"/>

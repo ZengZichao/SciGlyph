@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-cgmlst_alleles d-cgmlst_alleles" class="pp-diagram pp-population-genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-cgmlst_alleles d-cgmlst_alleles" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="cgMLST 等位基因数" data-name-en="cgMLST allele differences" data-tags="cgmlst,alleles,typing,cgmlst 等位基因数,cgmlst allele differences,allele,differences">
   <title id="t-cgmlst_alleles">cgMLST 等位基因数 / cgMLST allele differences</title>
-  <desc id="d-cgmlst_alleles">cgMLST等位基因差异条形图。schematic, not to scale. 关键词: cgMLST, alleles, typing</desc>
+  <desc id="d-cgmlst_alleles">cgMLST等位基因差异条形图。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="axes">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-deletion d-deletion" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-deletion d-deletion" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="缺失突变" data-name-en="Deletion Mutation" data-tags="deletion,mutation,in-frame,frameshift,indel,缺失突变,deletion mutation">
 <title id="t-deletion">缺失突变 / Deletion Mutation</title>
-<desc id="d-deletion">DNA 缺失突变示意: 删除 3 bp (GCG) 为 in-frame 不移码；非 3 倍数长度的缺失导致移码(frameshift)。关键词: deletion, mutation, in-frame, frameshift, indel</desc>
+<desc id="d-deletion">DNA 缺失突变示意: 删除 3 bp (GCG) 为 in-frame 不移码；非 3 倍数长度的缺失导致移码(frameshift)。</desc>
 <defs>
 <marker id="pp03__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink" />

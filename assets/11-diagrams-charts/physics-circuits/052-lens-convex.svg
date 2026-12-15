@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="凸透镜" data-name-en="lens-convex" data-cat="physics-electronics" aria-labelledby="t-52 d-52" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="凸透镜" data-name-en="Lens-Convex" data-cat="11-diagrams-charts" aria-labelledby="t-52 d-52" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="凸透镜,会聚,光学,lens-convex,lens,convex">
   <title id="t-52">凸透镜 / Lens-Convex</title>
-  <desc id="d-52">凸透镜光学符号</desc>
+  <desc id="d-52">凸透镜光学符号；图示语法·流程与图表 · 物理光路与电路类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-52-凸透镜">
     <path d="M 160 60 Q 140 120 160 180" fill="none" stroke="#0072B2" stroke-width="2" data-drole="series-1"/>
     <path d="M 160 60 Q 180 120 160 180" fill="none" stroke="#0072B2" stroke-width="2" data-drole="series-1"/>

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round" data-name-zh="革兰阴性包被" data-name-en="Gram-negative envelope" data-cat="02-structures" data-tags="革兰氏阴性,外膜,周质空间,薄肽聚糖,内膜,三层包被,LPS" role="img" aria-labelledby="t-18-gram-negative-envelope d-18-gram-negative-envelope" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-18-gram-negative-envelope">革兰阴性包被 / Gram-negative envelope</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round" data-name-zh="革兰阴性包被" data-name-en="Gram-negative envelope (Classic)" data-cat="01-cells-microbes" data-tags="革兰氏阴性,外膜,周质空间,薄肽聚糖,内膜,三层包被,lps,革兰阴性包被,gram-negative envelope,gram" role="img" aria-labelledby="t-18-gram-negative-envelope d-18-gram-negative-envelope" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
+  <title id="t-18-gram-negative-envelope">革兰阴性包被 / Gram-negative envelope (Classic)</title>
   <desc id="d-18-gram-negative-envelope">革兰氏阴性菌包被自外向内依次为外膜（含 LPS）、周质空间中 2–3 层的薄肽聚糖和内膜，共三层，与阳性菌的厚壁形成对比</desc>
 <g stroke-linecap="round" stroke-linejoin="round">
 <circle cx="60" cy="60" r="44" fill="#7FB6CE" stroke="#1F6F8B" stroke-width="2"/>

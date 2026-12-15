@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-morphology" role="img" aria-labelledby="t-coccobacillus d-coccobacillus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t-coccobacillus">球杆菌 / Coccobacillus</title>
-  <desc id="d-coccobacillus">Short rod transitional form between coccus and bacillus with cell wall layers. 关键词: coccobacillus, short rod, transitional, cell wall</desc>
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-coccobacillus d-coccobacillus" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="球杆菌（微生物图谱）" data-name-en="Coccobacillus (Atlas)" data-tags="coccobacillus,short rod,transitional,cell wall,球杆菌">
+  <title id="t-coccobacillus">球杆菌（微生物图谱） / Coccobacillus (Atlas)</title>
+  <desc id="d-coccobacillus">球杆菌（微生物图谱）：细胞与微生物形态结构 · 形态与排列类插画素材，表现球杆菌，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <rect x="30" y="40" width="40" height="20" rx="10" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1.5"/>
     <rect x="33" y="43" width="34" height="14" rx="7" fill="none" stroke="#1B2733" stroke-width="0.8" data-pp="ink" stroke-dasharray="2,1"/>

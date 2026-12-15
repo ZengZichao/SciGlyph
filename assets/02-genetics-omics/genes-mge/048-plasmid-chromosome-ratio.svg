@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-48_plasmid_chromosome_ratio d-48_plasmid_chromosome_ratio" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-48_plasmid_chromosome_ratio d-48_plasmid_chromosome_ratio" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="质粒-染色体比例" data-name-en="Plasmid-Chromosome Ratio" data-tags="plasmid size,chromosome ratio,质粒-染色体比例,plasmid-chromosome ratio,plasmid,chromosome,ratio">
   <title id="t-48_plasmid_chromosome_ratio">质粒-染色体比例 / Plasmid-Chromosome Ratio</title>
-  <desc id="d-48_plasmid_chromosome_ratio">Size comparison of chromosome vs large and small plasmids. 示意: 标注的 4Mb/100kb/3kb 为常见量级示例值而非同一株实测, 半径不按比例。关键词: plasmid size, chromosome ratio</desc>
+  <desc id="d-48_plasmid_chromosome_ratio">Size comparison of chromosome vs large and small plasmids. 示意: 标注的 4Mb/100kb/3kb 为常见量级示例值而非同一株实测, 半径不按比例。</desc>
   
   <g id="layer-body" data-name="body">
     <circle cx="30" cy="45" r="18" fill="none" stroke="#6C3FA0" stroke-width="2" data-pp="gene"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-beast_posterior_cable d-beast_posterior_cable" class="pp-diagram pp-population-genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-beast_posterior_cable d-beast_posterior_cable" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="BEAST 后验树分布" data-name-en="BEAST posterior cable plot" data-tags="beast,posterior,mcc,beast 后验树分布,beast posterior cable plot,cable,plot">
   <title id="t-beast_posterior_cable">BEAST 后验树分布 / BEAST posterior cable plot</title>
-  <desc id="d-beast_posterior_cable">后验树集合叠合为cable plot。schematic, not to scale. 关键词: BEAST, posterior, MCC</desc>
+  <desc id="d-beast_posterior_cable">BEAST 后验树分布：遗传信息与组学 · 群体基因组类示意图表素材，表现beast 后验树分布，用于科研图版示意。</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="posterior-trees">

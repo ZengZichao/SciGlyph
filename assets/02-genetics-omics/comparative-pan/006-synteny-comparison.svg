@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-synteny_comparison d-synteny_comparison" class="pp-diagram pp-comparative" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-synteny_comparison d-synteny_comparison" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="共线性对比图" data-name-en="Synteny comparison hourglass" data-tags="synteny,comparison,hourglass,共线性对比图,synteny comparison hourglass">
   <title id="t-synteny_comparison">共线性对比图 / Synteny comparison hourglass</title>
-  <desc id="d-synteny_comparison">两基因组间共线性对比。schematic, not to scale. 关键词: synteny, comparison, hourglass</desc>
+  <desc id="d-synteny_comparison">两基因组间共线性对比。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="genome-a">

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="an-hplc-diode-array" data-cat="an" data-spec="128"
-     data-tags="hplc,detector,dad,pda,diode,array,spectrum" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="an-hplc-diode-array" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="hplc,detector,dad,pda,diode,array,spectrum,二极管阵列检测器,hplc dad/pda" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="二极管阵列检测器" data-name-en="HPLC DAD/PDA">
   <title id="t">二极管阵列检测器 / HPLC DAD/PDA</title>
   <desc id="d">二极管阵列检测器，全光谱同时采集。</desc>
   <g id="body">

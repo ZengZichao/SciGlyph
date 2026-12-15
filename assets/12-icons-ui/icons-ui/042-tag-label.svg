@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="标签" data-name-en="tag label" data-cat="basic-icons-ui" aria-labelledby="t-42 d-42" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" data-name-zh="标签" data-name-en="Tag Label" data-cat="12-icons-ui" aria-labelledby="t-42 d-42" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-series="icon24" data-tags="标签,tag,label,分类,tag_label">
   <title id="t-42">标签 / Tag Label</title>
-  <desc id="d-42">标签与分类图标</desc>
+  <desc id="d-42">标签与分类图标；通用图标与 UI · 图标类24×24 线性图标素材，用于科研图版示意。</desc>
   <g transform="scale(0.5)">
   <g id="g-42-标签">
     <path d="M8 24 L20 10 L40 10 L40 38 L20 38 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>

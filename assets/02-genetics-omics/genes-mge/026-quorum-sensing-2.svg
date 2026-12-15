@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-26_quorum_sensing d-26_quorum_sensing" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-26_quorum_sensing d-26_quorum_sensing" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="群体感应" data-name-en="Quorum Sensing" data-tags="quorum sensing,ahl,ai-2,luxi,luxr,autoinducer,群体感应,quorum,sensing">
   <title id="t-26_quorum_sensing">群体感应 / Quorum Sensing</title>
-  <desc id="d-26_quorum_sensing">群体感应: AHL(autoinducer-1)/AI-2(种间)/阈值浓度触发群体行为。LuxI/LuxR系统。关键词: quorum sensing, AHL, AI-2, LuxI, LuxR, autoinducer</desc>
+  <desc id="d-26_quorum_sensing">群体感应: AHL(autoinducer-1)/AI-2(种间)/阈值浓度触发群体行为。LuxI/LuxR系统。</desc>
   <g id="layer-body" data-name="body">
         <circle cx="25" cy="40" r="8" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1"/>
         <circle cx="50" cy="40" r="8" fill="#2E86AB" data-pp="bacteria" stroke="#1B2733" stroke-width="1"/>

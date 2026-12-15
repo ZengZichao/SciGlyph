@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-ne_diversity d-ne_diversity" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-ne_diversity d-ne_diversity" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="有效种群大小与多样性" data-name-en="Ne and Diversity" data-tags="ne,diversity,pi,heterozygosity,population size,effective population size,neutral theory,有效种群大小与多样性,ne and diversity,and">
 <title id="t-ne_diversity">有效种群大小与多样性 / Ne and Diversity</title>
-<desc id="d-ne_diversity">π=4Neμ关系:不同有效种群大小对应的核苷酸多样性。上方圆半径与下方柱高均 ∝ log10(Ne),因此四级之间为等步长;真实 π 随 Ne 线性增长,此处取对数仅为示意。 关键词: Ne, diversity, pi, heterozygosity, population size, effective population size, neutral theory</desc>
+<desc id="d-ne_diversity">π=4Neμ关系:不同有效种群大小对应的核苷酸多样性。上方圆半径与下方柱高均 ∝ log10(Ne),因此四级之间为等步长;真实 π 随 Ne 线性增长,此处取对数仅为示意。</desc>
 <g data-name="body">
 <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/>
 <text x="300" y="24" font-size="13" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" fill="#1B2733" data-pp="ink" text-anchor="middle" font-weight="bold">Ne and Nucleotide Diversity</text>

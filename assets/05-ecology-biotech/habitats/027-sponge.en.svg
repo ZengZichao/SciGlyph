@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-environments" role="img" aria-labelledby="t-sponge d-sponge" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-sponge d-sponge" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="05-ecology-biotech" data-series="atlas" data-name-zh="海绵" data-name-en="Sponge" data-tags="sponge,choanocyte,symbiont,cyanobacteria,海绵">
   <title id="t-sponge">Sponge</title>
   <desc id="d-sponge">Sponge cross-section with choanocyte chambers, water channels and microbial symbionts</desc>
   

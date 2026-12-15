@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-cell-envelope" role="img" aria-labelledby="t-gram_stain d-gram_stain" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-gram_stain d-gram_stain" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="革兰氏染色" data-name-en="Gram stain" data-tags="gram stain,purple,red,g+,g-,革兰氏染色,gram,stain">
   <title id="t-gram_stain">革兰氏染色 / Gram stain</title>
-  <desc id="d-gram_stain">Gram stain result: purple G+ cocci vs red G- rods 关键词: Gram stain, purple, red, G+, G-</desc>
+  <desc id="d-gram_stain">革兰氏染色：细胞与微生物形态结构 · 细胞包膜类插画素材，表现革兰氏染色，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <circle cx="25" cy="40" r="6" fill="#6C3FA0" stroke="#1B2733" stroke-width="1.5" data-pp="gene"/>

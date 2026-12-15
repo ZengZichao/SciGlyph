@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-microscopy-scale" role="img" aria-labelledby="t-size_01nm_bp d-size_01nm_bp" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-size_01nm_bp d-size_01nm_bp" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="10-figure-elements" data-series="atlas" data-name-zh="0.34nm碱基对间距" data-name-en="0.34nm base-pair rise (DNA)" data-tags="size scale,0.34 nm,base pair rise,scale bar,0.34nm碱基对间距,0.34nm base-pair rise (dna),34nm,base,pair,rise">
   <title id="t-size_01nm_bp">0.34nm碱基对间距 / 0.34nm base-pair rise (DNA)</title>
-  <desc id="d-size_01nm_bp">尺度图标：DNA相邻碱基对沿螺旋轴的间距(rise)约0.34 nm；单个原子约0.1 nm。 Scale bar=0.34 nm，与图中碱基对中心距等长。假设放大倍率: ~×3×10^7 (1cm ≈ 0.34nm)。关键词: size scale, 0.34 nm, base pair rise, scale bar</desc>
+  <desc id="d-size_01nm_bp">尺度图标：DNA相邻碱基对沿螺旋轴的间距(rise)约0.34 nm；单个原子约0.1 nm。 Scale bar=0.34 nm，与图中碱基对中心距等长。假设放大倍率: ~×3×10^7 (1cm ≈ 0.34nm)。</desc>
   <g id="layer-body-size_01nm_bp" data-name="body">
     
     <rect x="25" y="20" width="20" height="3" rx="1" ry="1" fill="#6C3FA0" data-pp="gene" stroke="#1B2733" stroke-width="1" />

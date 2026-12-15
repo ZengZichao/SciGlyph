@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-isolation_by_distance d-isolation_by_distance" class="pp-diagram pp-population-genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-isolation_by_distance d-isolation_by_distance" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="隔离-按-距离" data-name-en="Isolation by Distance" data-tags="ibd,mantel,rousset,fst,隔离-按-距离,isolation by distance,isolation,distance">
   <title id="t-isolation_by_distance">隔离-按-距离 / Isolation by Distance</title>
-  <desc id="d-isolation_by_distance">IBD (Rousset 模型): Fst/(1-Fst) 随地理距离增加而上升；随距离衰减的是基因流/遗传相似性。schematic, not to scale. 关键词: IBD, Mantel, Rousset, Fst</desc>
+  <desc id="d-isolation_by_distance">IBD (Rousset 模型): Fst/(1-Fst) 随地理距离增加而上升；随距离衰减的是基因流/遗传相似性。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="axes">

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-cylinder-trolley-cart" data-cat="sf" data-spec="128"
-     data-tags="cylinder trolley,cart,wheel,transport,chain" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-cylinder-trolley-cart" data-cat="09-safety-signage" data-spec="128"
+     data-tags="cylinder trolley,cart,wheel,transport,chain,气瓶推车,cylinder trolley cart,cylinder,trolley" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="气瓶推车" data-name-en="Cylinder Trolley Cart">
   <title id="t">气瓶推车 / Cylinder Trolley Cart</title>
   <desc id="d">气瓶搬运推车，带固定链和轮子。</desc>
   <g id="body"><path d="M32 100 L96 100 L96 108 L32 108 Z" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

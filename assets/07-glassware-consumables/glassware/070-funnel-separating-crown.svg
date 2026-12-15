@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="gl-funnel-separating-crown" data-cat="gl" data-spec="128"
-     data-tags="separating,funnel,crown,heart,extraction" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="gl-funnel-separating-crown" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="separating,funnel,crown,heart,extraction,冠状分液漏斗,crown separating funnel" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="冠状分液漏斗" data-name-en="Crown Separating Funnel">
   <title id="t">冠状分液漏斗 / Crown Separating Funnel</title>
   <desc id="d">冠状(鸡心形)分液漏斗，底部更尖，分离更彻底。</desc>
   <g id="body"><path d="M58 14 L58 36 Q30 46 30 68 Q30 100 64 116 Q98 100 98 68 Q98 46 70 36 L70 14 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

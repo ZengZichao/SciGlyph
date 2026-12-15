@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-holliday_junction d-holliday_junction" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-holliday_junction d-holliday_junction" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="Holliday 连接两态" data-name-en="Holliday Junction Two States" data-tags="holliday junction,recombination,branch migration,crossover,holliday 连接两态,holliday junction two states,holliday,junction,two,states">
 <title id="t-holliday_junction">Holliday 连接两态 / Holliday Junction Two States</title>
-<desc id="d-holliday_junction">Holliday 连接体的形成与分支迁移。关键词: Holliday junction, recombination, branch migration, crossover</desc>
+<desc id="d-holliday_junction">Holliday 连接体的形成与分支迁移。</desc>
 <defs>
 <marker id="pp29__ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#1B2733" data-pp="ink" />

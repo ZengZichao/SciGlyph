@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-08_pangenome_analysis d-08_pangenome_analysis" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-08_pangenome_analysis d-08_pangenome_analysis" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="泛基因组分析流程" data-name-en="Pangenome Analysis Pipeline" data-tags="bioinformatics workflow,pangenome analysis,roary,panaroo,prokka,gff,skeleton template,heatmap,泛基因组分析流程,pangenome analysis pipeline">
   <title id="t-08_pangenome_analysis">泛基因组分析流程 / Pangenome Analysis Pipeline</title>
-  <desc id="d-08_pangenome_analysis">骨架流程：收集基因组→注释→Roary/Panaroo泛基因组分析→核心基因/附属基因→核心基因树→热图可视化。工具：Roary, Panaroo, Prokka。输入：GFF文件集；输出：泛基因组矩阵、核心基因树。 关键词: bioinformatics workflow, pangenome analysis, Roary, Panaroo, Prokka, GFF, skeleton template, heatmap</desc>
+  <desc id="d-08_pangenome_analysis">骨架流程：收集基因组→注释→Roary/Panaroo泛基因组分析→核心基因/附属基因→核心基因树→热图可视化。工具：Roary, Panaroo, Prokka。输入：GFF文件集；输出：泛基因组矩阵、核心基因树。</desc>
 <defs>
   <marker id="pp08__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

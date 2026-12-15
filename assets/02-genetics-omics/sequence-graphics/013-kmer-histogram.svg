@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-kmer_histogram d-kmer_histogram" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-kmer_histogram d-kmer_histogram" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="k-mer 计数直方图" data-name-en="k-mer Count Histogram" data-tags="k-mer,histogram,genome size,coverage,repeats,k-mer 计数直方图,k-mer count histogram,mer,count,kmer">
   <title id="t-kmer_histogram">k-mer 计数直方图 / k-mer Count Histogram</title>
-  <desc id="d-kmer_histogram">单倍体基因组的 k-mer 丰度谱: 低丰度误差峰、主峰(拷贝数=基因组覆盖度, 用于估基因组大小)、高丰度重复峰。关键词: k-mer, histogram, genome size, coverage, repeats</desc>
+  <desc id="d-kmer_histogram">单倍体基因组的 k-mer 丰度谱: 低丰度误差峰、主峰(拷贝数=基因组覆盖度, 用于估基因组大小)、高丰度重复峰。</desc>
   <g data-name="body">
     <rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg" />
     <text x="300" y="28" text-anchor="middle" font-size="14" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">k-mer Frequency Histogram</text>

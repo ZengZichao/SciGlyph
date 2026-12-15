@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-streak_plate d-streak_plate" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-streak_plate d-streak_plate" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="平板划线" data-name-en="Streak Plate" data-tags="streak plate,quadrant,isolation,平板划线,streak,plate">
   <title id="t-streak_plate">平板划线 / Streak Plate</title>
-  <desc id="d-streak_plate">Quadrant streak plate with isolated colonies 关键词: streak plate, quadrant, isolation</desc>
+  <desc id="d-streak_plate">平板划线：实验方法与流程 · 培养与生化鉴定类示意图表素材，表现平板划线，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body">
     <circle cx="50" cy="45" r="30" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-apron-disposable-plastic" data-cat="sf" data-spec="128"
-     data-tags="apron,disposable,plastic,protective,lightweight" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-apron-disposable-plastic" data-cat="09-safety-signage" data-spec="128"
+     data-tags="apron,disposable,plastic,protective,lightweight,一次性塑料围裙,apron disposable plastic" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="一次性塑料围裙" data-name-en="Apron Disposable Plastic">
   <title id="t">一次性塑料围裙 / Apron Disposable Plastic</title>
   <desc id="d">一次性塑料围裙，轻薄，颈带和腰带。</desc>
   <g id="body"><path d="M46 22 L42 26 L38 108 L90 108 L86 26 L82 22 Z" fill="#FFFFFF" opacity="0.6" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

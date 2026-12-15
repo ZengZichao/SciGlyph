@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="en-tsp-sampler-high-volume" data-cat="en" data-spec="128"
-     data-tags="tsp,sampler,high-volume,particulate,pump,TSP,采样器" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="en-tsp-sampler-high-volume" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="tsp,sampler,high-volume,particulate,pump,采样器,大流量tsp采样器,high volume tsp sampler,high,volume" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="大流量TSP采样器" data-name-en="High Volume TSP Sampler">
   <title id="t">大流量TSP采样器 / High Volume TSP Sampler</title>
   <desc id="d">大气总悬浮颗粒采样器：大流量泵+滤膜头+三脚架。</desc>
   <g id="body"><rect x="34" y="20" width="60" height="44" rx="4" fill="#E8EDF2" stroke="#1B2733" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

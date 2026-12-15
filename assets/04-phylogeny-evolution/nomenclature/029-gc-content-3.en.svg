@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-nomenclature" role="img" aria-labelledby="t-gc_content d-gc_content" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-gc_content d-gc_content" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="G+C含量" data-name-en="GC content" data-tags="gc content,mol%,taxonomy,g+c含量,content">
   <title id="t-gc_content">GC content</title>
   <desc id="d-gc_content">GC content scale from 30-70 mol% with marker</desc>
   

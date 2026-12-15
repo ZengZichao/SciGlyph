@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="ls-microcentrifuge" data-cat="ls" data-spec="128"
-     data-tags="microcentrifuge,micro,spin,ep,tube,benchtop,compact" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="ls-microcentrifuge" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="microcentrifuge,micro,spin,ep,tube,benchtop,compact,微量离心机" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="微量离心机" data-name-en="Microcentrifuge">
   <title id="t">微量离心机 / Microcentrifuge</title>
   <desc id="d">微量离心机：1.5/2.0 mL EP管转子、快速开盖。</desc>
   <g id="body">

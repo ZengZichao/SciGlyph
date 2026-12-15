@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-nomenclature" role="img" aria-labelledby="t-rank_strain d-rank_strain" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-rank_strain d-rank_strain" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="株" data-name-en="Strain" data-tags="strain,isolate,atcc,株,rank">
   <title id="t-rank_strain">株 / Strain</title>
-  <desc id="d-rank_strain">Strain as terminal node with culture collection ID tag 关键词: strain, isolate, ATCC</desc>
+  <desc id="d-rank_strain">株：系统发育与进化 · 命名法规类示意图表素材，表现株，用于科研图版示意。</desc>
   
   <g id="layer-body" data-name="body" transform="translate(50,45) scale(1.3) translate(-45,-49.5)">
     <line x1="15" y1="50" x2="45" y2="50" stroke="#1B2733" stroke-width="2" stroke-linecap="round" data-pp="ink"/>

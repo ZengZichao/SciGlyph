@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-dna_extraction d-dna_extraction" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-dna_extraction d-dna_extraction" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="DNA抽提" data-name-en="DNA Extraction" data-tags="dna extraction,lysozyme,sds,phenol-chloroform,ethanol precipitation,dna抽提,dna,extraction">
   <title id="t-dna_extraction">DNA Extraction</title>
-  <desc id="d-dna_extraction">DNA extraction workflow: lysozyme → SDS lysis → phenol–chloroform extraction → ethanol precipitation. Keywords: DNA extraction, lysozyme, SDS, phenol-chloroform, ethanol precipitation</desc>
+  <desc id="d-dna_extraction">DNA extraction workflow: lysozyme → SDS lysis → phenol–chloroform extraction → ethanol precipitation.</desc>
   <g id="layer-body" data-name="body">
     <rect x="10" y="25" width="16" height="40" rx="4" fill="#2E86AB" fill-opacity="0.3" stroke="#1B2733" stroke-width="1" data-pp="bacteria"/>
     <path d="M28,45 L35,45" fill="none" stroke="#93A0AC" stroke-width="1.5" stroke-linecap="round" data-pp="muted"/>

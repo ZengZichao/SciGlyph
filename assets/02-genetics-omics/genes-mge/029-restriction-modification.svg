@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-29_restriction_modification d-29_restriction_modification" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-29_restriction_modification d-29_restriction_modification" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="限制修饰系统" data-name-en="Restriction-Modification System" data-tags="restriction-modification,dam,dcm,methylase,endonuclease,限制修饰系统,restriction-modification system,restriction,modification,system">
   <title id="t-29_restriction_modification">限制修饰系统 / Restriction-Modification System</title>
-  <desc id="d-29_restriction_modification">限制酶切割外来DNA，甲基化酶保护自身DNA。Dam(GATC)/Dcm甲基化。关键词: restriction-modification, Dam, Dcm, methylase, endonuclease</desc>
+  <desc id="d-29_restriction_modification">限制酶切割外来DNA，甲基化酶保护自身DNA。Dam(GATC)/Dcm甲基化。</desc>
   <g id="layer-body" data-name="body">
     <line x1="10" y1="30" x2="90" y2="30" stroke="#6C3FA0" data-pp="gene" stroke-width="2"/>
     <line x1="10" y1="55" x2="90" y2="55" stroke="#5B8C3E" data-pp="virus" stroke-width="2"/>

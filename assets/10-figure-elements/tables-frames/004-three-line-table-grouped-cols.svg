@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="分组列" data-name-en="three-line-table-grouped-cols" data-cat="tables-frames" aria-labelledby="t-04 d-04" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-name-zh="分组列" data-name-en="Three-Line-Table-Grouped-Cols" data-cat="10-figure-elements" aria-labelledby="t-04 d-04" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="三线表,列分组,表头合并,分组列,three-line-table-grouped-cols,three,line,table,grouped,cols">
   <title id="t-04">分组列 / Three-Line-Table-Grouped-Cols</title>
-  <desc id="d-04">三线表分组列</desc>
+  <desc id="d-04">三线表分组列；图版构件 · 表格与框线类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-04-分组列">
     <line x1="40" y1="30" x2="280" y2="30" stroke="#1B2733" stroke-width="3" fill="none"/>
     <line x1="40" y1="80" x2="280" y2="80" stroke="#1B2733" stroke-width="1.5" fill="none"/>

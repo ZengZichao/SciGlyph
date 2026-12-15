@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-genes-mge" role="img" aria-labelledby="t-47_plasmid_incompatibility d-47_plasmid_incompatibility" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-47_plasmid_incompatibility d-47_plasmid_incompatibility" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="质粒不相容群" data-name-en="Plasmid Incompatibility Groups" data-tags="plasmid incompatibility,inc group,replicon typing,coexistence,质粒不相容群,plasmid incompatibility groups,plasmid,incompatibility,groups">
   <title id="t-47_plasmid_incompatibility">质粒不相容群 / Plasmid Incompatibility Groups</title>
-  <desc id="d-47_plasmid_incompatibility">相同复制/分配机制的质粒不能共存(不相容群)。IncF/IncP/IncN等。关键词: plasmid incompatibility, Inc group, replicon typing, coexistence</desc>
+  <desc id="d-47_plasmid_incompatibility">相同复制/分配机制的质粒不能共存(不相容群)。IncF/IncP/IncN等。</desc>
   <g id="layer-body" data-name="body">
     <circle cx="35" cy="40" r="15" fill="none" stroke="#E8871E" data-pp="mge" stroke-width="2" />
     <circle cx="65" cy="40" r="15" fill="none" stroke="#E8871E" data-pp="mge" stroke-width="2" />

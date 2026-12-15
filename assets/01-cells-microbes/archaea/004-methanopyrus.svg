@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-archaea" role="img" aria-labelledby="t-methanopyrus d-methanopyrus" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-methanopyrus d-methanopyrus" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="01-cells-microbes" data-series="atlas" data-name-zh="甲烷火菌" data-name-en="Methanopyrus" data-tags="methanopyrus,rod,polar tuft,hyperthermophile,methanopyri,甲烷火菌">
   <title id="t-methanopyrus">甲烷火菌 / Methanopyrus</title>
-  <desc id="d-methanopyrus">Slender rod with polar tuft of archaella. Class Methanopyri (GTDB phylum Methanobacteriota; 旧称 Euryarchaeota). 关键词: Methanopyrus, rod, polar tuft, hyperthermophile, Methanopyri</desc>
+  <desc id="d-methanopyrus">甲烷火菌：细胞与微生物形态结构 · 古菌类插画素材，表现甲烷火菌，用于科研图版示意。</desc>
   <g id="layer-body" data-name="body">
     <rect x="22" y="40" width="33" height="20" rx="10" fill="#A2305B" data-pp="archaea" stroke="#1B2733" stroke-width="1.5"/>
     <path d="M55.0,42.0 L57.3,43.9 L59.5,44.5 L61.8,43.4 L64.1,41.3 L66.4,39.7 L68.6,39.7 L70.9,41.3 L73.2,43.4 L75.5,44.5 L77.7,43.9 L80.0,42.0" fill="none" stroke="#1B2733" stroke-width="1" data-pp="ink" stroke-linecap="round"/>

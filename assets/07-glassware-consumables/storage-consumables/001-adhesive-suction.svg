@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="cs-adhesive-suction" data-cat="cs" data-spec="128"
-     data-tags="adhesive,suction,seal,pad,sticky,cover" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="cs-adhesive-suction" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="adhesive,suction,seal,pad,sticky,cover,粘性吸头垫,adhesive suction pad" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="粘性吸头垫" data-name-en="Adhesive Suction Pad">
   <title id="t">粘性吸头垫 / Adhesive Suction Pad</title>
   <desc id="d">粘性密封垫，用于板口临时密封。</desc>
   <g id="body"><rect x="14" y="34" width="100" height="60" rx="6" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

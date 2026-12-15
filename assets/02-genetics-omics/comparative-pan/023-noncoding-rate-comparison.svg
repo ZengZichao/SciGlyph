@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-comparative" role="img" aria-labelledby="t-noncoding_rate_comparison d-noncoding_rate_comparison" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-noncoding_rate_comparison d-noncoding_rate_comparison" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="非编码率比较" data-name-en="Non-coding DNA rate comparison" data-tags="comparative genomics,noncoding rate comparison,non-coding,dna,intergenic,composition,bacteria,archaea,非编码率比较,non-coding dna rate comparison">
 <title id="t-noncoding_rate_comparison">非编码率比较 / Non-coding DNA rate comparison</title>
-<desc id="d-noncoding_rate_comparison">Stacked bars showing coding/non-coding/intergenic proportions per group. schematic. 关键词: comparative genomics, noncoding rate comparison, Non-coding, DNA, intergenic, composition, Bacteria, Archaea</desc>
+<desc id="d-noncoding_rate_comparison">非编码率比较：遗传信息与组学 · 比较基因组与泛基因组类示意图表素材，表现非编码率比较，用于科研图版示意。</desc>
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="axes">
 <line x1="80.0" y1="340.0" x2="560.0" y2="340.0" stroke="#1B2733" stroke-width="1.5" data-pp="ink" stroke-linecap="round"/>

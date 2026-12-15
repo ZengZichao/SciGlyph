@@ -25,7 +25,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "对数(以10为底)比例尺(log scale)，数量级跨度大的数据常见。骨架，配合系统树使用。次刻度为装饰示意，未按 2–9 的对数间距精确定位。关键词: scalebar, log, log10",
+   "desc": "对数(以10为底)比例尺(log scale)，数量级跨度大的数据常见。骨架，配合系统树使用。次刻度为装饰示意，未按 2–9 的对数间距精确定位。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -47,7 +47,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "线性比例尺 0-100。骨架，配合条形图/百分比使用。关键词: scalebar, linear, percent",
+   "desc": "线性比例尺 0-100。骨架，配合条形图/百分比使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -69,7 +69,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "16S bootstrap 百分度尺(0-100%)。骨架，配合系统树节点使用。关键词: bootstrap, percent, support",
+   "desc": "16S bootstrap 百分度尺(0-100%)。骨架，配合系统树节点使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -91,7 +91,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "ANI 95%/99% 阈值尺，蓝区=≥95% 同种判定区间。骨架，配合基因组比较使用。关键词: ANI, threshold, species",
+   "desc": "ANI 95%/99% 阈值尺，蓝区=≥95% 同种判定区间。骨架，配合基因组比较使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -111,7 +111,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "GC含量 30-70% 比例尺。骨架，配合基因组特征图使用。关键词: GC content, scalebar",
+   "desc": "GC含量 30-70% 比例尺。骨架，配合基因组特征图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -133,7 +133,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "系统发育距离 subs/site 尺。骨架，配合系统树使用。关键词: subs, site, distance, scalebar",
+   "desc": "系统发育距离 subs/site 尺。骨架，配合系统树使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -155,7 +155,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "时间尺(Ma 百万年前)。骨架，配合时间校准树使用。关键词: time, Ma, mega-annum, scalebar",
+   "desc": "时间尺(Ma 百万年前)。骨架，配合时间校准树使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -180,7 +180,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "地理距离尺(m/km/100 km)。骨架，配合空间分布图使用。关键词: distance, m, km, scalebar",
+   "desc": "地理距离尺(m/km/100 km)。骨架，配合空间分布图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -201,7 +201,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "面板字母 A/B/C/D 带底衬版。骨架，配合多面板图使用。关键词: panel, letter, label",
+   "desc": "面板字母 A/B/C/D 带底衬版。骨架，配合多面板图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -223,7 +223,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "面板字母 A/B/C/D 无底衬版。骨架，配合多面板图使用。关键词: panel, letter, label",
+   "desc": "面板字母 A/B/C/D 无底衬版。骨架，配合多面板图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -245,7 +245,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "面板字母描边版。骨架，配合多面板图使用。关键词: panel, letter, outline",
+   "desc": "面板字母描边版。骨架，配合多面板图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -267,7 +267,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "面板字母圆底版。骨架，配合多面板图使用。关键词: panel, letter, circle",
+   "desc": "面板字母圆底版。骨架，配合多面板图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -287,14 +287,14 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "单向箭头。骨架，配合标注/流程使用。关键词: arrow, direction",
+   "desc": "单向箭头。骨架，配合标注/流程使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "014-arrow-double.svg",
-   "name_zh": "双向箭头",
+   "name_zh": "双向箭头（微生物图谱）",
    "name_en": "Double arrow",
    "tags": [
     "arrow",
@@ -308,14 +308,14 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "双向箭头。骨架，配合双向关系使用。关键词: arrow, bidirectional",
+   "desc": "双向箭头。骨架，配合双向关系使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
   },
   {
    "file": "015-arrow-dashed.svg",
-   "name_zh": "虚线箭头",
+   "name_zh": "虚线箭头（微生物图谱）",
    "name_en": "Dashed arrow",
    "tags": [
     "arrow",
@@ -329,7 +329,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "虚线箭头。骨架，配合推测/间接关系使用。关键词: arrow, dashed, hypothetical",
+   "desc": "虚线箭头。骨架，配合推测/间接关系使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -351,7 +351,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "渐细箭头。骨架，配合渐变/衰减使用。关键词: arrow, tapered, gradient",
+   "desc": "渐细箭头。骨架，配合渐变/衰减使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -372,7 +372,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "弧形箭头。骨架，配合曲线流程使用。关键词: arrow, arc, curved",
+   "desc": "弧形箭头。骨架，配合曲线流程使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -393,7 +393,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "90度折角箭头。骨架，配合流程图使用。关键词: arrow, elbow, right angle",
+   "desc": "90度折角箭头。骨架，配合流程图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -414,7 +414,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "分叉箭头。骨架，配合分支流程使用。关键词: arrow, fork, branch",
+   "desc": "分叉箭头。骨架，配合分支流程使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -435,7 +435,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "汇聚箭头。骨架，配合合并流程使用。关键词: arrow, converge, merge",
+   "desc": "汇聚箭头。骨架，配合合并流程使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -456,7 +456,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "T型终端箭头。骨架，配合标注使用。关键词: arrow, T-end, terminator",
+   "desc": "T型终端箭头。骨架，配合标注使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -478,7 +478,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "开放V型终端。骨架，配合标注使用。关键词: arrow, V-end, open",
+   "desc": "开放V型终端。骨架，配合标注使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -500,7 +500,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "实心三角终端。骨架，配合标注使用。关键词: arrow, triangle, filled",
+   "desc": "实心三角终端。骨架，配合标注使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -522,7 +522,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "圆头终端。骨架，配合标注使用。关键词: arrow, round, dot",
+   "desc": "圆头终端。骨架，配合标注使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -544,7 +544,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "棒头终端。骨架，配合标注使用。关键词: arrow, bar, perpendicular",
+   "desc": "棒头终端。骨架，配合标注使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -565,7 +565,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "化学平衡双向半箭头。骨架，配合反应方程使用。关键词: arrow, equilibrium, chemical, reversible",
+   "desc": "化学平衡双向半箭头。骨架，配合反应方程使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -587,7 +587,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "抑制T型终端(抑制作用)。骨架，配合抑制/负调控使用。关键词: arrow, inhibition, T-bar",
+   "desc": "抑制T型终端(抑制作用)。骨架，配合抑制/负调控使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -610,7 +610,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "激活圈头终端(正调控)。骨架，配合激活/正调控使用。关键词: arrow, activation, circle, positive",
+   "desc": "激活圈头终端(正调控)。骨架，配合激活/正调控使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -630,7 +630,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "显著性标记: */**/***/ns 四级。骨架，配合统计图使用。关键词: significance, star, p-value",
+   "desc": "显著性标记: */**/***/ns 四级。骨架，配合统计图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -654,7 +654,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "I型误差棒(上下横线)。骨架，配合柱状图/折线图使用。关键词: error bar, I-bar, standard deviation",
+   "desc": "I型误差棒(上下横线)。骨架，配合柱状图/折线图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -677,7 +677,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "T型误差棒(单侧帽在自由端，配合柱顶使用)。骨架，配合柱状图使用。关键词: error bar, T-bar",
+   "desc": "T型误差棒(单侧帽在自由端，配合柱顶使用)。骨架，配合柱状图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -698,7 +698,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "样本量n标记。骨架，配合统计图使用。关键词: n, sample size, marker",
+   "desc": "样本量n标记。骨架，配合统计图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -721,7 +721,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "缺失数据斜线填充。骨架，配合热图/矩阵使用。关键词: missing data, hatching, NA",
+   "desc": "缺失数据斜线填充。骨架，配合热图/矩阵使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -743,7 +743,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "坐标轴截断波浪线。骨架，配合截断坐标轴使用。关键词: axis break, wave, zigzag",
+   "desc": "坐标轴截断波浪线。骨架，配合截断坐标轴使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -765,7 +765,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "对数轴锯齿截断。骨架，配合对数坐标轴使用。关键词: log, axis break, zigzag",
+   "desc": "对数轴锯齿截断。骨架，配合对数坐标轴使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -787,7 +787,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "95%置信区间带。骨架，配合回归/时间序列使用。关键词: confidence interval, CI, 95%, band",
+   "desc": "95%置信区间带。骨架，配合回归/时间序列使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -809,7 +809,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "95%置信椭圆。骨架，配合双变量散点图使用。关键词: ellipse, 95%, confidence, bivariate",
+   "desc": "95%置信椭圆。骨架，配合双变量散点图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -831,7 +831,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "分类色块组(4色带)。骨架，配合分类着色图使用。关键词: legend, color, category",
+   "desc": "分类色块组(4色带)。骨架，配合分类着色图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -853,7 +853,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "顺序连续色带。骨架，配合渐变数值图使用。关键词: legend, sequential, gradient, continuous",
+   "desc": "顺序连续色带。骨架，配合渐变数值图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -874,7 +874,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "发散连续色带。骨架，配合正负差异图使用。关键词: legend, diverging, gradient",
+   "desc": "发散连续色带。骨架，配合正负差异图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -895,7 +895,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "循环连续色带。骨架，配合角度/周期数据使用。关键词: legend, cyclic, hue wheel",
+   "desc": "循环连续色带。骨架，配合角度/周期数据使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -916,7 +916,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "形状图例(圆/方/三角/菱形/十字)。骨架，配合散点图使用。关键词: legend, shape, marker",
+   "desc": "形状图例(圆/方/三角/菱形/十字)。骨架，配合散点图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -941,7 +941,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "虚线vs实线含义图例。骨架，配合多线图使用。关键词: legend, line style, dashed, solid",
+   "desc": "虚线vs实线含义图例。骨架，配合多线图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -963,7 +963,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "填充vs描边含义图例。骨架，配合分类图使用。关键词: legend, fill, stroke",
+   "desc": "填充vs描边含义图例。骨架，配合分类图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -986,7 +986,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "节点大小-数值对应图例。骨架，配合气泡图/网络图使用。关键词: legend, node size, bubble",
+   "desc": "节点大小-数值对应图例。骨架，配合气泡图/网络图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1009,7 +1009,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "边宽-数值对应图例。骨架，配合网络图使用。关键词: legend, edge width, line weight",
+   "desc": "边宽-数值对应图例。骨架，配合网络图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1033,7 +1033,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "水平条形图空骨架，可填数据。虚线框为数据占位槽(无实际数值，长度仅为槽位形状)，填入数据后替换为实色条。关键词: skeleton, bar chart, horizontal",
+   "desc": "水平条形图空骨架，可填数据。虚线框为数据占位槽(无实际数值，长度仅为槽位形状)，填入数据后替换为实色条。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1057,7 +1057,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "垂直条形图空骨架，可填数据。虚线框为数据占位槽(无实际数值)，填入数据后替换为实色条。关键词: skeleton, bar chart, vertical",
+   "desc": "垂直条形图空骨架，可填数据。虚线框为数据占位槽(无实际数值)，填入数据后替换为实色条。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1080,7 +1080,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "堆叠条形图骨架(空骨架)。骨架，配合组分比较使用。关键词: skeleton, stacked bar, composition",
+   "desc": "堆叠条形图骨架(空骨架)。骨架，配合组分比较使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1103,7 +1103,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "分组条形图空骨架，可填数据。虚线框为两组数据的占位槽(无实际数值)，填入数据后替换为实色条。关键词: skeleton, grouped bar, comparison",
+   "desc": "分组条形图空骨架，可填数据。虚线框为两组数据的占位槽(无实际数值)，填入数据后替换为实色条。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1128,7 +1128,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "百分比堆积条形图骨架(空骨架)。骨架，配合百分比组分使用。关键词: skeleton, percentage stacked, 100%",
+   "desc": "百分比堆积条形图骨架(空骨架)。骨架，配合百分比组分使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1151,7 +1151,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "箱线图骨架(空骨架，可填数据)。骨架，配合分布比较使用。关键词: skeleton, boxplot, quartile, whisker",
+   "desc": "箱线图骨架(空骨架，可填数据)。骨架，配合分布比较使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1174,7 +1174,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "小提琴图骨架(空骨架)。骨架，配合密度分布使用。关键词: skeleton, violin, density, distribution",
+   "desc": "小提琴图骨架(空骨架)。骨架，配合密度分布使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1197,7 +1197,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "蜂群图骨架(空骨架)。骨架，配合个体数据点展示使用。关键词: skeleton, swarm, stripchart, jitter",
+   "desc": "蜂群图骨架(空骨架)。骨架，配合个体数据点展示使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1220,7 +1220,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "热图网格骨架(带行列标签位)。骨架，配合矩阵数据使用。关键词: skeleton, heatmap, matrix, grid",
+   "desc": "热图网格骨架(带行列标签位)。骨架，配合矩阵数据使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1246,7 +1246,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "柱状图带误差棒空骨架，可填数据。虚线框为数值占位槽，误差棒为示意(非实测)。关键词: skeleton, bar chart, error bar, mean",
+   "desc": "柱状图带误差棒空骨架，可填数据。虚线框为数值占位槽，误差棒为示意(非实测)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1270,7 +1270,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "散点图带对角参考线骨架(空骨架)。骨架，配合相关性展示使用。关键词: skeleton, scatter, diagonal, reference line",
+   "desc": "散点图带对角参考线骨架(空骨架)。骨架，配合相关性展示使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1295,7 +1295,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "维恩图2集合骨架(空骨架)。骨架，配合集合交并使用。关键词: skeleton, venn, intersection, 2-set",
+   "desc": "维恩图2集合骨架(空骨架)。骨架，配合集合交并使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1320,7 +1320,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "维恩图3集合骨架(空骨架)。骨架，配合三集合交并使用。关键词: skeleton, venn, intersection, 3-set",
+   "desc": "维恩图3集合骨架(空骨架)。骨架，配合三集合交并使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1343,7 +1343,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "UpSet 矩阵空骨架，可填数据。左侧为集合归属点阵，右侧虚线框为交集条占位槽(无实际数值)。关键词: skeleton, upset, matrix, intersection",
+   "desc": "UpSet 矩阵空骨架，可填数据。左侧为集合归属点阵，右侧虚线框为交集条占位槽(无实际数值)。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1367,7 +1367,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "矩形系统树骨架(空树)。骨架，配合系统发育树使用。关键词: skeleton, tree, rectangular, phylogeny",
+   "desc": "矩形系统树骨架(空树)。骨架，配合系统发育树使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1392,7 +1392,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "环形系统树骨架(空树)。骨架，配合环形系统发育树使用。关键词: skeleton, tree, circular, radial, phylogeny",
+   "desc": "环形系统树骨架(空树)。骨架，配合环形系统发育树使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1413,7 +1413,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "坐标轴骨架(带箭头)。骨架，配合通用图表使用。关键词: skeleton, axis, arrow",
+   "desc": "坐标轴骨架(带箭头)。骨架，配合通用图表使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1434,7 +1434,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "坐标轴骨架(带刻度)。骨架，配合通用图表使用。关键词: skeleton, axis, ticks",
+   "desc": "坐标轴骨架(带刻度)。骨架，配合通用图表使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1456,7 +1456,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "对数坐标轴骨架。骨架，配合对数数据使用。关键词: skeleton, axis, log, logarithmic",
+   "desc": "对数坐标轴骨架。骨架，配合对数数据使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1479,7 +1479,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "环形极坐标轴骨架。骨架，配合环形/玫瑰图使用。关键词: skeleton, polar, radial, circular axis",
+   "desc": "环形极坐标轴骨架。骨架，配合环形/玫瑰图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1500,7 +1500,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "方格网格底纹。骨架，配合图表背景使用。关键词: grid, square, background",
+   "desc": "方格网格底纹。骨架，配合图表背景使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1521,7 +1521,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "等距三角网格底纹。骨架，配合三角图/相图使用。关键词: grid, triangle, ternary",
+   "desc": "等距三角网格底纹。骨架，配合三角图/相图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1543,7 +1543,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "六边形蜂窝网格底纹。骨架，配合六边形分区使用。关键词: grid, hexagon, honeycomb",
+   "desc": "六边形蜂窝网格底纹。骨架，配合六边形分区使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1564,7 +1564,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "同心圆网格底纹。骨架，配合环形图使用。关键词: grid, concentric, circles",
+   "desc": "同心圆网格底纹。骨架，配合环形图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1585,7 +1585,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "放射网格底纹。骨架，配合放射图使用。关键词: grid, radial, spokes",
+   "desc": "放射网格底纹。骨架，配合放射图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1607,7 +1607,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "渐变墨底背景装饰。骨架，配合深色图版使用。关键词: background, gradient, ink, dark",
+   "desc": "渐变墨底背景装饰。骨架，配合深色图版使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1629,7 +1629,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "纸纹米底背景装饰。骨架，配合温暖色调图版使用。关键词: background, paper, cream, texture",
+   "desc": "纸纹米底背景装饰。骨架，配合温暖色调图版使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1653,7 +1653,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "六边形蜂窝淡纹背景装饰。骨架，配合科技感图版使用。关键词: background, hexagon, honeycomb, pattern",
+   "desc": "六边形蜂窝淡纹背景装饰。骨架，配合科技感图版使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1675,7 +1675,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "折角流程框。骨架，配合流程图使用。关键词: flow, elbow, connector, box",
+   "desc": "折角流程框。骨架，配合流程图使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1697,7 +1697,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "胶囊步骤框。骨架，配合流程步骤使用。关键词: flow, capsule, step, rounded",
+   "desc": "胶囊步骤框。骨架，配合流程步骤使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1722,7 +1722,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "圆角矩形框。骨架，配合通用标注使用。关键词: box, rounded rectangle, frame",
+   "desc": "圆角矩形框。骨架，配合通用标注使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1746,7 +1746,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "虚线分组框。骨架，配合分组标注使用。关键词: box, dashed, group, frame",
+   "desc": "虚线分组框。骨架，配合分组标注使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1766,7 +1766,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "括号线。骨架，配合分组标注使用。关键词: brace, bracket, grouping",
+   "desc": "括号线。骨架，配合分组标注使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1788,7 +1788,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "引线标注。骨架，配合注释使用。关键词: leader, annotation, callout",
+   "desc": "引线标注。骨架，配合注释使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1810,7 +1810,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "A4图版版心定位框(横版, 297×210mm, 长宽比≈1.414)。骨架，配合A4论文图版使用。关键词: frame, A4, layout, margin",
+   "desc": "A4图版版心定位框(横版, 297×210mm, 长宽比≈1.414)。骨架，配合A4论文图版使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1832,7 +1832,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "Letter图版版心定位框。骨架，配合Letter论文图版使用。关键词: frame, Letter, US, layout",
+   "desc": "Letter图版版心定位框。骨架，配合Letter论文图版使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1855,7 +1855,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "16:9幻灯片版心定位框。骨架，配合演示文稿使用。关键词: frame, 16:9, slide, presentation",
+   "desc": "16:9幻灯片版心定位框。骨架，配合演示文稿使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1877,7 +1877,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "对齐参考线网格。骨架，配合图版对齐使用。关键词: alignment, guides, grid",
+   "desc": "对齐参考线网格。骨架，配合图版对齐使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"
@@ -1899,7 +1899,7 @@
    "category": "10-figure-elements",
    "subdir": "figure-layout",
    "canvas": "0 0 100 100",
-   "desc": "间距量度尺(1/2/4 mm)。骨架，配合图版间距标注使用。关键词: spacing, ruler, mm, measurement",
+   "desc": "间距量度尺(1/2/4 mm)。骨架，配合图版间距标注使用。",
    "license": "CC-BY-4.0",
    "license_uri": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "ZengZichao (https://github.com/ZengZichao)"

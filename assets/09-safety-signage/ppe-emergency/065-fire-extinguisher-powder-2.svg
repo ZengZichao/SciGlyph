@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-fire-extinguisher-powder" data-cat="sf" data-spec="128"
-     data-tags="fire extinguisher,powder,pressure gauge,hose,handle" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">干粉灭火器 / Fire Extinguisher Powder</title>
+     data-id="sf-fire-extinguisher-powder" data-cat="09-safety-signage" data-spec="128"
+     data-tags="fire extinguisher,powder,pressure gauge,hose,handle,干粉灭火器,fire extinguisher powder,fire,extinguisher" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="干粉灭火器（实验室流程与设备）" data-name-en="Fire Extinguisher Powder (LabFlow)">
+  <title id="t">干粉灭火器（实验室流程与设备） / Fire Extinguisher Powder (LabFlow)</title>
   <desc id="d">干粉灭火器，压把、喷管、压力表、瓶体。</desc>
   <g id="body"><rect x="40" y="36" width="48" height="76" rx="8" fill="#E02020" stroke="none" data-ls="danger"/>
      <rect x="48" y="24" width="32" height="16" rx="4" fill="#33414F" stroke="none" data-ls="dark"/>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-figure-layout" role="img" aria-labelledby="t-50_skel_grouped d-50_skel_grouped" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-50_skel_grouped d-50_skel_grouped" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="10-figure-elements" data-series="atlas" data-name-zh="分组条形骨架" data-name-en="Grouped skeleton" data-tags="skeleton,grouped bar,comparison,分组条形骨架,grouped skeleton,grouped,skel">
   <title id="t-50_skel_grouped">分组条形骨架 / Grouped skeleton</title>
-  <desc id="d-50_skel_grouped">分组条形图空骨架，可填数据。虚线框为两组数据的占位槽(无实际数值)，填入数据后替换为实色条。关键词: skeleton, grouped bar, comparison</desc>
+  <desc id="d-50_skel_grouped">分组条形图空骨架，可填数据。虚线框为两组数据的占位槽(无实际数值)，填入数据后替换为实色条。</desc>
   <g id="layer-body" data-name="body">
     <line x1="15" y1="15" x2="15" y2="75" stroke="#1B2733" data-pp="ink" stroke-width="1.5" stroke-linecap="round"/>
     <line x1="15" y1="75" x2="90" y2="75" stroke="#1B2733" data-pp="ink" stroke-width="1.5" stroke-linecap="round"/>

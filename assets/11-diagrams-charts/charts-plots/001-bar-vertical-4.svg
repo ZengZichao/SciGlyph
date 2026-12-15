@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" data-name-zh="四柱竖条图" data-name-en="Bar Vertical 4" data-cat="charts-plots" aria-labelledby="t-01 d-01" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" data-name-zh="四柱竖条图" data-name-en="Bar Vertical 4" data-cat="11-diagrams-charts" aria-labelledby="t-01 d-01" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="bar,vertical,column,axis,四柱竖条图,bar vertical 4">
   <title id="t-01">四柱竖条图 / Bar Vertical 4</title>
   <desc id="d-01">展示四组数据的竖向柱状图</desc>
   <g id="g-01-四柱竖条图">

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" data-name-zh="不相交两组" data-name-en="disjoint-sets" data-cat="flowchart-logic" aria-labelledby="t-25 d-25" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" data-name-zh="不相交两组" data-name-en="Disjoint-Sets" data-cat="11-diagrams-charts" aria-labelledby="t-25 d-25" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="set,disjoint,不相交两组,disjoint-sets,sets">
   <title id="t-25">不相交两组 / Disjoint-Sets</title>
-  <desc id="d-25">不相交集合</desc>
+  <desc id="d-25">不相交集合；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-25-不相交两组">
     <circle cx="75" cy="80" r="40" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>
     <circle cx="165" cy="80" r="40" fill="#009E73" stroke="#1B2733" stroke-width="1.5" stroke-dasharray="6 3" data-drole="series-2"/>

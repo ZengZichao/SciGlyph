@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sf-first-aid-kit-box" data-cat="sf" data-spec="128"
-     data-tags="first aid kit,red cross,box,emergency,medical" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sf-first-aid-kit-box" data-cat="09-safety-signage" data-spec="128"
+     data-tags="first aid kit,red cross,box,emergency,medical,红十字急救箱,first aid kit box,first,aid,kit" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="红十字急救箱" data-name-en="First Aid Kit Box">
   <title id="t">红十字急救箱 / First Aid Kit Box</title>
   <desc id="d">急救箱，白底红十字标志，手提式。</desc>
   <g id="body"><rect x="16" y="28" width="96" height="72" rx="6" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-catalase d-catalase" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-catalase d-catalase" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="触酶" data-name-en="Catalase" data-tags="catalase,h2o2,bubbles,触酶">
   <title id="t-catalase">Catalase</title>
   <desc id="d-catalase">Catalase test with H2O2 producing O2 bubbles</desc>
   

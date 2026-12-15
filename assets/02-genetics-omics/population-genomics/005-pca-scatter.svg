@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-pca_scatter d-pca_scatter" class="pp-diagram pp-population-genomics" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-pca_scatter d-pca_scatter" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="PCA 散点图" data-name-en="PCA scatter with 95% ellipses" data-tags="pca,clustering,pca 散点图,pca scatter with 95% ellipses,scatter,with,ellipses">
   <title id="t-pca_scatter">PCA 散点图 / PCA scatter with 95% ellipses</title>
-  <desc id="d-pca_scatter">主成分分析散点图，两簇加重叠区域。schematic, not to scale. 关键词: PCA, clustering</desc>
+  <desc id="d-pca_scatter">主成分分析散点图，两簇加重叠区域。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="axes">

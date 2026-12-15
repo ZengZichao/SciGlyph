@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="UML自消息箭头" data-name-en="uml self message" data-cat="arrows-connectors" aria-labelledby="t-51 d-51" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="UML自消息箭头" data-name-en="Uml Self Message" data-cat="10-figure-elements" aria-labelledby="t-51 d-51" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="uml,self,message,recursive,uml自消息箭头,uml self message">
   <title id="t-51">UML自消息箭头 / Uml Self Message</title>
   <desc id="d-51">UML对象自调用消息箭头</desc>
   <g id="g-51-UML自消息箭头">

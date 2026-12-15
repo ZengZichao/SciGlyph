@@ -11,6 +11,7 @@ CJK 字体链 / 字号下限 / 标签零重叠 / 安全标志对称 / 画布一�
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import re
 import sys
@@ -207,16 +208,37 @@ def check_manifests(fails):
     manifest_files = set()
     en_refs = set()
     n_items = 0
+    disk_total = 0
+    names_zh = Counter()
+    names_en = Counter()
+    cat_ids = set()
     for catman in top["categories"]:
         cdir = ASSETS / catman["id"]
+        if catman["id"] in cat_ids:
+            fails.append(f"manifest: 大类重复 {catman['id']}")
+        cat_ids.add(catman["id"])
         cm = load_json(cdir / "manifest.json")
         ndisk = len([p for p in cdir.rglob("*.svg") if not p.name.endswith(".en.svg")])
+        disk_total += ndisk
         if cm.get("count") != ndisk:
             fails.append(f"manifest: {catman['id']} count {cm.get('count')} 与磁盘主素材 {ndisk} 不符")
+        if catman.get("count") != ndisk:
+            fails.append(f"manifest: 顶层 categories 中 {catman['id']} count "
+                         f"{catman.get('count')} 与磁盘主素材 {ndisk} 不符")
         for sub in cm["subdirs"]:
-            sm = load_json(cdir / sub["id"] / "manifest.json")
+            sdir = cdir / sub["id"]
+            sm = load_json(sdir / "manifest.json")
+            sub_disk = len([p for p in sdir.glob("*.svg") if not p.name.endswith(".en.svg")])
+            if sub.get("count") != len(sm["items"]):
+                fails.append(f"manifest: {catman['id']}/{sub['id']} count {sub.get('count')} "
+                             f"与条目 {len(sm['items'])} 不符")
+            if sub.get("count") != sub_disk:
+                fails.append(f"manifest: {catman['id']}/{sub['id']} count {sub.get('count')} "
+                             f"与磁盘主素材 {sub_disk} 不符")
             for it in sm["items"]:
                 n_items += 1
+                names_zh[it.get("name_zh", "")] += 1
+                names_en[it.get("name_en", "")] += 1
                 for k in REQUIRED_ITEM_FIELDS:
                     v = it.get(k)
                     if v is None or v == "" or (k == "tags" and len(v) < 3):
@@ -235,6 +257,14 @@ def check_manifests(fails):
                         fails.append(f"manifest: {who} 的 {fld} 含复核批注残留 {val[:40]!r}")
                     if fld == "name_zh" and re.search(r"\s->\s", val):
                         fails.append(f"manifest: {who} 的 name_zh 含未落盘的改名字段 {val[:40]!r}")
+                desc = (it.get("desc") or "").strip()
+                who = f"{sm['category']}/{sm['subdir']}/{it.get('file')}"
+                if not CJK_IN_EN.search(desc):
+                    fails.append(f"manifest: {who} 的 desc 不含中文 {desc[:40]!r}")
+                if re.search(r"(?:关键词|Keywords)\s*[:：]", desc):
+                    fails.append(f"manifest: {who} 的 desc 含关键词残留")
+                if len(desc) < 10:
+                    fails.append(f"manifest: {who} 的 desc 少于 10 字 {desc!r}")
                 fp = cdir / sub["id"] / it["file"]
                 if not fp.exists():
                     fails.append(f"manifest: 条目文件不存在 {fp.relative_to(ASSETS)}")
@@ -244,6 +274,16 @@ def check_manifests(fails):
                     if not ep.exists():
                         fails.append(f"manifest: en 配对不存在 {ep.relative_to(ASSETS)}")
                     en_refs.add(str(ep.relative_to(ASSETS)))
+    if top.get("total") != disk_total:
+        fails.append(f"manifest: 顶层 total {top.get('total')} 与磁盘主素材 {disk_total} 不符")
+    if top.get("total") != n_items:
+        fails.append(f"manifest: 顶层 total {top.get('total')} 与条目 {n_items} 不符")
+    for name, c in names_zh.items():
+        if c > 1:
+            fails.append(f"manifest: 展示名 name_zh 全库重名 {name!r} ×{c}")
+    for name, c in names_en.items():
+        if c > 1:
+            fails.append(f"manifest: 展示名 name_en 全库重名 {name!r} ×{c}")
     for p in ASSETS.rglob("*.svg"):
         rel = str(p.relative_to(ASSETS))
         if rel in manifest_files or rel in en_refs:
@@ -292,6 +332,28 @@ def check_specs(fails):
                 d = (it.get("desc") or "").strip()
                 if len(d) < 5 or d in DESC_PLACEHOLDER:
                     fails.append(f"描述 {who}: 过短或为占位 {d!r}")
+                mdesc = re.search(r"<desc[^>]*>(.*?)</desc>", raw, re.S)
+                svg_desc = html.unescape(mdesc.group(1)) if mdesc else ""
+                norm = lambda s: re.sub(r"\s+", " ", s).strip()  # noqa: E731
+                if norm(svg_desc) != norm(d):
+                    fails.append(f"描述 {who}: SVG <desc> 与 manifest.desc 不一致 "
+                                 f"({norm(svg_desc)[:40]!r} != {norm(d)[:40]!r})")
+                attrs = dict(re.findall(r'([\w:-]+)="([^"]*)"', _root_tag(raw)))
+                attrs = {k: html.unescape(v) for k, v in attrs.items()}
+                if attrs.get("data-cat") != it.get("category"):
+                    fails.append(f"元数据 {who}: data-cat={attrs.get('data-cat')!r} "
+                                 f"!= {it.get('category')!r}")
+                if attrs.get("data-series") != it.get("series"):
+                    fails.append(f"元数据 {who}: data-series={attrs.get('data-series')!r} "
+                                 f"!= {it.get('series')!r}")
+                if f"sciglyph-{it.get('series')}" not in (attrs.get("class") or "").split():
+                    fails.append(f"元数据 {who}: class 缺 sciglyph-{it.get('series')}")
+                if attrs.get("data-name-zh") != it.get("name_zh"):
+                    fails.append(f"元数据 {who}: data-name-zh 与 manifest 不一致")
+                if attrs.get("data-name-en") != it.get("name_en"):
+                    fails.append(f"元数据 {who}: data-name-en 与 manifest 不一致")
+                if attrs.get("data-tags") != ",".join(it.get("tags") or []):
+                    fails.append(f"元数据 {who}: data-tags 与 manifest.tags 不一致")
                 if it.get("format") == "icon":
                     if "currentColor" not in raw:
                         fails.append(f"图标规范 {who}: 主墨色未使用 currentColor")
@@ -406,7 +468,7 @@ def main(argv=None):
     if args.list:
         for cat in cats:
             subs = sorted(d.name for d in (ASSETS / cat).iterdir() if d.is_dir())
-            n = len(list((ASSETS / cat).rglob("*.svg")))
+            n = len([p for p in (ASSETS / cat).rglob("*.svg") if not p.name.endswith(".en.svg")])
             print(f"  {cat}: {n} 素材 · {len(subs)} 子目录")
     if fails:
         uniq = Counter(fails)

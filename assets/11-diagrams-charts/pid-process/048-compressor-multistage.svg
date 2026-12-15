@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="uo-compressor-multistage" data-cat="uo" data-spec="128"
-     data-tags="compressor,multistage,intercooler,gas" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="uo-compressor-multistage" data-cat="11-diagrams-charts" data-spec="128"
+     data-tags="compressor,multistage,intercooler,gas,多级压缩机,multistage compressor" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="多级压缩机" data-name-en="Multistage Compressor">
   <title id="t">多级压缩机 / Multistage Compressor</title>
   <desc id="d">多级压缩机：气体自左侧入口进入第一级，经级间冷却器后再压缩，由右侧出口排出；蓝三角为流向箭头。</desc>
   <g id="body">

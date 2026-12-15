@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-methods" role="img" aria-labelledby="t-cfu_count d-cfu_count" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-cfu_count d-cfu_count" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="CFU计数" data-name-en="Plate Count" data-tags="cfu,colony forming units,viable count,spread plate,serial dilution,cfu计数,plate count,plate,count">
   <title id="t-cfu_count">CFU计数 / Plate Count</title>
-  <desc id="d-cfu_count">平板菌落计数法: 统计可培养菌落数计算CFU/mL。关键词: CFU, colony forming units, viable count, spread plate, serial dilution</desc>
+  <desc id="d-cfu_count">平板菌落计数法: 统计可培养菌落数计算CFU/mL。</desc>
   <g id="layer-body" data-name="body">
     <circle cx="50" cy="45" r="28" fill="#F4F1EA" stroke="#1B2733" stroke-width="1.5" data-pp="bg"/>
     <circle cx="35" cy="35" r="3" fill="#2E86AB" data-pp="bacteria"/>

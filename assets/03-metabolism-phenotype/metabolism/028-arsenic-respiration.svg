@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"
-     class="pp-icon pp-metabolism" role="img" aria-labelledby="t-28_arsenic_respiration d-28_arsenic_respiration" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-28_arsenic_respiration d-28_arsenic_respiration" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="砷呼吸" data-name-en="Arsenic Respiration" data-tags="arsenic,arra,aio,arsc,arsenate respiration,砷呼吸,arsenic respiration,respiration">
   <title id="t-28_arsenic_respiration">砷呼吸 / Arsenic Respiration</title>
-  <desc id="d-28_arsenic_respiration">呼吸型As(V)还原(arrA，产能)或As(III)氧化(aio/aro)；arsC/arsA为脱毒模块(不产能)。厌氧呼吸以As(V)为电子受体。关键词: arsenic, arrA, aio, arsC, arsenate respiration</desc>
+  <desc id="d-28_arsenic_respiration">呼吸型As(V)还原(arrA，产能)或As(III)氧化(aio/aro)；arsC/arsA为脱毒模块(不产能)。厌氧呼吸以As(V)为电子受体。</desc>
   <defs>
     <marker id="pp28__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink"/>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="不等边三角形" data-name-en="Scalene Triangle" data-cat="geometry-math" aria-labelledby="t-01 d-01" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" data-name-zh="不等边三角形" data-name-en="Scalene Triangle" data-cat="10-figure-elements" aria-labelledby="t-01 d-01" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="triangle,scalene,geometry,不等边三角形,scalene triangle">
   <title id="t-01">不等边三角形 / Scalene Triangle</title>
   <desc id="d-01">展示三边不等的三角形</desc>
   <g id="g-01-不等边三角形">

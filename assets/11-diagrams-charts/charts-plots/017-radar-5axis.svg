@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" data-name-zh="雷达图" data-name-en="Radar 5 Axis" data-cat="charts-plots" aria-labelledby="t-17 d-17" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" data-name-zh="雷达图" data-name-en="Radar 5 Axis" data-cat="11-diagrams-charts" aria-labelledby="t-17 d-17" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="radar,spider,five,雷达图,radar 5 axis,axis,5axis">
   <title id="t-17">雷达图 / Radar 5 Axis</title>
-  <desc id="d-17">五轴雷达图</desc>
+  <desc id="d-17">五轴雷达图；图示语法·流程与图表 · 图表与绘图类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-17-雷达图">
     <polygon points="120.0,92.0 146.7,111.3 136.5,142.7 103.5,142.7 93.3,111.3" fill="none" stroke="#E8EDF2" stroke-width="0.75"/>
     <polygon points="120.0,63.9 173.4,102.7 153.0,165.4 87.0,165.4 66.6,102.7" fill="none" stroke="#E8EDF2" stroke-width="0.75"/>

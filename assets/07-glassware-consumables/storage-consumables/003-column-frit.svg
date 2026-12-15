@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="cs-column-frit" data-cat="cs" data-spec="128"
-     data-tags="column,frit,sintered,disc,porous,chromatography" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="cs-column-frit" data-cat="07-glassware-consumables" data-spec="128"
+     data-tags="column,frit,sintered,disc,porous,chromatography,筛板(烧结垫),column frit (sintered disc)" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="筛板(烧结垫)" data-name-en="Column Frit (Sintered Disc)">
   <title id="t">筛板(烧结垫) / Column Frit (Sintered Disc)</title>
   <desc id="d">色谱柱筛板/烧结垫，多孔烧结材料。</desc>
   <g id="body"><path d="M30 44 L30 84 Q30 90 36 90 L92 90 Q98 90 98 84 L98 44 Q98 38 92 38 L36 38 Q30 38 30 44 Z" fill="#FFFFFF" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="fill" data-ls-stroke="stroke"/></g>

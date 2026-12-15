@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" data-name-zh="三级金字塔" data-name-en="pyramid-3level" data-cat="flowchart-logic" aria-labelledby="t-30 d-30" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" data-name-zh="三级金字塔" data-name-en="Pyramid-3Level" data-cat="11-diagrams-charts" aria-labelledby="t-30 d-30" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="hierarchy,pyramid,三级金字塔,pyramid-3level,3level">
   <title id="t-30">三级金字塔 / Pyramid-3Level</title>
-  <desc id="d-30">三级层次金字塔</desc>
+  <desc id="d-30">三级层次金字塔；图示语法·流程与图表 · 流程图语法类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-30-三级金字塔">
     <polygon points="120,15 200,140 40,140" fill="#E8EDF2" stroke="#1B2733" stroke-width="1.5"/>
     <polygon points="120,15 146.7,56.7 93.3,56.7" fill="#0072B2" stroke="#1B2733" stroke-width="1.5" data-drole="series-1"/>

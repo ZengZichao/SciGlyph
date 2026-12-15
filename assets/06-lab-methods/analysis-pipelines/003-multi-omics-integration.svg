@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     class="pp-diagram pp-workflow" role="img" aria-labelledby="t-03_multi_omics_integration d-03_multi_omics_integration" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-03_multi_omics_integration d-03_multi_omics_integration" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="06-lab-methods" data-series="atlas" data-name-zh="多组学整合流程" data-name-en="Multi-Omics Integration" data-tags="bioinformatics workflow,multi omics integration,multi-omics,trinity,salmon,maxquant,metaboanalyst,mixomics,metagenomics,dna">
   <title id="t-03_multi_omics_integration">多组学整合流程 / Multi-Omics Integration</title>
-  <desc id="d-03_multi_omics_integration">骨架流程：宏基因组+宏转录组+宏蛋白组+代谢组四组学联用整合分析。工具：Trinity/Salmon(宏转录组), MaxQuant, MetaboAnalyst, mixOmics。输入：各组学数据矩阵；输出：整合通路图、关联网络。 关键词: bioinformatics workflow, multi omics integration, Multi-Omics, Trinity, Salmon, MaxQuant, MetaboAnalyst, mixOmics, Metagenomics, DNA, skeleton template</desc>
+  <desc id="d-03_multi_omics_integration">骨架流程：宏基因组+宏转录组+宏蛋白组+代谢组四组学联用整合分析。工具：Trinity/Salmon(宏转录组), MaxQuant, MetaboAnalyst, mixOmics。输入：各组学数据矩阵；输出：整合通路图、关联网络。</desc>
 <defs>
   <marker id="pp03__arrow" viewBox="0 0 10 10" refX="9" refY="5"
           markerWidth="6" markerHeight="6" orient="auto-start-reverse">

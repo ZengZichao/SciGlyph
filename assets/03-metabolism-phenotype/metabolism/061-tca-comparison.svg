@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="pp-icon pp-metabolism" role="img" aria-labelledby="t-61_tca_comparison d-61_tca_comparison" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-61_tca_comparison d-61_tca_comparison" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="03-metabolism-phenotype" data-series="atlas" data-name-zh="TCA方向对比" data-name-en="TCA Cycle Direction Comparison" data-tags="tca,rtca,direction,oxidative vs reductive,tca方向对比,tca cycle direction comparison,cycle,comparison">
   <title id="t-61_tca_comparison">TCA方向对比 / TCA Cycle Direction Comparison</title>
-  <desc id="d-61_tca_comparison">好氧TCA(顺时针,氧化,产NADH) vs 还原性rTCA(逆时针,固定CO₂)。关键酶方向不同。关键词: TCA, rTCA, direction, oxidative vs reductive</desc>
+  <desc id="d-61_tca_comparison">好氧TCA(顺时针,氧化,产NADH) vs 还原性rTCA(逆时针,固定CO₂)。关键酶方向不同。</desc>
   <defs>
     <marker id="pp61__ar" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L5,2.5 L0,5 z" fill="#1B2733" data-pp="ink" />

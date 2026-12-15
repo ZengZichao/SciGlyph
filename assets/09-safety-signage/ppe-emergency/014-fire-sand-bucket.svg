@@ -1,6 +1,6 @@
-<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg width="24" aria-labelledby="t d" role="img" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-icon24" data-cat="09-safety-signage" data-series="icon24" data-name-zh="消防砂桶" data-name-en="Fire Sand Bucket" data-tags="消防砂桶,fire sand bucket,fire,sand,bucket">
   <title id="t">消防砂桶 / Fire Sand Bucket</title>
-  <desc id="d">桶+铁锹+砂面虚线</desc>
+  <desc id="d">桶+铁锹+砂面虚线；安全·防护与标识 · 防护与应急类24×24 线性图标素材，用于科研图版示意。</desc>
   <path d="M6 8 L7 20 Q7 21 8 21 L16 21 Q17 21 17 20 L18 8"/>
   <line x1="6" y1="8" x2="18" y2="8"/>
   <ellipse cx="12" cy="8" rx="6" ry="1.5"/>

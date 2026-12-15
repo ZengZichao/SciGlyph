@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
      role="img" aria-labelledby="t d"
-     data-id="sp-crusher-grinder-mill" data-cat="sp" data-spec="128"
-     data-tags="crusher,grinder,mill,planetary,ball-mill" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="sp-crusher-grinder-mill" data-cat="08-instruments-apparatus" data-spec="128"
+     data-tags="crusher,grinder,mill,planetary,ball-mill,行星式球磨机,planetary ball mill / grinder,ball" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="行星式球磨机" data-name-en="Planetary Ball Mill / Grinder">
   <title id="t">行星式球磨机 / Planetary Ball Mill / Grinder</title>
   <desc id="d">行星式球磨机/研磨机，带研磨罐和球</desc>
   <g id="body"><circle cx="64" cy="64" r="44" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke"/>

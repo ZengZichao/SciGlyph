@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="斜线树" data-name-en="Slanted cladogram" data-cat="04-phylo" data-tags="斜线树,45度,分支长度,斜边,slanted" aria-labelledby="t-02-slanted-tree d-02-slanted-tree" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" font-family="Inter,Helvetica,Arial,sans-serif" role="img" data-name-zh="斜线树" data-name-en="Slanted cladogram" data-cat="04-phylogeny-evolution" data-tags="斜线树,45度,分支长度,斜边,slanted,slanted cladogram,cladogram,tree" aria-labelledby="t-02-slanted-tree d-02-slanted-tree" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-classic" data-series="classic">
   <title id="t-02-slanted-tree">斜线树 / Slanted cladogram</title>
   <desc id="d-02-slanted-tree">各分支由水平段加 45° 斜线构成，斜边的水平与垂直投影相等，属不表达分支长度的斜线支序图画法</desc>
   <g stroke-linecap="round" stroke-linejoin="round">

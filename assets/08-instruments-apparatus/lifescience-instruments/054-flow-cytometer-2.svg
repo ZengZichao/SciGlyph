@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="t d" data-id="ls-flow-cytometer" data-cat="ls" data-spec="128" data-tags="flow,cytometer,laser,scatter,fluorescence,facs,cell,analysis" data-license="CC-BY-4.0" data-copyright="ZengZichao">
-  <title id="t">流式细胞仪 / Flow Cytometer</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="t d" data-id="ls-flow-cytometer" data-cat="08-instruments-apparatus" data-spec="128" data-tags="flow,cytometer,laser,scatter,fluorescence,facs,cell,analysis,流式细胞仪,flow cytometer" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="流式细胞仪（实验室流程与设备）" data-name-en="Flow Cytometer (LabFlow)">
+  <title id="t">流式细胞仪（实验室流程与设备） / Flow Cytometer (LabFlow)</title>
   <desc id="d">流式细胞仪：液流系统、激光激发、散射光/荧光检测。</desc>
   <g id="body">
     <rect x="10" y="14" width="108" height="98" rx="5" fill="#E8EDF2" stroke="#1B2733" stroke-linejoin="round" stroke-width="2.5" data-ls="body" data-ls-stroke="stroke" />

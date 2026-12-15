@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400"
-     role="img" aria-labelledby="t-genome_dotplot d-genome_dotplot" class="pp-diagram pp-comparative" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     role="img" aria-labelledby="t-genome_dotplot d-genome_dotplot" class="sciglyph sciglyph-atlas" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="基因组比对点阵" data-name-en="Genome alignment dotplot" data-tags="dotplot,alignment,comparison,基因组比对点阵,genome alignment dotplot,genome">
   <title id="t-genome_dotplot">基因组比对点阵 / Genome alignment dotplot</title>
-  <desc id="d-genome_dotplot">基因组比对点阵图。schematic, not to scale. 关键词: dotplot, alignment, comparison</desc>
+  <desc id="d-genome_dotplot">基因组比对点阵图。schematic, not to scale.</desc>
   
 <g data-name="background"><rect x="0" y="0" width="600" height="400" fill="#F4F1EA" data-pp="bg"/></g>
 <g data-name="axes">

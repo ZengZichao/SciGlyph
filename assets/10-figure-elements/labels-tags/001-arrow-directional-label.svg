@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="0 0 160 96"
      role="img" aria-labelledby="t d"
-     data-id="lb-arrow-directional-label" data-cat="lb" data-spec="160"
-     data-tags="arrow,directional,label,indicator,flow" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+     data-id="lb-arrow-directional-label" data-cat="10-figure-elements" data-spec="160"
+     data-tags="arrow,directional,label,indicator,flow,带方向箭头指示标签,arrow directional label" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-labflow" data-series="labflow" data-name-zh="带方向箭头指示标签" data-name-en="Arrow Directional Label">
   <title id="t">带方向箭头指示标签 / Arrow Directional Label</title>
   <desc id="d">带方向箭头指示标签。</desc>
   <g id="body">

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="称量纸" data-name-en="weighing boat" data-cat="lab-equipment" aria-labelledby="t-36 d-36" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" role="img" data-name-zh="称量纸" data-name-en="Weighing Boat" data-cat="07-glassware-consumables" aria-labelledby="t-36 d-36" data-license="CC-BY-4.0" data-copyright="ZengZichao" class="sciglyph sciglyph-primitives" data-series="primitives" data-tags="称量纸,weighing,称量,承载,weighing_boat,boat">
   <title id="t-36">称量纸 / Weighing Boat</title>
-  <desc id="d-36">承载样品进行称量</desc>
+  <desc id="d-36">承载样品进行称量；器皿·耗材与通用器材 · 通用器材类科研通用图元素材，用于科研图版示意。</desc>
   <g id="g-36-称量纸">
     <path d="M 20 20 L 15 55 L 105 55 L 100 20 Z" fill="#FFFFFF" stroke="#1B2733" stroke-width="1.5" stroke-linejoin="round"/>
     <line x1="20" y1="20" x2="15" y2="15" stroke="#1B2733" stroke-width="0.75"/>

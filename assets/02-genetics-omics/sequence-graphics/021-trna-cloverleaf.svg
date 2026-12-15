@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" class="pp-diagram pp-sequence-graphics" role="img" aria-labelledby="t-trna_cloverleaf d-trna_cloverleaf" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-trna_cloverleaf d-trna_cloverleaf" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="02-genetics-omics" data-series="atlas" data-name-zh="tRNA 三叶草二级结构" data-name-en="tRNA Cloverleaf Secondary Structure" data-tags="trna,cloverleaf,anticodon,amino acid,trna 三叶草二级结构,trna cloverleaf secondary structure,secondary,structure">
   <title id="t-trna_cloverleaf">tRNA 三叶草二级结构 / tRNA Cloverleaf Secondary Structure</title>
-  <desc id="d-trna_cloverleaf">tRNA 三叶草二级结构：接受臂、D 臂、反密码子臂、TΨC 臂。关键词: tRNA, cloverleaf, anticodon, amino acid</desc>
+  <desc id="d-trna_cloverleaf">tRNA 三叶草二级结构：接受臂、D 臂、反密码子臂、TΨC 臂。</desc>
   <g data-name="body">
     <rect x="0" y="0" width="400" height="400" fill="#F4F1EA" data-pp="bg" />
     <text x="200" y="25" text-anchor="middle" font-size="13" font-family="Inter,Helvetica,Arial,sans-serif" fill="#1B2733" data-pp="ink" font-weight="bold">tRNA Cloverleaf</text>

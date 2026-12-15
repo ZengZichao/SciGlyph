@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="pp-diagram pp-evolution-process" role="img" aria-labelledby="t-stabilizing_selection d-stabilizing_selection" data-license="CC-BY-4.0" data-copyright="ZengZichao">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" class="sciglyph sciglyph-atlas" role="img" aria-labelledby="t-stabilizing_selection d-stabilizing_selection" data-license="CC-BY-4.0" data-copyright="ZengZichao" data-cat="04-phylogeny-evolution" data-series="atlas" data-name-zh="稳定选择" data-name-en="Stabilizing Selection" data-tags="stabilizing,selection,intermediate,fitness peak,稳定选择,stabilizing selection">
 <title id="t-stabilizing_selection">Stabilizing Selection</title>
-<desc id="d-stabilizing_selection">Intermediate phenotypes have the highest fitness; both extremes are suppressed and the distribution narrows. Keywords: stabilizing selection, intermediate, fitness peak</desc>
+<desc id="d-stabilizing_selection">Intermediate phenotypes have the highest fitness; both extremes are suppressed and the distribution narrows.</desc>
 <defs>
 <marker id="pp14__ar_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
 <path d="M0,1 L9,5 L0,9 z" fill="#C42D2D" data-pp="alert"/>

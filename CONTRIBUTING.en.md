@@ -17,7 +17,7 @@
 ## 1. Environment
 
 - **Python 3**: every gate uses the standard library only, with no third-party dependency.
-- **Optional rendering deps**: `pip install -r requirements-dev.txt` (cairosvg / Pillow), only for rendering tools.
+- **Optional rendering deps**: `pip install -r requirements-dev.txt` (cairosvg / Pillow), only for the preview tools under `tools/optional/`; run `npm run previews` to rebuild the preview images.
 - **Optional Node**: Node ≥ 18 and `npm i -D jsdom`, only for gallery interaction tests (`tools/reorg/gallery.test.mjs`).
 
 ## 2. Adding or editing assets
@@ -62,7 +62,7 @@
 - One concern per commit; a one-line message states the scope, e.g. `assets(08): add 012-centrifuge`.
 - In the PR description list the scope, the `check_repo.py` result, whether a new `.en.svg` was added and whether docs were regenerated.
 - For new assets, cite the scientific basis (textbook, paper or standard) so reviewers can verify.
-- **Never edit generated artifacts by hand**: `index.html`, `site/`, `README*`, `assets/*/SPEC*`, `DEPLOY*`, `NOTICE*` and `CITATION.cff` are generated — change the generator and re-run it.
+- **Never edit generated artifacts by hand**: `index.html`, `site/`, `README*`, `assets/*/SPEC*`, `DEPLOY*`, `NOTICE*`, `SECURITY*`, `CHANGELOG*` and `CITATION.cff` are generated — change the generator and re-run it.
 
 ## Related documents
 
@@ -71,4 +71,6 @@
 - Per-category SPEC: `assets/01..12-*/SPEC.md` and `SPEC.en.md`
 - [CONTRIBUTING.en.md](CONTRIBUTING.en.md) / [CONTRIBUTING.md](CONTRIBUTING.md) — naming, hard SVG rules and quality gates
 - [DEPLOY.en.md](DEPLOY.en.md) / [DEPLOY.md](DEPLOY.md) — GitHub Pages deployment and post-publish checks
+- [SECURITY.en.md](SECURITY.en.md) / [SECURITY.md](SECURITY.md) — private vulnerability reporting
+- [CHANGELOG.en.md](CHANGELOG.en.md) / [CHANGELOG.md](CHANGELOG.md) — date-based change log
 - [CITATION.cff](CITATION.cff) — citation metadata; [NOTICE.en.md](NOTICE.en.md) / [NOTICE](NOTICE) — licensing and AI notice

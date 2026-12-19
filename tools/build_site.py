@@ -20,7 +20,9 @@ PUBLISH_FILES = ["LICENSE", "LICENSE.md", "LICENSE-ASSETS", "NOTICE", "NOTICE.en
                  "CITATION.cff", "README.md", "README.en.md",
                  "README-SERIES.md", "README-SERIES.en.md",
                  "CONTRIBUTING.md", "CONTRIBUTING.en.md",
-                 "DEPLOY.md", "DEPLOY.en.md"]
+                 "DEPLOY.md", "DEPLOY.en.md",
+                 "SECURITY.md", "SECURITY.en.md",
+                 "CHANGELOG.md", "CHANGELOG.en.md"]
 
 
 def assemble(dst: Path) -> tuple[int, int]:

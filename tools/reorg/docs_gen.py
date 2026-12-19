@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""P4 文档双语生成器：README / README-SERIES / 12×SPEC / CONTRIBUTING / DEPLOY / NOTICE / CITATION.cff。
+"""P4 文档双语生成器：README / README-SERIES / 12×SPEC / CONTRIBUTING / DEPLOY / NOTICE / SECURITY / CHANGELOG / CITATION.cff。
 
 全部文档由同一份数据（各级 manifest.json）渲染，中英两版结构、章节与数字一一对等。
 产物请勿手工修改：改文档就改本脚本后重新生成。
@@ -112,6 +112,7 @@ PUBLISH_FILES = [
     "LICENSE", "LICENSE.md", "LICENSE-ASSETS", "NOTICE", "NOTICE.en.md", "CITATION.cff",
     "README.md", "README.en.md", "README-SERIES.md", "README-SERIES.en.md",
     "CONTRIBUTING.md", "CONTRIBUTING.en.md", "DEPLOY.md", "DEPLOY.en.md",
+    "SECURITY.md", "SECURITY.en.md", "CHANGELOG.md", "CHANGELOG.en.md",
 ]
 
 
@@ -179,6 +180,8 @@ def related_docs(up, is_zh):
             f"- {spec}",
             f"- [CONTRIBUTING.md]({up}CONTRIBUTING.md) / [CONTRIBUTING.en.md]({up}CONTRIBUTING.en.md) — 命名、SVG 硬性要求与质检闸门",
             f"- [DEPLOY.md]({up}DEPLOY.md) / [DEPLOY.en.md]({up}DEPLOY.en.md) — GitHub Pages 部署与发布后自检",
+            f"- [SECURITY.md]({up}SECURITY.md) / [SECURITY.en.md]({up}SECURITY.en.md) — 漏洞私密报告渠道",
+            f"- [CHANGELOG.md]({up}CHANGELOG.md) / [CHANGELOG.en.md]({up}CHANGELOG.en.md) — 按日期的变更记录",
             f"- [CITATION.cff]({up}CITATION.cff) — 引用元数据；[NOTICE]({up}NOTICE) / [NOTICE.en.md]({up}NOTICE.en.md) — 许可与 AI 生成声明",
             "",
         ]
@@ -191,6 +194,8 @@ def related_docs(up, is_zh):
         f"- {spec}",
         f"- [CONTRIBUTING.en.md]({up}CONTRIBUTING.en.md) / [CONTRIBUTING.md]({up}CONTRIBUTING.md) — naming, hard SVG rules and quality gates",
         f"- [DEPLOY.en.md]({up}DEPLOY.en.md) / [DEPLOY.md]({up}DEPLOY.md) — GitHub Pages deployment and post-publish checks",
+        f"- [SECURITY.en.md]({up}SECURITY.en.md) / [SECURITY.md]({up}SECURITY.md) — private vulnerability reporting",
+        f"- [CHANGELOG.en.md]({up}CHANGELOG.en.md) / [CHANGELOG.md]({up}CHANGELOG.md) — date-based change log",
         f"- [CITATION.cff]({up}CITATION.cff) — citation metadata; [NOTICE.en.md]({up}NOTICE.en.md) / [NOTICE]({up}NOTICE) — licensing and AI notice",
         "",
     ]
@@ -246,9 +251,10 @@ def build_readme(rows, total, fmt, en_n):
     zh.append("|---|---|")
     zh.append("| `python3 tools/check_repo.py` | 素材总闸门：结构、命名、manifest、SVG 安全、许可、字体链、字号下限、标签零重叠、文字出画、可渲染性、安全标志对称、zh-en 配对 |")
     zh.append("| `python3 tools/check_site.py` | 画廊一致性：`index.html` 内联数据与 `assets/`、manifest 一一对应，且页面自包含 |")
-    zh.append("| `python3 tools/reorg/docs_gen.py` | 统一生成全部文档（README / README-SERIES / 12×SPEC / CONTRIBUTING / DEPLOY / NOTICE / CITATION）；产物请勿手工修改 |")
+    zh.append("| `python3 tools/reorg/docs_gen.py` | 统一生成全部文档（README / README-SERIES / 12×SPEC / CONTRIBUTING / DEPLOY / NOTICE / SECURITY / CHANGELOG / CITATION）；产物请勿手工修改 |")
     zh.append("")
-    zh.append("> 渲染预览图还需安装 `requirements-dev.txt` 中的依赖（cairosvg、Pillow）；画廊交互测试需 Node ≥ 18 与 jsdom。\n")
+    zh.append("> 渲染预览图还需安装 `requirements-dev.txt` 中的依赖（cairosvg、Pillow），然后运行 "
+              "`npm run previews`（`tools/optional/` 下的可选工具）；画廊交互测试需 Node ≥ 18 与 jsdom。\n")
     zh.append("## 目录结构\n")
     zh.append("```")
     zh.append("SciGlyph/")
@@ -260,9 +266,11 @@ def build_readme(rows, total, fmt, en_n):
     zh.append("├── tools/                   # 质检、构建与文档生成")
     zh.append("│   ├── check_repo.py        # 素材总闸门")
     zh.append("│   ├── check_site.py        # 画廊与素材一致性")
-    zh.append("│   └── reorg/               # 画廊、预览、文档与迁移工具")
+    zh.append("│   ├── optional/            # 可选渲染工具（缩略图与预览图重建）")
+    zh.append("│   └── reorg/               # 画廊与文档生成工具")
     zh.append("├── README.md / README.en.md / README-SERIES.md / README-SERIES.en.md")
     zh.append("├── CONTRIBUTING.md / CONTRIBUTING.en.md / DEPLOY.md / DEPLOY.en.md")
+    zh.append("├── SECURITY.md / SECURITY.en.md / CHANGELOG.md / CHANGELOG.en.md")
     zh.append("├── CITATION.cff / NOTICE / NOTICE.en.md")
     zh.append("└── LICENSE (MIT) / LICENSE-ASSETS (CC BY 4.0) / LICENSE.md (许可总纲)")
     zh.append("```\n")
@@ -274,6 +282,8 @@ def build_readme(rows, total, fmt, en_n):
     zh.append(f"| [assets/{rows[0][0]}/SPEC.md](assets/{rows[0][0]}/SPEC.md) 等 12 份 / `SPEC.en.md` | 各学科大类的子目录构成、画风与形态分布、科学口径 |")
     zh.append("| [CONTRIBUTING.md](CONTRIBUTING.md) / [CONTRIBUTING.en.md](CONTRIBUTING.en.md) | 环境、命名规范、SVG 硬性要求与质检闸门 |")
     zh.append("| [DEPLOY.md](DEPLOY.md) / [DEPLOY.en.md](DEPLOY.en.md) | GitHub Pages 部署、发布前自检与容量限制 |")
+    zh.append("| [SECURITY.md](SECURITY.md) / [SECURITY.en.md](SECURITY.en.md) | 漏洞私密报告渠道与处理流程 |")
+    zh.append("| [CHANGELOG.md](CHANGELOG.md) / [CHANGELOG.en.md](CHANGELOG.en.md) | 按日期记录的主要变更 |")
     zh.append("| [CITATION.cff](CITATION.cff) | 机器可读引用元数据（GitHub 侧栏可直接引用） |")
     zh.append("| [NOTICE](NOTICE) / [NOTICE.en.md](NOTICE.en.md) | 许可归属、署名方式、AI 生成与安全标志声明 |")
     zh.append("| [LICENSE.md](LICENSE.md) · [LICENSE](LICENSE) · [LICENSE-ASSETS](LICENSE-ASSETS) | 许可总纲、MIT 全文、CC BY 4.0 全文 |")
@@ -329,9 +339,10 @@ def build_readme(rows, total, fmt, en_n):
     en.append("|---|---|")
     en.append("| `python3 tools/check_repo.py` | Asset gate: structure, naming, manifest, SVG safety, licensing, font stacks, minimum type size, zero label overlap, no text overflow, renderability, safety-symbol symmetry, zh/en pairing |")
     en.append("| `python3 tools/check_site.py` | Gallery consistency: inline data in `index.html` matches `assets/` and manifests one-to-one, and the page is self-contained |")
-    en.append("| `python3 tools/reorg/docs_gen.py` | Generate all documentation (README / README-SERIES / 12×SPEC / CONTRIBUTING / DEPLOY / NOTICE / CITATION); do not edit the output by hand |")
+    en.append("| `python3 tools/reorg/docs_gen.py` | Generate all documentation (README / README-SERIES / 12×SPEC / CONTRIBUTING / DEPLOY / NOTICE / SECURITY / CHANGELOG / CITATION); do not edit the output by hand |")
     en.append("")
-    en.append("> Rendering previews additionally needs the packages in `requirements-dev.txt` (cairosvg, Pillow); gallery interaction tests need Node ≥ 18 and jsdom.\n")
+    en.append("> Rendering previews additionally needs the packages in `requirements-dev.txt` (cairosvg, Pillow), then run "
+              "`npm run previews` (optional tools under `tools/optional/`); gallery interaction tests need Node ≥ 18 and jsdom.\n")
     en.append("## Layout\n")
     en.append("```")
     en.append("SciGlyph/")
@@ -343,9 +354,11 @@ def build_readme(rows, total, fmt, en_n):
     en.append("├── tools/                   # QA, build and docs generation")
     en.append("│   ├── check_repo.py        # asset gate")
     en.append("│   ├── check_site.py        # gallery/asset consistency")
-    en.append("│   └── reorg/               # gallery, preview, docs and migration tools")
+    en.append("│   ├── optional/            # optional rendering tools (thumbnails and previews)")
+    en.append("│   └── reorg/               # gallery and docs generation tools")
     en.append("├── README.md / README.en.md / README-SERIES.md / README-SERIES.en.md")
     en.append("├── CONTRIBUTING.md / CONTRIBUTING.en.md / DEPLOY.md / DEPLOY.en.md")
+    en.append("├── SECURITY.md / SECURITY.en.md / CHANGELOG.md / CHANGELOG.en.md")
     en.append("├── CITATION.cff / NOTICE / NOTICE.en.md")
     en.append("└── LICENSE (MIT) / LICENSE-ASSETS (CC BY 4.0) / LICENSE.md (license overview)")
     en.append("```\n")
@@ -357,6 +370,8 @@ def build_readme(rows, total, fmt, en_n):
     en.append(f"| [assets/{rows[0][0]}/SPEC.en.md](assets/{rows[0][0]}/SPEC.en.md) (12 files) / `SPEC.md` | Per-category subfolders, series/format distribution and scientific conventions |")
     en.append("| [CONTRIBUTING.en.md](CONTRIBUTING.en.md) / [CONTRIBUTING.md](CONTRIBUTING.md) | Environment, naming rules, hard SVG requirements and quality gates |")
     en.append("| [DEPLOY.en.md](DEPLOY.en.md) / [DEPLOY.md](DEPLOY.md) | GitHub Pages deployment, pre-publish checks and size limits |")
+    en.append("| [SECURITY.en.md](SECURITY.en.md) / [SECURITY.md](SECURITY.md) | Private vulnerability reporting channel and process |")
+    en.append("| [CHANGELOG.en.md](CHANGELOG.en.md) / [CHANGELOG.md](CHANGELOG.md) | Date-based record of notable changes |")
     en.append("| [CITATION.cff](CITATION.cff) | Machine-readable citation metadata (GitHub sidebar citation) |")
     en.append("| [NOTICE.en.md](NOTICE.en.md) / [NOTICE](NOTICE) | Licensing, attribution, AI-generated notice and safety-signage disclaimer |")
     en.append("| [LICENSE.md](LICENSE.md) · [LICENSE](LICENSE) · [LICENSE-ASSETS](LICENSE-ASSETS) | License overview, full MIT text, full CC BY 4.0 text |")
@@ -604,7 +619,7 @@ def build_contributing():
     cz.append("- [相关文档](#相关文档)\n")
     cz.append("## 一、环境\n")
     cz.append("- **Python 3**：全部质检闸门只用标准库，无第三方依赖。")
-    cz.append("- **可选渲染依赖**：`pip install -r requirements-dev.txt`（cairosvg / Pillow），仅渲染类工具需要。")
+    cz.append("- **可选渲染依赖**：`pip install -r requirements-dev.txt`（cairosvg / Pillow），仅 `tools/optional/` 的预览渲染工具需要；运行 `npm run previews` 重建预览图。")
     cz.append("- **可选 Node**：Node ≥ 18 与 `npm i -D jsdom`，仅画廊交互测试（`tools/reorg/gallery.test.mjs`）需要。\n")
     cz.append("## 二、新增或修改素材\n")
     cz.append("1. 放入 `assets/<大类>/<子目录>/`；中文原图命名 `NNN-slug.svg`，序号取该子目录下一个未占用的三位数。")
@@ -641,7 +656,7 @@ def build_contributing():
     cz.append("- 一次提交只做一件事；提交信息一行说明范围，例如 `assets(08): add 012-centrifuge`。")
     cz.append("- PR 描述列出：改动范围、`check_repo.py` 结果、是否新增 `.en.svg`、是否重新生成文档。")
     cz.append("- 新增素材请注明科学依据（教材、文献或标准），便于评审核对。")
-    cz.append("- **不要手工修改生成产物**：`index.html`、`site/`、`README*`、`assets/*/SPEC*`、`DEPLOY*`、`NOTICE*`、`CITATION.cff` 均由生成器产出，改生成器后重跑。\n")
+    cz.append("- **不要手工修改生成产物**：`index.html`、`site/`、`README*`、`assets/*/SPEC*`、`DEPLOY*`、`NOTICE*`、`SECURITY*`、`CHANGELOG*`、`CITATION.cff` 均由生成器产出，改生成器后重跑。\n")
     cz += related_docs("", True)
     contrib_zh = "\n".join(cz)
 
@@ -659,7 +674,7 @@ def build_contributing():
     ce.append("- [Related documents](#related-documents)\n")
     ce.append("## 1. Environment\n")
     ce.append("- **Python 3**: every gate uses the standard library only, with no third-party dependency.")
-    ce.append("- **Optional rendering deps**: `pip install -r requirements-dev.txt` (cairosvg / Pillow), only for rendering tools.")
+    ce.append("- **Optional rendering deps**: `pip install -r requirements-dev.txt` (cairosvg / Pillow), only for the preview tools under `tools/optional/`; run `npm run previews` to rebuild the preview images.")
     ce.append("- **Optional Node**: Node ≥ 18 and `npm i -D jsdom`, only for gallery interaction tests (`tools/reorg/gallery.test.mjs`).\n")
     ce.append("## 2. Adding or editing assets\n")
     ce.append("1. Place files in `assets/<category>/<subfolder>/`; name Chinese originals `NNN-slug.svg`, taking the next free three-digit number in that subfolder.")
@@ -696,7 +711,7 @@ def build_contributing():
     ce.append("- One concern per commit; a one-line message states the scope, e.g. `assets(08): add 012-centrifuge`.")
     ce.append("- In the PR description list the scope, the `check_repo.py` result, whether a new `.en.svg` was added and whether docs were regenerated.")
     ce.append("- For new assets, cite the scientific basis (textbook, paper or standard) so reviewers can verify.")
-    ce.append("- **Never edit generated artifacts by hand**: `index.html`, `site/`, `README*`, `assets/*/SPEC*`, `DEPLOY*`, `NOTICE*` and `CITATION.cff` are generated — change the generator and re-run it.\n")
+    ce.append("- **Never edit generated artifacts by hand**: `index.html`, `site/`, `README*`, `assets/*/SPEC*`, `DEPLOY*`, `NOTICE*`, `SECURITY*`, `CHANGELOG*` and `CITATION.cff` are generated — change the generator and re-run it.\n")
     ce += related_docs("", False)
     contrib_en = "\n".join(ce)
     return contrib_zh, contrib_en
@@ -828,7 +843,7 @@ def build_notice():
    - assets/ 下的全部 SVG 素材（含 .en.svg）采用 CC BY 4.0：
      https://creativecommons.org/licenses/by/4.0/
    - tools/、index.html 等代码采用 MIT（见 LICENSE）。
-   - 文档（README、SPEC、CONTRIBUTING、DEPLOY、NOTICE、CITATION.cff）采用 CC BY 4.0。
+   - 文档（README、SPEC、CONTRIBUTING、DEPLOY、NOTICE、SECURITY、CHANGELOG、CITATION.cff）采用 CC BY 4.0。
    - 每个素材文件内嵌 data-license="CC-BY-4.0" 与 data-copyright="ZengZichao"，
      manifest 每条含 license / license_uri / attribution。
 
@@ -852,6 +867,7 @@ def build_notice():
 
 6. 相关文档
    README.md / README.en.md · README-SERIES.md · CONTRIBUTING.md · DEPLOY.md ·
+   SECURITY.md / SECURITY.en.md · CHANGELOG.md / CHANGELOG.en.md ·
    CITATION.cff · LICENSE.md / LICENSE / LICENSE-ASSETS
    https://github.com/ZengZichao/SciGlyph
 """
@@ -863,7 +879,7 @@ Copyright (c) 2026 ZengZichao · https://github.com/ZengZichao
    - All SVG assets under assets/ (including .en.svg) are licensed CC BY 4.0:
      https://creativecommons.org/licenses/by/4.0/
    - Code in tools/ and index.html is MIT-licensed (see LICENSE).
-   - Documentation (README, SPEC, CONTRIBUTING, DEPLOY, NOTICE, CITATION.cff) is CC BY 4.0.
+   - Documentation (README, SPEC, CONTRIBUTING, DEPLOY, NOTICE, SECURITY, CHANGELOG, CITATION.cff) is CC BY 4.0.
    - Every asset file embeds data-license="CC-BY-4.0" and data-copyright="ZengZichao";
      every manifest entry carries license / license_uri / attribution.
 
@@ -890,6 +906,7 @@ Copyright (c) 2026 ZengZichao · https://github.com/ZengZichao
 
 6. Related documents
    README.md / README.en.md · README-SERIES.md · CONTRIBUTING.md · DEPLOY.md ·
+   SECURITY.md / SECURITY.en.md · CHANGELOG.md / CHANGELOG.en.md ·
    CITATION.cff · LICENSE.md / LICENSE / LICENSE-ASSETS
    https://github.com/ZengZichao/SciGlyph
 """
@@ -948,6 +965,80 @@ def build_citation(total, en_n):
     return "\n".join(lines) + "\n"
 
 
+# --------------------------------------------------------------------------- SECURITY / CHANGELOG
+
+def build_security():
+    sz = ["# 安全策略\n"]
+    sz.append(lang_switch("SECURITY.en.md", True) + "\n")
+    sz.append("## 报告漏洞\n")
+    sz.append("请使用 GitHub Security Advisories 的私密报告功能，不要通过公开 Issue、Pull Request 或 Discussions 披露未修复的问题：\n")
+    sz.append("1. 打开 <https://github.com/ZengZichao/SciGlyph/security/advisories>；")
+    sz.append("2. 选择 **Report a vulnerability**；")
+    sz.append("3. 在私密 advisory 中填写受影响路径、复现步骤、影响范围与建议修复（如有）。\n")
+    sz.append("本仓库不通过电子邮件收集漏洞报告。\n")
+    sz.append("## 适用范围\n")
+    sz.append("- **素材与画廊**：SVG 脚本注入、外部引用、内嵌位图、内容欺骗或误导性科学表达。")
+    sz.append("- **工具链**：`tools/**` 中的路径穿越、任意文件写入、命令执行与发布链路问题。")
+    sz.append("- **第三方依赖**：请注明依赖包名与受影响范围，并优先向对应上游项目报告。\n")
+    sz.append("## 处理流程\n")
+    sz.append("维护者会在私密 advisory 中确认与评估，协调修复和公开时间；修复合并后再公开细节。\n")
+    sz += related_docs("", True)
+    sec_zh = "\n".join(sz)
+
+    se = ["# Security Policy\n"]
+    se.append(lang_switch("SECURITY.en.md", False) + "\n")
+    se.append("## Reporting a vulnerability\n")
+    se.append("Please use GitHub Security Advisories for private reporting. Do not disclose unfixed issues through public issues, pull requests or discussions:\n")
+    se.append("1. Open <https://github.com/ZengZichao/SciGlyph/security/advisories>;")
+    se.append("2. Choose **Report a vulnerability**;")
+    se.append("3. Describe the affected paths, reproduction steps, impact and suggested fix (if any) in the private advisory.\n")
+    se.append("This repository does not collect vulnerability reports by email.\n")
+    se.append("## Scope\n")
+    se.append("- **Assets and gallery**: SVG script injection, external references, embedded bitmaps, deceptive content or misleading scientific representation.")
+    se.append("- **Tooling**: path traversal, arbitrary file writes, command execution and publishing-pipeline issues under `tools/**`.")
+    se.append("- **Third-party dependencies**: state the package name and affected range, and report upstream first where applicable.\n")
+    se.append("## Process\n")
+    se.append("Maintainers will triage and assess the report in the private advisory, coordinate a fix and disclosure timeline, and publish details after the fix is merged.\n")
+    se += related_docs("", False)
+    sec_en = "\n".join(se)
+    return sec_zh, sec_en
+
+
+def build_changelog():
+    cz = ["# 变更记录\n"]
+    cz.append(lang_switch("CHANGELOG.en.md", True) + "\n")
+    cz.append("本文件按日期记录主要变更，不按发布批次分组。\n")
+    cz.append("## 2026-12-16\n")
+    cz.append("- 完成全库复查修复：统一 2830 个素材的展示名、描述与根元数据，补全短描述并清理关键词残留；新增展示名唯一性、描述语言、SVG 与 manifest 一致性闸门。")
+    cz.append("- 许可文件整理为标准 MIT 正文，许可范围说明移入 `LICENSE.md`；GitHub 许可识别恢复为 MIT。")
+    cz.append("- 新增 QA 工作流，串联素材、站点、文档与中英文变体闸门及画廊测试；CI 依赖调整为兼容 Node 20 的 jsdom。")
+    cz.append("- 站点发布补齐各分类 SPEC 与部署文档，并校验发布产物的文档链接；部署说明区分整仓发布与精简产物体积。\n")
+    cz.append("## 2026-12-14\n")
+    cz.append("- 画廊重做：统一由生成器产出，新增搜索、筛选、收藏、批量下载、命令面板与亮暗主题。")
+    cz.append("- 素材全量修复：修复全库科学表达与绘制问题，强化命名、许可、字号、重叠、出画与可渲染性闸门。")
+    cz.append("- 文档体系重构：README、README-SERIES、12 类 SPEC、CONTRIBUTING、DEPLOY、NOTICE 与 CITATION 统一由生成器产出，中英文结构对等。")
+    cz.append("- 清理项目级发布标识与 Git 标签。\n")
+    cz += related_docs("", True)
+    ch_zh = "\n".join(cz)
+
+    ce = ["# Change log\n"]
+    ce.append(lang_switch("CHANGELOG.en.md", False) + "\n")
+    ce.append("This file records notable changes by date, not by release batch.\n")
+    ce.append("## 2026-12-16\n")
+    ce.append("- Completed the repository-wide review fixes: unified display names, descriptions and root metadata for 2830 assets, expanded short descriptions and removed keyword residue; added gates for globally unique display names, description language and SVG/manifest consistency.")
+    ce.append("- Reworked the license files into the standard MIT text, moved scope notes into `LICENSE.md`, and restored MIT detection on GitHub.")
+    ce.append("- Added a QA workflow covering assets, site, docs, bilingual variants and gallery tests; adjusted the CI dependency to a Node 20 compatible jsdom.")
+    ce.append("- Published per-category SPEC files and deployment docs on the site, validated published doc links, and clarified whole-repository versus lean-artifact sizes in the deployment guide.\n")
+    ce.append("## 2026-12-14\n")
+    ce.append("- Rebuilt the gallery through the generator: search, filters, favorites, batch download, command palette and light/dark themes.")
+    ce.append("- Full asset repair: fixed scientific and visual issues library-wide and strengthened naming, licensing, type-size, overlap, overflow and renderability gates.")
+    ce.append("- Documentation system refactor: README, README-SERIES, 12 category SPECs, CONTRIBUTING, DEPLOY, NOTICE and CITATION are generated from one source with matching Chinese/English structure.")
+    ce.append("- Removed repository-level release identifiers and Git tags.\n")
+    ce += related_docs("", False)
+    ch_en = "\n".join(ce)
+    return ch_zh, ch_en
+
+
 # --------------------------------------------------------------------------- 渲染与写盘
 
 def render_all():
@@ -984,6 +1075,14 @@ def render_all():
     docs["NOTICE"] = n_zh
     docs["NOTICE.en.md"] = n_en
 
+    sec_zh, sec_en = build_security()
+    docs["SECURITY.md"] = sec_zh
+    docs["SECURITY.en.md"] = sec_en
+
+    ch_zh, ch_en = build_changelog()
+    docs["CHANGELOG.md"] = ch_zh
+    docs["CHANGELOG.en.md"] = ch_en
+
     docs["CITATION.cff"] = build_citation(total, en_n)
     return docs
 
@@ -1011,7 +1110,7 @@ def main():
     for rel, text in docs.items():
         (ROOT / rel).write_text(text, encoding="utf-8")
     print(f"文档生成：{len(docs)} 份（README×2 / README-SERIES×2 / SPEC×24 / "
-          "CONTRIBUTING×2 / DEPLOY×2 / NOTICE×2 / CITATION）")
+          "CONTRIBUTING×2 / DEPLOY×2 / NOTICE×2 / SECURITY×2 / CHANGELOG×2 / CITATION）")
     return 0
 
 

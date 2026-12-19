@@ -72,9 +72,9 @@ Format mix: illustration 1102 · diagram 1224 · icon 504.
 |---|---|
 | `python3 tools/check_repo.py` | Asset gate: structure, naming, manifest, SVG safety, licensing, font stacks, minimum type size, zero label overlap, no text overflow, renderability, safety-symbol symmetry, zh/en pairing |
 | `python3 tools/check_site.py` | Gallery consistency: inline data in `index.html` matches `assets/` and manifests one-to-one, and the page is self-contained |
-| `python3 tools/reorg/docs_gen.py` | Generate all documentation (README / README-SERIES / 12×SPEC / CONTRIBUTING / DEPLOY / NOTICE / CITATION); do not edit the output by hand |
+| `python3 tools/reorg/docs_gen.py` | Generate all documentation (README / README-SERIES / 12×SPEC / CONTRIBUTING / DEPLOY / NOTICE / SECURITY / CHANGELOG / CITATION); do not edit the output by hand |
 
-> Rendering previews additionally needs the packages in `requirements-dev.txt` (cairosvg, Pillow); gallery interaction tests need Node ≥ 18 and jsdom.
+> Rendering previews additionally needs the packages in `requirements-dev.txt` (cairosvg, Pillow), then run `npm run previews` (optional tools under `tools/optional/`); gallery interaction tests need Node ≥ 18 and jsdom.
 
 ## Layout
 
@@ -88,9 +88,11 @@ SciGlyph/
 ├── tools/                   # QA, build and docs generation
 │   ├── check_repo.py        # asset gate
 │   ├── check_site.py        # gallery/asset consistency
-│   └── reorg/               # gallery, preview, docs and migration tools
+│   ├── optional/            # optional rendering tools (thumbnails and previews)
+│   └── reorg/               # gallery and docs generation tools
 ├── README.md / README.en.md / README-SERIES.md / README-SERIES.en.md
 ├── CONTRIBUTING.md / CONTRIBUTING.en.md / DEPLOY.md / DEPLOY.en.md
+├── SECURITY.md / SECURITY.en.md / CHANGELOG.md / CHANGELOG.en.md
 ├── CITATION.cff / NOTICE / NOTICE.en.md
 └── LICENSE (MIT) / LICENSE-ASSETS (CC BY 4.0) / LICENSE.md (license overview)
 ```
@@ -104,6 +106,8 @@ SciGlyph/
 | [assets/01-cells-microbes/SPEC.en.md](assets/01-cells-microbes/SPEC.en.md) (12 files) / `SPEC.md` | Per-category subfolders, series/format distribution and scientific conventions |
 | [CONTRIBUTING.en.md](CONTRIBUTING.en.md) / [CONTRIBUTING.md](CONTRIBUTING.md) | Environment, naming rules, hard SVG requirements and quality gates |
 | [DEPLOY.en.md](DEPLOY.en.md) / [DEPLOY.md](DEPLOY.md) | GitHub Pages deployment, pre-publish checks and size limits |
+| [SECURITY.en.md](SECURITY.en.md) / [SECURITY.md](SECURITY.md) | Private vulnerability reporting channel and process |
+| [CHANGELOG.en.md](CHANGELOG.en.md) / [CHANGELOG.md](CHANGELOG.md) | Date-based record of notable changes |
 | [CITATION.cff](CITATION.cff) | Machine-readable citation metadata (GitHub sidebar citation) |
 | [NOTICE.en.md](NOTICE.en.md) / [NOTICE](NOTICE) | Licensing, attribution, AI-generated notice and safety-signage disclaimer |
 | [LICENSE.md](LICENSE.md) · [LICENSE](LICENSE) · [LICENSE-ASSETS](LICENSE-ASSETS) | License overview, full MIT text, full CC BY 4.0 text |

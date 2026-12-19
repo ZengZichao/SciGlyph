@@ -50,4 +50,6 @@ Previous: [04 Phylogeny & Evolution](../04-phylogeny-evolution/SPEC.en.md) · Ne
 - Per-category SPEC: `SPEC.md` / `SPEC.en.md` in the same folder
 - [CONTRIBUTING.en.md](../../CONTRIBUTING.en.md) / [CONTRIBUTING.md](../../CONTRIBUTING.md) — naming, hard SVG rules and quality gates
 - [DEPLOY.en.md](../../DEPLOY.en.md) / [DEPLOY.md](../../DEPLOY.md) — GitHub Pages deployment and post-publish checks
+- [SECURITY.en.md](../../SECURITY.en.md) / [SECURITY.md](../../SECURITY.md) — private vulnerability reporting
+- [CHANGELOG.en.md](../../CHANGELOG.en.md) / [CHANGELOG.md](../../CHANGELOG.md) — date-based change log
 - [CITATION.cff](../../CITATION.cff) — citation metadata; [NOTICE.en.md](../../NOTICE.en.md) / [NOTICE](../../NOTICE) — licensing and AI notice

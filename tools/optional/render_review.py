@@ -6,7 +6,7 @@
 - 每张接触表 8 列 × ≤6 行，格下标注文件名（去 .svg）；
 - 渲染失败清单写入 qa/render/render-failures.json。
 
-用法：python3 tools/reorg/render_review.py [--cat 01-cells-microbes]
+用法：python3 tools/optional/render_review.py [--cat 01-cells-microbes]
 """
 import argparse
 import json

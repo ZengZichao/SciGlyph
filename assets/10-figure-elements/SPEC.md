@@ -54,4 +54,6 @@
 - 各学科大类 SPEC：与本文同目录的 `SPEC.md` / `SPEC.en.md`
 - [CONTRIBUTING.md](../../CONTRIBUTING.md) / [CONTRIBUTING.en.md](../../CONTRIBUTING.en.md) — 命名、SVG 硬性要求与质检闸门
 - [DEPLOY.md](../../DEPLOY.md) / [DEPLOY.en.md](../../DEPLOY.en.md) — GitHub Pages 部署与发布后自检
+- [SECURITY.md](../../SECURITY.md) / [SECURITY.en.md](../../SECURITY.en.md) — 漏洞私密报告渠道
+- [CHANGELOG.md](../../CHANGELOG.md) / [CHANGELOG.en.md](../../CHANGELOG.en.md) — 按日期的变更记录
 - [CITATION.cff](../../CITATION.cff) — 引用元数据；[NOTICE](../../NOTICE) / [NOTICE.en.md](../../NOTICE.en.md) — 许可与 AI 生成声明

@@ -7,7 +7,7 @@
 # 标准库即可运行。下面这些包只服务渲染类工具：
 
 # --- 像素级渲染与几何测量 -------------------------------------------------
-# cairosvg：tools/reorg/render_review.py（全量缩略图与接触表）、
+# cairosvg：tools/optional/render_review.py（全量缩略图与接触表）、
 #           tools/derive_en_variants.py 的抽查渲染
 cairosvg>=2.5,<3
 # Pillow：接触表拼图

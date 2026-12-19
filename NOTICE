@@ -6,7 +6,7 @@ SciGlyph · 科研绘图素材库 NOTICE
    - assets/ 下的全部 SVG 素材（含 .en.svg）采用 CC BY 4.0：
      https://creativecommons.org/licenses/by/4.0/
    - tools/、index.html 等代码采用 MIT（见 LICENSE）。
-   - 文档（README、SPEC、CONTRIBUTING、DEPLOY、NOTICE、CITATION.cff）采用 CC BY 4.0。
+   - 文档（README、SPEC、CONTRIBUTING、DEPLOY、NOTICE、SECURITY、CHANGELOG、CITATION.cff）采用 CC BY 4.0。
    - 每个素材文件内嵌 data-license="CC-BY-4.0" 与 data-copyright="ZengZichao"，
      manifest 每条含 license / license_uri / attribution。
 
@@ -30,5 +30,6 @@ SciGlyph · 科研绘图素材库 NOTICE
 
 6. 相关文档
    README.md / README.en.md · README-SERIES.md · CONTRIBUTING.md · DEPLOY.md ·
+   SECURITY.md / SECURITY.en.md · CHANGELOG.md / CHANGELOG.en.md ·
    CITATION.cff · LICENSE.md / LICENSE / LICENSE-ASSETS
    https://github.com/ZengZichao/SciGlyph

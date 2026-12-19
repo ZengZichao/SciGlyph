@@ -17,7 +17,7 @@
 ## 一、环境
 
 - **Python 3**：全部质检闸门只用标准库，无第三方依赖。
-- **可选渲染依赖**：`pip install -r requirements-dev.txt`（cairosvg / Pillow），仅渲染类工具需要。
+- **可选渲染依赖**：`pip install -r requirements-dev.txt`（cairosvg / Pillow），仅 `tools/optional/` 的预览渲染工具需要；运行 `npm run previews` 重建预览图。
 - **可选 Node**：Node ≥ 18 与 `npm i -D jsdom`，仅画廊交互测试（`tools/reorg/gallery.test.mjs`）需要。
 
 ## 二、新增或修改素材
@@ -62,7 +62,7 @@
 - 一次提交只做一件事；提交信息一行说明范围，例如 `assets(08): add 012-centrifuge`。
 - PR 描述列出：改动范围、`check_repo.py` 结果、是否新增 `.en.svg`、是否重新生成文档。
 - 新增素材请注明科学依据（教材、文献或标准），便于评审核对。
-- **不要手工修改生成产物**：`index.html`、`site/`、`README*`、`assets/*/SPEC*`、`DEPLOY*`、`NOTICE*`、`CITATION.cff` 均由生成器产出，改生成器后重跑。
+- **不要手工修改生成产物**：`index.html`、`site/`、`README*`、`assets/*/SPEC*`、`DEPLOY*`、`NOTICE*`、`SECURITY*`、`CHANGELOG*`、`CITATION.cff` 均由生成器产出，改生成器后重跑。
 
 ## 相关文档
 
@@ -71,4 +71,6 @@
 - 各学科大类 SPEC：`assets/01..12-*/SPEC.md` 与 `SPEC.en.md`
 - [CONTRIBUTING.md](CONTRIBUTING.md) / [CONTRIBUTING.en.md](CONTRIBUTING.en.md) — 命名、SVG 硬性要求与质检闸门
 - [DEPLOY.md](DEPLOY.md) / [DEPLOY.en.md](DEPLOY.en.md) — GitHub Pages 部署与发布后自检
+- [SECURITY.md](SECURITY.md) / [SECURITY.en.md](SECURITY.en.md) — 漏洞私密报告渠道
+- [CHANGELOG.md](CHANGELOG.md) / [CHANGELOG.en.md](CHANGELOG.en.md) — 按日期的变更记录
 - [CITATION.cff](CITATION.cff) — 引用元数据；[NOTICE](NOTICE) / [NOTICE.en.md](NOTICE.en.md) — 许可与 AI 生成声明

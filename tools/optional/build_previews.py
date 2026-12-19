@@ -7,8 +7,8 @@
 - preview/sciglyph-figures.png     图表与图标（10/11/12 三类拼版）
 
 确定性取样（按 manifest 顺序轮转），可重复生成。
-用法：python3 tools/reorg/build_previews.py
-依赖：qa/render/thumbs 缓存（python3 tools/reorg/render_review.py 先行生成）。
+用法：python3 tools/optional/build_previews.py
+依赖：qa/render/thumbs 缓存（python3 tools/optional/render_review.py 先行生成）。
 """
 import json
 import sys

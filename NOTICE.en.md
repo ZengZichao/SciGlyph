@@ -6,7 +6,7 @@ Copyright (c) 2026 ZengZichao · https://github.com/ZengZichao
    - All SVG assets under assets/ (including .en.svg) are licensed CC BY 4.0:
      https://creativecommons.org/licenses/by/4.0/
    - Code in tools/ and index.html is MIT-licensed (see LICENSE).
-   - Documentation (README, SPEC, CONTRIBUTING, DEPLOY, NOTICE, CITATION.cff) is CC BY 4.0.
+   - Documentation (README, SPEC, CONTRIBUTING, DEPLOY, NOTICE, SECURITY, CHANGELOG, CITATION.cff) is CC BY 4.0.
    - Every asset file embeds data-license="CC-BY-4.0" and data-copyright="ZengZichao";
      every manifest entry carries license / license_uri / attribution.
 
@@ -33,5 +33,6 @@ Copyright (c) 2026 ZengZichao · https://github.com/ZengZichao
 
 6. Related documents
    README.md / README.en.md · README-SERIES.md · CONTRIBUTING.md · DEPLOY.md ·
+   SECURITY.md / SECURITY.en.md · CHANGELOG.md / CHANGELOG.en.md ·
    CITATION.cff · LICENSE.md / LICENSE / LICENSE-ASSETS
    https://github.com/ZengZichao/SciGlyph
